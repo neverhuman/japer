@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Some decisions need a person because no oracle scores them. The wording of a warning, the order of a screen, and what a customer sees first are interface choices. They can be constrained. They are not, in this book, checked by a hidden test. GAP-03 is the open statement of that limit.
+
+A prototype is a question. It asks whether the warning is understandable, or whether the second time zone is visible as a local deadline and as a UTC instant. It does not answer the question by existing. No prototype result is in the Lab. Do not invent a preference score.
+
+Taste is a constraint when the signer writes it down. "No change to the bytes of the export" is taste that became a non-goal, and it can be checked. Taste that stays in the signer's head will be replaced by the worker's guess. Write the constraint, or accept that the guess is unaudited. This section does not claim that a person's taste makes the specification self-checking. Chapter 11 still has to look.

@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Upstream are customers, product owners, operators, and domain experts. The customer has a deadline in a zone. The product owner signs the contract and holds the oracle. The operator spoke the three sentences. The domain expert knows which changes to a deadline are real. None of them is the worker.
+
+Downstream are planners, verifiers, and security reviewers. Chapter 8 breaks the contract into pieces a smaller model can pass. Chapter 11 checks what the worker must not grade. Chapter 19 reads the grant as attack surface. They inherit the contract, the oracle, and the grant. They do not inherit a prompt.
+
+If the signer will not put their name on the page, the work has not left this chapter.

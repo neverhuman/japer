@@ -101,3 +101,17 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Accountability. The person who signs the contract is the person who chose the meaning of "once". A missing signature leaves the tuple as the worker's guess. The Lab records the product owner as that person. It does not give the person a name.
+
+Security. Authority granted is attack surface granted. A read-only queue is a small surface. A credential that can pause the queue is a large one, and Chapter 19's label shows why. Write the grant in the same page as the outcome so the surface is visible when the outcome is signed.
+
+Provenance. Each requirement has a source. The three sentences came from the operator. The tuple came from the spine's fixed facts, chosen so later chapters do not drift. A line with no source will be rewritten by the next draft. Keep the source on the line.
+
+Observability. Record the decision and who made it. The contract is that record for intent. A chat log is not, because the chat can contain all four meanings and no choice. The artifact is the page, the oracle, and the grant.
+
+Economics. Ambiguity found late is a rebuild. The four meanings of "once" are cheap to separate before a worker runs, and expensive after warnings have already gone out. No price for that rebuild is in the ledger. The order of the work is the point.
+
+Entropy. One template for every contract: outcome, check, constraint, non-goal, grant. W-17 is that template filled in. A second request from your week should fit the same headings. New headings are a new dialect, and the worker will learn the dialect instead of the outcome.
