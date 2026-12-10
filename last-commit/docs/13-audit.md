@@ -37,6 +37,19 @@ The machine check is `tools/audit_gaps.py`. Until section files leave `status: s
 | Chapter 21 teaching drafts | Chapter contract, spine Gap Ledger, Lab station 21, R-AD-12, R-JY-03, R-JY-07, X-06, X-21, A-10, A-14 | Drafts 21.1 through 21.9 copy the validated-outcome definition, the economics row as a dagger, the scorecard rules, the ladder statuses without a multiplier, and the constructed second station at 05:52. Section 21.5 leaves every gap open. Section 21.7 is a list of raw material, not the author's voice. | All twenty gaps stay open. E-1 through E-10 have not been run. A-14 interviews are missing. No employment forecast. No dated prediction. No surprise was added. |
 | Chapter 15 teaching drafts | Chapter contract, ledger section 9, R-OT-02, R-OT-04, R-OT-05, S-11, S-12, X-02, X-04, X-05, X-07, X-16, X-17, G-IV, A-09 | Drafts 15.1 through 15.10 copy the 0-of-4 wave, the screen-only control with both lanes, the computational-only boundary, the March 2026 one-file loop, and the auto-research sentence as Reported. Unread papers contribute no finding. Project names are omitted. | A-09 stays open. No certified design. No roster of eight. No combined rate. E-7 has not been run. X-16 was not re-read. The active-parameter split was not used. |
 | Chapter 16 teaching drafts | Chapter contract, campaigns card, R-OT-04, R-OT-05, R-OT-06, R-OT-07, R-OT-08, R-DP-03, R-DP-07, R-DP-09, R-VX-11, R-EZ-01, R-EZ-02, S-29, S-30, section 9 | Drafts 16.1 through 16.8 copy both lanes, the hand-tool figures as computational only, the HOLD, the override, the feature-search null, and the two manuscript sentences with their boundaries. Cards stay blank. Names stay off the page. | The eight are not identified. No combined rate. A-08, A-09, A-18, A-20, and A-21 stay open. A-07 stays open. E-7 has not been run. R-VX-02's measurements stay in Chapter 18. |
+| Unused chapter-meta IDs | Evidence and author-input IDs on each chapter Meta line, searched in all 241 section files | IDs that appear in no section are listed below. They were not copied into a teaching draft. | The list is unused material. It is not a closed gap. |
 | Repository pull | Ledger section 1 | Cards repeat that the public mirror was not re-read. | Before manuscript facts are drafted, pull each repository from its authority and update the ledger. |
+
+## Chapter-meta IDs in no section
+
+Searched on this commit: every evidence ID and author-input ID on a chapter Meta line, against all 241 section files. Chapters 1, 2, 7, 9, 11, 15, 19, 20, and 21 have none missing. An ID below is unused. A dagger was not re-inspected. A scene was not written. An open author input was not filled by prose. A checked row is not retold here. R-JY-01 stays unused on purpose, because its headline is not a printable sentence.
+
+Daggers: R-JK-01 (ch 6), R-AD-04 (ch 8), R-AD-11 (ch 10), X-12, X-13, X-14, X-20, X-24 (ch 14), X-25 (ch 16 and ch 17), R-EZ-03, X-19 (ch 17), R-VX-12 (ch 18).
+
+Scenes: S-09, S-13, S-23, S-26 (ch 8); S-01, S-07, S-15, S-16 (ch 10); S-03, S-17 (ch 12); S-05, S-07, S-24 (ch 13); S-18, S-19, S-25 (ch 18).
+
+Open author inputs: A-01 (ch 3 and ch 10), A-19 (ch 4), A-11 (ch 6), A-17 (ch 8), A-12, A-13 (ch 10), A-15 (ch 13), A-05 (ch 14), A-02, A-03, A-16 (ch 18).
+
+Checked rows whose ID is in no section: R-AD-07 (ch 3, ch 10, ch 13), R-AD-06 (ch 4, ch 8, ch 10), R-AD-08 (ch 4, ch 14), R-AD-19 (ch 4), R-AD-01 (ch 5, ch 10), R-JY-01 (ch 5, ch 12), R-JY-05, R-JY-13, R-VX-07 (ch 5), R-AD-13, R-JY-11 (ch 6), R-DP-01, R-DP-08 (ch 13), X-03 (ch 14).
 
 Tokens this pass does not fill: `[A-06]`, `[SCENE NEEDED]`, `[COUNSEL]`, `[A-14]`, `[A-07]`, `[A-08]`, `[A-20]`, `[A-21]`, and `[EXPERIMENT NOT RUN]` on E-1 through E-10.
