@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Fewer tools, each one sharp, beat a wide menu. A sharp tool does one kind of action, on one kind of object, and returns a result the trace can store. A wide tool makes the worst action harder to name.
+
+Protocols and connectors are how a tool is offered, not a product tour. A protocol is a shared shape for a call and a result. A connector is an adapter from that shape to one provider. The trusted_local row says the harness has adapters for several provider CLIs and a fake agent (R-AD-03). It does not name the products, and this section will not name them either. R-AD-22 adds the boundary that matters: provider identity stays unknown unless someone observes it, and a requested name is not an observation. One page is enough. A tutorial would pretend the adapter list is a qualified path. GAP-05 says it is not.
+
+Computer use is the last resort because the action space becomes the screen. The blast radius is then the session, not a single call. Use it when no sharper tool can see the surface, and record that you did. The ledger has no success count for computer use. Do not add one.

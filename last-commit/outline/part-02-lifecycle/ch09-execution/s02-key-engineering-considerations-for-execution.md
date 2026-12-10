@@ -94,3 +94,17 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Five questions before you leave a worker alone.
+
+Which world will it see? Name the checkout, the baseline, and the tests that are visible. A different checkout is a different run. Section 9.4 is the worked case.
+
+What can it reach, and what is the worst action inside that reach? The grant answers the first. The blast radius answers the second. A read-only tool cannot pause a queue. A tool that can push can push the wrong revision.
+
+How does the worker decide it is done, and how do you know it told the truth? A sentence that says done is a claim. A visible test the worker can see is a weak check. Chapter 11 ranks the stronger ones. This chapter asks you to keep the stop honest.
+
+What if the process dies halfway? Recovery is a note and a rule for effects you cannot confirm. GAP-04 names restart, settlement, and unknown outcomes. The closure test has not been met.
+
+What can you reconstruct afterward? If the manifest, the trace, and the handoff note are missing, the run is a story. Write the list before you delegate, not after.

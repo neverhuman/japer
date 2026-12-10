@@ -101,3 +101,15 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Context is a budget. Every turn pays to reread what you placed in the window. A longer prompt is not a richer program. It is a larger bill and a larger chance the worker attends to the wrong paragraph.
+
+Instruction files should be short pointers. R-JK-17 says root instruction files are short pointers, and that owner maps and test maps replace prose descriptions of paths. The row carries a dagger. This book did not re-inspect the standard. The mechanism is the point: a map names an owner and a test, and the prose path does not have to be repeated on each turn.
+
+The Lab's pack for the predictor leaf is four items: the contract excerpt, the owner map, the test map, and a baseline commit. The pack is constructed. It is a manifest, which means a later reader can see what was included and what was left out.
+
+Retrieval and progressive disclosure spend the budget in slices. The worker fetches the next map when the task names it, instead of carrying every map from the start. Over a long task the window has to be cut. A summary that drops the baseline has changed the world. Write the cut down.
+
+Memory is the part of context that outlives the task. A secret, a one-time grant, and the body of an untrusted field do not belong there. Chapter 19 says why the untrusted field is dangerous. This section's rule is smaller: if a fact is not needed to resume, do not store it. The ledger gives no measured share of spend for context. Treat the budget as a constraint, and do not invent a percentage.

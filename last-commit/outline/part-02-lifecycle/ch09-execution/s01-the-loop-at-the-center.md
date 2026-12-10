@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A worker loops through observe, decide, act, and check. The check belongs in the loop. An exit code from the helper is the worker's report. Section 9.4 tells the dated run in which that report said success and the independent check did not.
+
+The harness decides before the model acts, while it acts, and after it stops. Before: which checkout, which tools, which context. During: which of those tools may still run. After: whether the stop was truthful, and what a restart can read. The model does not own those three.
+
+You may be handed a harness, or you may have to build one. The reference harness is a source to read. It is not, on its own release status, a qualified production path. GAP-05 says the components exist and a composed, qualified production path for native coding execution does not. R-AD-10 says general native execution is unqualified. The pages that follow show how to name the world, the stop, and the recovery while that gap stays open.
