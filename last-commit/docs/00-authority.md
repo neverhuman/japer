@@ -31,6 +31,8 @@ Highest first:
 5. The section file, on what that section teaches and how long it is.
 6. `docs/03-style.md`, then `docs/04-format.md`. They were extracted from `tips/02-style-guide.md` and `tips/03-format-spec.md`.
 
+A gap's home chapters are the ones in the spine's gap table. A chapter closer names every gap whose home list includes that chapter. The chapter file may word the line. It may not omit a home the table lists.
+
 A headline in an old outline is not a fact. The ledger's claim class wins. A missing result narrows the sentence and names the experiment. It does not stop the chapter, and it does not get written as if the experiment had already been run.
 
 When a default is in force, the manuscript carries `[DECISION: D-nn]`. Agents do not answer author inputs, invent scenes, or clear `[COUNSEL]`.

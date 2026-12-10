@@ -103,7 +103,7 @@ Engine Room: the reference fleet, wins and gaps from G-AD, blockers B-01 and B-0
 
 ## Try it
 
-For one week, record for every delegated task the first tier tried, who judged the result, and whether it was still in production seven days later. Report all four "completed" rates.
+For one week, record for every delegated task the first tier tried, who judged the result, and whether it was still in production fourteen days later. Report all four "completed" rates.
 
 ## Human review
 
@@ -115,7 +115,7 @@ Owning the fleet, fixing the cohort, and reading the exceptions.
 
 ## Open problems
 
-GAP-02, GAP-17. Self-reported success; no token budget; no cohort covering all incoming orders; no fleet-versus-single-agent run.
+GAP-01, GAP-02, GAP-05, GAP-17. Plans still need the strongest model and a human review. Self-reported success. No composed, qualified production path for native coding execution. No token budget; no cohort covering all incoming orders; no fleet-versus-single-agent run.
 
 ## Half-life
 

@@ -115,7 +115,7 @@ Release approval and deployment activation, by design.
 
 ## Open problems
 
-GAP-06, GAP-08, GAP-15. Restricted API surface; no implemented queue; no working mirror; shared agent identity.
+GAP-04, GAP-06, GAP-08, GAP-15. Long-horizon recovery: restart, settlement, and effects whose outcome is unknown. Restricted API surface; no implemented queue; no working mirror; shared agent identity.
 
 ## Half-life
 

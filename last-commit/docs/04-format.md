@@ -58,7 +58,7 @@ All boxes are blockquotes that begin with a bold label. The label text is fixed.
 | Asset Note | 60 words | One, in Chapters 7 to 18 |
 | Try It | 100 words | One, last before the closers |
 
-The Lab label is `The Lab (constructed).` An Engine Room names the system, the version, and the date read, then four rows: what it is, wins, gaps, the blocker, and how it closes. A Thesis box has three rows: Thesis, Evidence today, Test.
+The Lab label is `The Lab (constructed).` An Engine Room names the system, the version, and the date read, then five rows: what it is, wins, gaps, the blocker, and how it closes. A Thesis box has three rows: Thesis, Evidence today, Test.
 
 The campaign card in Chapter 16 is a nine-row table, not a blockquote. Its template is commissioned for Appendix B. It is not drafted in this pass.
 

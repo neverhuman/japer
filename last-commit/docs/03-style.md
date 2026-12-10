@@ -115,7 +115,7 @@ The sentences a technical editor can defend are in `docs/05-evidence-ledger.md`,
 | Box | Voice |
 |---|---|
 | The Lab | Present tense, third person, roles not names. Ends on the artifact. |
-| Engine Room | Four labeled rows. Gaps get the same space as wins. |
+| Engine Room | Five labeled rows. Gaps get the same space as wins. |
 | Thesis | First person for the thesis. Flat and exact for the evidence and the test. |
 | Questions to Ask | Questions a reader can ask at work the next day. |
 | Run the Numbers | The arithmetic, with each assumption on its own line. |

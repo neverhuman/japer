@@ -71,7 +71,7 @@ Allowed claims are either ledger sentences, with IDs, or the single line `teachi
 
 ## Checks a script can run
 
-The source IDs stay in force for the manuscript: length, structure, section budgets, style measures, banned words, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, and repetition. `tools/check_outline.py` checks the tree. `tools/style_scan.py` checks the phrases that leak. `tools/audit_gaps.py` checks that enrichment did not leave a section ungrounded.
+The source IDs stay in force for the manuscript: length, structure, section budgets, style measures, banned words, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, and repetition. `tools/check_outline.py` checks the tree. `tools/style_scan.py` checks the phrases that leak. `tools/audit_gaps.py` checks that enrichment did not leave a section ungrounded. The checks L01 through L20, the seven judgment checks, and the twelve hard failures stay in `tips/05-production-runbook.md`, sections 8 and 9, with the point rubric. The chapter record is section 7 of that file. The whole-book pass is section 13. This file does not keep a second copy. On the manuscript branch, `tools/verify_manuscript.py` runs L01 through L20.
 
 ## Checks that need a person
 

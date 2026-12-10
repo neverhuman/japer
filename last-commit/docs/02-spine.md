@@ -43,6 +43,8 @@ Use these verbatim.
 
 **The multiplier rule.** Every multiplier states its numerator, its denominator, its baseline, its window and who judged the outcomes. Overlapping gains are not multiplied together.
 
+**The parent-order rule.** A parent order is counted once, with one disposition, which may be pending. Leaves, attempts, and orders are separate records. Splitting a parent into leaves can raise an apparent pass rate. The pass rate on the leaves is not the pass rate on the order.
+
 ### Claim classes
 
 | Class | Meaning | How it reads in print |
@@ -77,7 +79,7 @@ Six stages. Each has a question, a product a person can inspect, and a failure s
 
 **Extensions.** Chapters 15 to 18 add no stages. Invention is Execution and Learning with a search inside. The single shot moves that search into the weights. Voice changes how Intent enters and how results return.
 
-The figure is specified in `tips/03-format-spec.md`, section 6, until `docs/04-format.md` replaces that citation. It first appears in Chapter 2 and heads every chapter from 6 to 18 with that chapter's stage highlighted.
+The figure is specified in `docs/04-format.md`, in the lifecycle-figure paragraph. It first appears in Chapter 2 and heads every chapter from 6 to 18 with that chapter's stage highlighted.
 
 ### Undercurrents
 
