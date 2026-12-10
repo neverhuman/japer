@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 84
 - teach: One person per change
-- example: none supplied by the brief
+- example: constructed Lab ledger entry, which identity read the label, under whose grant, and who answered
 - must-not: the section Forbidden claims
 
 ### 19.7.2 What accountability requires: knowledge, power, time
@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+One person answers for each change. A witness can name a decision. The person is the one who can be asked why the grant existed.
+
+Accountability takes knowledge, power, and time. Knowledge means the person can read the receipt and the grant. Power means the person can revoke the grant and can refuse the change. Time means the review is on a calendar. A name on a form, without those three, is nominal. A nominal name does not answer an incident.
+
+In the Lab the entry shows which identity read the export label, under whose grant, and who answered for the change. The order is constructed. The artifact is that entry, the threat model, and a one-page incident review. The review asks what the instruction said, what the credential could do, and what the named person did next.
+
+S-21 puts a process on the single-provider rule. The person who owns that process answers for the guard. If the guard logs an event and nobody reads the log, the accountability is nominal. The cost of real accountability is the time of that person.

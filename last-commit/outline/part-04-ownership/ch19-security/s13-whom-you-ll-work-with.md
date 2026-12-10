@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Security, legal, compliance, and audit read different columns of the same entry. Security reads the grant and the reach. Legal reads nothing in this book as a conclusion. [COUNSEL] Compliance reads whether the named control was done. Audit reads whether another party could check the record.
+
+Platform owners hold the workcell, the installer signer, and the service account. Incident responders use the one-page review: what was read, what the credential could do, and who answered. They do not need a fresh story from the model.
+
+The handoff is the entry. If the entry cannot name the person, the work is unfinished. Chapter 20 should not be asked to value a change that has no one to answer for it.

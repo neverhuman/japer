@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Record the identity, the grant, the revision, and the result at each stage. Chapter 11 owns the receipt's four bindings. This section adds the grant and the person who answered, because a security review needs both. The Lab's entry for W-17 is that set: who read the label, under whose grant, and who answered. The order is constructed.
+
+A record another party can check does not depend on the worker's summary. The installer row is the pattern in this stack: checksums and a signature against one named signer, with no default signer (R-JY-16). X-21 names SLSA provenance v1.2 as a published framework for this kind of record. The ledger does not say the forge meets a level in that framework.
+
+Privacy in the record is a limit on what the entry stores. The review can show that a label was read, and that the credential could not pause the queue, without storing the customer's text. If the text is kept, the record becomes a second copy of untrusted data, and that copy has to be protected. This chapter states the trade. It does not state a privacy law. [COUNSEL]

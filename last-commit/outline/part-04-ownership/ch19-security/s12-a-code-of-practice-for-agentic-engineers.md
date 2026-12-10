@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 250
 - teach: Ten lines at most, each one checkable
-- example: none supplied by the brief
+- example: ten checks drawn from R-JY-09, R-JY-16, R-AD-03, S-21, S-22, and X-22
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -67,3 +67,18 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Ten checks. Each one can be answered from a record.
+
+1. The threat model names what the agent can read, what it can reach, and what can reach it.
+2. The record does not say that any technique prevents prompt injection. [VERIFY]
+3. Phase 0 is still one shared service account, and GAP-06 stays open until that account is retired (R-JY-09).
+4. Tools granted for a run are revoked on exit, or the exception is written on the change (R-AD-03).
+5. A label that says to pause the queue meets a credential with nothing to act with. The Lab is that check, and it is constructed.
+6. An installer verifies a checksum and a signature against one signer, and the signer has no default (R-JY-16).
+7. A person is named on each accepted change, with knowledge, power, and time, or the name is marked nominal.
+8. An approval is not manufactured, and a removed approval stays removed (S-22).
+9. On a single-provider project, another provider's agent in that checkout is ended and logged (S-21).
+10. A sentence about copyright, inventorship, or liability stays with counsel (X-22, GAP-16). [COUNSEL]

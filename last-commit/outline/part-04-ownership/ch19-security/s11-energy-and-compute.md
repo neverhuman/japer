@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A fleet consumes compute. Someone should be able to read what it consumed. This section prints no fleet total. The ledger does not give this chapter one.
+
+A report is a count with a boundary: which runs, which meter, which period, and who read the meter. Change the definition and you have a different report. Chapter 10 already has a worked case of a definition change. The number is not copied here.
+
+Chapter 18 owns the one speech comparison this book prints. It is not restated. Energy for the rest of the fleet waits on a measurement this chapter does not have. The cost of leaving it unreported is a grant that can grow while the runs have no name on a meter.

@@ -37,7 +37,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 83
 - teach: Regulation that already applies
-- example: none supplied by the brief
+- example: X-22 names three documents; [COUNSEL]; no holding is summarized
 - must-not: the section Forbidden claims
 
 ### 19.10.3 Safety cases
@@ -82,3 +82,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+When an agent ships a defect, this chapter can say who was named on the change. It cannot say who is liable. That question is for counsel. [COUNSEL]
+
+This section does not list a regulation. Naming a statute would be a legal conclusion, and none was supplied. X-22 names three documents for counsel: the U.S. Copyright Office AI report, Part 2, on copyrightability; USPTO revised inventorship guidance from November 2025; and WIPO on trade secrets. Their holdings are not summarized here.
+
+A safety case ties a hazard to a control and to evidence. This chapter does not contain a safety case for the fleet. GAP-16 stays open. The card says the closure is counsel in three jurisdictions, and that no legal conclusion is printed before that.

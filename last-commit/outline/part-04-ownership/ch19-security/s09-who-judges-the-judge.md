@@ -74,3 +74,9 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A verifier is a judge with a credential. If that credential is the shared service account, or if the verifier can edit the oracle, the judge and the doer are the same party. Chapter 11 names the three ways an oracle fails. This section adds the identity failure. At phase 0 the log cannot tell Jarvi from a coding session (R-JY-09).
+
+An independent path uses a different identity, a different context, and a grant that cannot change the check. Two reviewers on one account are not two paths. The cost is another credential to issue and to revoke. GAP-06 stays open until the shared account is retired. Nothing in this section says a second model makes the judge independent.
