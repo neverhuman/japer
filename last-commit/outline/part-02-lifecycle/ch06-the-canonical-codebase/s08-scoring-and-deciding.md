@@ -3,7 +3,7 @@ chapter: 6
 section: "6.8"
 slug: scoring-and-deciding
 words: 350
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,56 +19,60 @@ Teach these beats, in order, and nothing beyond them: Score is posture; witness 
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 350 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 6.8.1 Score is posture; witness is decision
 
-- words: unallocated
+- words: 117
 - teach: Score is posture; witness is decision
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.8.2 Hard caps and a closed decision enum
 
-- words: unallocated
+- words: 117
 - teach: Hard caps and a closed decision enum
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.8.3 What a static audit cannot see
 
-- words: unallocated
+- words: 116
 - teach: What a static audit cannot see
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+A field scan on 6 May 2026, auditor 0.8.8, covered 30 public repositories. Scores ran from 14 to 47 and averaged 33.0, with 20,024 findings. The source frames this as posture, not certification. The entry is carried and was not re-read for this edition.
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+A claim that the average predicts first-pass rate or cost. E-3's result. The entry was not re-read.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+R-JK-09
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

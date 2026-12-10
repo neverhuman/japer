@@ -3,8 +3,8 @@ chapter: 8
 section: "8.6"
 slug: planning-with-the-strongest-model
 words: 400
-status: split
-home_concepts: []
+status: enriched
+home_concepts: [T-03]
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
 ---
@@ -19,63 +19,67 @@ Teach these beats, in order, and nothing beyond them: What the planner needs to 
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 400 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 8.6.1 What the planner needs to see
 
-- words: unallocated
+- words: 100
 - teach: What the planner needs to see
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 8.6.2 The planner that must not code
 
-- words: unallocated
+- words: 100
 - teach: The planner that must not code
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 8.6.3 Asking blocking questions before work begins
 
-- words: unallocated
+- words: 100
 - teach: Asking blocking questions before work begins
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 8.6.4 Paying for the top tier, and justifying it in writing
 
-- words: unallocated
+- words: 100
 - teach: Paying for the top tier, and justifying it in writing
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+The fleet's routing order starts every task on the cheapest model that can pass its success criteria and escalates only on objective failure. Whether a stronger planner buys a better integrated outcome has a benchmark design and no result. E-2 has not been run.
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+A live comparison. A claim that the strongest model in the plan has been shown to win.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+G-AD, E-2
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

@@ -3,7 +3,7 @@ chapter: 7
 section: "7.2"
 slug: key-engineering-considerations-for-intent
 words: 300
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,70 +19,73 @@ Teach these beats, in order, and nothing beyond them: Who is entitled to state t
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 300 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 7.2.1 Who is entitled to state this outcome, and did they?
 
-- words: unallocated
+- words: 60
 - teach: Who is entitled to state this outcome, and did they?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 7.2.2 Which words in the request have more than one meaning?
 
-- words: unallocated
+- words: 60
 - teach: Which words in the request have more than one meaning?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 7.2.3 What may the worker touch, spend and decide without asking?
 
-- words: unallocated
+- words: 60
 - teach: What may the worker touch, spend and decide without asking?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 7.2.4 How will each line of the contract be checked, and by whom?
 
-- words: unallocated
+- words: 60
 - teach: How will each line of the contract be checked, and by whom?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 7.2.5 Which check must the worker never see?
 
-- words: unallocated
+- words: 60
 - teach: Which check must the worker never see?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

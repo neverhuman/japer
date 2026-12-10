@@ -3,7 +3,7 @@ chapter: 14
 section: "14.2"
 slug: key-engineering-considerations-for-specialization
 words: 300
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,70 +19,74 @@ Teach these beats, in order, and nothing beyond them: Have context and harness c
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 300 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 14.2.1 Have context and harness changes been exhausted first?
 
-- words: unallocated
+- words: 60
 - teach: Have context and harness changes been exhausted first?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 14.2.2 Is there enough accepted, rights-cleared work to train on?
 
-- words: unallocated
+- words: 60
 - teach: Is there enough accepted, rights-cleared work to train on?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 14.2.3 Which base model, at what size and license, can the team actually run?
 
-- words: unallocated
+- words: 60
 - teach: Which base model, at what size and license, can the team actually run?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 14.2.4 What result, fixed in advance, would let the model take traffic?
 
-- words: unallocated
+- words: 60
 - teach: What result, fixed in advance, would let the model take traffic?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 14.2.5 What happens when the base model is withdrawn?
 
-- words: unallocated
+- words: 60
 - teach: What happens when the base model is withdrawn?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+A training result. E-4 has not been run.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

@@ -3,8 +3,8 @@ chapter: 13
 section: "13.10"
 slug: data-that-cannot-move
 words: 500
-status: split
-home_concepts: []
+status: enriched
+home_concepts: [compiled-data]
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
 ---
@@ -19,70 +19,75 @@ Teach these beats, in order, and nothing beyond them: The firewall problem; Comp
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 500 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 13.10.1 The firewall problem
 
-- words: unallocated
+- words: 100
 - teach: The firewall problem
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 13.10.2 Compiling a table into a small program
 
-- words: unallocated
+- words: 100
 - teach: Compiling a table into a small program
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 13.10.3 Measuring transfer
 
-- words: unallocated
+- words: 100
 - teach: Measuring transfer
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 13.10.4 Privacy, stated honestly
 
-- words: unallocated
+- words: 100
 - teach: Privacy, stated honestly
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 13.10.5 Limits
 
-- words: unallocated
+- words: 100
 - teach: Limits
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+On its development splits, the compiler's artifact of under 2 KiB scored 87.9 where a copy of the real rows scored 96.1. The lead over the strongest baseline has an interval that includes zero. The project labels the results selection-exposed. The work is tabular. There is no formal differential privacy. Status in the sources is HOLD at v4. E-8 has not been run.
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+The phrase "best real-data".
+A sealed-panel win. A bridge from tables to code, traces, or speech. The phrase the brief used for a best converter.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+G-DP, R-DP-03, R-DP-07, E-8
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

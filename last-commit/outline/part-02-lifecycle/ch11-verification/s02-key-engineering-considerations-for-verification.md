@@ -3,7 +3,7 @@ chapter: 11
 section: "11.2"
 slug: key-engineering-considerations-for-verification
 words: 300
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,70 +19,73 @@ Teach these beats, in order, and nothing beyond them: Who or what judges this ch
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 300 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 11.2.1 Who or what judges this change, and could the doer have influenced it?
 
-- words: unallocated
+- words: 60
 - teach: Who or what judges this change, and could the doer have influenced it?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.2.2 What kind of evidence is each check: a claim, an exit code, a visible test, a hidden test, production behavior?
 
-- words: unallocated
+- words: 60
 - teach: What kind of evidence is each check: a claim, an exit code, a visible test, a hidden test, production behavior?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.2.3 Would the gate catch a seeded fault?
 
-- words: unallocated
+- words: 60
 - teach: Would the gate catch a seeded fault?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.2.4 Which classes of change still need a person to read them?
 
-- words: unallocated
+- words: 60
 - teach: Which classes of change still need a person to read them?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.2.5 What is lost when nobody reads the code?
 
-- words: unallocated
+- words: 60
 - teach: What is lost when nobody reads the code?
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

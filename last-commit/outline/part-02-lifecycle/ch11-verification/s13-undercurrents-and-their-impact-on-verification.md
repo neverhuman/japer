@@ -3,7 +3,7 @@ chapter: 11
 section: "11.13"
 slug: undercurrents-and-their-impact-on-verification
 words: 400
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,77 +19,80 @@ Teach these beats, in order, and nothing beyond them: Accountability: who owns t
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 400 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 11.13.1 Accountability: who owns the gate
 
-- words: unallocated
+- words: 67
 - teach: Accountability: who owns the gate
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.13.2 Security: the verifier as a target
 
-- words: unallocated
+- words: 67
 - teach: Security: the verifier as a target
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.13.3 Provenance: receipts
 
-- words: unallocated
+- words: 67
 - teach: Provenance: receipts
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.13.4 Observability: seeing why a change was refused
 
-- words: unallocated
+- words: 67
 - teach: Observability: seeing why a change was refused
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.13.5 Economics: the price of a check against the price of a miss
 
-- words: unallocated
+- words: 66
 - teach: Economics: the price of a check against the price of a miss
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 11.13.6 Entropy: a canon makes checks cheaper
 
-- words: unallocated
+- words: 66
 - teach: Entropy: a canon makes checks cheaper
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

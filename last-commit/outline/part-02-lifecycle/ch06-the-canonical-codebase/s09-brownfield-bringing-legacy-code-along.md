@@ -3,7 +3,7 @@ chapter: 6
 section: "6.9"
 slug: brownfield-bringing-legacy-code-along
 words: 500
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "11-part-2-the-lifecycle-in-depth.md"
@@ -19,70 +19,73 @@ Teach these beats, in order, and nothing beyond them: Legacy code is undocumente
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 500 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 6.9.1 Legacy code is undocumented intent
 
-- words: unallocated
+- words: 100
 - teach: Legacy code is undocumented intent
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.9.2 The first hour: observe, advise, map, baseline
 
-- words: unallocated
+- words: 100
 - teach: The first hour: observe, advise, map, baseline
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.9.3 Characterization first
 
-- words: unallocated
+- words: 100
 - teach: Characterization first
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.9.4 Zones: agent-ready, agent-assisted, human-only
 
-- words: unallocated
+- words: 100
 - teach: Zones: agent-ready, agent-assisted, human-only
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 6.9.5 Ratchets and the cost of maintaining maps
 
-- words: unallocated
+- words: 100
 - teach: Ratchets and the cost of maintaining maps
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 
