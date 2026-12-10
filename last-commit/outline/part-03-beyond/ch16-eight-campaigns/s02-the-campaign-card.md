@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 116
 - teach: How to fill in a null
-- example: none supplied by the brief
+- example: uncleared card stays blank; R-OT-06 is the null, card not printed
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The card has nine fields, in this order. Objective and chooser. Evaluator and tier. Algorithm and search structure. Budget and compute. Equal-budget control. Result with its denominator and interval. Failures and discarded work. Current status and boundary. Rights and provenance.
+
+A finished card is a nine-row table of 90 words at most, followed by a short prose telling in the same order. This draft does not print those tables. Ledger section 1 records that the chapter cards one outline referred to were not in the archive. The campaigns card does not invent a roster of eight, and it does not assert that the rows in the ledger are that roster. This chapter follows the card. An uncleared card is blank, with its status token on the last line.
+
+Screen, report, and physical are the tiers a field 2 may name. They are not interchangeable. Field 8 repeats the tier in words a hurried reader cannot skip.
+
+A null is filled by writing the denominator, the interval, and the decision. If the interval crosses zero, field 6 says so. If the baseline was kept, field 6 says that. It does not say zero successes, and it does not leave a blank that a later reader can add into a win. Where permission is still open, the card itself stays blank and the token stays visible. The Lab's card, constructed, puts "illustrative" in field 6 and the gamed candidate in field 7. It is not one of the eight.
