@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Four names are enough to place a team. Assisting: a person still validates diffs. Delegating: a person validates task results and the worker can be left on a leaf. Manufacturing: many leaves run under a plan and a person validates plans, merges, and checks. Compounding: the system gets better on a measurement you can show. Compounding is the projection. Do not write it on the scorecard as a present tense.
+
+Skipping a rung fails because the object you would validate does not exist yet. A team that announces invention while it cannot say what h is, or while the oracle is the same file the worker edits, has skipped. The failure file for this chapter is that skip. The Lab does not narrate a firm that did it. The sheet with unknown cells is the prevention: you cannot claim a rung whose cells are blank.
+
+The worksheet has one row per class of work. Columns: the declared window, the fraction h if you can defend it, the five companions, and the rung the evidence supports. Unknown is a legal entry. A number without the multiplier rule's five parts is not. Fill it for the last 30 days of one class, as the chapter's exercise says. This draft does not fill yours.

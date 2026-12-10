@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The person does not disappear. The object in their hands changes.
+
+At craft they validate characters. At assistance they validate diffs. At delegation they validate task results: did this leaf meet the contract, not did the typing look fluent. Those three are the early stack. The evidence the spine allows is mixed for assistance, and limited to verifiable work for delegation.
+
+Plans and merges are the next object. A fleet can be busy and the plan can be wrong. The person reads the plan and the witness, not every line, and only where the risk class says so. Chapter 11 owns that split. Checks are the object after that: the person validates the oracle and the seeded-fault record, not each green leaf. Evaluators are the object on the self-improvement rung, and that rung is a projection. No training result is in the sources.
+
+Objectives and taste are the last object. They are what remains when search can propose the candidates. They are also the work GAP-03 says often has no oracle. A stack diagram that puts taste on a machine has skipped the rung's status. The status is projection.

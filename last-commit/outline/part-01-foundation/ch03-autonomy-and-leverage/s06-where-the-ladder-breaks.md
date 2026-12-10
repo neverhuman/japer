@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Some work will not parallelize. A single irreversible warning, a single one-way grant, a single customer deadline: splitting it into a fleet does not create more validated outcomes. It creates more chances to warn twice.
+
+Work with no oracle does not climb the verification rungs. Judgment-heavy tasks are the spine's example (GAP-03). Regulated decisions stay with counsel. This chapter does not name a statute and does not say a ladder satisfies one. [COUNSEL]
+
+The spine's own labels, rung by rung. Craft is the baseline. Assistance is evidence, and the evidence is mixed. Delegation is evidence on verifiable work, not on work the check cannot see. Parallelism is partial evidence. Self-verification has mechanisms, and the outcome evidence is thin. Self-improvement is a projection. Invention is a projection, with peak cases only. Fifth and sixth in the zero count, self-improvement and invention, lack published measurements. The chapter's open-problem line says that. It is not softened here.
+
+Where six zeros are "real today" is a short list. Mechanisms for a canon, a gate, and a forge exist. A qualified native path does not (GAP-05). A million-fold peak is a bound under a check, not a description of a firm. E-1 and E-7 have not been run.

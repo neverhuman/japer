@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 166
 - teach: Why print what does not work
-- example: none supplied by the brief
+- example: S-06, the forge README marks mirroring not yet working (R-JY-04)
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A claim that a class of work is fully handled is a sentence with five companions: coverage, declined orders, excluded risk classes, operating labor, and later failures. The Lab writes the sentence for "export-tooling orders like W-17" and leaves most cells unknown. Constructed. The unknown cells are the content.
+
+The Gap Ledger is the list of what this book will not pretend to have closed. Twenty gaps are open. Ranked blockers sit on the cards. A gap closes when the closure test on the card is met, and the test is evidence. An announcement is not a closure. E-1 through E-10 have not been run. Printing that list is the point of the ledger.
+
+Why print what does not work: a reader who sees only the wins will multiply them. S-06 is the forge saying so about itself. Its README lists GitHub mirroring and marks it not yet working. On the family's own host no mirror push has succeeded, so the public copies are stale (R-JY-04). The feature is named. The limit is named beside it. Chapter 12 keeps the same fact as a failure file. This chapter uses it as the rule for every later number. M-06 is the other caution. A preface that inflated a tenfold claim into a hundredfold claim drew a cynical reading. The road in this title is the companions and the open gaps, not a date by which the cells turn known.
