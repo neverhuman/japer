@@ -26,7 +26,7 @@ The machine check is `tools/audit_gaps.py`. Until section files leave `status: s
 | G-AD | Ledger register | Wins and gaps are on the Admiralty card, including unqualified native execution. | The gaps are not filled. |
 | GAP-01 through GAP-20 | Spine gap table | One card each. Each says it is open. | All twenty remain open. |
 | Eight campaigns | D-35 and ledger section 1 | The campaigns card refuses to name a roster of eight. Uncleared cards stay blank. | A-20, A-08, A-21, and A-18. No independent replay. No physical test. |
-| Section enrichment | Outline split | 241 section files exist. Allowed and Forbidden claims are still the enrichment marker, except where a later commit replaces them. | `status: split` until that pass. `tools/audit_gaps.py` fails closed while that is true. |
+| Section enrichment | Outline split | All 241 sections are `status: enriched`. A section's Allowed claims are the teaching line, or a ledger sentence where that section's job is the claim. Subsection word counts are a planning split and sum to the section ceiling. `tools/audit_gaps.py` passes. | The manuscript is not drafted. Tokens remain for scenes, campaign clearance, and counsel. They are listed by the audit and not filled. |
 | Repository pull | Ledger section 1 | Cards repeat that the public mirror was not re-read. | Before manuscript facts are drafted, pull each repository from its authority and update the ledger. |
 
 Tokens this pass does not fill: `[A-06]`, `[SCENE NEEDED]`, `[COUNSEL]`, `[A-14]`, `[A-07]`, `[A-08]`, `[A-20]`, `[A-21]`, and `[EXPERIMENT NOT RUN]` on E-1 through E-10.

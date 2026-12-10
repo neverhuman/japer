@@ -3,7 +3,7 @@ chapter: 21
 section: "21.2"
 slug: the-new-role-stack
 words: 350
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "13-part-4-security-ownership-and-what-comes-next.md"
@@ -19,56 +19,60 @@ Teach these beats, in order, and nothing beyond them: Operators and toolmakers; 
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 350 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 21.2.1 Operators and toolmakers
 
-- words: unallocated
+- words: 117
 - teach: Operators and toolmakers
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 21.2.2 Planner, verifier, fleet owner, canon steward
 
-- words: unallocated
+- words: 117
 - teach: Planner, verifier, fleet owner, canon steward
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 21.2.3 How juniors learn when agents do the junior work
 
-- words: unallocated
+- words: 116
 - teach: How juniors learn when agents do the junior work
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+An invented scene. A headcount prediction. [SCENE NEEDED] stays until A-14 is supplied.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 
