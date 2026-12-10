@@ -80,3 +80,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+An invention loop has four parts and a budget. The generator proposes a candidate. The evaluator scores it. The selector keeps or drops it. The archive stores what was tried, including what lost. Drop any one of them and the loop can no longer say what it did.
+
+The budget is fixed before the run. It counts evaluations, time, or both, and it is the budget the control will spend. A larger generator under a larger budget is not a better method. State the numerator, the denominator, the baseline, the window, and who judged. This chapter does not compound a rate, and it does not borrow Chapter 3's ladder to do so.
+
+What is kept is the candidate that passed the evaluator inside the budget. The discard pile is the rest, and it is part of the result. B-13 says a fitness curve without its discarded candidates does not close the field-case gap. The Lab is constructed. Its artifact is one search record with six fields: objective, evaluator, budget, control, discard pile, and winner. The numbers on that record are illustrative. They are not a campaign.
+
+No result in this chapter is offered as a discovery. The evaluator, the budget, the control, and the discards are not together on one certified page. A-09 stays open.
