@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Upstream of the gate are the contract owners. They hold the oracle. They decide which results the worker must not see. Workers produce the change and the visible checks. They do not own the decision.
+
+Downstream are release engineers, auditors, and customers. Release engineers take a witness and carry it toward production. Chapter 12 owns that carry. Auditors read receipts and the seeded-fault record. They do not take a score in place of a decision. Score is posture. Witness is decision (R-JK-03). Customers see behavior over a window. They do not see the fixture list.
+
+The working relationship is a handoff of objects: a contract, a receipt, a witness, and a class. It is not a meeting in which everyone reads the diff.

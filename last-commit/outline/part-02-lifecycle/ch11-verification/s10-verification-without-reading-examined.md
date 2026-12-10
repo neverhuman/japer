@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+For unattended delivery, the argument is this. Reading does not scale to the number of changes a fleet can open. A person who reads every diff stops seeing them. Independent checks can run on every revision, can be seeded with faults, and can refuse the constructed W-17 change when the board is green at 05:58. A witness is a decision from a closed set. A tired reading is not. Where the oracle is protected and the class is low, unattended delivery spends attention on the changes that can hurt.
+
+Against unattended delivery, the argument is this. A check the worker wrote will agree with the worker. A static auditor cannot see behavior (R-JK-11). A green subset of checks does not establish accepted work (R-AD-02). Comprehension debt is a cost that arrives when the people who could explain the system did not read it (GAP-14). One bad oracle then accepts later changes. A missed fault repeats on every later revision. B-01 is still open. E-1 has not been run. No independent count says unattended delivery holds a quality floor.
+
+Unattended delivery is defensible inside stated conditions. The oracle is protected in all three ways: the worker cannot read it, edit it, or be the one who wrote it. The gate has an offline seeded-fault suite, and the record says what that suite does not cover (R-AD-05). The change sits on the owned low-risk list. A person still samples. A failed receipt blocks. The team can remove a control in the open, as S-22 did, rather than fake the control. Outside those conditions, a person reads. The two arguments above are kept at the same length because this book does not own a result that would shorten either one.

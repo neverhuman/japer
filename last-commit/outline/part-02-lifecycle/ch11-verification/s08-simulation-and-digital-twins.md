@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 175
 - teach: What a twin cannot show
-- example: none supplied by the brief
+- example: constructed W-17 clocks; a twin of the missing warning is not the file at 06:07
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A simulation checks behavior before production. The team runs the change against a stand-in of the dependency, the clock, or the load, and reads the result while production is still on the previous revision. That check is useful when a fault is expensive, and when the real window has not happened yet.
+
+A twin cannot show what it was not given. It cannot show production traffic it does not replay. It cannot show a dependency whose failure mode was left out of the model. On W-17, a twin of the export can show that a revised deadline emits no new warning after the worker deduplicated warnings on the attempt alone. The twin does not show whether a customer received the file at 06:07. The Lab's clocks are constructed: green at 05:58 America/New_York, file at 06:07, due at 06:00. A twin that agrees with those clocks is still an illustration.
+
+Use a twin as a hidden check when the worker cannot edit the expected trace. Use it as a rehearsal when the question is operational. A twin's pass is not production behavior over a window. Those are different rungs of the ranking in section 11.3.

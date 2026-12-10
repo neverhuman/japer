@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 133
 - teach: Where a person still reads
-- example: none supplied by the brief
+- example: S-22, the approval rule changed and a person owned the replacement sentence (R-AD-21)
 - must-not: the section Forbidden claims
 
 ### 11.9.3 Sampling
@@ -80,3 +80,15 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Not every change asks for the same reader. A class is a rule you can apply before the diff is opened: which files, which permissions, which oracle, which customer effect.
+
+A low class is a change inside a canon the gate already checks, with a protected oracle, and with no new authority. The witness can decide. A person samples that class so a miss in the gate can be seen. The sample is not a habit of re-reading the whole class.
+
+A high class is a change to the oracle, to an identity, to a merge policy, or to anything the worker could use to grade itself. A person reads that class. S-22 is in it. The approval rule changed, and a person owned the sentence that replaced the second approval (R-AD-21). Judgment-heavy work with no oracle stays in this class until an oracle exists (GAP-03).
+
+Sampling is a rate the team chooses and records. This book does not supply the rate. A sample that is never taken is not a tier. A sample the worker can skip is a visible check. The useful record is the class, the name of the reader when there was one, and the receipt the witness used.
+
+Where a person still reads is an owned list, reviewed when the gate changes. This chapter leaves that list with the human. The open problem is not the idea of tiers. Passing checks still fail to establish behavior (GAP-02), and comprehension has no printed span (GAP-14).
