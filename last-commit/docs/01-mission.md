@@ -97,7 +97,9 @@ These five sentences are the program the book is arguing. Each one is made speci
 | *Agentic Engineering* (Osmani, early release, listed for 2027) | The term; individual to software-factory patterns | No count method, gap ledger, learning loop, invention, voice or ownership model (M-07) |
 | *Agentic Engineering at Scale* (Ford, early release, listed for 2027) | Enterprise adoption, legacy code, harness engineering | The same omissions (M-08) |
 
-For engineers and leaders who already run coding agents and need them to work for a team, *The Last Commit* is the reference that organizes the whole practice into one lifecycle, shows how to count what agents really finish, and prints what still does not work. Other books teach a workflow or a tool. This one teaches the discipline and keeps a ledger of its gaps.
+For engineers and leaders who already run coding agents and need them to work for a team, *The Last Commit* is the reference that organizes the whole practice into one lifecycle, shows how to count a whole job, and prints what still does not work. Other books teach a workflow or a tool. This one teaches the discipline and keeps a ledger of its gaps.
+
+The sentence above is the positioning line from the book bible, with one change made on this pass. The source sentence said "what agents really finish." The style file bans that filler. The replacement uses the mission's own term, a whole job. The contrast in the next sentences is the bible's and is left as written.
 
 ## What this book is not
 

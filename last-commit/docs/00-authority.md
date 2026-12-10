@@ -25,11 +25,11 @@ The working files are:
 Highest first:
 
 1. This file, on what the book is and which package is the spine.
-2. `docs/10-decisions.md`, once it exists, on an open decision. Until then, the decision IDs in `tips/30-open-decisions-and-experiments.md`.
-3. `docs/05-evidence-ledger.md`, once it exists, on a fact. Until then, `tips/07-evidence-ledger.md`.
+2. `docs/10-decisions.md`, on an open decision. It keeps the IDs in `tips/30-open-decisions-and-experiments.md` and records every dropped row from `tips/14-OPEN-DECISIONS.md`.
+3. `docs/05-evidence-ledger.md`, on a fact. It is a copy of `tips/07-evidence-ledger.md`. Rules for using it are in `docs/05-evidence-rules.md`. The copy wins if the two differ.
 4. The chapter file, on how that chapter may word a sensitive claim.
 5. The section file, on what that section teaches and how long it is.
-6. Style, then format, once `docs/03-style.md` and `docs/04-format.md` exist. Until then, `tips/02-style-guide.md` and `tips/03-format-spec.md`.
+6. `docs/03-style.md`, then `docs/04-format.md`. They were extracted from `tips/02-style-guide.md` and `tips/03-format-spec.md`.
 
 A headline in an old outline is not a fact. The ledger's claim class wins. A missing result narrows the sentence and names the experiment. It does not stop the chapter, and it does not get written as if the experiment had already been run.
 

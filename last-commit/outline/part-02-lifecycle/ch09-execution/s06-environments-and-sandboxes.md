@@ -13,7 +13,7 @@ source: "11-part-2-the-lifecycle-in-depth.md"
 
 ## Job
 
-Teach these beats, in order, and nothing beyond them: One worktree per task; Designing for blast radius; Network, secrets and production access; What isolation the profile really gives.
+Teach these beats, in order, and nothing beyond them: One worktree per task; Designing for blast radius; Network, secrets and production access; What isolation the profile gives.
 
 ## Agent goals
 

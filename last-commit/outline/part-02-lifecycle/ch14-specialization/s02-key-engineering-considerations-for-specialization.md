@@ -13,7 +13,7 @@ source: "11-part-2-the-lifecycle-in-depth.md"
 
 ## Job
 
-Teach these beats, in order, and nothing beyond them: Have context and harness changes been exhausted first?; Is there enough accepted, rights-cleared work to train on?; Which base model, at what size and license, can the team actually run?; What result, fixed in advance, would let the model take traffic?; What happens when the base model is withdrawn?.
+Teach these beats, in order, and nothing beyond them: Have context and harness changes been exhausted first?; Is there enough accepted, rights-cleared work to train on?; Which base model, at what size and license, can the team run?; What result, fixed in advance, would let the model take traffic?; What happens when the base model is withdrawn?.
 
 ## Agent goals
 
