@@ -1,6 +1,6 @@
 # Systems
 
-Source: `docs/05-evidence-ledger.md` section 6 (registers G-JK, G-AD, G-JY, G-DP, G-VX, G-TN, G-IV) and section 2's repository table, plus the reference stack in `docs/02-spine.md`. Date of the ledger: 10 December 2026. Repository facts in that ledger were read on 6 December 2026, with the limits in its section 1.
+Source: `tips/07-evidence-ledger.md` section 6 (registers G-JK, G-AD, G-JY, G-DP, G-VX, G-TN, G-IV) and section 2's repository table, as copied into `docs/05-evidence-ledger.md`, plus the reference stack in `docs/02-spine.md`. Date of the ledger: 10 December 2026. Repository facts in that ledger were read on 6 December 2026, with the limits in its section 1.
 
 This file was not checked again against the trees. Do not add a commit hash, a release status, or a benchmark that is not in the ledger. Conflict C-03 is stated here as the ledger stated it, with that observation limit.
 

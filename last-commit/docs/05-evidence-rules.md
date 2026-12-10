@@ -1,6 +1,6 @@
 # Evidence rules
 
-Source: `docs/02-spine.md` for claim classes, and `docs/05-evidence-ledger.md` sections 1, 7, and 9, final edition, 10 December 2026. This file is how to use the ledger. It is not a second ledger. If a sentence here is narrower or wider than the ledger, the ledger wins.
+Source: `tips/07-evidence-ledger.md` sections 1, 7, and 9, as copied into `docs/05-evidence-ledger.md`, and the claim classes in `docs/02-spine.md`. Final edition, 10 December 2026. This file is how to use the ledger. It is not a second ledger. If a sentence here is narrower or wider than the ledger, the ledger wins.
 
 The repositories were not re-checked for this file. A card may quote a ledger sentence. It may not add a commit hash, a benchmark, or a status the ledger does not contain.
 

@@ -121,8 +121,8 @@ def main() -> int:
                 )
             if int(section_meta.get("words", "0")) != section.words:
                 errors.append(f"{filename} words drifted from the brief")
-            if section_meta.get("status") != "split":
-                errors.append(f"{filename} status is not split")
+            if section_meta.get("status") not in {"split", "enriched"}:
+                errors.append(f"{filename} status is not split or enriched")
             word_sum += section.words
             body = _body(section_text)
             for foreign in FOREIGN_TITLES:

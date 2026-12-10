@@ -1,6 +1,6 @@
 # Continuity
 
-Source: `docs/02-spine.md` (definitions, the Lab, the one-home table, and the movements), 10 December 2026. A later chapter points at a home. It does not reteach it.
+Source: `docs/02-spine.md`, which copies definitions, the Lab, and the theses from `tips/01-book-bible.md`, and the movements, threads, and one-home table from `tips/04-master-outline.md`. 10 December 2026. A later chapter points at a home. It does not reteach it.
 
 ## Handoff rule
 

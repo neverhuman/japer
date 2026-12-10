@@ -1,0 +1,32 @@
+# Audit
+
+This table is the state of the authoring tree after the card pass. It does not report a result for any experiment. A row that says "not run" or "not supplied" is open because the evidence does not exist in the 10 December 2026 ledger.
+
+The machine check is `tools/audit_gaps.py`. Until section files leave `status: split`, that check fails on the section gate. That failure is the open row below. It is not a claim that the book is finished, and it is not a claim that a gap has closed.
+
+| Gap | Source that bounds it | What was done | What remains open |
+|---|---|---|---|
+| Governing files | `tips/` package of 10 December 2026 | `docs/03` through `docs/12` name the file they were taken from. The ledger is a copy. | A manuscript fact still has to be re-verified if its ledger mark is a dagger. |
+| Mission filler | Style file ban on "really" | The positioning sentence now says "count a whole job." The source sentence said "what agents really finish." The rest of that paragraph is the bible's. | None for that word. |
+| Two inherited fillers in Job lines | Style scan | "really" removed from the Chapter 9 isolation beat. "actually" removed from the Chapter 14 Job line. | The frozen subsection title 14.2.3 still contains "actually." It was not renamed. |
+| E-1 | `tips/30-open-decisions-and-experiments.md` | Protocol card written. | Not run. |
+| E-2 | same | Protocol card written. | Not run. |
+| E-3 | same | Protocol card written. | Not run. |
+| E-4 | same | Protocol card written. No training run is in the sources. | Not run. |
+| E-5 | same | Protocol card written. | Not run. |
+| E-6 | same | Protocol card written. The printable speech sentence stays the 57% row. | Not run. |
+| E-7 | same | Protocol card written. | Not run. |
+| E-8 | same | Protocol card written. | Not run. |
+| E-9 | same | Protocol card written. | Not run. |
+| E-10 | same | Protocol card written. | Not run. |
+| A-06 | Decision D-01 | The working definition in the spine is what drafters may use. | The author's page and two examples were not supplied. |
+| A-14 | Blocker B-14 | Openings stay plain. | Scenes and interviews were not supplied. Do not invent them. |
+| Counsel | Decision D-15, GAP-16 | Chapters 19 and 20 keep `[COUNSEL]`. | No legal review is in the sources. No legal conclusion is printed. |
+| C-03 | Ledger section 7 | The card states the ledger's sentence: the two forge names are the same repository at the same commit, and the Jankurai URL was a paste error. | The tree was not re-inspected. No hash was added. |
+| G-AD | Ledger register | Wins and gaps are on the Admiralty card, including unqualified native execution. | The gaps are not filled. |
+| GAP-01 through GAP-20 | Spine gap table | One card each. Each says it is open. | All twenty remain open. |
+| Eight campaigns | D-35 and ledger section 1 | The campaigns card refuses to name a roster of eight. Uncleared cards stay blank. | A-20, A-08, A-21, and A-18. No independent replay. No physical test. |
+| Section enrichment | Outline split | 241 section files exist. Allowed and Forbidden claims are still the enrichment marker, except where a later commit replaces them. | `status: split` until that pass. `tools/audit_gaps.py` fails closed while that is true. |
+| Repository pull | Ledger section 1 | Cards repeat that the public mirror was not re-read. | Before manuscript facts are drafted, pull each repository from its authority and update the ledger. |
+
+Tokens this pass does not fill: `[A-06]`, `[SCENE NEEDED]`, `[COUNSEL]`, `[A-14]`, `[A-07]`, `[A-08]`, `[A-20]`, `[A-21]`, and `[EXPERIMENT NOT RUN]` on E-1 through E-10.

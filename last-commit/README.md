@@ -13,6 +13,7 @@ From this directory:
 ```
 python3 tools/check_outline.py
 python3 tools/style_scan.py
+python3 tools/audit_gaps.py
 ```
 
-The first check counts chapters, sections, and word ceilings. The second flags headline phrases the ledger does not allow in running text.
+The first check counts chapters, sections, and word ceilings. The second flags headline phrases the ledger does not allow in running text. The third fails while any section is still ungrounded. An open row in `docs/13-audit.md` is an absence of evidence, not a result.
