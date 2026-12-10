@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Flag headline phrases the ledger does not allow in running text.
 
-Scans outline section fields (Job, Agent goals, Allowed claims, Handoff)
-and governing docs. A hit fails.
+Scans outline section fields (Job, Agent goals, Allowed claims, Handoff,
+Teaching draft) and governing docs. A hit fails.
 
 Exempt, because they are the prohibition or the claim ceiling and must
 name the phrases they confine:
@@ -15,9 +15,9 @@ name the phrases they confine:
 - tips/ (the archive)
 - a section's Forbidden claims block
 
-Filler words are checked in section fields only. Operational docs use
-those words in ordinary English, and the manuscript checks in the
-production file cover the draft.
+Filler words are checked in section fields only, including a Teaching
+draft. Operational docs use those words in ordinary English. Forbidden
+claims blocks stay exempt.
 """
 
 from __future__ import annotations
@@ -74,7 +74,13 @@ FILLER = [
     (re.compile(r"needless to say", re.I), "needless to say"),
 ]
 
-SECTION_FIELDS = ("## Job", "## Agent goals", "## Allowed claims", "## Handoff")
+SECTION_FIELDS = (
+    "## Job",
+    "## Agent goals",
+    "## Allowed claims",
+    "## Handoff",
+    "## Teaching draft",
+)
 
 
 def rel(path: Path) -> str:
