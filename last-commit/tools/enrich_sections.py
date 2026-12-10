@@ -20,8 +20,8 @@ OUTLINE = ROOT / "outline"
 # uses the scoped sentence and not the headline the ledger refuses.
 MEASURED: dict[str, tuple[str, str, str]] = {
     "10.6": (
-        "On 18 October 2026, across five projects, fleet leads recorded a first judgment on the cheapest hosted tier for 223 tasks. 216 were judged a pass. Five of the other seven later passed on the same tier. The leads judged their own fleet's work. In the same hours 128 tasks were first judged on stronger or other models. The export carries token counts for four of the 683 cheapest-tier events. 216 of 223 is 96.9%. A 95% interval for that proportion runs from 93.7% to 98.5%. The interval describes sampling error only. It does not correct for who judged the work or for the tasks that never started on that tier. Anything wider waits on E-1, which has not been run.",
-        "R-AD-18, E-1",
+        "On 18 October 2026, across five projects, fleet leads recorded a first judgment on the cheapest hosted tier for 223 tasks. 216 were judged a pass. Five of the other seven later passed on the same tier. The leads judged their own fleet's work. In the same hours 128 tasks were first judged on stronger or other models. The export carries token counts for four of the 683 cheapest-tier events. 216 of 223 is 96.9%. A 95% interval for that proportion runs from 93.7% to 98.5%. The interval describes sampling error only. It does not correct for who judged the work or for the tasks that never started on that tier. On the same day, dashboard snapshots before about 05:00 UTC read about 11% rather than about 90% or higher, because the collector counted a task's first event, including started. The fleet did not change. The definition did. The last exported snapshot that day reads 96.8. Anything wider waits on E-1, which has not been run.",
+        "R-AD-18, R-AD-17, E-1",
         "The bare rate as a sentence. A token budget. A rate for all orders. Any wording wider than the sentence above.",
     ),
     "18.5": (
@@ -191,6 +191,8 @@ def enrich(path: Path) -> None:
         "3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.",
         "3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.",
     )
+    text = text.replace("- example: TODO: enrich", "- example: none supplied by the brief")
+    text = text.replace("- must-not: TODO: enrich", "- must-not: the section Forbidden claims")
     if sec in MEASURED:
         allowed, evidence, extra_forbid = MEASURED[sec]
     else:
