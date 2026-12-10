@@ -29,14 +29,14 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 125
 - teach: The same dashboard; an on-time file
-- example: none supplied by the brief
+- example: constructed Lab; clock 05:52; file has arrived; which cells filled is not stated
 - must-not: the section Forbidden claims
 
 ### 21.8.2 A service regenerated, not inherited
 
 - words: 125
 - teach: A service regenerated, not inherited
-- example: none supplied by the brief
+- example: second team regenerated the service; not the E-9 drill
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The Lab is constructed. It is not a record of a firm, and it is not a regeneration drill. GAP-20 stays open. E-9 has not been run. [EXPERIMENT NOT RUN]
+
+The same dashboard is green. The constructed clock reads 05:52, and the file has arrived. The chapter's name for that file is an on-time file. The first station's clocks are not rewritten. This is a later station. The second scorecard has fewer cells that read unknown than the first. Which cells filled is not stated, so none are named.
+
+A second team stands at that dashboard. They did not write the service. They regenerated it. The picture illustrates the closing move. It is not evidence that a generator replaced a running service, and it is not the drill Chapter 20 owns.

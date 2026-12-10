@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+This section belongs to the author, and the author has not written it. The list below is raw material. It is not a finding, and it is not written in the author's voice.
+
+The weakest claims, as the ledger stands: the million-fold peak in T-10, whose bound is arithmetic and whose fifth and sixth rungs are projections; native coding execution, still unqualified; A-09, still open, with no roster of campaigns assembled; E-1 through E-10, none run; the primary behind X-06, not re-read; the regeneration drill, unpublished, which is GAP-20 and A-06; prompt injection, unsolved and marked for a source check, which is GAP-07; the missing shared measure of leverage, which is GAP-17, with A-10 still open; scenes and interviews, not supplied, which is A-14.
+
+What would change the author's mind is not supplied. The tests that would bear on these claims are the adopted experiments. [AUTHOR] [EXPERIMENT NOT RUN]

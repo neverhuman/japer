@@ -74,3 +74,9 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Better models may make some harness code unnecessary. The ledger does not record a deletion, and this section does not claim one. Deletion is conditional and untested. A harness is everything around the model that decides what it sees, what it may do, when it stops and what counts as done. Principle 11 is: fix the harness, not the output. That sentence points the other way. A wrong result is a reason to change the surrounding rules. It is not a reason to drop the check because a newer model sounds more able.
+
+What the lifecycle keeps is the stage list: Intent, Planning, Execution, Verification, Integration, and Learning, on the substrate. It also keeps a contract, a protected oracle, a receipt, and one accountable person. Those are not scaffolding for a weak model. They are how a change becomes a validated outcome. No experiment in E-1 through E-10 has shown that a model can retire any of them. [EXPERIMENT NOT RUN]

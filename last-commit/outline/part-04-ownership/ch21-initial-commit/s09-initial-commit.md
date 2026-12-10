@@ -29,14 +29,14 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 125
 - teach: An empty repository
-- example: none supplied by the brief
+- example: constructed Lab; A-14 scene not supplied
 - must-not: the section Forbidden claims
 
 ### 21.9.2 The first commit is a contract
 
 - words: 125
 - teach: The first commit is a contract
-- example: none supplied by the brief
+- example: constructed Lab; the first commit is a contract
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+They open an empty repository for the next system. The scene of the author's own empty repository was not supplied. [SCENE NEEDED] A-14 stays open. The Lab's empty repository is constructed, the same way the clocks were.
+
+The first commit is a contract. In the Lab, that commit is the artifact: intent plus a check, not a feature and not a generated tree. Chapter 1 already split the word. A repository commit is a tree. The other meaning is a person who will answer for a tree they did not type. This section does not add a third meaning.
+
+The chapter's try-it is the same act: open an empty repository, and make the first commit a contract. The book ends here. The Gap Ledger continues. Nothing in this ending closes a gap.
