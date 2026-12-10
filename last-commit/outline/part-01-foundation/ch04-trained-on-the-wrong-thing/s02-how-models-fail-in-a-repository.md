@@ -3,7 +3,7 @@ chapter: 4
 section: "4.2"
 slug: how-models-fail-in-a-repository
 words: 750
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "10-part-1-foundation-and-building-blocks.md"
@@ -19,70 +19,73 @@ Teach these beats, in order, and nothing beyond them: False confidence and prema
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 750 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 4.2.1 False confidence and premature "done"
 
-- words: unallocated
+- words: 150
 - teach: False confidence and premature "done"
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.2.2 Context rot
 
-- words: unallocated
+- words: 150
 - teach: Context rot
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.2.3 Gaming the check
 
-- words: unallocated
+- words: 150
 - teach: Gaming the check
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.2.4 Injected instructions
 
-- words: unallocated
+- words: 150
 - teach: Injected instructions
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.2.5 Drift between versions
 
-- words: unallocated
+- words: 150
 - teach: Drift between versions
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

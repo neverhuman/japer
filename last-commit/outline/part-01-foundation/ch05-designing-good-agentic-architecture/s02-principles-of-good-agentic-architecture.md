@@ -3,8 +3,8 @@ chapter: 5
 section: "5.2"
 slug: principles-of-good-agentic-architecture
 words: 1500
-status: split
-home_concepts: []
+status: enriched
+home_concepts: [twelve-principles]
 evidence: []
 source: "10-part-1-foundation-and-building-blocks.md"
 ---
@@ -19,119 +19,122 @@ Teach these beats, in order, and nothing beyond them: Principle 1: Autonomy foll
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 1500 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 5.2.1 Principle 1: Autonomy follows verification
 
-- words: unallocated
+- words: 125
 - teach: Principle 1: Autonomy follows verification
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.2 Principle 2: Make intent executable
 
-- words: unallocated
+- words: 125
 - teach: Principle 2: Make intent executable
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.3 Principle 3: Decompose until the cheapest capable model can pass the check
 
-- words: unallocated
+- words: 125
 - teach: Principle 3: Decompose until the cheapest capable model can pass the check
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.4 Principle 4: Treat context as a budget
 
-- words: unallocated
+- words: 125
 - teach: Principle 4: Treat context as a budget
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.5 Principle 5: Constrain the action space
 
-- words: unallocated
+- words: 125
 - teach: Principle 5: Constrain the action space
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.6 Principle 6: Design for blast radius
 
-- words: unallocated
+- words: 125
 - teach: Principle 6: Design for blast radius
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.7 Principle 7: Separate the doer from the judge
 
-- words: unallocated
+- words: 125
 - teach: Principle 7: Separate the doer from the judge
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.8 Principle 8: One accountable human per change
 
-- words: unallocated
+- words: 125
 - teach: Principle 8: One accountable human per change
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.9 Principle 9: Reduce variety
 
-- words: unallocated
+- words: 125
 - teach: Principle 9: Reduce variety
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.10 Principle 10: Trace everything
 
-- words: unallocated
+- words: 125
 - teach: Principle 10: Trace everything
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.11 Principle 11: Fix the harness, not the output
 
-- words: unallocated
+- words: 125
 - teach: Principle 11: Fix the harness, not the output
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 5.2.12 Principle 12: Price every loop
 
-- words: unallocated
+- words: 125
 - teach: Principle 12: Price every loop
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

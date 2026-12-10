@@ -3,8 +3,8 @@ chapter: 4
 section: "4.3"
 slug: five-mismatches
 words: 1100
-status: split
-home_concepts: []
+status: enriched
+home_concepts: [five-mismatches]
 evidence: []
 source: "10-part-1-foundation-and-building-blocks.md"
 ---
@@ -19,70 +19,73 @@ Teach these beats, in order, and nothing beyond them: Wrong distribution: every 
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 1100 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 4.3.1 Wrong distribution: every language and habit at once
 
-- words: unallocated
+- words: 220
 - teach: Wrong distribution: every language and habit at once
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.3.2 Wrong unit: snapshots of code, not verified changes
 
-- words: unallocated
+- words: 220
 - teach: Wrong unit: snapshots of code, not verified changes
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.3.3 Wrong label: plausible, not accepted
 
-- words: unallocated
+- words: 220
 - teach: Wrong label: plausible, not accepted
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.3.4 Wrong habitat: repositories and platforms shaped for people
 
-- words: unallocated
+- words: 220
 - teach: Wrong habitat: repositories and platforms shaped for people
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 4.3.5 Wrong economics: broad and costly where narrow and reliable would do
 
-- words: unallocated
+- words: 220
 - teach: Wrong economics: broad and costly where narrow and reliable would do
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 
