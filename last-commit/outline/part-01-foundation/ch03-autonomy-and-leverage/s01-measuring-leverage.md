@@ -98,7 +98,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 ## Teaching draft
 
-The exponents on the ladder are a model, not a measurement. Say that before any rung is used as a boast. Leverage, in this book, is validated outcomes per hour of human attention. A validated outcome is the forge's successful change: it reached production, it was not reverted or reworked in the following 14 days, and no incident is traced to it (R-JY-07). Until those 14 days have elapsed, the observation is pending. A zero denominator, or a missing source, yields unknown with a reason, not zero. Percentiles are the median and the 85th, never the mean. Several scorecard tiles depend on sources the ledger calls new or not yet durable.
+The exponents on the ladder are a model, not a measurement. Say that before any rung is used as a boast. Leverage, in this book, is validated outcomes per hour of human attention. A validated outcome is the forge's successful change: it reached production, it was not reverted or reworked in the following 14 days, and no incident is traced to it (R-JY-07). Until those 14 days have elapsed and incident attribution for that period is available, the observation is pending. A zero denominator, insufficient source coverage, or a missing required source yields unknown with a reason, not zero. Percentiles are the median and the 85th, never the mean. Several scorecard tiles depend on sources the file marks new, calls a new source, or calls not currently durable.
 
 Lines of code, pull requests, and tokens are the wrong numerators. They can rise while the validated outcome does not. Tokens are also mostly missing: the public ledger has token counts on 8 of 1,126 rows (A-10). Cost by tier stays open.
 

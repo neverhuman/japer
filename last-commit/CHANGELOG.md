@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+Corrected three ledger rows after a re-read of the pinned files. R-AD-18 now labels the sixth pair as a fleet lead's own label, and it names which 05:00Z reading is 145 of 149. R-AD-24 uses that same reading. R-JY-07 now has both pending conditions, and the longer zero-denominator line. The archive in `tips/07-evidence-ledger.md` is unchanged. Teaching drafts in 1.2, 3.1, 7.3, and 21.1 follow those facts and the Lab map. Chapter 10 was not rewritten. The format file again states the glossary and index tags the back matter already required. The manuscript is still not a finished book.
+
 ## 1.0.0
 
 First release of the authoring system for *The Last Commit*. This release is the `last-commit/` directory only. Other papers in the repository are not part of it.

@@ -55,7 +55,7 @@ T-10 (bible, section 5).
 - A validated outcome is the forge's successful change (R-JY-07).
 - The fleet figure appears only as the scoped sentence from the ledger, section 9. Chapter 10 owns it.
 - The published hype in this field is a reason for care: a competing preface that turned "10x" into "100x" drew cynical reviews (M-06). Keep the tone arithmetic, not promotional.
-- Section 3.9 explains why a book prints its gaps (S-06).
+- Section 3.8 explains why a book prints its gaps (S-06).
 
 ## Opening
 

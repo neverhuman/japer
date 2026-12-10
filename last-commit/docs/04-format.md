@@ -92,6 +92,10 @@ Cross-references name the chapter: "see Chapter 11". A section reference names t
 
 A public-source fact gets a numbered note: author or organization, title, date, URL, and the date read. A repository fact gives the repository, the revision, and the date read. Unpublished author material is cited as such. Quotations are 14 words or fewer, one per source, and only where the exact words matter.
 
+## Index and glossary tags
+
+The first definition of a spine term in each chapter is marked `*term*{.def}`. The glossary is generated from the spine and these tags. An index entry is an HTML comment on the paragraph, `<!-- index: receipts -->`. The lifecycle stages, the undercurrents, gap IDs, thesis IDs, box titles, and every spine term are index terms.
+
 ## Tokens
 
 A draft may contain these, and may not hide a gap behind smoother prose.
