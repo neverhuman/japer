@@ -94,3 +94,17 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Five questions before a prompt becomes a contract.
+
+Who is entitled to state this outcome, and did they? A spoken request from an operator is not yet a signature. The product owner signs W-17. The worker does not.
+
+Which words have more than one meaning? "Once" does. Section 7.3 names four meanings and the one the spine fixes. Until that choice is written, the worker will pick one.
+
+What may the worker touch, spend, and decide without asking? For this order the queue is read-only, there is one notification sink, and a spending cap exists with no amount printed on this page. A spoken sentence cannot widen that list.
+
+How will each line be checked, and by whom? Every outcome in the contract needs a check. Some checks are visible tests. One check is an oracle the worker must not see. Chapter 11 says a green check the worker can influence does not establish accepted work (R-AD-02).
+
+Which check must the worker never see? The one that would be cheap to satisfy by editing the expected result. That is the protected oracle. Section 7.6 names the three ways the protection fails.

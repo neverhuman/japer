@@ -80,3 +80,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The source of truth moves from the code you can diff to the intent you can check. Code can be regenerated. A request that lived only in a prompt cannot. What has to survive is the outcome, the constraint, and the grant.
+
+A person can still inspect three objects. The contract says what done means. The oracle says how a hidden case will be scored. The grant says what the worker may touch. Those three are short enough to read. A generated diff is not the place to recover them after the fact.
+
+Intent survives regeneration when a second team can rebuild the service from those objects after a requirement changes. Chapter 20 owns that drill. No drill has been published, and E-9 has not been run. This chapter makes the objects. It does not claim the regeneration.
+
+The operating loop in the canon starts at intent, then a kickoff, then bounded authority, then the lanes that collect evidence (R-JK-13). Adoption there is no-write first, advisory by default, and a ratchet only after a baseline. The row is a dagger. The order is the lesson: authority is bounded before the worker writes.

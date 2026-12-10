@@ -80,3 +80,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Some lines of a contract can be executed. An example can be run. A property can be checked on many inputs. A model of the queue can refuse a write. Some lines cannot be executed. "Leave the queue alone" becomes executable only when a credential makes the write impossible. Until then it is a sentence.
+
+What cannot be executed still has to be owned. Taste, a legal limit, and a customer's unstated fear do not become tests by being copied into a file. Section 7.8 keeps the person on the decisions that need one. This section does not turn them into fake checks.
+
+A preview is not the thing it previews. R-AD-15 bounds a workplan import preview to 1 MiB and 1,000 tasks, rejects duplicate IDs and dependency cycles, and requires a deterministic order and content digests. The same row says a preview is not an import transaction. The numbers are limits in that note, not a count of imports that succeeded. The row is a dagger.
+
+The specification and the system drift when one changes and the other does not. A deadline revision that is real in the service and invisible in the contract is drift. Tie the line to the check, and point the check at Chapter 11. A specification does not remove verification.
