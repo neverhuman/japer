@@ -1,6 +1,6 @@
 # The Last Commit
 
-Authoring system for a book of about 400 pages. The manuscript has not been drafted.
+Authoring system for a book of about 400 pages. Teaching drafts exist in the chapters named in [CHANGELOG.md](CHANGELOG.md). The manuscript is not a finished book.
 
 Working title: *The Last Commit*. Default subtitle, until the author decides otherwise: *Agentic Engineering from the First Agent to the Autonomous Fleet*.
 
