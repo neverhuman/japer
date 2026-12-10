@@ -95,3 +95,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Agentic engineering is the discipline of producing validated software outcomes by directing, constraining and verifying machine agents across a lifecycle, with a person accountable for every change.
+
+An agent is a model plus a harness. A harness is everything around the model that decides what it sees, what it may do, when it stops and what counts as done. An agentic engineer is an engineer whose main products are intent, plans, checks and decisions, and who answers for what ships. Those four sentences are the spine. They are not a slogan layered on top of a tool.
+
+The lifecycle, in one paragraph, is intent, planning, execution, verification, integration, and learning, on a substrate. The substrate is the codebase the lifecycle runs on. A canonical codebase is one an agent can navigate and a tool can check. Planning is not renamed. Each stage has a chapter in Part II. This paragraph is the map, not the method.
+
+A taxonomy keeps neighboring practices from borrowing the name. Autocomplete suggests the next tokens. Assisted coding proposes a diff a person still validates. Vibe coding is the title of a 2025 book, not this discipline (M-04). Agentic engineering is the definition above. AI engineering, as M-05's subject, is a map of the wider field. What this discipline is not: it is not zero human accountability. The spine says a fully handled class of work never means that. People keep authority over what to build, the limits, release activation, and the stop. Chapter 3 teaches how a completion claim is counted. This chapter does not print a bare rate.

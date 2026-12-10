@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Every abstraction has been called the end of programming. Compilers, libraries, and frameworks were each going to make the programmer unnecessary. The programmer remained, one level up, checking what the abstraction emitted. This draft does not attach years to those shifts. The ledger does not date them, and an invented year would be a false precision.
+
+The recent sequence, as this book uses it, is autocomplete, then an agent that can act, then a fleet. What is new is not the suggestion. What is new is that the tool acts, observes, and can close its own loop. A harness that decides when to stop is a different object from a window that completes a line. Chapter 9 says the reference harness's general native execution is still unqualified. The sequence is a description of the objects, not a claim that the fleet path is qualified.
+
+Dated marks this chapter will use, and only these. M-04, Vibe Coding, October 2025. M-05, AI Engineering, 2025. A capability note from METR dated 20 November 2026, saved for section 1.8. X-01 names a further book, Agentic Engineering, listed for 2027 and still in early release. Chapter 5 points at it as reading. None of these dates is a measurement of a team's leverage.

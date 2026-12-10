@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 138
 - teach: The last change typed by hand, and why nobody noticed
-- example: none supplied by the brief
+- example: definition from the spine; A-14 scene not supplied
 - must-not: the section Forbidden claims
 
 ### 1.1.2 What ended and what did not: commits multiply, authorship moves
@@ -88,3 +88,15 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The last commit is the last change an engineer types by hand because typing it was the fastest way to get it right. After it, commits multiply and authorship moves.
+
+That is the spine's sentence. This chapter does not add a scene to it. The author's own last hand-written commit was not supplied (A-14). [SCENE NEEDED] The opening is the definition, not a reconstructed afternoon.
+
+What ended is the habit of typing the change because typing was fastest. What did not end is the person who answers for what ships. Commits multiply. Authorship moves from the hands that typed the diff to the person who set the intent, the check, and the grant. Nobody has to notice the last hand-typed change. The next change looks like the ones before it, until the count of changes and the count of readers come apart. Chapter 11 is where that apartness is faced. This section only names it.
+
+The second meaning is who commits the organization. A repository commit is a tree. An organizational commit is a decision a person will still defend when the tree was written by a worker. The definition's second sentence is that move. It is not a claim that the organization has already made it.
+
+Call it a graduation, not an obituary. The hand-typed path stops being the fastest way to be right. The engineer remains. No forecast of employment is stated here, and no multiplier. Chapter 3 owns leverage. This chapter does not preview a rung.
