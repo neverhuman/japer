@@ -101,3 +101,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The inner loop is one worker on one leaf: observe, decide, act, check. The outer loop is the fleet, the plan, and the merge. Confusing them puts a fleet policy inside a single prompt. Chapter 9 owns the inner loop. Chapter 10 owns the outer one.
+
+The control plane decides identity, grant, routing, and whether a change may merge. The data plane is the checkout, the tools, and the bytes of the export. A policy that lives only in the data plane can be edited by the worker who was meant to obey it. Keep the oracle and the grant on the control plane.
+
+Trust boundaries are the lines a hostile instruction should not cross. Blast radius is what it can still do after it crosses one. Draw both before you pick a framework. The system of record for evidence is the receipt and the witness, not the chat. Chapter 11 owns that record.
+
+A reversible decision can be undone at the cost of a re-run. An irreversible decision has already warned a customer, deployed, or widened a grant. One-way doors stay with a person. Brownfield means the codebase and the deadlines already exist, as the export service does. Greenfield means they do not. W-17 is brownfield: the bytes of the export are not yours to reinvent, and the clocks are already fixed. The Lab does not choose a language in this section. It records that the choice is expensive.

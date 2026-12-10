@@ -94,3 +94,15 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+These are shapes, not a menu this book has qualified.
+
+A pair is a person and a worker on one change, with the person still reading. A background worker is the same shape with the person gone from the step and still present on the grant. Leaving it alone is Chapter 9, and it is not yet a qualified native path (GAP-05).
+
+Planner, workers, and judge separate the three roles. The planner splits work. Workers take leaves. The judge does not share their test file. A single-controller fleet keeps one owner of routing and of the meaning of done. Chapter 10 owns that owner. This section does not restate the cohort.
+
+A software factory with the lights on still has a person on the high-risk class. Lights off means that person is not in the loop for a class the gate can refuse. Chapter 11 gives the case for and the case against at equal length. The type is allowed to exist in a diagram. It is not a result.
+
+A search loop proposes many candidates and keeps the ones a check accepts. Chapter 15 owns search, and A-09 stays open. A voice-fronted system puts speech in front of the same contract. Chapter 18 owns the speech comparison. Voice does not widen the grant. A spoken request still cannot pause the queue.
