@@ -80,5 +80,5 @@ Ten checks. Each one can be answered from a record.
 6. An installer verifies a checksum and a signature against one signer, and the signer has no default (R-JY-16).
 7. A person is named on each accepted change, with knowledge, power, and time, or the name is marked nominal.
 8. An approval is not manufactured, and a removed approval stays removed (S-22).
-9. On a single-provider project, another provider's agent in that checkout is ended and logged (S-21).
+9. On a single-provider project, the standing order says another provider's agent in that checkout is ended and logged (S-21). The script and a termination log were not in the repository at the pin.
 10. A sentence about copyright, inventorship, or liability stays with counsel (X-22, GAP-16). [COUNSEL]

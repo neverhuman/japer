@@ -90,4 +90,4 @@ Accountability takes knowledge, power, and time. Knowledge means the person can 
 
 In the Lab the entry shows which identity read the export label, under whose grant, and who answered for the change. The order is constructed. The artifact is that entry, the threat model, and a one-page incident review. The review asks what the instruction said, what the credential could do, and what the named person did next.
 
-S-21 puts a process on the single-provider rule. The person who owns that process answers for the guard. If the guard logs an event and nobody reads the log, the accountability is nominal. The cost of real accountability is the time of that person.
+S-21 writes a guard into the single-provider standing order. The script and a termination log are not in the repository at the pin. The person who owns that order answers for it. If the guard logs an event and nobody reads the log, the accountability is nominal. The cost of real accountability is the time of that person.

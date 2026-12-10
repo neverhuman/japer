@@ -85,7 +85,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 The world a worker sees is the checkout, the baseline, and the tests that were visible. Change any one and the run is a different run.
 
-On 18 October 2026 an own-model qualification is recorded as follows (R-AD-09). The helper exited 0 after 97.565 seconds. An independent check exited 1. The implementation was still the stub. The record calls this a blocked checkout and tool workflow. It does not treat the helper's exit as accepted work, and it does not treat the miss as a finding about the model. S-02 tells the same run in round numbers: exit 0, the independent check fails, and the cause is the checkout. Product names are left out.
+On 18 October 2026 an own-model qualification is recorded as follows (R-AD-09). The helper exited 0 after 97.565 seconds. An independent check exited 1. The implementation was still the stub. The record calls this a blocked checkout and tool workflow. It does not treat the helper's exit as accepted work, and it does not treat the miss as a finding about the model. S-02 tells the same run in round numbers: exit 0, the independent check fails, and the record is a blocked checkout and tool workflow, not proof the model cannot solve the task. Product names are left out.
 
 After a baseline commit, with visible tests and a README contract, the same row shows 30.039 seconds, all eight oracle methods, and 80 seeded cases passed. The row draws its own boundary: this qualifies one trusted-local coding loop for this installed tuple, not native fleet execution. The row carries a dagger. This book did not re-inspect the tree. The judge of the two durations and the two counts is that operators note.
 

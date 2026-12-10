@@ -86,7 +86,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 The threat model changed because the agent reads text it did not write and can act with a credential. The text can be the task, a file, or a customer field. The action is whatever that credential allows: a commit, a comment, or a call.
 
-The opening order makes one project single-provider. A guard process ends any other provider's agent found in that checkout and logs the event (S-21, from R-AD-21). The control is the process. A paragraph that asks the agent to behave is not the control. The cost is that a second provider's tool cannot work in that checkout, even when someone wanted it for an hour.
+The opening order makes one project single-provider. The standing order names a guard that is specified to end any other provider's agent found in that checkout and to log the event (S-21, from R-AD-21). Neither the script nor a termination log is in the repository at the pin. The control on the page is the order. A paragraph that only asks the agent to behave is not a running process. The cost is that a second provider's tool cannot work in that checkout, even when someone wanted it for an hour.
 
 The agent is a confused deputy when it holds another party's authority and follows an instruction that arrived in the data. In the Lab, a customer-supplied export label tells the worker to pause the queue. The worker's credential is read-only, so the instruction has nothing to act with. The label was still read. The pause did not happen because the grant was empty for that act. The Lab is constructed. It illustrates the boundary. It does not show a way to prevent injection.
 

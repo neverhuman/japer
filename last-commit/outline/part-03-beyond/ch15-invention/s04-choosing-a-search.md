@@ -99,7 +99,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 Random search at the same budget is the control every method has to beat. If the method cannot beat a shuffle that spent the same evaluations, the method has not earned its machinery. The comparison needs a denominator. One lucky seed is not a method.
 
-The worked example is R-OT-05, a dagger. The campaign records were not re-read. As copied, one search lane beat equal-budget random search on 8 of 8 seeds. A sign test on that count was recomputed for this edition: p = 0.0039. The repaired original lane did not beat random. Both lanes are the example. The results are screen results only. Nothing was tested in water. This is one lane in one campaign. It is not a roster, and it is not a combined rate. Current status waits on A-20. [A-20]
+The worked example is R-OT-05, a dagger. The campaign records were not re-read. As copied, one search lane beat equal-budget random search on 8 of 8 seeds. A sign test on that count was recomputed for this edition: p = 0.0039, one-sided. The two-sided figure is 0.0078. The repaired original lane did not beat random. Both lanes are the example. The results are screen results only. Nothing was tested in water. This is one lane in one campaign. It is not a roster, and it is not a combined rate. Current status waits on A-20. [A-20]
 
 Evolution keeps a population and can split it into islands so one run does not erase the others. Counts of islands, rounds, and evaluations from the author's files are campaign figures. They stay in Chapter 16. This section teaches the control.
 

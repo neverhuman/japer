@@ -91,7 +91,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 ## Teaching draft
 
-When generation becomes cheap, validation becomes the constraint. The canon's paper says the scarce resource is rejection (R-JK-15). The row is a dagger. This book did not re-read the paper to extend the sentence. The sentence is enough: producing another candidate is no longer the scarce step. Refusing a bad one is.
+When generation becomes cheap, validation becomes the constraint. A legacy planning companion in the canon repository says the scarce resource is rejection (R-JK-15). The row is a dagger. A later read of the pin places that sentence in the companion, not in the published paper's counterpart. The sentence is enough: producing another candidate is no longer the scarce step. Refusing a bad one is.
 
 Evidence debt replaces a vague worry about technical debt when the thing you lack is a receipt. A change can be generated, merged, and still have no record of which check ran on which revision. Chapter 11 binds that record. Owing an explanation to the next person is comprehension debt, and Chapter 11 prices it as a cost, not as a fault of character.
 

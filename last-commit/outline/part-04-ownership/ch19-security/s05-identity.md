@@ -84,7 +84,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 ## Teaching draft
 
-One identity per agent is the shape a later record needs. Phase 0 of the reference forge is not that shape. Coding-agent sessions and an agent named Jarvi share one dedicated service account with one token (R-JY-09, R-OT-01). The same document says agents never submit approvals or switch identity to approve. An organization-owned bot is the stated target, and that clause carries a dagger.
+One identity per agent is the shape a later record needs. Phase 0 of the reference forge is not that shape. Coding-agent sessions and Jarvi share one dedicated service account with one token (R-JY-09, R-OT-01). The file behind R-OT-01 does not say what Jarvi is. The same document says agents never submit approvals or switch identity to approve. An organization-owned bot is the stated target, and that clause carries a dagger.
 
 A shared account collapses the distinctions the later sections need. A receipt, a witness, and an incident review then name the account, not the session. Jarvi and a coding session are the same actor in the log. GAP-06 is this gap. B-03 names the shared account beside trusted-local isolation. The card's closure is to retire the shared account and publish the revocation. That retirement is not in the ledger.
 

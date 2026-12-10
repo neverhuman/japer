@@ -85,7 +85,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 Score is posture. Witness is decision.
 
-This section owns that sentence. It is R-JK-03. The same row says conformance is pass or fail. The closed decision set is pass, review, block, ratchet_fail, and release_fail. The set has no extra member for a soft yes. In that standard, "proof" means a repository-local evidence receipt, not a formal proof.
+This section owns that sentence. It is R-JK-03. The same row says conformance is pass or fail. The closed decision set is pass, review, block, ratchet_fail, and release_fail. The set has no extra member for a soft yes. In that standard, "proof" means a repository-local evidence receipt, not formal proof of full program semantics.
 
 A merge witness is the decision record for one revision. It names the receipts it used, the decision from the closed set, and the identity allowed to decide. Jeryu's problem-and-answer table describes a gated merge at the exact head, on a dedicated gate host (R-JY-02). The same table says the useful measure is verified changes that reach production per unit of time, not agents running or lines written. This chapter does not print that measure. Chapter 10 owns the fleet count. Chapter 12 carries a witnessed change outward.
 

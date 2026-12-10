@@ -76,7 +76,7 @@ The next section may assume this section's job, and no measured claim beyond the
 
 ## Teaching draft
 
-When a task fails, change the harness before you ask the model for another sample. S-02 failed because the checkout was still the stub. The next recorded run added a baseline commit, visible tests, and a contract. The model was not the thing that changed first. That is the habit: from a failed task to a harness change.
+When a task fails, change the harness before you ask the model for another sample. The first run of S-02 stopped with exit 0 while the implementation was still the stub, inside a blocked checkout and tool workflow. The file does not treat that as proof the model cannot solve the task. The next recorded run added a baseline commit, visible tests, and a contract. The model was not the thing that changed first. That is the habit: from a failed task to a harness change.
 
 Building to delete means a correction should end up as a hook, a map, or a grant, and the prose reminder can come out. A paragraph that says "be careful" does not survive contact with the next worker. A hook that refuses the push does.
 
