@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A loop can be aimed at its own parts: the generator, the instruction file, the archive. That is self-improvement as a proposal. In Chapter 3 the self-improvement rung is a projection. This chapter does not claim that a model has retired any harness code. No such deletion is in the ledger. Deletion would be conditional, and it is untested.
+
+The bounds are the parts the loop is not allowed to edit. A person keeps the objective. The evaluator stays protected. The budget stays fixed. The control is named before the run, and equal-budget random search is the control this chapter requires unless a section has already named another. The discard pile stays in the record. A loop that raises its score by editing the scorer is GAP-13, not an improvement. X-05's ledger sentence is the other bound: a self-improving research system is not a short single-metric optimization run. The talk was not re-read past that sentence.
+
+E-7 has not been run. [EXPERIMENT NOT RUN] A-09 stays open. No certified design is on record. [A-09]

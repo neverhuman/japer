@@ -87,3 +87,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The loop sits on execution and learning, with a search inside them. Intent still names the objective. Planning still bounds the space. Verification is the evaluator. Integration is the gate the winner still has to pass. The Lab's constructed rule is that the eventual winner goes through the same gate as any change. Learning is the archive. It is not a silent edit to the scorer.
+
+Accountability for a design nobody wrote still names a person. One accountable human per change. That person chose the objective and owns the evaluator. The provenance is the search record: objective, evaluator, budget, control, discard pile, winner. A design with no record has no archive to audit. This is not a legal conclusion about inventorship. [COUNSEL] GAP-16 is not decided in this chapter.
+
+A search that explores what it should not is an action-space problem. Constrain the action space. Design for blast radius. The generator does not receive a broader credential because a candidate might score well. GAP-07 stays open: prompt injection is unsolved, and agents choose dependencies. A search that reads outside text does not get an exemption. No technique in this chapter is offered as a barrier against that. The source check remains. [VERIFY]
+
+Economics is the cost of one evaluation, multiplied by the budget, including the control and the discards. R-AD-12 is a dagger and was not re-inspected. As copied, unknown amounts are never zero, and a comparable pair is not a causal experiment. No price for an evaluation was supplied. The device that would show three evaluation costs cannot be filled. The line stays on the record so a later price has a field to land in.

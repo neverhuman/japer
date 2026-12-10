@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 133
 - teach: The smallest honest loop
-- example: none supplied by the brief
+- example: X-07, March 2026, one editable file, one fixed file, five-minute budget, one instruction file
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -80,3 +80,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Auto research is the same loop with the experiment as the unit. The generator proposes an experiment. The evaluator runs it under a fixed budget. The selector keeps the change or reverts it. The archive is the log. Calling the unit an experiment does not remove the four parts.
+
+The dated lineage this draft will stand behind is short, because unread papers do not get dates. X-07 was checked. It is a public repository from March 2026. An agent edits one training file. Each run has a fixed five-minute wall-clock budget. The data preparation file is not modified. A short instruction file steers the agent. That is the smallest honest loop: one editable file, one fixed file, a fixed time budget, and one instruction file. It is a public example of the shape. This draft does not turn the repository into a procedure, and it does not adopt a training result from it.
+
+X-08 names two surveys by identifier only. X-09, X-10, and X-11 name three further papers. All four rows are daggers. They were not re-read. They contribute no date and no finding. X-17 names AlphaEvolve and was not re-read either. A lineage that leaves those rows closed is the one this section will print.
+
+What an outside company reports about its own research loop is the next section. This one stops at the shape.

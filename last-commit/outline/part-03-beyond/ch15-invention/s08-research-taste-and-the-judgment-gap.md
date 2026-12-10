@@ -73,3 +73,9 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Choosing the question stays with a person. This chapter leaves the human at the objective, the evaluator, and taste. Taste is which question is worth a fixed budget, and which score would be unacceptable if the scorer were wrong. An agent that proposes the next experiment does not own that choice. My Advice on a first invention problem was not supplied, so none is written.
+
+What cannot be scored is not yet a search. GAP-03 stands: work with no oracle lags verifiable work. A careful question with no check is still a question a person answers. The evaluator cannot be the same model that proposed the candidate. Separate the doer from the judge. A pile of proposals does not close the gap.
