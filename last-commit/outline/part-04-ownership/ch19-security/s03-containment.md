@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 83
 - teach: Limits that hold whatever the model decides
-- example: none supplied by the brief
+- example: trusted_local as R-AD-03 states it, including what the row does not claim; workcell note R-JY-08 is a dagger
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Least privilege for a non-human is a grant that names actions and then stops. The Lab's read-only credential is the small case. A customer label says to pause the queue. The pause is not in the grant. The cost is that a legitimate pause needs another identity.
+
+Network, file system, and secrets are the reaches to list. The forge deploy note, as the ledger copies it, describes a workcell: folder-jailed editing with Landlock, seccomp-bpf, no_new_privs, and cgroups v2; no Docker and no sudo; jobs fail closed; work leaves the cell only as a pull request (R-JY-08). The row carries a dagger. This book did not re-inspect the tree. The cost of the cell is that an action outside it does not run, including a useful one.
+
+The harness profile is trusted_local, and it is opt-in (R-AD-03). The row lists one Git worktree per task, commit trailers, a detached verification lane, a serialized merge train, adapters for several provider CLIs and a fake agent, and per-run tools revoked on exit. It does not describe a separate machine. It does not put a hostile host in scope. Revoking a tool on exit does not undo an effect the tool already committed. The row is a dagger, not a fresh test of the profile.

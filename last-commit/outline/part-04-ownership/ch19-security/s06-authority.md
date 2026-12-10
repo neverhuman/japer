@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 83
 - teach: Revocation and the stop control
-- example: none supplied by the brief
+- example: R-AD-03, per-run tools revoked on exit; B-03 closure test not met
 - must-not: the section Forbidden claims
 
 ### 19.6.3 Separation of duties among agents
@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A grant has a scope and an expiry. Scope is the list of actions. Expiry is when the list ends. The ledger does not give a duration to copy. A grant without an end is a standing credential. GAP-06 is what a shared standing credential already is.
+
+Revocation is the other part of the grant. The trusted_local row says per-run worker tools are revoked on exit (R-AD-03). Revocation on exit is not a stop. A stop has to halt a run that is still inside its window. B-03's closure test says a stopped worker cannot start new effects, and that a resumed run reconciles uncertain receipts. The card says that test has not been met.
+
+Separation of duties uses a sentence the forge document already prints: agents never submit approvals or switch identity to approve (R-JY-09). The worker does not approve the worker. S-22, told in Chapter 11, is the human form of that rule. An approval that cannot be met honestly is removed, not faked. The cost is another identity to provision and to revoke.

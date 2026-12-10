@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 84
 - teach: Why it is unsolved
-- example: none supplied by the brief
+- example: GAP-07, prompt injection is unsolved, marked VERIFY, not closed
 - must-not: the section Forbidden claims
 
 ### 19.2.2 Direct and indirect
@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 83
 - teach: Contain, do not detect
-- example: none supplied by the brief
+- example: constructed Lab, the read-only credential gives the pause instruction nothing to act with
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Prompt injection is unsolved (GAP-07). The spine marks the row for a source check. [VERIFY] A primary source has not been re-read for this printing. No filter, phrasing, or model choice is presented here as preventing it.
+
+Direct injection is an instruction in the request a person typed. Indirect injection is an instruction in something the agent was asked to read: a file, a page, a ticket, or a field. The Lab is the indirect shape. The export label is customer-supplied, and the sentence in it is addressed to the agent.
+
+The working defense is to limit what an injected instruction can reach. A detector is not the control. A miss, plus a broad credential, is the effect. In the Lab the credential is read-only, so a sentence that says to pause the queue has no tool to call. The cost is that the same worker cannot perform a legitimate pause. A different grant has to.
+
+GAP-07 also says agents choose their own dependencies. Section 19.4 takes that clause. The injection clause stays open.

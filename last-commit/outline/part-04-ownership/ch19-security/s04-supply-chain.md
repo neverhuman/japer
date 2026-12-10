@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 83
 - teach: Build provenance and verified installs
-- example: none supplied by the brief
+- example: R-JY-16, checksums and a cosign signature against one signer, no default
 - must-not: the section Forbidden claims
 
 ### 19.4.3 Securing the code agents write
@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Agents choose dependencies. That clause sits in GAP-07 beside unsolved injection, and it stays [VERIFY]. A worker that can add a package has chosen a supplier. The control is a lockfile a person or a gate can read. The cost is that the worker cannot clear a build by fetching an unreviewed name.
+
+The reference installer installs a release only when it can verify it: checksums, and a cosign signature against one exact signer identity on the release tag (R-JY-16). Release source and signer identity are site values with no default. That is the published design. It is not a finding about every name an agent might add.
+
+X-21 names two published frameworks, DORA metrics and SLSA provenance v1.2. The ledger names them. It does not record a level this forge has met. For code the agent writes, the workcell note says work leaves the cell only as a pull request (R-JY-08). A pull request is a place where a person or a gate can refuse the change. It is not a finding that the diff is sound.
