@@ -36,14 +36,14 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 117
 - teach: The pilot operating agreement
-- example: none supplied by the brief
+- example: constructed Lab agreement; unknown stays unknown; queue stays read-only
 - must-not: the section Forbidden claims
 
 ### 21.3.3 Thirty, sixty, ninety
 
 - words: 116
 - teach: Thirty, sixty, ninety
-- example: none supplied by the brief
+- example: review intervals; no dated outcome; no My Advice supplied
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A rung is claimed only when the spine's status for it can be shown. Chapter 3 owns the ladder and says the exponents are a model. They are not reprinted here. Craft is the baseline, and the person validates characters. Assistance is evidence, mixed, and the person validates diffs. Delegation is evidence on verifiable work, and the person validates task results. Parallelism is partial evidence, and the person validates plans and merges. The cohort sentence stays in Chapter 10. Self-verification has mechanisms, and the outcome evidence is thin; the person validates checks. Self-improvement is a projection; the person would validate evaluators. Invention is a projection, and peak cases only; the person would validate objectives and taste. A projection is not a rung a pilot may schedule as present. The qualified native path is a separate open item, GAP-05, and it lives in Chapter 9.
+
+The pilot operating agreement is a constructed artifact of the Lab, not a signed instrument from a firm. It names the class of work, the accountable person, the limit on authority, and the rule that an unknown cell stays unknown with a reason. For the export service the three obligations stay prediction, notification, and a read-only queue. The agreement does not widen that permission. It does not confer deployment authority. Release approval and deployment activation stay with people. That is GAP-15.
+
+Thirty, sixty, and ninety are review intervals, not predictions of results. At thirty days the team can list which scorecard cells still read unknown. At sixty days it can name the rung it claims and the prerequisite that rung still lacks. At ninety days it can say whether the agreement still matches the work. No outcome is dated. My Advice on the first ninety days was not supplied, so none is written.
