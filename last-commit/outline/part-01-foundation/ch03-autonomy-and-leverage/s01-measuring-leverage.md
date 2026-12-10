@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 140
 - teach: The multiplier rule
-- example: none supplied by the brief
+- example: spine rule, numerator, denominator, baseline, window, and judge; overlapping gains are not multiplied
 - must-not: the section Forbidden claims
 
 ### 3.1.4 Peak versus average
@@ -95,3 +95,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The exponents on the ladder are a model, not a measurement. Say that before any rung is used as a boast. Leverage, in this book, is validated outcomes per hour of human attention. A validated outcome is the forge's successful change: it reached production, it was not reverted or reworked in the following 14 days, and no incident is traced to it (R-JY-07). Until those 14 days have elapsed, the observation is pending. A zero denominator, or a missing source, yields unknown with a reason, not zero. Percentiles are the median and the 85th, never the mean. Several scorecard tiles depend on sources the ledger calls new or not yet durable.
+
+Lines of code, pull requests, and tokens are the wrong numerators. They can rise while the validated outcome does not. Tokens are also mostly missing: the public ledger has token counts on 8 of 1,126 rows (A-10). Cost by tier stays open.
+
+The multiplier rule is the discipline. Every multiplier states its numerator, its denominator, its baseline, its window, and who judged the outcomes. Overlapping gains are not multiplied together. A tenfold gain in typing and a tenfold gain in review are not a hundredfold gain in the whole job if the same hour was counted twice. M-06 is the cautionary preface: a competing book was criticized for repetition and for a preface that moves from a tenfold gain to a hundredfold gain. The tone here stays arithmetic.
+
+Peak is not average. Thesis T-10, printed in full at the head of section 3.4, is a peak on searchable, machine-checkable work. The spine's translation of that peak is about 500 person-years of baseline work standing behind one hour of attention, and it is credible only where a machine can check the result. The fleet's cohort count is not restated in this chapter. Chapter 10 owns that sentence.

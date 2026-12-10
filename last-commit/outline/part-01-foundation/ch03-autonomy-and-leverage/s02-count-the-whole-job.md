@@ -102,3 +102,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Count from intake to operation. A leaf that passes inside an editor is not yet an export a customer received, and it is not yet a change that survived 14 days (R-JY-07). The window has to be declared. The class of work has to be declared. "Export-tooling orders like W-17" is the Lab's class. It is constructed. Most cells on its scorecard read unknown. That is the honest sheet, not a failure of the form.
+
+A human intervention is any minute of attention the outcome required: writing the contract, answering a stop, reading a high-risk diff, reconciling an uncertain notification. A person who only glanced is still in the denominator if the glance was required. What you cannot reconstruct is unknown, not zero.
+
+The observation window for the Lab after release is fourteen nightly cycles. That is a fixed fact of the constructed order, not a measured retention rate. Later failures inside the window count against the outcome. Failures after the window are a different report, and the report says so.
+
+Five companions travel with any claim that a class of work is fully handled. Coverage: which orders were in the class. Declined orders: which were refused. Excluded risk classes: which were never offered to the worker. Operating labor: the attention that remained. Later failures: what broke inside the window. Drop one companion and the claim is a numerator without a job. Leaf throughput can be high while whole orders fail. Chapter 9's constructed stop, done at minute nine while the sealed prediction said the stop was early, is the shape. It is not a rate.

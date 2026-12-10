@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 167
 - teach: One bottleneck per zero
-- example: none supplied by the brief
+- example: spine ladder, exponents are a model; each rung labeled evidence or projection
 - must-not: the section Forbidden claims
 
 ### 3.4.3 Why voice protects the denominator and is not a zero
@@ -81,3 +81,25 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Thesis T-10. The spine's words: a million-fold peak in leverage is reachable on searchable, machine-checkable work. Evidence today, as that row prints it: the bound is arithmetic; rungs two to four have partial evidence; rungs five and six are projections; one computational search ran 296,400 evaluations. That search count is not a leverage measurement. The tests named on the row, E-1 and E-7, have not been run. This draft does not add the author's voice, and it does not treat the peak as a result.
+
+The ladder's exponents are a model, not a measurement. Each rung removes one bottleneck and moves the person one level up. The labels below are the spine's status words, not a new census.
+
+Craft removes nothing. The person validates characters. Status: baseline.
+
+Assistance removes typing. The person validates diffs. Status: evidence, mixed.
+
+Delegation removes step-by-step supervision. One agent in a harness is left alone. The person validates task results. Status: evidence on verifiable work. It is not a qualified native production path. Chapter 9 says that path is unqualified.
+
+Parallelism removes "one thing at a time." A fleet works under a plan. The person validates plans and merges. Status: partial evidence. Chapter 10 owns the cohort sentence. It is not copied here.
+
+Self-verification removes human review of every change. Canon, gate, and forge are the mechanisms. The person validates checks. Status: mechanisms exist; outcome evidence is thin.
+
+Self-improvement removes a system that does not get better. The person validates evaluators. Status: projection.
+
+Invention removes human ideas as the only source. The person validates objectives and taste. Status: projection; peak cases only.
+
+Voice is not a rung. Chapter 18 owns it. It protects the denominator, the hour of attention. It does not multiply the numerator.
