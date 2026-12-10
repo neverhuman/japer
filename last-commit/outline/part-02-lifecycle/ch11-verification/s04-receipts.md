@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 133
 - teach: No receipt, no trust
-- example: none supplied by the brief
+- example: S-08, "Never invent hashes" (R-AD-14)
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+A receipt binds four things: the check that ran, the revision it ran against, the result, and the identity that produced the result. Drop one and the other three cannot be checked later. A green line without a revision cannot be tied to a tree. A result without an identity cannot be attributed.
+
+The receipt has to be stored, verifiable, and cheap. Stored means a later reader can fetch it. Verifiable means the binding can be checked without trusting the worker's summary. Cheap means the team will keep the practice on ordinary changes, not on rare ones alone. Jeryu's published design says CI invokes only a receipt-verified, centrally pinned auditor identity (R-JY-12). That sentence is from the portal README. It is a design. It is not a count of bad receipts caught.
+
+No receipt, no trust. Standing orders to a fleet lead say "Never invent hashes" (S-08, from R-AD-14). The same orders say never loosen a criterion's wording to make it pass, and never relax gates or thresholds. A missing hash is a missing receipt. Writing one in by hand is the failure this section names. The Lab artifact is a merge witness for W-17 with one failed receipt. The order is constructed. The failed receipt is the point of the exercise. It is not a customer incident.

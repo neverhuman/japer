@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 133
 - teach: What review was for
-- example: none supplied by the brief
+- example: S-22, an approval removed in the open rather than faked (R-AD-21, 21 October 2026)
 - must-not: the section Forbidden claims
 
 ### 11.1.3 What replaces it and what does not
@@ -80,3 +80,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Reading every diff was a control sized for a small team. Agent volume breaks that control while the judgment inside it is still useful. A person who tries to read every change stops seeing the changes.
+
+Review had three jobs. It caught a wrong change. It spread an understanding of the system. It put a name on the decision. Those jobs do not retire together. A witness can take the first job where the check is independent of the worker. A witness does not, by itself, teach the next person the system. It does not supply a name when the policy still requires one.
+
+On 21 October 2026 an owner removed a mandatory second approval from a merge policy and wrote one sentence: never manufacture approval or switch identities to simulate it (R-AD-21, told as S-22). The control that could not be met honestly was removed in the open. It was not faked. That dated order is the opening fact of this chapter. It is not a finding that review is obsolete.
+
+What can replace a full reading is a hierarchy of evidence, a receipt, and a gate that can be seeded with faults. What cannot replace it is a green exit code the worker can influence. The rest of this chapter is that difference. GAP-02 stays open. A passing check does not establish the changed behavior, and E-1 has not been run.
