@@ -43,7 +43,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 100
 - teach: Compatibility as a matrix
-- example: none supplied by the brief
+- example: A-04, no parity sentence until a matrix by surface and client version exists
 - must-not: the section Forbidden claims
 
 ### 5.6.4 Open standards and lock-in
@@ -87,3 +87,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Hold a portfolio by tier: a hosted model, an open-weight model, and a slot for one you train. The own-model slot in the reference stack is a qualification procedure with no training run (B-09). E-4 has not been run. Chapter 14 owns that sentence. Routing the leaf to the cheapest tier that can pass the check is Chapter 8 and Chapter 10. The count stays there.
+
+What to demand of any forge is a gate at a named revision, a receipt, an identity that is not the worker's, and a way to refuse. Chapter 12 is the deep treatment of one forge. This page is the checklist.
+
+Compatibility is a matrix by surface and by client version, generated from what the forge serves. A-04 says a parity slogan is not supported until that matrix, a conformance run, and a migration rehearsal exist. This draft does not print the slogan. Open standards reduce the cost of leaving. Lock-in is a one-way door: a connector you cannot exit without rewriting the grant. X-23 names the incumbent documents a later draft may quote: GitHub's cloud agent, and GitLab Duo Agent Platform. Their features are not copied here, because the ledger names the documents and does not excerpt them.

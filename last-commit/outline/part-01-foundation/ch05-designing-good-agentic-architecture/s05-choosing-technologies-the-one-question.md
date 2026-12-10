@@ -87,3 +87,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The question that organizes a technology choice is: which option makes wrong code cheapest to reject? A framework that hides the check, or that only the vendor can run, fails the question even when it is fast to adopt. The best case for a convenient tool is a short path to a demo. The rejection path still has to be yours. No dated first-person verdict is in the sources. This draft does not write a My Advice box in the author's voice.
+
+Durable choices are the principles, the contract, and the oracle. Perishable choices are model names, window sizes, and frameworks. Each perishable choice needs a date when you will read it again. The Lab's artifact is a decision record with those horizons. The dates themselves were not supplied. Leave the date blank rather than invent one.
+
+Build versus buy is the same question. Buy when the rejection path is readable and you can leave. Build when the check is the product, as a gate or an oracle is. Cost is total cost, the opportunity cost of a migration, and the cost per validated outcome. Chapter 3 owns the bound on that last figure. No migration price is in the ledger. Do not print one.

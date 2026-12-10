@@ -101,3 +101,17 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Accountability. Someone signs a choice that is expensive to reverse. The signature is on the decision record, with a horizon for the perishable parts. A missing signature is how a broad credential becomes normal.
+
+Security. A vendor or a tool can reach whatever the grant allows, including a document the worker was only meant to read. X-23 names incumbent agent documents. Quoting them is a later job, from those documents, not from memory. The reach is the question this chapter can ask without that quote.
+
+Provenance. Models, tools, and data arrive with licenses and terms. The record names the terms that were read. It does not invent a legal conclusion. [COUNSEL] applies if a term is treated as permission to train or to ship. This chapter does not make that ruling.
+
+Observability. You should be able to trace a refusal through the tool, not only through the model's summary. A platform that shows a requested name and hides the name that served fails principle 10 (R-AD-22).
+
+Economics. Total cost includes the cost of leaving. A cheap seat that holds the grant is expensive to exit. No seat price is in the ledger.
+
+Entropy. Every new tool is variety an agent must resolve before it can be right. Principle 9 is the constraint. The stack in section 5.7 is one example of variety already chosen, gaps included, not a requirement to adopt it.
