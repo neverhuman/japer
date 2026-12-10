@@ -3,7 +3,7 @@ chapter: 16
 section: "16.5"
 slug: a-null-worth-printing
 words: 300
-status: split
+status: enriched
 home_concepts: []
 evidence: []
 source: "12-part-3-beyond-the-lifecycle.md"
@@ -19,49 +19,53 @@ Teach these beats, in order, and nothing beyond them: 356 formulas and no winner
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 300 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 16.5.1 356 formulas and no winner
 
-- words: unallocated
+- words: 150
 - teach: 356 formulas and no winner
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 16.5.2 Why the baseline was kept
 
-- words: unallocated
+- words: 150
 - teach: Why the baseline was kept
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+teaching, not a measured claim
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+A combined success rate across campaigns. An uncleared card printed as filled. [A-20] [A-08] [A-21] stay.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+NONE. This section teaches its job. It does not add a measured claim.
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 

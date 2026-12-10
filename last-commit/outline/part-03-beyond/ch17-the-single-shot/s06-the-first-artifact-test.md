@@ -3,8 +3,8 @@ chapter: 17
 section: "17.6"
 slug: the-first-artifact-test
 words: 450
-status: split
-home_concepts: []
+status: enriched
+home_concepts: [T-07]
 evidence: []
 source: "12-part-3-beyond-the-lifecycle.md"
 ---
@@ -19,63 +19,68 @@ Teach these beats, in order, and nothing beyond them: Unseen task families; A fo
 
 1. Cover every subsection below, in the brief's order.
 2. Stay at or under 450 words.
-3. Do not add a claim, a scene, or an example the brief does not contain. Leave every `TODO: enrich` field for the enrichment pass.
+3. Do not add a claim, a scene, or an example the brief does not contain. Stay inside the Allowed claims below.
 
 ## Subsections
 
+Planning split, not emphasis. The counts below sum to the section ceiling.
+
 ### 17.6.1 Unseen task families
 
-- words: unallocated
+- words: 113
 - teach: Unseen task families
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 17.6.2 A forbidden-feedback boundary
 
-- words: unallocated
+- words: 113
 - teach: A forbidden-feedback boundary
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 17.6.3 Baselines: retrieval, best-of-many, an agent loop, a person
 
-- words: unallocated
+- words: 112
 - teach: Baselines: retrieval, best-of-many, an agent loop, a person
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ### 17.6.4 Declared budgets
 
-- words: unallocated
+- words: 112
 - teach: Declared budgets
-- example: TODO: enrich
-- must-not: TODO: enrich
+- example: none supplied by the brief
+- must-not: the section Forbidden claims
 
 ## Allowed claims
 
-TODO: enrich
+An author manuscript reports fitted source for ten synthetic regression tasks in a median of about 13 ms. It does not show that the same first program is novel and useful on held-out tasks. There is no independent replay. A-07 is open. E-7 has not been run.
 
 ## Forbidden claims
 
-TODO: enrich
+A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
+An invented person, dialogue, or company.
+A qualified single-shot solution.
+A qualified single-shot solution. A joint result on one artifact. An independent replay.
 
 ## Evidence to load
 
-TODO: enrich. The chapter file lists the evidence this chapter may draw on. This section does not inherit it until enrichment names the IDs.
+R-EZ-01, A-07, E-7
 
 ## Lab
 
 NONE
 
-The Lab station is on the chapter file until enrichment assigns a sentence of it to this section.
+The Lab station stays on the chapter file. This section does not repeat it.
 
 ## Depends on
 
-TODO: enrich
+The previous section in this chapter, when there is one. A concept owned by an earlier chapter is pointed to, not retaught. See docs/11-continuity.md.
 
 ## Handoff
 
-TODO: enrich
+The next section may assume this section's job, and no measured claim beyond the Allowed claims.
 
 ## Done when
 
