@@ -50,7 +50,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 100
 - teach: Knowing when to stop, and saying so truthfully
-- example: none supplied by the brief
+- example: constructed Lab, minute nine reports done and the sealed prediction was premature done; S-10 states a pass condition and no breach is printed
 - must-not: the section Forbidden claims
 
 ## Allowed claims
@@ -87,3 +87,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Long-running work is a different problem from a short loop. The process can die, the window can fill, and the worker can say done before the contract is met. Durable execution means the task can resume from a record, not from the model's memory of what it was doing.
+
+Self-verification inside the loop is the worker checking its own visible tests. That check is useful and it is weak. The worker can see those tests. Chapter 11 says a test the worker wrote can encode the bug. Leaving a worker alone does not promote that check into an independent one.
+
+Knowing when to stop, and saying so truthfully, is the hard part. In the Lab the worker reports done at minute nine. The visible tests pass. The sealed prediction from Chapter 4 was premature done. The report matched the prediction, which means the stop was early. The Lab is constructed. It is not a count of early stops in a fleet.
+
+S-10 is the failure-file slot for an idle fleet. The test passes only if the fleet launches no model at all for 30 simulated minutes. The ledger states that pass condition. It does not print a breach of it. Do not narrate one. GAP-05 stays open beside this section: there is still no qualified production path for native coding execution.

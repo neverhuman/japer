@@ -80,3 +80,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+An approval means something when a different identity can refuse, and when the worker cannot mint the approval. Chapter 11's S-22 is the human form: a control that cannot be met honestly is removed, not faked. A hook that auto-approves the worker's own request is not an approval. It is a bypass with a button.
+
+Hooks are the code that runs whatever the model decides. A hook can block a push, redact a secret, or stop a tool. Because it runs on the action, it does not depend on the model noticing. The cost is that a bad hook blocks the good action too, and a silent hook is a control nobody can see. Put the hook's refusal in the trace.
+
+Subagents need a context of their own. A child that inherits the parent's window, tools, and grant is the same worker with a second name. Context isolation means a manifest for the child, a grant for the child, and a trace that shows which one acted. The ledger does not report a measured gain from splitting agents. The split is a way to keep worlds apart, not a rate.

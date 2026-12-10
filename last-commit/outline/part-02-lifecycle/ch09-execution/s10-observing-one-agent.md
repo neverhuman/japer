@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The trace is the unit of evidence for one worker. A summary the worker writes at the end is a claim about the trace. Keep the trace.
+
+Record the manifest, the tools that ran, the last failing command, the stop the worker declared, and the check that did or did not agree. R-AD-22 adds a fact the trace often lacks: provider identity remains unknown unless it is observed, and a requested name is not that observation. Write the name you observed, or write that you did not observe one.
+
+Redact secrets, tokens, and the body of untrusted customer text. The Lab's incident shape in Chapter 19 can show that a label was read without storing the label. The same cut belongs on an execution trace. A trace that cannot be shown to a second person is not yet evidence.

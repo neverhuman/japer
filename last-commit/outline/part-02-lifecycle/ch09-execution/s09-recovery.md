@@ -36,7 +36,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 100
 - teach: The handoff note
-- example: none supplied by the brief
+- example: R-AD-16, last failing command, output tail, and one model-usage line per attempt
 - must-not: the section Forbidden claims
 
 ### 9.9.3 Effects whose outcome is unknown
@@ -87,3 +87,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Restart and resume are not the same as running the task again from an empty tree. A resume has to know what already happened, including effects the log cannot confirm. GAP-04 names restart, settlement, and those unknown outcomes. The closure is the B-03 test: a stopped worker cannot start new effects, a resumed run reconciles uncertain receipts, and rollback preserves accepted state. The card says that test has not been met.
+
+The handoff note is the record a resume reads. R-AD-16 asks for a per-task note with the last failing command and the output tail, a per-lane changelog, and one model-usage line per attempt. Escalated models read that note first. The row is a dagger. The fields are the requirement, not a measured recovery rate.
+
+An effect whose outcome is unknown stays unknown until something other than the worker confirms it. Starting a second copy of the effect, because the first might have failed, is how a queue gets paused twice or a comment gets posted twice. The rule is to reconcile, not to repeat.
+
+A different worker can recover the task when the note and the manifest are enough, and when the grant is issued again rather than copied from a dead process. The Lab recovers a restart on the predictor leaf from the handoff note. That recovery is constructed. It is not the B-03 test, and it does not close GAP-04.

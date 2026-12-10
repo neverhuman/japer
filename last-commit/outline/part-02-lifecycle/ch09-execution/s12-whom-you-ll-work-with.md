@@ -73,3 +73,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Upstream are planners, canon stewards, and tool owners. Planners hand over a work order the worker can finish. Stewards keep the maps that replace long instruction files. Tool owners decide what a tool can reach, and they live with the blast radius.
+
+Downstream are verifiers, fleet operators, and on-call engineers. Verifiers take the trace and apply a check the worker did not write. Chapter 11 owns that check. Operators in Chapter 10 run many leaves and need the handoff note when one of them dies. On-call reads the stop and the unknown effects before touching production.
+
+The handoff object is the manifest, the trace, and the note. A meeting that retells the run is not a substitute for the three.
