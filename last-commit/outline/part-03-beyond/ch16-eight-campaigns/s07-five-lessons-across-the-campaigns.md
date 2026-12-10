@@ -95,3 +95,17 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Five lessons, each inside one row's boundary. They are not pooled, and they are not a success rate. The rows are not asserted to be the eight.
+
+The control decides. On R-OT-05 one lane beat equal-budget random search and the repaired lane did not. Without the control, both lanes would be stories. With it, they are two answers. The sign test on eight seeds does not travel to a second campaign.
+
+The evaluator's tier bounds the claim. A computational hand-tool score is not a built tool. A screen that never saw water is not a fluid result. HOLD is not a pass. An owner override after missed gates is not a passed gate. The noun in field 8 has to match the tier in field 2.
+
+Warm starts are a baseline, not a law. The supplied hand-tool file reports a pooled score that rose from 63.4 to 75.5 against 59.6 for a fresh start, inside a search this ledger marks computational only. The file was not re-read. What the lesson can carry is that a card which hides the warm start has hidden its baseline. It cannot carry a rule that warm starts win.
+
+A null is an asset. The feature-search decision was to keep the baseline, and the card waits on A-21. A chapter that prints only the lanes that beat random has already pooled, by omission.
+
+Rights travel with the artifact. The field is on the card. It is not filled. A-08, A-18, and A-21 are open. This lesson does not state a license, and it does not state who owns a design nobody typed. [COUNSEL]

@@ -81,3 +81,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+These searches sit on execution and learning. Intent still chooses the objective. Verification is still the evaluator. A winner still faces the same gate as any other change. This section does not assign a stage to each of eight campaigns. The eight are not identified, so a stage assignment would be a roster in disguise.
+
+Provenance is the card: the nine fields, including the discards and the boundary. Rights are the last field, and they are uncleared. Private material stays behind A-08 and A-21. Names stay behind A-18. Current status stays behind A-20. None of those tokens is a substitute for the field. [A-08] [A-20] [A-21] [A-18] Inventorship is not decided here. [COUNSEL]
+
+Economics is evaluations bought, not a dollar figure none of the rows states. The hand-tool file reports 296,400 evaluations and a computational score. It does not report a tested tool, so evaluations per tested tool are unknown, not zero. The screen lane reports eight seeds and not a physical trial. R-AD-12, a dagger not re-inspected, keeps unknown amounts from being written as zero and says a comparable pair is not a causal experiment. No price per evaluation was supplied. The line stays empty rather than invented.
+
+The Lab's card for W-17 remains constructed. Field 6 says illustrative. Field 7 holds the candidate that read a future field. It teaches the blank. It does not join the campaigns.

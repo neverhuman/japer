@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 150
 - teach: 356 formulas and no winner
-- example: none supplied by the brief
+- example: R-OT-06, intervals cross zero, baseline kept; A-21 open
 - must-not: the section Forbidden claims
 
 ### 16.5.2 Why the baseline was kept
@@ -74,3 +74,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The feature-search row is the chapter's model of a held negative result. R-OT-06, a dagger: 356 candidate formulas on a synthetic file. The test intervals for ROC-AUC cross zero. There were two validation reversals. The decision was to keep the original baseline. The file reports a negative result. The figures were not recomputed for this edition. The campaign file was read as a document when it was supplied. That is the whole result this draft will use.
+
+The baseline was kept because the intervals did not support a replacement and the reversals did not go away. A search that returns to the starting rule has done something a reader can use. It has refused a winner. Field 6 of a cleared card would say that, with the denominator and the crossing intervals. It would not say the method scored zero.
+
+The card is not printed. The row needs permission and an ethics check before print. A-21 stays open. [A-21] An uncleared card stays blank, and the null stays visible beside the blank. Hiding the null would be the opposite of this section.
