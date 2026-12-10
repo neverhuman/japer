@@ -29,7 +29,7 @@ Planning split, not emphasis. The counts below sum to the section ceiling.
 
 - words: 120
 - teach: Productivity evidence that cuts both ways
-- example: none supplied by the brief
+- example: X-06, METR 20 November 2026, weaker results on judgment-heavy tasks; primary not re-read here
 - must-not: the section Forbidden claims
 
 ### 1.8.2 Deskilling and comprehension debt
@@ -95,3 +95,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+The case against is not a mood. It is a set of results and absences.
+
+METR's capability update of 20 November 2026 reports 50 percent time horizons as doubling roughly every 110 days, and it reports weaker results on judgment-heavy tasks (X-06). The ledger says to read the primary before quoting further. This draft does not. The two clauses stand as the update is summarized in the ledger: a reported pace on one measure, and weaker results where the work is judgment. Productivity studies of coding agents are described in this book's own open problems as conflicting. GAP-17 says there is no shared measure of leverage. A claimed gain that did not survive a denominator, a window, and a judge is the failure file, and no such measured claim is invented here to fill it.
+
+Deskilling and comprehension debt are costs when a team ships faster than it keeps a person who can explain the system. The early-career path that used to be "type the small change" is the path section 1.1 says stops being fastest. This chapter does not forecast how many such jobs remain. Hype is visible in a preface that stretches a gain, which Chapter 3 cites, and in titles some experienced readers already found behind them (M-04). No survivor story is supplied in the ledger. None is written.
+
+The book still argues for going forward, under conditions stated in other chapters: a person accountable for every change, a class of work declared in advance, checks the worker cannot edit, and unknown left unknown. Those conditions are requirements. They are not a reply to the paragraph above, and they are not a rate.

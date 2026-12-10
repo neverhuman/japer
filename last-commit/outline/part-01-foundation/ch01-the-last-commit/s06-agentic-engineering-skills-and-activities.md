@@ -95,3 +95,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Maturity of a practice is Chapter 3's ladder, and it is a model. This section does not assign you a rung. It names the skills that sit higher on the validation stack, and the ones that sit where characters used to sit.
+
+Skills that appreciate: specification, decomposition, verification, systems thinking, and taste. Specification is the contract. Decomposition is the workplan. Verification is the oracle and the witness. Systems thinking is blast radius and recovery. Taste is the constraint a person writes down when no oracle exists. Chapter 7 and Chapter 5 teach those objects. The skill is the ability to produce the object.
+
+Skills that depreciate are the ones whose value was speed of hand-typing the change. The definition in section 1.1 says that path stops being the fastest way to be right. It does not say the person who could type is useless. They move to the objects above. A list of job titles to retire is not in the ledger. None is printed.
+
+Business responsibilities are the class of work, the companions of a completion claim, and the refusal to promise a date the gaps do not support. Technical responsibilities are the grant, the trace, and the check the worker cannot edit. Operators run the machine. Toolmakers build the harness, the canon, and the forge. Both answer to the same accountable person. A role with no object to show is a title.

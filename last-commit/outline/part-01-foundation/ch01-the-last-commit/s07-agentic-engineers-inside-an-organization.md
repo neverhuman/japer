@@ -81,3 +81,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+Internal-facing work builds the platform: the harness, the canon, and the forge. External-facing work builds the product the customer can receive late, as the file at 06:07 is late in the Lab. The same engineer may do both in a week. The objects are different. A platform change that widens a grant is a one-way door. A product change that misses a deadline is a clock. Do not staff them as one undifferentiated "AI team" with one credential.
+
+Product signs outcomes. Security reads the grant. Legal does not receive a conclusion from this book. [COUNSEL] ML teams own model behavior inside the harness, not instead of it. An agent is still a model plus a harness. Handing the model to a team and keeping the harness in another, with no shared contract, splits the definition in half and leaves neither side able to say what done means.
+
+What to promise a business leader: a declared class of work, a contract, a person on each change, and a sheet whose unknown cells stay unknown. What to refuse: a bare completion claim, a multiplier, a date by which judgment-heavy work becomes verifiable, and any sentence that says a technique prevents prompt injection. Chapter 19 keeps that last refusal. Chapter 3 keeps the first two. Leadership that requires the refused sentences is asking for a preface this book already decided not to write.

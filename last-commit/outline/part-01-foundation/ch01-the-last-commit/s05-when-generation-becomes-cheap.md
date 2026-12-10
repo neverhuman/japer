@@ -88,3 +88,13 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] Allowed and Forbidden claims are filled from the ledger, or this section is marked `teaching, not a measured claim`.
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
+
+## Teaching draft
+
+When generation becomes cheap, validation becomes the constraint. The canon's paper says the scarce resource is rejection (R-JK-15). The row is a dagger. This book did not re-read the paper to extend the sentence. The sentence is enough: producing another candidate is no longer the scarce step. Refusing a bad one is.
+
+Evidence debt replaces a vague worry about technical debt when the thing you lack is a receipt. A change can be generated, merged, and still have no record of which check ran on which revision. Chapter 11 binds that record. Owing an explanation to the next person is comprehension debt, and Chapter 11 prices it as a cost, not as a fault of character.
+
+Verifiable work is work a protected check can score. Judgment work is work that check does not exist for. GAP-03 says judgment-heavy tasks lag, and names X-06 as the citation, not as a result this book produced. Section 1.8 quotes the ledger's limit on that citation and does not answer it in the same breath. The split matters in this section only as a boundary: a cheap generator does not make an unscored decision cheap to trust.
+
+No multiplier is stated. If you want the bound, Chapter 3 has it, including the rule that overlapping gains are not stacked.
