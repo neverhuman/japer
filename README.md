@@ -51,3 +51,4 @@ Bit-exact streaming speech recognition on one CPU core. The 11-page paper and bo
 
 - [Earlier postoperative atrial fibrillation manuscripts](POATFIB/README.md)
 - [NoAccident paper](noaccident/paper/)
+- [*The Last Commit*](last-commit/README.md), an authoring system for a book. The manuscript has not been drafted.
