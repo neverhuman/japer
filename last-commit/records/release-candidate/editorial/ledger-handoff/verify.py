@@ -11,7 +11,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 BOOK = HERE.parents[3]
 PROOF = BOOK / "build/author-review"
-JOINED = "f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45"
+JOINED = "9c3612e3ea89e59aceec296d181f162615a3c287147aacdec6e4aea2243ae717"
 ADOPTED = {"L-39", "L-40", "L-42", "L-43"}
 
 
@@ -50,6 +50,14 @@ def check():
             if entry["candidate_keys"] != [key]:
                 raise ValueError(f"CSL key differs for {label}")
             scopes = {a["scope_supported_by_records"] for a in audit if a["trace"] == label}
+            if label in {"L-68b", "L-63c"}:
+                if len(scopes) != 1:
+                    raise ValueError(f"Expected one historical audit scope for {label}")
+                note = HERE / f"primary-{file.stem}.md"
+                scopes = {line.removeprefix("**Proposed scope** ") for line in note.read_text().splitlines()
+                          if line.startswith("**Proposed scope** ")}
+                if row["Proposed decision"] != "Limit scope" or note.name not in row["Owner check"]:
+                    raise ValueError(f"Missing primary-note qualification for {label}")
             if scopes != {row["Proposed ledger scope"]}:
                 raise ValueError(f"Proposed scope differs from the audited scope for {label}")
             for column, pin in (("Research passage", entry["locator"]),
