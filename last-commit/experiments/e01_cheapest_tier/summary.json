@@ -4,7 +4,8 @@
   "date_utc": "2026-12-11",
   "preregistration_commit": "e3902a8",
   "suite_commit": "bd78404",
-  "scoring_note": "Exact frozen Stage 1 (small) and Stage 2 (mid) candidate submissions scored under /usr/bin/python3 pytest; escalation applied strictly on genuine Stage 1 failures.",
+  "scoring_note": "Retrospective escalation simulation over all 30 paired frozen Stage 1 (small) and Stage 2 (mid) candidate submissions scored under /usr/bin/python3 pytest (initial workflow subprocess had no pytest in embedded Python, so Stage 2 ran on all 30 tasks; escalation accounting applied strictly to genuine Stage 1 failures).",
+  "escalation_mode": "retrospective_paired_gate",
   "n_tasks": 30,
   "missing_telemetry_rows": 0,
   "overall": {
@@ -116,5 +117,5 @@
       "escalations": 3
     }
   },
-  "scope_note": "Day-0 sealed verification pilot on 30 unseen Python tasks (small=flash_lite -> mid=flash escalation). The 14-calendar-day production survival window and live production billing remain pending [A-01] [A-10] [B-01] [B-02]."
+  "scope_note": "Day-0 sealed verification pilot on 30 unseen Python tasks with retrospective small -> mid escalation gating over paired runs. The 14-calendar-day production survival window and live runtime-gated escalation billing remain pending [A-01] [A-10] [B-01] [B-02]."
 }
