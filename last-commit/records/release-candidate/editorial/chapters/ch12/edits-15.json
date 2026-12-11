@@ -1,0 +1,7 @@
+[
+  {
+    "order": 89,
+    "old": "The contract links to source revision, merge witness, and pinned auditor, build outputs connect artifact and configuration hashes, and activation emits one deployed release digest tied to individual runs [@humble2010, 114]. <!-- L-82 -->",
+    "new": "Following Humble and Farley’s build-once rule [@humble2010, 114], our release record links the source revision, merge witness and auditor to the artifact and configuration hashes, then records the digest activated for each run. <!-- L-82 -->"
+  }
+]

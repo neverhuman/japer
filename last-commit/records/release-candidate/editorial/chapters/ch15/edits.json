@@ -1,0 +1,37 @@
+[
+  {
+    "order": 4,
+    "old": "Skip live search when facing work with no oracle on judgment-heavy tasks (GAP-03), prohibitive scoring cost, or intolerable failure cost.",
+    "new": "Leave live search out when a judgment has no protected test (GAP-03), scoring consumes more than the work warrants, or a failed candidate costs too much."
+  },
+  {
+    "order": 5,
+    "old": "Prompt injection and agents choosing their own dependencies stay open (GAP-07), and research loops ingesting outside papers get zero exemption or new defense here",
+    "new": "A research loop that ingests outside papers still faces prompt injection and worker-selected dependencies (GAP-07)"
+  },
+  {
+    "order": 110,
+    "old": "GAP-13 names evaluator gaming by stronger search, closing per system with a protected evaluator and a recorded discard.",
+    "new": "For GAP-13, test whether stronger search can game this system's evaluator. Protect the evaluator and keep the record of a candidate it discarded."
+  },
+  {
+    "order": 120,
+    "old": "because the paired protocol E-7 remains unrun",
+    "new": "because the E-7 field comparison remains open"
+  },
+  {
+    "order": 121,
+    "old": "the paired comparison E-7 still awaits execution",
+    "new": "the full E-7 comparison still awaits an independent human benchmark"
+  },
+  {
+    "order": 122,
+    "old": "no comparison has been read for this book, and E-7 has not been run",
+    "new": "the fixture comparisons in Appendix C leave that empirical question open"
+  },
+  {
+    "order": 134,
+    "old": "06:00 Eastern time (10:00 UTC)",
+    "new": "06:00 New York time (10:00 UTC during the daylight-time nights in this example)"
+  }
+]

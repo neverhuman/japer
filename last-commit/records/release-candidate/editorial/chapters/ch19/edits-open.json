@@ -1,0 +1,17 @@
+[
+  {
+    "order": 80,
+    "old": "States, United Kingdom, and European Union (B-07). <!-- GAP-16 X-22 B-07 -->",
+    "new": "States, United Kingdom, and European Union (B-07) [VERIFY]. <!-- GAP-16 X-22 B-07 -->"
+  },
+  {
+    "order": 156,
+    "old": "**GAP-06.** Agent identity: shared or borrowed credentials. Closure requires moving the reference forge off its single phase 0 account and logging revocation (B-03).",
+    "new": "**GAP-06.** Which agent acted under the reference forge’s shared phase 0 account? <!-- GAP-06 R-JY-09 --> Retire that credential, identify each actor separately and log revocation to close B-03."
+  },
+  {
+    "order": 157,
+    "old": "**GAP-16.** Protectability of machine-written code, inventorship, and liability",
+    "new": "**GAP-16.** Counsel must address who may claim protection for machine-written code, who qualifies as inventor, and who might be liable"
+  }
+]

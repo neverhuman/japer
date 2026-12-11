@@ -1,0 +1,7 @@
+[
+  {
+    "order": 106,
+    "old": "A *tier*{.def} means a class of model by capability and cost: frontier, mid, small, or your own.",
+    "new": "A *tier*{.def} groups models by what they can do and what they cost. The workplan can call for frontier, mid, small, or your own."
+  }
+]

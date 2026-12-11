@@ -1,0 +1,27 @@
+[
+  {
+    "order": 128,
+    "old": "Design of experiment E-2: two planner tiers crossed with two worker tiers plus a single-agent baseline arm.",
+    "new": "The E-2 design before data collection, with two planner tiers crossed with two worker tiers and a single-agent baseline. Appendix C records what could be scored."
+  },
+  {
+    "order": 129,
+    "old": "Experimental flow diagram stamped protocol only and not run.",
+    "new": "Historical flow diagram stamped protocol only and not run when drawn. Appendix C gives the subsequent pilot status."
+  },
+  {
+    "order": 130,
+    "old": "Whether frontier planners earn their price awaits E-2 in Figure 8-6",
+    "new": "Figure 8-6 identifies the matched-spend comparison needed to judge whether frontier planners earn their price"
+  },
+  {
+    "order": 146,
+    "old": "Figure 8-6 identifies the matched-spend comparison needed to judge whether frontier planners earn their price",
+    "new": "The archived pilot contains usable parent answers and a defective test-count field. Appendix C scores the actual submissions. Figure 8-6 shows the matched-spend design needed to judge whether frontier planners earn their price"
+  },
+  {
+    "order": 149,
+    "old": "The archived pilot contains usable parent answers and a defective test-count field. Appendix C scores the actual submissions.",
+    "new": "An early partial run had a defective test-count field. <!-- E-2 --> In a separate complete run, ten of twelve parents passed with a frontier planner and mid-tier worker, against nine with a single mid-tier agent. <!-- E-2 --> The paired interval included zero. Appendix C gives all five arms and the spending limit. <!-- E-2 -->"
+  }
+]

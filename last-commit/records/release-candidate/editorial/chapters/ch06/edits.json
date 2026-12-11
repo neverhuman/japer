@@ -1,0 +1,32 @@
+[
+  {
+    "order": 113,
+    "old": "and E-3, the experiment that would look for one, has not been run",
+    "new": "and the three-layout pilot leaves production impact and maintenance cost open"
+  },
+  {
+    "order": 114,
+    "old": "because the experiment that could overturn it has not run",
+    "new": "because the pilot covers one task set and three layouts"
+  },
+  {
+    "order": 115,
+    "old": "It has not been run. <!-- E-3 B-05 -->",
+    "new": "The pilot reported in Appendix C leaves the full comparison open. <!-- E-3 B-05 -->"
+  },
+  {
+    "order": 116,
+    "old": "E-3 has not been run, and a null prints when it arrives",
+    "new": "The full conformance and language-count comparison remains open"
+  },
+  {
+    "order": 126,
+    "old": "Only the 4 owner hours draw on human attention, the denominator of leverage, making that line the bottleneck to watch.",
+    "new": "Only the 4 owner hours draw on human attention. <!-- illustrative --> Compare them with the time owners have available before calling review the bottleneck."
+  },
+  {
+    "order": 127,
+    "old": "Failed attempts in the second language sit outside this sum until E-3 runs.",
+    "new": "This example excludes the cost of failed attempts in the second language."
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "order": 69,
+    "old": "a missed-gate release, as happened in `JSR`. <!-- R-VX-11 -->",
+    "new": "a missed-gate release, as happened in `JSR` [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "order": 70,
+    "old": "per tested tool unknown and never zero. <!-- R-OT-04 -->",
+    "new": "per tested tool unknown and never zero [VERIFY]. <!-- R-OT-04 -->"
+  }
+]

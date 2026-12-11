@@ -1,0 +1,57 @@
+[
+  {
+    "order": 13,
+    "old": "only, with zero units built or tested. <!-- R-OT-04 R-OT-05 -->",
+    "new": "only, with zero units built or tested [VERIFY]. <!-- R-OT-04 R-OT-05 -->"
+  },
+  {
+    "order": 14,
+    "old": "named chooser awaits card clearance before print. <!-- R-OT-04 -->",
+    "new": "named chooser awaits card clearance before print [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 15,
+    "old": "247 warm-started islands across 20 migration rounds. <!-- R-OT-04 -->",
+    "new": "247 warm-started islands across 20 migration rounds [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 16,
+    "old": "dollar spend unreported in the supplied summary. <!-- R-OT-04 -->",
+    "new": "dollar spend unreported in the supplied summary [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 17,
+    "old": "of serving as an equal-budget random-search control. <!-- R-OT-04 -->",
+    "new": "of serving as an equal-budget random-search control [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 18,
+    "old": "63.4 to 75.5 across the warm-started run. <!-- R-OT-04 -->",
+    "new": "63.4 to 75.5 across the warm-started run [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 19,
+    "old": "one geometric overrun under a continuous penalty. <!-- R-OT-04 -->",
+    "new": "one geometric overrun under a continuous penalty [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 20,
+    "old": "entries, while full discard logs remain uninspected. <!-- R-OT-02 R-OT-04 -->",
+    "new": "entries, while full discard logs remain uninspected [VERIFY]. <!-- R-OT-02 R-OT-04 -->"
+  },
+  {
+    "order": 21,
+    "old": "tested, and *of record* confers zero certification. <!-- R-OT-04 -->",
+    "new": "tested, and *of record* confers zero certification [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 22,
+    "old": "stays blank pending A-09, A-18, and A-20.* <!-- R-OT-04 -->",
+    "new": "stays blank pending A-09, A-18, and A-20 [VERIFY].* <!-- R-OT-04 -->"
+  },
+  {
+    "order": 23,
+    "old": "and penalty-bypassed geometry like the overrun above. <!-- R-OT-04 -->",
+    "new": "and penalty-bypassed geometry like the overrun above [VERIFY]. <!-- R-OT-04 -->"
+  }
+]

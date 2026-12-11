@@ -1,0 +1,22 @@
+[
+  {
+    "order": 66,
+    "old": "a missed gate instead of a pass. <!-- R-OT-04 R-OT-05 R-DP-09 R-VX-11 -->",
+    "new": "a missed gate instead of a pass [VERIFY]. <!-- R-OT-04 R-OT-05 R-DP-09 R-VX-11 -->"
+  },
+  {
+    "order": 67,
+    "old": "to 75.5 beside a 59.6 fresh start. <!-- R-OT-04 -->",
+    "new": "to 75.5 beside a 59.6 fresh start [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "order": 68,
+    "old": "budgets and counters file-drawer bias [A-21] [@rosenthal1979]. <!-- R-OT-06 -->",
+    "new": "budgets and counters file-drawer bias [A-21] [@rosenthal1979] [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 123,
+    "old": "E-7 unrun, A-08",
+    "new": "Full E-7 comparison open, A-08"
+  }
+]

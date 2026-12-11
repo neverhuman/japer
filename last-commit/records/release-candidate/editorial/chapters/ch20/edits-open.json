@@ -1,0 +1,12 @@
+[
+  {
+    "order": 158,
+    "old": "**GAP-12** tracks rights and privacy in traces, and the half-life of a tune.",
+    "new": "**GAP-12** asks what rights and privacy limits attach to the training traces and how long a tune made from them stays useful."
+  },
+  {
+    "order": 159,
+    "old": "**GAP-16** covers protectability of machine-written code, inventorship, and liability",
+    "new": "For **GAP-16**, the rights packet leaves counsel to assess protection of the generated code, attribution of inventorship, and potential liability"
+  }
+]

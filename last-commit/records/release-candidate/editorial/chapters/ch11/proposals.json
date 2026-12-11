@@ -1,0 +1,6 @@
+[
+  {
+    "old": "On October 21, 2026, a repository merge policy inside Admiralty, the reference harness and fleet controller, dropped its mandatory second-reviewer approval for one single-owner project",
+    "new": "A second reviewer was mandatory for a single-owner project until October 21, 2026, when Admiralty, the reference harness and fleet controller, removed the requirement from its merge policy"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "old": "On September 18, 2026, a merge-queue document dated that day for Jeryu, the reference forge, recorded named pull requests waiting on the same base branch",
+    "new": "Several pull requests were waiting on the same base branch, according to the September 18, 2026 merge-queue document that named them in Jeryu, the reference forge"
+  },
+  {
+    "old": "1,000 daily 30-minute serial gates wait over 20 days",
+    "new": "the last of 1,000 queued changes takes over 20 days to finish when each serial gate runs for 30 minutes"
+  }
+]

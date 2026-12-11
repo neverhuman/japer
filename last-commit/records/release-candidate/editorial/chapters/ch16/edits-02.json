@@ -1,0 +1,22 @@
+[
+  {
+    "order": 7,
+    "old": "A *campaign*{.def} is one bounded run of an invention loop: an objective, an evaluator, a budget, a control, and a result.",
+    "new": "A *campaign*{.def} covers one bounded run of the invention loop, with its objective, evaluator, budget, control, and result."
+  },
+  {
+    "order": 12,
+    "old": "holding open review tokens in field nine. <!-- R-OT-06 -->",
+    "new": "holding open review tokens in field nine [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 135,
+    "old": "before 10:00 UTC (06:00 America/New_York)",
+    "new": "before the 06:00 America/New_York deadline (10:00 UTC on these daylight-time nights)"
+  },
+  {
+    "order": 136,
+    "old": "Screen-qualified candidate awaiting standard release gating, stopping short of production test.",
+    "new": "The candidate passed the integration gate. Its fourteen-night live observation is still pending."
+  }
+]

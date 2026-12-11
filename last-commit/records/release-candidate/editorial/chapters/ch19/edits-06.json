@@ -1,0 +1,12 @@
+[
+  {
+    "order": 75,
+    "old": "v1.2 Source Track L4 two-party review [@slsa-v1-2]. <!-- X-21 -->",
+    "new": "v1.2 Source Track L4 two-party review [@slsa-v1-2] [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "order": 97,
+    "old": "Building on accounting controls in 1987, David Clark and David Wilson anchored commercial integrity in well-formed transactions checked by Integrity Verification Procedures (`IVPs`) across distinct roles [@clark1987]. <!-- L-Ch19-6 -->",
+    "new": "Drawing on accounting controls in 1987, David Clark and David Wilson distinguished well-formed transactions, Integrity Verification Procedures (`IVPs`) and separation of duties in commercial systems [@clark1987]. <!-- L-Ch19-6 -->"
+  }
+]

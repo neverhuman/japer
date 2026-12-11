@@ -1,0 +1,7 @@
+[
+  {
+    "order": 76,
+    "old": "[@slsa-v1-2], and Jeryu's checksum-and-`cosign` release check [@jeryu-readme]. <!-- L-Ch19-5 X-21 R-JY-16 -->",
+    "new": "[@slsa-v1-2], and Jeryu's checksum-and-`cosign` release check [@jeryu-readme] [VERIFY]. <!-- L-Ch19-5 X-21 R-JY-16 -->"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "order": 91,
+    "old": "Because algorithm selection handles structured families well through catalog choice [@rice1976], a retrieval arm checks for hidden lookup, while three stronger arms reintroduce escalating run-time search feedback as summarized in Table 17-1. <!-- L-63c E-7 B-10 -->",
+    "new": "Algorithm selection chooses among existing algorithms [@rice1976]. <!-- L-63c --> The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->"
+  }
+]

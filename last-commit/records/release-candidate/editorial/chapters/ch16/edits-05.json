@@ -1,0 +1,42 @@
+[
+  {
+    "order": 44,
+    "old": "full budget and kept the starting baseline. <!-- R-OT-06 -->",
+    "new": "full budget and kept the starting baseline [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 45,
+    "old": "formulas on synthetic data at screen tier. <!-- R-OT-06 -->",
+    "new": "formulas on synthetic data at screen tier [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 46,
+    "old": "raw AUC stays inside zero to one. <!-- R-OT-06 -->",
+    "new": "raw AUC stays inside zero to one [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 47,
+    "old": "so the team kept the original baseline. <!-- R-OT-06 -->",
+    "new": "so the team kept the original baseline [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 48,
+    "old": "pending A-21 permission and an ethics check.* <!-- R-OT-06 -->",
+    "new": "pending A-21 permission and an ethics check [VERIFY].* <!-- R-OT-06 -->"
+  },
+  {
+    "order": 49,
+    "old": "zero score, and an uncleared blank card. <!-- R-OT-06 -->",
+    "new": "zero score, and an uncleared blank card [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 50,
+    "old": "wins, logging 356 rejections can feel slow. <!-- R-OT-06 -->",
+    "new": "wins, logging 356 rejections can feel slow [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "order": 51,
+    "old": "pricing log after twelve flat checkout tests. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->",
+    "new": "pricing log after twelve flat checkout tests [VERIFY]. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->"
+  }
+]

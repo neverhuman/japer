@@ -1,0 +1,7 @@
+[
+  {
+    "order": 103,
+    "old": "An *agent*{.def} is a model plus a *harness*{.def}: everything around the model that decides what it sees, what it may do, when it stops, and what counts as done.",
+    "new": "An *agent*{.def} combines a model with a *harness*{.def}. The harness determines what the model sees, which actions it may take, when it stops, and who or what judges the result."
+  }
+]

@@ -1,13 +1,22 @@
-"""Apply the reviewed sentence changes exactly once at the consuming chapter."""
+"""Apply the chapter-local reader edits in their reviewed sequence."""
 import json
 from pathlib import Path
 
 
 def apply(chapters):
-    edits = Path(__file__).parent / "editorial"
-    for name in ("repetitions.json", "dagger-edits.json", "source-edits.json", "final-copy.json", "protocol-status.json", "closing-copy.json", "voice-copy.json", "final-gates.json"):
-        for row in json.loads((edits / name).read_text()):
-            number, old, new = row["chapter"], row["old"], row["new"]
-            if number in (2, 10) or chapters[number].count(old) != 1:
-                raise ValueError(f"Ambiguous or frozen sentence in chapter {number} from {name}")
-            chapters[number] = chapters[number].replace(old, new)
+    directory = Path(__file__).parent / "editorial/chapters"
+    sequence = {}
+    for path in sorted(directory.glob("ch[0-9][0-9]/edits*.json")):
+        chapter = int(path.parent.name[2:])
+        for row in json.loads(path.read_text()):
+            order = row["order"]
+            if order in sequence:
+                raise ValueError(f"Duplicate reader edit {order} in {path}")
+            sequence[order] = (chapter, path.name, row)
+
+    for order in sorted(sequence):
+        chapter, filename, row = sequence[order]
+        old = row["old"]
+        if chapter in (2, 10) or chapters[chapter].count(old) != 1:
+            raise ValueError(f"Ambiguous or frozen reader edit {order} in chapter {chapter}, {filename}")
+        chapters[chapter] = chapters[chapter].replace(old, row["new"])

@@ -1,0 +1,37 @@
+[
+  {
+    "order": 9,
+    "old": "The full E-9 field drill remains open (GAP-20, closes via E-9 after A-06 and counsel review).",
+    "new": "GAP-20 awaits the full E-9 field drill, the author's A-06 input, and counsel review."
+  },
+  {
+    "order": 112,
+    "old": "Returning to the constructed Lab closes the operational bookend opened at the start of the book.",
+    "new": "In Chapter 1, the job badge was green while the customer waited. Compare that delivery with a later run under the same local deadline."
+  },
+  {
+    "order": 139,
+    "old": "GAP-20 (this book has run zero regeneration drills so far)",
+    "new": "GAP-20 (the W-17 lab exercised withdrawal and regeneration, while the field drill remains open)"
+  },
+  {
+    "order": 140,
+    "old": "Missing cells remain blank of zeros, and this sheet populates once measured tier costs and E-1 results arrive",
+    "new": "Leave the cells blank until the same cohort has verified costs and accepted outcomes after incident attribution"
+  },
+  {
+    "order": 160,
+    "old": "Span of supervision and comprehension debt (GAP-14, team attention count).",
+    "new": "For GAP-14, use the team’s measured attention per validated outcome to examine its span of supervision and comprehension debt."
+  },
+  {
+    "order": 161,
+    "old": "In the reference forge, release approval and deployment activation stay human by design (GAP-15, design fact).",
+    "new": "For GAP-15, the reference forge reserves both approval of a release and activation of a deployment to a person by design."
+  },
+  {
+    "order": 162,
+    "old": "Measuring leverage and cost per validated outcome (GAP-17, closes via B-02 and E-1).",
+    "new": "For GAP-17, B-02 and E-1 must connect each validated outcome with its cost and the human attention spent producing it so that the team can calculate leverage."
+  }
+]

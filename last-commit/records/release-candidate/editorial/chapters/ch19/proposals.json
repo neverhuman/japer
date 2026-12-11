@@ -1,0 +1,10 @@
+[
+  {
+    "old": "On October 21, 2026, a repository owner issued a standing order confining one project to a single model provider and naming a guard process to terminate and log any other provider's agent entering that checkout",
+    "new": "Who could enter this checkout? An October 21, 2026 standing order limited the owner's project to one model provider and named a guard process to terminate and log agents from other providers entering the checkout"
+  },
+  {
+    "old": "Model guardrails miss all three criteria.",
+    "new": "A model's refusal alone gives you no evidence that these three conditions hold."
+  }
+]

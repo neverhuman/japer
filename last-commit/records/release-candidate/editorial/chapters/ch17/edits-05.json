@@ -1,0 +1,7 @@
+[
+  {
+    "order": 90,
+    "old": "In 1976, John Rice formalized *algorithm selection* across four spaces `(P, F, A, Y)`, mapping instances `x` in `P` through features `F` and performance map `p: A x P -> Y` onto an existing algorithm set `A` [@rice1976]. <!-- L-63c -->",
+    "new": "In 1976, John Rice formalized *algorithm selection* across problem, feature, algorithm and performance-measure spaces `(P, F, A, Y)`, with the performance map `p` taking an algorithm and a problem instance to a measure in `Y` [@rice1976] [VERIFY]. <!-- L-63c -->"
+  }
+]

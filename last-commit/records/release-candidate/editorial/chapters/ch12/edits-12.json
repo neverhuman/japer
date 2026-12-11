@@ -1,0 +1,12 @@
+[
+  {
+    "order": 1,
+    "old": "At its November 3, 2026 commit, the deployment repository states that an authenticated, repository-authorized request to create a hosted release returns `501 Not Implemented`, creating neither a release nor a Git tag",
+    "new": "The November 3, 2026 deployment snapshot documents a `501 Not Implemented` response even for a caller authenticated and authorized to create a release in that repository, leaving both the hosted release and the Git tag uncreated"
+  },
+  {
+    "order": 2,
+    "old": "Its documentation reads, \"Jeryu does not yet store hosted release resources or uploaded release assets\"",
+    "new": "At that revision the documentation lists two missing storage capabilities, the hosted release object and its uploaded assets"
+  }
+]

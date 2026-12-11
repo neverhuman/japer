@@ -1,0 +1,12 @@
+[
+  {
+    "order": 88,
+    "old": "Stage schema changes across compatible releases by adding the new structure first, migrating and verifying rows, and dropping the old structure only after retiring rollback [@humble2010, 331]. <!-- L-82 -->",
+    "new": "Humble and Farley cover database rollback [@humble2010, 331]. <!-- L-82 --> For this migration, add the new structure first, migrate and verify the rows, then retire the rollback path before dropping the old structure. <!-- illustrative -->"
+  },
+  {
+    "order": 132,
+    "old": "runs required checks against the exact current main-branch head",
+    "new": "runs the required checks on the candidate applied to the current main-branch head"
+  }
+]

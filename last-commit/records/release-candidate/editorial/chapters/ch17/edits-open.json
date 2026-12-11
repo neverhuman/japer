@@ -1,0 +1,12 @@
+[
+  {
+    "order": 144,
+    "old": "Recorded rows cover the author's manuscripts only.",
+    "new": "The manuscript rows describe the author’s two pilots. Appendix C separately reports tests on committed programs from the constructed benchmark, including a defect in its best-of-four selector."
+  },
+  {
+    "order": 148,
+    "old": "Appendix C separately reports tests on committed programs from the constructed benchmark, including a defect in its best-of-four selector.",
+    "new": "On twelve benchmark families per arm, 12 single emissions, 0 catalog retrievals, 12 best-of-four selections and 11 iterative submissions passed delivery, novelty and utility together. <!-- E-7 --> Appendix C describes the selector defect and the outstanding human comparison."
+  }
+]

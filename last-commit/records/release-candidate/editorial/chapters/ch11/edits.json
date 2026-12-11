@@ -1,0 +1,17 @@
+[
+  {
+    "order": 85,
+    "old": "In Section VIII (Limitations), they caution that several secondary outcomes rest on participant responses instead of hard evidence, studying human authors alone [@bacchelli2013, 712]. <!-- L-75 -->",
+    "new": "In Section VIII (Limitations), they caution that several secondary outcomes of the human reviews at Microsoft rest on participant responses [@bacchelli2013, sec. VIII]. <!-- L-75 -->"
+  },
+  {
+    "order": 86,
+    "old": "They rejected that hypothesis, finding that separate versions failed together far more often than an independence model predicts because subtle specification edge cases mislead different builders alike [@knight1986, 96]. <!-- L-76 -->",
+    "new": "They rejected that hypothesis after separate versions failed together far more often than an independence model predicts [@knight1986, 96]. <!-- L-76 -->"
+  },
+  {
+    "order": 153,
+    "old": "Self-reported success: passing checks do not always establish the changed behavior.",
+    "new": "Self-reported success in the constructed W-17 case still left the verifier to check that a genuine deadline revision would trigger the required warning."
+  }
+]

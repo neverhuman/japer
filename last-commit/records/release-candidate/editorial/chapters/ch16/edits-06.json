@@ -1,0 +1,77 @@
+[
+  {
+    "order": 52,
+    "old": "inside learned model weights instead [DECISION: D-22]. <!-- R-EZ-01 R-EZ-03 -->",
+    "new": "inside learned model weights instead [DECISION: D-22] [VERIFY]. <!-- R-EZ-01 R-EZ-03 -->"
+  },
+  {
+    "order": 53,
+    "old": "won, or about 21%, against that baseline. <!-- R-EZ-03 -->",
+    "new": "won, or about 21%, against that baseline [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "order": 54,
+    "old": "247 closest losses, forming an *outcome-selected atlas*{.def}. <!-- R-EZ-03 -->",
+    "new": "247 closest losses, forming an *outcome-selected atlas*{.def} [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "order": 55,
+    "old": "tail distribution across the remaining 1,049 tasks. <!-- R-EZ-03 -->",
+    "new": "tail distribution across the remaining 1,049 tasks [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "order": 56,
+    "old": "distinct, because mixing evaluation settings exaggerates agreement. <!-- R-OT-08 R-EZ-03 -->",
+    "new": "distinct, because mixing evaluation settings exaggerates agreement [VERIFY]. <!-- R-OT-08 R-EZ-03 -->"
+  },
+  {
+    "order": 57,
+    "old": "36 generations, 375,522 rows, and 7 promotions. <!-- R-OT-08 R-EZ-03 -->",
+    "new": "36 generations, 375,522 rows, and 7 promotions [VERIFY]. <!-- R-OT-08 R-EZ-03 -->"
+  },
+  {
+    "order": 58,
+    "old": "blank pending A-08 and full manuscript access.* <!-- R-EZ-03 -->",
+    "new": "blank pending A-08 and full manuscript access [VERIFY].* <!-- R-EZ-03 -->"
+  },
+  {
+    "order": 59,
+    "old": "earlier reviewer found its code link unavailable. <!-- R-EZ-01 -->",
+    "new": "earlier reviewer found its code link unavailable [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "order": 60,
+    "old": "measuring post-load generation instead of cold startup. <!-- R-EZ-01 -->",
+    "new": "measuring post-load generation instead of cold startup [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "order": 61,
+    "old": "median optimized compile time of 0.394 seconds. <!-- R-EZ-02 -->",
+    "new": "median optimized compile time of 0.394 seconds [VERIFY]. <!-- R-EZ-02 -->"
+  },
+  {
+    "order": 62,
+    "old": "downstream accuracy on any single emitted file. <!-- R-EZ-01 R-EZ-02 -->",
+    "new": "downstream accuracy on any single emitted file [VERIFY]. <!-- R-EZ-01 R-EZ-02 -->"
+  },
+  {
+    "order": 63,
+    "old": "artifact copy, a task manifest, and replay.* <!-- R-EZ-01 -->",
+    "new": "artifact copy, a task manifest, and replay [VERIFY].* <!-- R-EZ-01 -->"
+  },
+  {
+    "order": 64,
+    "old": "emission as the end of iterative loops. <!-- R-EZ-01 -->",
+    "new": "emission as the end of iterative loops [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "order": 65,
+    "old": "two rows against the dashed row below. <!-- R-EZ-01 R-EZ-02 R-EZ-03 R-OT-08 E-7 -->",
+    "new": "two rows against the dashed row below [VERIFY]. <!-- R-EZ-01 R-EZ-02 R-EZ-03 R-OT-08 E-7 -->"
+  },
+  {
+    "order": 145,
+    "old": "contrasted with the unrun single-artifact protocol E-7",
+    "new": "contrasted with the original single-artifact protocol E-7"
+  }
+]

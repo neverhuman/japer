@@ -1,0 +1,12 @@
+[
+  {
+    "order": 137,
+    "old": "When distribution shift forces a 400-unit retraining pass at task 1,500, cumulative break-even climbs to 1,400 tasks.",
+    "new": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. A 400-unit retraining pass leaves 100 units of savings. The paths first broke even at task 1,000."
+  },
+  {
+    "order": 169,
+    "old": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. A 400-unit retraining pass leaves 100 units of savings.",
+    "new": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. <!-- illustrative --> A 400-unit retraining pass leaves 100 units of savings. <!-- illustrative -->"
+  }
+]

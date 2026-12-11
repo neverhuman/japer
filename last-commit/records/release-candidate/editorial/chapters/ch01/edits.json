@@ -1,0 +1,17 @@
+[
+  {
+    "order": 82,
+    "old": "On February 2, 2025, Andrej Karpathy popularized *vibe coding* for exploratory prompting checked informally [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->",
+    "new": "A post attributed to Andrej Karpathy on February 2, 2025 used *vibe coding* to describe exploratory prompting with informal checks [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->"
+  },
+  {
+    "order": 83,
+    "old": "In February 1957, John Backus and twelve coauthors presented FORTRAN, the first widely adopted optimizing compiler, distinct from the first compiler ever built [@backus1957]. <!-- L-68f -->",
+    "new": "In February 1957, John Backus and twelve coauthors presented the FORTRAN automatic coding system and described how its compiler optimized the resulting program [@backus1957]. <!-- L-68f -->"
+  },
+  {
+    "order": 99,
+    "old": "Later chapters revisit order W-17 inside labeled Lab boxes, layering new artifacts without altering the opening clocks. You'll watch a contract, workplan, trace, witness, and permission grant attach step by step while 06:07 arrival and the legacy CSV bytes hold fixed.",
+    "new": "The original case keeps its 06:07 arrival and legacy CSV bytes as later Lab stations add a contract, workplan, trace, witness, and permission grant. <!-- spine illustrative --> Chapter 21 returns to the dashboard for a different delivery one constructed year later."
+  }
+]

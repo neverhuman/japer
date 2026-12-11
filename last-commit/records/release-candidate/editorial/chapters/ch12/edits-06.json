@@ -1,0 +1,12 @@
+[
+  {
+    "order": 87,
+    "old": "Conflict-graph speculation, studied at Uber in 2019 for SubmitQueue before coding agents existed, partitions predicted conflicts [@ananthanarayanan2019]. <!-- L-81 -->",
+    "new": "Uber’s 2019 SubmitQueue paper describes conflict-graph speculation that partitions changes by predicted conflicts [@ananthanarayanan2019]. <!-- L-81 -->"
+  },
+  {
+    "order": 133,
+    "old": "If 1 of 20 changes fails (`p = 0.05`), an eight-change batch fails 33.7% of the time (about 34 of 100 batches).",
+    "new": "If each change fails independently with probability 0.05, an eight-change batch passes with probability 0.95 raised to the eighth power. <!-- illustrative --> Its chance of failure is about 33.7%, roughly 34 of 100 batches."
+  }
+]

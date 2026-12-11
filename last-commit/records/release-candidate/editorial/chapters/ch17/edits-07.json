@@ -1,0 +1,12 @@
+[
+  {
+    "order": 92,
+    "old": "TabPFN uses a 50/50 structural causal (SCM) and Bayesian neural (BNN) prior to emit in-context predictions for up to 1,000 rows, 100 purely numeric complete features, and 10 classes [@hollmann2023]. <!-- L-63b -->",
+    "new": "TabPFN used an equal mixture of structural causal and Bayesian neural priors, and its main evaluation covered up to 1,000 training points, 100 complete numerical features and ten classes [@hollmann2023]. <!-- L-63b -->"
+  },
+  {
+    "order": 93,
+    "old": "Ha, Dai, and Le coined *hypernetworks* using a smaller net to emit weights for a larger one, following earlier fast-weight work [@ha2017]. <!-- L-63d -->",
+    "new": "Ha, Dai, and Le called their weight-generating networks *hypernetworks*, using a smaller network to emit weights for a larger one and building on earlier fast-weight work [@ha2017]. <!-- L-63d -->"
+  }
+]

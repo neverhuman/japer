@@ -1,0 +1,102 @@
+[
+  {
+    "order": 24,
+    "old": "adaptive fusion, compiled data, and speech recognition. <!-- R-OT-07 R-DP-09 R-VX-11 -->",
+    "new": "adaptive fusion, compiled data, and speech recognition [VERIFY]. <!-- R-OT-07 R-DP-09 R-VX-11 -->"
+  },
+  {
+    "order": 25,
+    "old": "as affiliated vendor material, not independent science. <!-- X-25 -->",
+    "new": "as affiliated vendor material, not independent science [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "order": 26,
+    "old": "of 7 tabular benchmarks inside the report. <!-- R-OT-07 X-25 -->",
+    "new": "of 7 tabular benchmarks inside the report [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "order": 27,
+    "old": "60/20/20 split, placing it at report tier. <!-- X-25 -->",
+    "new": "60/20/20 split, placing it at report tier [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "order": 28,
+    "old": "weights, favoring whichever branch shows lower uncertainty. <!-- R-OT-07 -->",
+    "new": "weights, favoring whichever branch shows lower uncertainty [VERIFY]. <!-- R-OT-07 -->"
+  },
+  {
+    "order": 29,
+    "old": "leaves matched compute budgets unpublished across tiers. <!-- X-25 -->",
+    "new": "leaves matched compute budgets unpublished across tiers [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "order": 30,
+    "old": "a generic gradient-boosted baseline at 0.9008 ROC-AUC. <!-- R-OT-07 X-25 -->",
+    "new": "a generic gradient-boosted baseline at 0.9008 ROC-AUC [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "order": 31,
+    "old": "counts, raw post-lift AUCs, and confidence intervals. <!-- R-OT-07 X-25 -->",
+    "new": "counts, raw post-lift AUCs, and confidence intervals [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "order": 32,
+    "old": "the public snippet from the full method. <!-- R-OT-07 X-25 -->",
+    "new": "the public snippet from the full method [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "order": 33,
+    "old": "it leaves chronological versus random splitting unstated. <!-- X-25 -->",
+    "new": "it leaves chronological versus random splitting unstated [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "order": 34,
+    "old": "stays blank pending A-08, A-20, and sync.* <!-- R-OT-07 X-25 -->",
+    "new": "stays blank pending A-08, A-20, and sync [VERIFY].* <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "order": 35,
+    "old": "synthetic training data to preserve tabular accuracy. <!-- R-DP-09 -->",
+    "new": "synthetic training data to preserve tabular accuracy [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "order": 36,
+    "old": "three introduces learned encoder weights in v4.0.1. <!-- R-DP-09 -->",
+    "new": "three introduces learned encoder weights in v4.0.1 [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "order": 37,
+    "old": "+3.4 transfer-score points over v3.0.0 [@dope-changelog] [@dope-scoreboard-v4]. <!-- R-DP-09 -->",
+    "new": "+3.4 transfer-score points over v3.0.0 [@dope-changelog] [@dope-scoreboard-v4] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "order": 38,
+    "old": "under the frozen v4 pre-registration bar [@dope-changelog]. <!-- R-DP-09 -->",
+    "new": "under the frozen v4 pre-registration bar [@dope-changelog] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "order": 39,
+    "old": "wording isn't a timestamped external receipt [@nosek2018]. <!-- R-DP-09 -->",
+    "new": "wording isn't a timestamped external receipt [@nosek2018] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "order": 40,
+    "old": "slot D stays provisional pending roster closure.* <!-- R-DP-09 -->",
+    "new": "slot D stays provisional pending roster closure [VERIFY].* <!-- R-DP-09 -->"
+  },
+  {
+    "order": 41,
+    "old": "decision\" after missing registered edit gates [@jsr-readme]. <!-- R-VX-11 -->",
+    "new": "decision\" after missing registered edit gates [@jsr-readme] [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "order": 42,
+    "old": "seeing that exact exception trail during incidents. <!-- R-VX-11 -->",
+    "new": "seeing that exact exception trail during incidents [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "order": 43,
+    "old": "*Card slot E stays provisional pending A-20.* <!-- R-VX-11 --> <!-- index: adaptive fusion; preregistration; HOLD status; selection-exposed validation; owner decision -->",
+    "new": "*Card slot E stays provisional pending A-20 [VERIFY].* <!-- R-VX-11 --> <!-- index: adaptive fusion; preregistration; HOLD status; selection-exposed validation; owner decision -->"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "order": 72,
+    "old": "incident-driven production rework, separate from security [@dora2026]. <!-- X-21 L-12 -->",
+    "new": "incident-driven production rework, separate from security [@dora2026] [VERIFY]. <!-- X-21 L-12 -->"
+  },
+  {
+    "order": 73,
+    "old": "technical controls), and L4 (two-party review) [@slsa-v1-2]. <!-- X-21 -->",
+    "new": "technical controls), and L4 (two-party review) [@slsa-v1-2] [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "order": 74,
+    "old": "here, and explicit signing adds key-rotation work. <!-- X-21 -->",
+    "new": "here, and explicit signing adds key-rotation work [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "order": 96,
+    "old": "Its host runbook marks host releases unsigned, leaving full `in-toto` unclaimed [@jeryu-release-scripts]. <!-- R-JY-16 L-Ch19-5 -->",
+    "new": "The host release runbook calls its own releases unsigned [@jeryu-release-scripts]. <!-- R-JY-15 --> The installer checks a published release signature on a separate path. <!-- R-JY-16 -->"
+  }
+]

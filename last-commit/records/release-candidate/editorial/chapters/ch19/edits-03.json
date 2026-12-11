@@ -1,0 +1,7 @@
+[
+  {
+    "order": 95,
+    "old": "In 1973, Butler Lampson showed confined programs leak confidential data over legitimate, storage, or covert channels [@lampson1973]. <!-- L-Ch19-2 -->",
+    "new": "In 1973, Butler Lampson distinguished legitimate, storage and covert channels through which information can escape confinement [@lampson1973]. <!-- L-Ch19-2 -->"
+  }
+]

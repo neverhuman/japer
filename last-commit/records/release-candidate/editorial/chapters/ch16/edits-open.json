@@ -1,0 +1,17 @@
+[
+  {
+    "order": 111,
+    "old": "It closes through a protected evaluator and a recorded discarded candidate, with zero combined rate across campaigns.",
+    "new": "Close it for each system by protecting its evaluator and recording which candidate it rejected. Keep each campaign's rate separate."
+  },
+  {
+    "order": 124,
+    "old": "closed by unrun Experiment E-7",
+    "new": "closed by the full E-7 comparison"
+  },
+  {
+    "order": 155,
+    "old": "Second is GAP-19, independent measurement of a single-shot solver's first commitment, novelty, and held-out utility on one artifact, closed by the full E-7 comparison, replay B-10, and author input A-07.",
+    "new": "For GAP-19, an independent evaluator must measure both novelty and held-out utility on the first artifact the solver commits. <!-- GAP-19 --> The full E-7 comparison, replay B-10 and author input A-07 remain the closure conditions."
+  }
+]

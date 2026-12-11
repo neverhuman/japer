@@ -1,0 +1,12 @@
+[
+  {
+    "order": 141,
+    "old": "Maintained generator (-20.0 setup to 80.0, +10% gross yearly or 10 of 100 from 100.0, minus 15.0 upkeep):",
+    "new": "Maintained generator (year zero deducts 20 for setup. In years one through three, grow the original gross 100 by 10% each year and deduct 15 for that year’s upkeep):"
+  },
+  {
+    "order": 142,
+    "old": "Crossovers hit 0.44 years (high drift) and 1.00 year (low drift).",
+    "new": "Linear interpolation between the plotted annual values puts the high-drift crossover at 0.44 years. The low-drift paths meet at year one."
+  }
+]

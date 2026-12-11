@@ -1,0 +1,12 @@
+[
+  {
+    "order": 3,
+    "old": "Release status lists live-provider runs as still to implement and qualify, and no benchmark result file exists at revision `56e97250b487`",
+    "new": "At revision `56e97250b487`, the release-status document leaves implementation and qualification of live-provider runs outstanding, and the benchmark has no result file"
+  },
+  {
+    "order": 154,
+    "old": "DOPE (reference data compiler), README release label signed v3.0.0 (engine manifest 4.0.1), revision 3808969b45fa, read December 10, 2026",
+    "new": "At the December 10, 2026 inspection of DOPE revision 3808969b45fa, the reference data compiler’s README named signed release v3.0.0 and its engine manifest named version 4.0.1"
+  }
+]

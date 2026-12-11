@@ -1,0 +1,22 @@
+[
+  {
+    "order": 11,
+    "old": "SWE-agent interface principles for narrow tool sets. <!-- X-18 -->",
+    "new": "SWE-agent interface principles for narrow tool sets [VERIFY]. <!-- X-18 -->"
+  },
+  {
+    "order": 84,
+    "old": "Our ledger records zero success counts for it. <!-- L-64 --> <!-- index: computer use -->",
+    "new": "For each screen-driven attempt, log the requested outcome and whether the session reached it. <!-- spine --> <!-- index: computer use -->"
+  },
+  {
+    "order": 151,
+    "old": "Admiralty, 0.1.0 source preview, revision 56e97250b487, read December 10 and 11, 2026",
+    "new": "The December 10 and 11, 2026 inspection covered revision 56e97250b487 of Admiralty’s 0.1.0 source preview"
+  },
+  {
+    "order": 152,
+    "old": "The reference harness's components exist, but a composed, qualified production path for native coding execution does not.",
+    "new": "The native coding loop still needs a production qualification that exercises the reference harness’s components together."
+  }
+]

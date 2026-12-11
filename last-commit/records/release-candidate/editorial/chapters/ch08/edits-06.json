@@ -1,0 +1,17 @@
+[
+  {
+    "order": 10,
+    "old": "also advise splitting hard work [DECISION: D-19]. <!-- X-16 -->",
+    "new": "also advise splitting hard work [DECISION: D-19] [VERIFY]. <!-- X-16 -->"
+  },
+  {
+    "order": 117,
+    "old": "while experiment E-2 stays unrun and matched-spend evidence remains absent",
+    "new": "while the matched-spend comparison remains open"
+  },
+  {
+    "order": 119,
+    "old": "remains unmeasured until experiment E-2 runs under blocker B-04",
+    "new": "requires a budget-matched E-2 comparison under blocker B-04"
+  }
+]

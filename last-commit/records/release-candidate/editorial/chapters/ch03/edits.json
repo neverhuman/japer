@@ -1,0 +1,27 @@
+[
+  {
+    "order": 100,
+    "old": "A claim of \"100% autonomous programming\" never means zero human accountability.",
+    "new": "A person still answers for the work when a team claims \"100% autonomous programming.\""
+  },
+  {
+    "order": 101,
+    "old": "Its blocker, B-02, asks for orders linked to measured tokens and human touch.",
+    "new": "B-02 requires enough evidence to connect each order with its measured token use and human touch."
+  },
+  {
+    "order": 102,
+    "old": "Measuring leverage and cost per validated outcome remains GAP-17.",
+    "new": "GAP-17 asks what that change did to leverage and to the cost of each validated outcome."
+  },
+  {
+    "order": 150,
+    "old": "Consider measuring leverage and cost per validated outcome, GAP-17.",
+    "new": "For GAP-17, can a reader reconstruct the cost of the order that actually produced the validated outcome?"
+  },
+  {
+    "order": 168,
+    "old": "the cost of the order that actually produced the validated outcome",
+    "new": "the cost of the order that produced the validated outcome"
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {
+    "old": "On May 6, 2026, a static auditor, version 0.8.8, read 30 public repositories without running any of them and recorded 20,024 findings",
+    "new": "A static auditor recorded 20,024 findings across 30 public repositories on May 6, 2026, using version 0.8.8 to inspect each repository without running it"
+  }
+]

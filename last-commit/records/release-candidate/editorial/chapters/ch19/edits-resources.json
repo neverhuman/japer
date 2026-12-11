@@ -1,0 +1,7 @@
+[
+  {
+    "order": 81,
+    "old": "[@slsa-v1-2]: Build and Source Track provenance requirements. <!-- X-21 -->",
+    "new": "[@slsa-v1-2]: Build and Source Track provenance requirements [VERIFY]. <!-- X-21 -->"
+  }
+]

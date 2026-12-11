@@ -1,0 +1,17 @@
+[
+  {
+    "order": 107,
+    "old": "| Gather more evidence | Interval crosses bar | Keep shadow traffic |",
+    "new": "| Gather more evidence | Margin missed or uncertain | Keep shadow traffic |"
+  },
+  {
+    "order": 108,
+    "old": "| Reject | Fails check or terms | Archive checkpoint |",
+    "new": "| Reject | Hard check or terms fail | Archive checkpoint |"
+  },
+  {
+    "order": 109,
+    "old": "Consulting Table 14-2, the eval owner and fleet operator record Gather more evidence as the formal outcome.",
+    "new": "Table 14-2 keeps a candidate that misses its quality margin in shadow under Gather more evidence."
+  }
+]
