@@ -4,7 +4,9 @@ The human decides what "better" means and owns the evaluators. Workers can draft
 
 ## Open Problems {#sec-13-open}
 
-In a gap line, GAP-12 names rights and privacy in traces alongside the half-life of a tune. <!-- GAP-12 --> Blocker B-07 pilots rights and lineage on a sampled release, while no experiment in this book yet measures a tune's half-life. <!-- GAP-12 B-07 --> In a gap line, GAP-13 names evaluator gaming by stronger search, narrowed by a protected evaluator and a recorded discarded candidate. <!-- GAP-13 --> For compiled data, E-8's open tabular run settles public-regime utility, leaving DOPE's private enterprise panel audits and blocker B-08 unrun [E-8] [EXPERIMENT NOT RUN]. <!-- R-DP-07 R-DP-08 B-08 E-8 --> <!-- index: GAP-12; GAP-13; B-07; B-08; E-8 -->
+- **GAP-12.** Rights and privacy in traces alongside the half-life of a tune. Blocker `B-07` pilots rights and lineage on a sampled release, while no experiment yet measures a tune's half-life. <!-- GAP-12 B-07 -->
+- **GAP-13.** Evaluator gaming under stronger search, narrowed by a protected evaluator and logged discarded candidates. <!-- GAP-13 -->
+- **B-08 / E-8.** Compiled-data downstream confirmation: the open six-regime pilot (`E-8`) tests public-benchmark transfer under strict split-before-fitting, leaving confidential enterprise panels and formal privacy audits open. <!-- R-DP-07 R-DP-08 B-08 E-8 --> <!-- index: GAP-12; GAP-13; B-07; B-08; E-8 -->
 
 ## Half-Life {#sec-13-halflife}
 
@@ -12,7 +14,7 @@ In a gap line, GAP-12 names rights and privacy in traces alongside the half-life
 
 ## Conclusion {#sec-13-conclusion}
 
-You can now convert finished agent work into a split eval suite, choose and calibrate the grader that scores it, report paired comparisons with uncertainty intervals, and separate harness defects from model limits. Look back at the opening status file: labeling 29 of 33 rows selection-exposed, beside a paired interval that includes zero, turns a tempting number into an honest engineering record [@dope-status; @dope-readme]. <!-- R-DP-07 R-DP-03 --> When private tables stay behind a firewall, enforce split-before-fitting, weigh representation utility against byte-matched baselines as E-8 shows on open data, and never mistake a compact artifact for formal differential privacy. <!-- E-8 --> Before promoting a change or buying training hardware, confirm its interval clears zero and exhaust memory, skills, harness rules, and the canon first. You have evals and teachable episodes. Chapter 14 asks whether the lesson belongs in the weights.
+You can now convert finished agent work into a split eval suite, choose and calibrate the grader that scores it, report paired comparisons with uncertainty intervals, and separate harness defects from model limits. Look back at the opening status file: flagging selection-exposed validation rows beside a zero-crossing paired interval turns a tempting number into an honest engineering record [@dope-status; @dope-readme]. <!-- R-DP-07 R-DP-03 --> When private tables stay behind a firewall, enforce split-before-fitting, weigh representation utility against byte-matched baselines as E-8 shows on open data, and never mistake a compact artifact for formal differential privacy. <!-- E-8 --> Before promoting a change or buying training hardware, confirm its interval clears zero and exhaust memory, skills, harness rules, and the canon first. You have evals and teachable episodes. Chapter 14 asks whether the lesson belongs in the weights.
 
 ## Additional Resources {#sec-13-resources}
 

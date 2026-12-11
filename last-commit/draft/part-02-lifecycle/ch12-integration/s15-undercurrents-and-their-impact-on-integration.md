@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Integration {#sec-12-15}
 
-Each integration choice answers the six undercurrents, kept under the model book's term, through one concrete mechanism [@reis2022] [DECISION: D-12]. <!-- L-05 spine --> <!-- index: undercurrent -->
+Each integration choice answers the six standing undercurrents through one concrete control [DECISION: D-12]. <!-- spine --> <!-- index: undercurrent -->
 
 ### Accountability: Who Approved the Release {#sec-12-15-1}
 
@@ -26,13 +26,6 @@ Cheap diff generation pushes delivery cost straight onto exact-head runners, abo
 
 One ad-hoc SSH config edit breaks all six undercurrents together, skipping signing, hiding approver identity, blinding observation, and tangling rollback. Keep one gated route everywhere [@humble2010, 115]. <!-- L-82 --> Reserve true break-glass recovery for dual-party human sign-off with short expiry, session recording, and mandatory reconciliation back to mainline. <!-- index: Entropy -->
 
-> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what artifact ran, under which configuration, on whose approval, and how to withdraw it. Paired with a rehearsed rollback and observation status, it preserves control after agent sessions end. The dynamic-IP chapter gathers this record into the asset inventory. <!-- index: Asset Note -->
-
-> **Questions to Ask.**
-> - Does the forge gate the exact merge target revision, or a stale branch tip?
-> - How many re-gates trigger daily when open changes on one base grow tenfold?
-> - Does each agent hold a revocable identity barred from approving or merging?
-> - Which pinned client operations sit in a tested matrix versus unknown?
-> - Can another operator roll back today using only the release record? <!-- index: Questions to Ask -->
+> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what artifact ran, under which configuration, on whose approval, and how to withdraw it. Paired with a rehearsed rollback and observation status, it preserves control after agent sessions end. Chapter 20 gathers this record into the asset inventory. <!-- index: Asset Note -->
 
 > **Try It.** Pick one client your team depends on and pin its exact version. Write the ten platform operations it runs most often as the first column of your compatibility matrix, marking untested error behavior as unknown. Then inspect `companion/w17-lab/integration/` to compute release digest `D1`, step through the 14-night observation window, and execute the rehearsed `D0` rollback without a second merge. <!-- illustrative --> <!-- index: Try It -->

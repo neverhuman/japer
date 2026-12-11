@@ -4,7 +4,9 @@ Platforms enforce policy against credentials instead of operator intent, so ever
 
 ### One Identity per Agent {#sec-12-7-1}
 
-Four controls define a first-class agent principal. Assign a distinct revocable identity instead of a borrowed login or fleet-wide token. Issue short-lived, least-privilege credentials limited to task branches and barred from direct mainline pushes or signing keys. Block self-approval in code, because an agent can't approve or merge its own change and the requester shouldn't act as sole approver. Finally, tie every session log to an accountable owner. Current hosted platforms often provide app-level or per-flow composite identities paired with the triggering user instead of per-instance ephemeral accounts. When per-task minting overhead feels heavy, start with one principal per workflow while recording its shared blast radius and preserving code-enforced non-approval. That gives teams clear audit ownership and bounded revocation before introducing ephemeral per-run accounts. Chapter 19 covers threat modeling and containment. <!-- index: agent identity; service account; composite identity -->
+Four controls define a first-class agent principal. Assign a distinct revocable identity instead of a borrowed login or fleet-wide token. Issue short-lived, least-privilege credentials limited to task branches and barred from direct mainline pushes or signing keys. Block self-approval in code, because an agent can't approve or merge its own change and the requester shouldn't act as sole approver. Finally, tie every session log to an accountable owner.
+
+Current hosted platforms often provide app-level or per-flow composite identities paired with the triggering user instead of per-instance ephemeral accounts. When per-task minting overhead feels heavy, start with one principal per workflow while recording its shared blast radius and preserving code-enforced non-approval. That gives teams clear audit ownership and bounded revocation before introducing ephemeral per-run accounts. Chapter 19 covers threat modeling and containment. <!-- index: agent identity; service account; composite identity -->
 
 ### Workcells {#sec-12-7-2}
 

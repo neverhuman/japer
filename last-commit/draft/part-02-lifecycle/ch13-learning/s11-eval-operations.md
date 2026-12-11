@@ -4,7 +4,7 @@ Run an eval suite like production code, pairing tiered cadence and strict budget
 
 ### Cadence, Owners, and Budgets {#sec-13-11-1}
 
-Untiered, token-heavy suites get disabled during deadline crunches. Match run cadence and spend caps under Principle 12 to each split's role. <!-- spine --> Run a fast, deterministic visible subset on every harness or canon pull request. Schedule the full visible split plus its rubric-graded slice nightly or weekly. Gate release candidates and tier swaps on the hidden split under a fixed token ceiling, and open a sealed split once per formal confirmation. Assign one named person per evaluator to handle fixture upkeep, calibration checks, and cost instead of hiding your accountability behind a team alias where checks quietly rot.
+Untiered, token-heavy suites get disabled during deadline crunches. Match run cadence and spend caps under Principle 12 to each split's role. <!-- spine --> Run a fast, deterministic visible subset on every harness or canon pull request. Schedule the full visible split plus its rubric-graded slice nightly or weekly. Gate release candidates and tier swaps on the hidden split under a fixed token ceiling, and open a sealed split once per formal confirmation. Assign one named person per evaluator to handle fixture upkeep, calibration checks, and cost instead of hiding your accountability behind a team alias where checks quietly rot. I review that owner roster quarterly alongside production pager rotations so no grader goes orphaned during reorganizations.
 
 ### Retiring a Case {#sec-13-11-2}
 

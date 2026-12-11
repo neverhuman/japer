@@ -1,6 +1,6 @@
 ## Key Engineering Considerations for Integration {#sec-12-2}
 
-Following the model book's considerations pattern, five structural questions expose weak integration joints before you compare vendors [@reis2022]. <!-- L-05 --> Each guards a separate link, because faster runners paired with stale checks, shared tokens, blind attribution, or unrehearsed rollback ship broken changes faster. <!-- index: Integration, key considerations -->
+Five structural questions expose weak integration joints before you compare platform vendors or hosting models. Each guards a separate link, because faster runners paired with stale checks, shared tokens, blind attribution, or unrehearsed rollback ship broken changes faster. <!-- index: Integration, key considerations -->
 
 ### Is What Merged Exactly What Was Gated? {#sec-12-2-1}
 

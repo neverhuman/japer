@@ -4,9 +4,8 @@ People stay in charge of the evaluators, data and training rights, and every pro
 
 ## Open Problems {#sec-14-open}
 
-GAP-11: Whether a canon-tuned small coder matches a hosted tier. <!-- GAP-11 --> Closed by E-4 if B-09's named baseline is hosted [E-4] [EXPERIMENT NOT RUN]. <!-- E-4 B-09 --> No training run, dataset, or evaluation sits in this book's sources [A-05]. <!-- GAP-11 -->
-
-GAP-12: Rights and privacy in traces, and the half-life of a tune. <!-- GAP-12 --> Closed for rights and lineage by the B-07 pilot (digest, parents, terms, owner, retention, stop-use procedure). <!-- B-07 --> No listed experiment yet settles tune half-life. <!-- GAP-12 --> <!-- index: GAP-11; GAP-12; B-07; B-09; E-4 -->
+- **GAP-11.** Whether a canon-tuned compact coder matches a hosted tier on held-out repository families and later timestamps. Closed by E-4 under B-09's named baseline, with no training run, dataset, or evaluation yet in hand [A-05]. <!-- GAP-11 E-4 B-09 -->
+- **GAP-12.** Trace licensing, privacy custody, and checkpoint decay over time. Blocker `B-07` pilots rights and lineage (digest, parents, terms, owner, retention, stop-use procedure), while checkpoint half-life remains unmeasured. <!-- GAP-12 B-07 --> <!-- index: GAP-11; GAP-12; B-07; B-09; E-4 -->
 
 ## Half-Life {#sec-14-halflife}
 
@@ -22,8 +21,8 @@ Read Experiment E-4's two-by-two design before trusting any specialization claim
 
 - Admiralty model registry guide [@admiralty-models]: example own-model tier slot and routing policy note [A-18]. <!-- R-AD-08 -->
 - Admiralty qualification record [@admiralty-opencode-ssh]: setup-blocked and passing trusted-local coding loop runs. <!-- R-AD-09 -->
-- SWE-smith [@yang2025-swesmith]: NeurIPS 2025 synthetic test-breaking Python task dataset [VERIFY]. <!-- X-20 -->
-- QLoRA [@dettmers2023-qlora]: NeurIPS 2023 quantized adapter tuning method [VERIFY]. <!-- X-20 -->
-- Zhu et al. [@zhu2025-agentic-rl-repair]: agentic code-repair RL showing cross-environment transfer limits [VERIFY]. <!-- X-13 -->
+- SWE-smith [@yang2025-swesmith]: NeurIPS 2025 synthetic test-breaking Python task dataset. <!-- X-20 -->
+- QLoRA [@dettmers2023-qlora]: NeurIPS 2023 quantized adapter tuning method. <!-- X-20 -->
+- Zhu et al. [@zhu2025-agentic-rl-repair]: agentic code-repair RL on heterogeneous repositories showing environment-transfer limits. <!-- X-13 -->
 - Shazeer et al. [@shazeer2017]: sparsely gated mixture-of-experts layer separating capacity from per-step compute. <!-- L-96 -->
 - Mitchell et al. [@mitchell2019]: model cards framework for reporting trained-model lineage and context. <!-- L-102 -->

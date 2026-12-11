@@ -4,7 +4,7 @@ Completed work orders already carry the repo conventions, coupling, and malforme
 
 ### Completed Orders as Cases {#sec-13-3-1}
 
-An *eval suite*{.def} is a versioned collection of tasks built from real work orders, each paired with frozen inputs, an isolated environment, and a grader that scores candidate setups against the same contract. Synthetic toy prompts strip away the awkward cross-module dependencies where real defects hide. When a rate-limiter backoff bug escapes and gets fixed, turn it into a reusable case by pinning the parent commit, mock clock seed, burst request payload, and retry-after assertion. Two limits still apply. Past work orders trail greenfield workflows your fleet hasn't attempted yet, and snapshotting outputs cleared by a weak older check bakes false green straight into the suite.
+An *eval suite*{.def} is a versioned collection of tasks built from real work orders, each paired with frozen inputs, an isolated environment, and a grader that scores candidate setups against the same contract. I build the first version of any eval suite straight from closed work orders instead of synthetic prompt banks. Synthetic toy prompts strip away the awkward cross-module dependencies where real defects hide. When a rate-limiter backoff bug escapes and gets fixed, turn it into a reusable case by pinning the parent commit, mock clock seed, burst request payload, and retry-after assertion. Two limits still apply. Past work orders trail greenfield workflows your fleet hasn't attempted yet, and snapshotting outputs cleared by a weak older check bakes false green straight into the suite.
 
 ### Hidden and Visible Splits {#sec-13-3-2}
 

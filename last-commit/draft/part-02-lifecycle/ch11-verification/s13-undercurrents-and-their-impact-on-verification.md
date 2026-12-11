@@ -4,11 +4,11 @@ Six undercurrents cut beneath every Verification gate [DECISION: D-12]. <!-- spi
 
 ### Accountability: Who Owns the Gate {#sec-11-13-1}
 
-One named person owns the gate logic, the protected oracle, and the risk-tier table. While a witness records one revision's verdict, the owner answers for the rules making that verdict possible. Echoing Admiralty's October 21, 2026 policy edit, when a control turns unmeetable, retire it openly instead of faking an approval [@admiralty-playbook]. <!-- spine R-AD-21 --> <!-- index: accountability -->
+One named person owns the gate logic, the protected oracle, and the risk-tier table. While a witness records one revision's verdict, the owner answers for the policy rules making that verdict trustworthy over time. When a human control turns unmeetable in practice, retire it openly in policy instead of letting automation simulate an approval. <!-- spine --> <!-- index: accountability -->
 
 ### Security: The Verifier as a Target {#sec-11-13-2}
 
-Every check guarding `main` is a high-value attack target. A worker granted edit rights over oracle fixtures or allowed to switch identities grades its own submission, which Admiralty's October 21, 2026 order explicitly forbids [@admiralty-playbook]. <!-- spine R-AD-21 --> Chapter 19 builds the full threat model across credentials, sandboxes, and runner isolation. <!-- spine --> <!-- index: security -->
+Every check guarding `main` is a high-value attack target. A worker granted edit rights over oracle fixtures or allowed to switch identities grades its own submission, collapsing the trust boundary before a single line merges. <!-- spine --> Chapter 19 builds the full threat model across credentials, sandboxes, and runner isolation. <!-- spine --> <!-- index: security -->
 
 ### Provenance: Receipts {#sec-11-13-3}
 
@@ -26,4 +26,4 @@ Weigh compute and oracle upkeep against the rework cost of an escape. This book 
 
 Canonical repository structure cuts the cost of repeated static verification, because an auditor like Jankurai scans uniform files without executing the program [@jankurai-hub-readme]. <!-- spine R-JK-11 --> Keep that mechanism squarely inside its lane. Structural consistency speeds scanning while leaving runtime behavior unverified under open blocker `B-01`. <!-- spine B-01 --> <!-- index: entropy -->
 
-> **Try It.** On a throwaway branch, inject three faults one at a time: a flipped boundary comparison, a deleted test assertion, and a check that skips execution completely (a mismatched filter returning exit zero). Record whether your pipeline marks each run as a block or a pass, and log the exact mechanism that allowed any green slip through unchecked. To inspect a working model first, run the executable W-17 verification gate (`companion/w17-lab/verification/`), which issues a 4-field HMAC-signed receipt, evaluates the closed 5-value witness, and catches 5 of 5 seeded mutants. <!-- illustrative --> <!-- index: Try It -->
+> **Try It.** On a throwaway branch, inject three faults one at a time: a flipped boundary comparison, a deleted test assertion, and a skipped check returning exit zero. Record whether your pipeline blocks or passes each run, and log the mechanism behind any false green. To inspect a working model first, run the executable W-17 verification gate (`companion/w17-lab/verification/`), which issues a 4-field HMAC-signed receipt, evaluates the closed 5-value witness, and catches 5 of 5 seeded mutants with strict fault attribution. <!-- illustrative --> <!-- index: Try It -->

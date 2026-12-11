@@ -6,10 +6,9 @@ A named person owns release approval and deployment activation by design, plus a
 
 - **GAP-04.** Long-horizon recovery: restart, settlement, and effects whose outcome is unknown. Closes on B-03: independent stop, reconciled receipts, state-preserving rollback. <!-- GAP-04 B-03 -->
 - **GAP-06.** Agent identity: shared or borrowed credentials. Closes by retiring the shared service account and publishing revocation (B-03). <!-- GAP-06 B-03 -->
-- **GAP-08.** Integration throughput: rebase storms, review queues, and gate capacity. Closes on E-10 against an incumbent. <!-- GAP-08 E-10 -->
+- **GAP-08.** Integration throughput: rebase storms, review queues, and gate capacity. Closes on E-10 against an incumbent on live production hosts. <!-- GAP-08 E-10 -->
 - **GAP-15.** In the reference forge, release approval and deployment activation stay human by design. Design fact, not missing feature. <!-- GAP-15 R-JY-03 -->
-
-At its pinned 2026 commits, the reference forge retains restricted GraphQL, 501 hosted-release creation, mirroring marked not yet working, shared Phase 0 identity, and unimplemented enqueue-on-approval (E-5, B-06, and B-03 for identity). <!-- R-JY-04 R-JY-05 R-JY-06 R-JY-09 R-JY-13 E-5 B-03 B-06 --> <!-- index: GAP-04; GAP-06; GAP-08; GAP-15; B-03; B-06 -->
+- **B-06 / E-5.** Client-version parity and forge migration: local parity and bare-Git restore harnesses pass offline, while live client matrices and hosted-release gaps listed in the Section 12.13 Engine Room remain open. <!-- E-5 B-06 --> <!-- index: GAP-04; GAP-06; GAP-08; GAP-15; B-03; B-06 -->
 
 ## Half-Life {#sec-12-halflife}
 
