@@ -17,10 +17,10 @@ Table: Table C-1. Summary index of experiment protocols E-1 through E-10 and pub
 | E-4 | A canon-tuned coder | T-01, T-06, B-09 | 4, 14 | **Not run (GPU-blocked)** [EXPERIMENT NOT RUN]. Verified drop-in training harness (21/21 unit tests). |
 | E-5 | The forge parity matrix | T-05, B-06 | 5, 12 | **Production not run** [EXPERIMENT NOT RUN]. Local HTTP 501 probe and Git mirror/restore harness (16/16 tests). |
 | E-6 | Voice power and acoustic waterfall | T-08, B-11, B-12 | 18 | **Not run (hardware-blocked)** [EXPERIMENT NOT RUN]. Verified unit harness (26/26 tests, 7 fixtures). |
-| E-7 | The first-artifact test | T-07, T-10, B-10, B-13 | 16, 17 | **Human 5th arm not run** [EXPERIMENT NOT RUN]. 4-arm SHA-256 pilot: 12/12 single vs. 11/12 iter-4 (Fig. 17-6). |
+| E-7 | The first-artifact test | T-07, T-10, B-10, B-13 | 16, 17 | **Human 5th arm not run** [EXPERIMENT NOT RUN]. 4-arm SHA-256 pilot: 12/12 single vs. 11/12 iter-4 (Fig. 17-5). |
 | E-8 | Compiled data confirmation | B-08 | 13 | **Private panel not run** [EXPERIMENT NOT RUN]. Open tabular pilot (12 cells): +0.0239 ROC-AUC and +0.0500 Macro-F1 vs. matched bytes (Fig. 13-7). |
 | E-9 | The regeneration drill | T-09, B-07 | 20 | **Production and counsel not run** [EXPERIMENT NOT RUN]. 3-attempt W-17 drill: Attempt 1 FAIL, Attempt 2 audit catch, Attempt 3 PARTIAL HOLD and Closure #2 (Fig. 20-6). |
-| E-10 | One day on an incumbent platform | T-05, B-06 | 12 | **Production not run** [EXPERIMENT NOT RUN]. Local 120-PR Git replay: speculative K=4 p95 wait 0.01 min vs. serial 23.64 min (Fig. 12-6). |
+| E-10 | One day on an incumbent platform | T-05, B-06 | 12 | **Production not run** [EXPERIMENT NOT RUN]. Local 120-PR Git replay: speculative K=4 p95 wait 0.01 min vs. serial 23.64 min (Fig. 12-4). |
 
 Recommended commissioning sequence for live production validation starts with E-1, followed by E-10, E-5, and E-9, then E-2 and E-3, while E-4, E-6, E-7, and E-8 wait on multi-GPU capacity, edge measurement hardware, independent external reviewers, or sealed private panels.
 
@@ -141,7 +141,7 @@ Table: Table C-9. Protocol card for E-7.
 | Controls | Compare single emission, retrieval, best-of-many, an agent loop, and a human expert under declared budgets. Hash the first artifact before protected evaluation, with independent replay. |
 | Measures | Delivery, novelty, and held-out utility on the same bytes. Keep every failed and invalid candidate in first-candidate denominators. |
 | Decision rule | Evaluate against Theses T-07 (Chapter 17) and T-10 (Chapter 3) using pre-set cutoffs. A loop's own report never closes novelty or utility. |
-| Pilot summary | A 4-arm cryptographic pilot across 12 unseen Python algorithmic families (48 SHA-256 pre-committed evaluations, 0 ledger errors, Figure 17-6) scored frontier single-shot at 12/12 (+65.37% mean margin, AST distance 0.955) versus 0/12 for catalog retrieval (p = 0.0005). Four-call mid best-of-4 reached 12/12 (+66.43%), while 4-turn iterative search dropped to 11/12 after visible-dev overfitting on `E7-10` cut held-out margin from +17.5% to +9.3%. Note the tier-versus-strategy mix. Full intervals live in `experiments/RESULTS_SUMMARY.md`. |
+| Pilot summary | A 4-arm cryptographic pilot across 12 unseen Python algorithmic families (48 SHA-256 pre-committed evaluations, 0 ledger errors, Figure 17-5) scored frontier single-shot at 12/12 (+65.37% mean margin, AST distance 0.955) versus 0/12 for catalog retrieval (p = 0.0005). Four-call mid best-of-4 reached 12/12 (+66.43%), while 4-turn iterative search dropped to 11/12 after visible-dev overfitting on `E7-10` cut held-out margin from +17.5% to +9.3%. Note the tier-versus-strategy mix. Full intervals live in `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Fifth human-expert baseline arm and independent third-party replay: **Not run** [EXPERIMENT NOT RUN]. |
 
 ### C.8 E-8: Compiled Data: A Sealed Confirmation {.unnumbered}
@@ -186,7 +186,7 @@ Table: Table C-12. Protocol card for E-10.
 | Measures | Per merged change: rebases, re-run gates, queue time, and human review time. |
 | Decision rule | Evaluate against Thesis T-05 (Chapter 12) using pre-set criteria. Unsupported journeys remain failures or explicit exclusions. |
 | Unlocks | Thesis T-05. Chapter 12. Blocker B-06. Gap GAP-08. |
-| Pilot summary | A local Git replay of 120 pull requests (108 valid, 6 conflict, 6 test-fail) over an 8-hour Zipf(1.2) workload on 40 modules (Figure 12-6) merged 108/108 valid across all arms. Ungated rebase wasted 261/375 gates (69.6%, p95 wait 15.62 min). Serial exact-head cut waste to 0/114 yet raised p95 wait to 23.64 min via head-of-line blocking. Speculative batching (K = 4) hit 6/120 wasted gates and 0.01 min p95 wait. See `experiments/RESULTS_SUMMARY.md`. |
+| Pilot summary | A local Git replay of 120 pull requests (108 valid, 6 conflict, 6 test-fail) over an 8-hour Zipf(1.2) workload on 40 modules (Figure 12-4) merged 108/108 valid across all arms. Ungated rebase wasted 261/375 gates (69.6%, p95 wait 15.62 min). Serial exact-head cut waste to 0/114 yet raised p95 wait to 23.64 min via head-of-line blocking. Speculative batching (K = 4) hit 6/120 wasted gates and 0.01 min p95 wait. See `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Live one-day production forge telemetry and human review time: **Not run** [EXPERIMENT NOT RUN]. |
 
 ## Pre-Registration and Reporting Rules {.unnumbered}

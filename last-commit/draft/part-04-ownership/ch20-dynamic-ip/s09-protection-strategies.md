@@ -4,7 +4,7 @@ Uniform secrecy or uniform openness under-protects a generator because component
 
 ### Secrecy, Patents, Openness {#sec-20-9-1}
 
-Match every generator layer to its protection mechanism with counsel instead of locking down or releasing the stack as one block [COUNSEL]. I treat open interfaces and private grading suites as complementary protections rather than competing philosophies. Use trade-secret access controls for non-public evaluation suites, traces, and recipes under domestic statutes aligned with TRIPS Article 39 [@wto1994-trips-art39], oriented by WIPO's 2024 guide [@wipo-trade-secrets] [COUNSEL] [VERIFY]. <!-- X-22 --> Remember that accidental publication ends secrecy permanently. Reserve patent filings for novel, human-conceived mechanisms exposed by external inspection [COUNSEL]. Apply open licenses to interfaces that build adoption. <!-- index: secrecy; patents; openness -->
+Match every generator layer to its protection mechanism with counsel instead of locking down or releasing the stack as one block. <!-- COUNSEL --> I treat open interfaces and private grading suites as complementary protections rather than competing philosophies. Use trade-secret access controls for non-public evaluation suites, traces, and recipes under domestic statutes aligned with TRIPS Article 39 [@wto1994-trips-art39], oriented by WIPO's 2024 guide [@wipo-trade-secrets]. <!-- COUNSEL X-22 --> Remember that accidental publication ends secrecy permanently. Reserve patent filings for novel, human-conceived mechanisms exposed by external inspection. <!-- COUNSEL --> Apply open licenses to interfaces that build adoption. <!-- index: secrecy; patents; openness -->
 
 ### What to Open and What to Keep {#sec-20-9-2}
 

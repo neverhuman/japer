@@ -4,7 +4,7 @@ Humans retain three irreducible duties in invention, choosing the objective, own
 
 ## Open Problems {#sec-15-open}
 
-Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an uneditable scorer with a saved discard log. <!-- GAP-13 --> Work with no oracle: judgment-heavy tasks cannot be searched honestly, leaving GAP-03 open unless an uneditable check becomes practical. <!-- GAP-03 --> A comparison between an agent-run research loop and a search moved into the weights has not been read for this book, and E-7 has not been run [EXPERIMENT NOT RUN]. <!-- E-7 -->
+Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an uneditable scorer with a saved discard log. <!-- GAP-13 --> Work with no oracle: judgment-heavy tasks cannot be searched honestly, leaving GAP-03 open unless an uneditable check becomes practical. <!-- GAP-03 --> Chapter 17 pits one-pass emission against iterative refinement across four automated Python arms under E-7, leaving the human baseline and external replication ahead. <!-- E-7 -->
 
 ## Half-Life {#sec-15-halflife}
 

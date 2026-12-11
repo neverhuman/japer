@@ -4,7 +4,7 @@ Governance succeeds as a shared reading habit rather than competing status decks
 
 ### Security, Legal, Compliance, and Audit {#sec-19-13-1}
 
-Four governance teams inspect distinct columns of the same entry in Table 19-2, avoiding slide-deck drift from what executed. <!-- spine --> Legal reads every statement in this book as non-advisory [COUNSEL]. <!-- GAP-16 -->
+Four governance teams inspect distinct columns of the same entry in Table 19-2, avoiding slide-deck drift from what executed. <!-- spine --> Legal reads every statement in this book as non-advisory operational engineering prose. <!-- COUNSEL GAP-16 -->
 
 Table: Table 19-2. Six partner roles, the ledger column each inspects, and the handoff artifact.
 

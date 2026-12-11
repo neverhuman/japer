@@ -12,7 +12,7 @@ Provability requires digest-linked lineage, evaluation receipts, and a join tyin
 
 ### Lawful {#sec-20-7-3}
 
-Lawfulness requires sourced rights per component covering every intended action across access, train, retain, modify, serve, transfer, and distribute, cleared by local counsel [COUNSEL]. <!-- B-07 --> Technical elegance collapses quickly when a single upstream license blocks commercial transfer or restricts tuning. Passing the first two gates with missing grants hands you a reproducible legal exposure instead of an ownable asset [COUNSEL]. <!-- index: lawful -->
+Lawfulness requires sourced rights per component covering every intended action across access, train, retain, modify, serve, transfer, and distribute, cleared by local counsel. <!-- COUNSEL B-07 --> Technical elegance collapses quickly when a single upstream license blocks commercial transfer or restricts tuning. Passing the first two gates with missing grants hands you a reproducible legal exposure instead of an ownable asset. <!-- COUNSEL --> <!-- index: lawful -->
 
 ### Improving {#sec-20-7-4}
 

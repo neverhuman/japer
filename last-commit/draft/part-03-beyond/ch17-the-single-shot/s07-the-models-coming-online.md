@@ -4,7 +4,7 @@ Public models emit predictions or classifier weights beside unpublished pilots (
 
 ### What Has Been Published {#sec-17-7-1}
 
-TabPFN uses a 50/50 structural causal (SCM) and Bayesian neural (BNN) prior to emit in-context predictions for up to 1,000 rows, 100 purely numeric complete features, and 10 classes [@hollmann2023]. <!-- L-63b --> Ha, Dai, and Le coined *hypernetworks* using a smaller net to emit weights for a larger one, following earlier fast-weight work [@ha2017]. <!-- L-63d --> Reversing that ratio, MotherNet's 89M-parameter model emits rank-32 predicted-plus-fixed weights for a two-layer, 512-unit classifier across 30 OpenML-CC18 sets under 2,000 rows (with categoricals and missing values) and a 3,000-row TabZilla subsample, capped near 5,000 rows [@mueller2025-mothernet] [VERIFY]. <!-- X-19 --> By contrast, the author group's unreproduced [public study](https://veox.ai/resources/unnatural-selection) uses evolutionary search (thirty minutes to days) across seven tabular benchmarks in Chapter 16 [VERIFY]. <!-- X-25 --> <!-- index: hypernetwork -->
+TabPFN uses a 50/50 structural causal (SCM) and Bayesian neural (BNN) prior to emit in-context predictions for up to 1,000 rows, 100 purely numeric complete features, and 10 classes [@hollmann2023]. <!-- L-63b --> Ha, Dai, and Le coined *hypernetworks* using a smaller net to emit weights for a larger one, following earlier fast-weight work [@ha2017]. <!-- L-63d --> Reversing that ratio, MotherNet's 89M-parameter model emits rank-32 predicted-plus-fixed weights for a two-layer, 512-unit classifier across 30 OpenML-CC18 sets under 2,000 rows (with categoricals and missing values) and a 3,000-row TabZilla subsample, capped near 5,000 rows [@mueller2025-mothernet]. <!-- X-19 --> By contrast, the author group's unreproduced [public study](https://veox.ai/resources/unnatural-selection) uses evolutionary search (thirty minutes to days) across seven tabular benchmarks in Chapter 16. <!-- X-25 --> <!-- index: hypernetwork -->
 
 Table: Table 17-2. Three classes of one-pass output.
 
@@ -22,18 +22,18 @@ A related author manuscript (`†`) reports 353 of 1,649 wins (about 21%) agains
 
 ### What Is Not yet Shown {#sec-17-7-3}
 
-Advancing from 2023 predictions to 2025 weights marks narrow progress, yet the earlier code link was unavailable, leaving joint testing (B-10) and replay open [@hollmann2023; @mueller2025-mothernet] [E-7] [EXPERIMENT NOT RUN] [A-07] [VERIFY]. <!-- L-63b X-19 R-EZ-01 B-10 E-7 -->
+Advancing from 2023 predictions to 2025 weights marks narrow progress, yet those author manuscripts still lack an immutable public artifact copy and independent replay, leaving full five-arm testing (B-10) open beyond Section 17.6's automated pilot [@hollmann2023; @mueller2025-mothernet] [E-7] [A-07]. <!-- L-63b X-19 R-EZ-01 B-10 E-7 -->
 
 > **Engine Room.** Author single-shot research prototypes (unpublished, snapshot reviewed December 10, 2026, codenames held pending release) [A-18] [A-07]. <!-- B-10 E-7 --> <!-- index: Engine Room; B-10 -->
 >
-> **What it is.** Two unpublished author-manuscript tracks (`†`): a single-pass fitted-source pilot and a learned first-move model [VERIFY]. <!-- R-EZ-01 R-EZ-03 -->
+> **What it is.** Two unpublished author-manuscript tracks (`†`): a single-pass fitted-source pilot and a learned first-move model. <!-- R-EZ-01 R-EZ-03 -->
 >
-> **Wins.** First pilot delivers fitted Rust at a 13.26 ms warm median across ten synthetic benchmarks (all ten compile cleanly, 0.394 s optimized median) [VERIFY]. <!-- R-EZ-01 R-EZ-02 --> Second beats a 473-recipe ensemble on 353 of 1,649 matched tasks, roughly 21% [VERIFY]. <!-- R-EZ-03 R-OT-08 -->
+> **Wins.** The first track emits compilable Rust on a ten-task synthetic pilot in milliseconds, and the second beats a large recipe ensemble on roughly a fifth of matched tasks (exact figures in Section 17.7.2). <!-- R-EZ-01 R-EZ-02 R-EZ-03 R-OT-08 -->
 >
-> **Gaps.** Delivery and utility pilots use separate designs, covering ten synthetic tasks only, with an earlier unavailable code link, an outcome-selected 600-task atlas, and nothing public or replayed [VERIFY]. <!-- R-EZ-01 R-EZ-02 R-EZ-03 B-10 -->
+> **Gaps.** Delivery and utility pilots use separate designs, cover narrow synthetic tasks only, omit public code and immutable artifacts, feature an outcome-selected gallery, and lack independent replay. <!-- R-EZ-01 R-EZ-02 R-EZ-03 B-10 -->
 >
-> **Blocker.** B-10 (P2), leaving the joint claim untested on one committed artifact. <!-- B-10 -->
+> **Blocker.** B-10 (P2), leaving the author-manuscript joint claim untested on one committed artifact. <!-- B-10 -->
 >
-> **How it closes.** Full five-arm Experiment E-7 and gate A-07 require one hash-committed artifact clearing novelty and held-out utility with zero selection feedback, independently replayed [A-07] [E-7] [EXPERIMENT NOT RUN]. <!-- E-7 -->
+> **How it closes.** Completing the fifth human-expert arm of E-7, releasing immutable artifacts under A-07, and passing independent third-party replay [A-07] [E-7]. <!-- E-7 -->
 
-> **Failure File.** An atlas selected by outcome (`†`). A related author manuscript builds a 600-task gallery from 353 of 1,649 task wins (about 21% overall) paired with the 247 narrowest misses [A-07] [VERIFY]. <!-- R-EZ-03 R-OT-08 --> That gallery omits 1,049 wider losses [VERIFY]. <!-- R-EZ-03 R-OT-08 --> Readers inspecting only the atlas see close contests with a slight edge, missing the long tail of defeats. Outcome-filtered displays skew judgment immediately. Always print the full denominator beside every curated slice so performance reads honestly. <!-- spine --> <!-- index: Failure File; selected atlas -->
+> **Failure File.** An atlas selected by outcome (`†`). Filtering Section 17.7.2's full benchmark denominator down to a 600-task display of all wins plus the narrowest misses drops 1,049 wider losses from view [A-07]. <!-- R-EZ-03 R-OT-08 --> Readers inspecting only that gallery see close contests with a slight edge, missing the long tail of defeats. Outcome-filtered displays skew judgment immediately. Always print the full denominator beside every curated slice so performance reads honestly. <!-- spine --> <!-- index: Failure File; selected atlas -->

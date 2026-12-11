@@ -4,7 +4,7 @@ Agents reading external text encounter strings built to hijack tool calls, becau
 
 ### Why It Is Unsolved {#sec-19-2-1}
 
-No filter, prompt, or model is presented here as preventing *prompt injection*{.def}, where untrusted text directs a model to override operator rules [VERIFY]. <!-- GAP-07 L-27 --> Simon Willison coined the label in September 2022 around Riley Goodside's examples, comparing text inputs to unparameterized SQL concatenation [@willison2022]. <!-- L-27 --> Classifiers catch noisy attacks and raise attacker effort, yet unlike prepared database statements, statistical token streams carry no structural delimiter between operator rule and retrieved string, so missed payloads still pass.
+No filter, prompt, or model is presented here as preventing *prompt injection*{.def}, where untrusted text directs a model to override operator rules. <!-- GAP-07 L-27 --> Simon Willison coined the label in September 2022 around Riley Goodside's examples, comparing text inputs to unparameterized SQL concatenation [@willison2022]. <!-- L-27 --> Classifiers catch noisy attacks and raise attacker effort, yet unlike prepared database statements, statistical token streams carry no structural delimiter between operator rule and retrieved string, so missed payloads still pass.
 
 ### Direct and Indirect {#sec-19-2-2}
 

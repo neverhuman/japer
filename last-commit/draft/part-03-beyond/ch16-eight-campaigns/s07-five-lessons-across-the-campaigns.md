@@ -2,18 +2,18 @@
 
 Table 16-3 puts all eight candidate record groups beside one another, separating verified repository entries from carried files and excluding the constructed Lab card. <!-- spine --> These rows are provisional candidates instead of a cleared final roster, with zero pooled success rate. <!-- spine -->
 
-Table: Table 16-3. Eight candidate campaign record groups by class, evaluator tier, control, outcome, and status.
+Table: Table 16-3. Eight campaign tracks by card state, evaluator tier, control, outcome, and open gate.
 
-| Candidate record | Class and mark | Tier | Control | Reported outcome (unpooled) | Status or gate |
+| Campaign track | Card state | Tier | Control | Reported outcome (unpooled) | Status or gate |
 | ---------------------- | --------------------------- | ------------- | ----------------------------- | -------------------------------------- | ------------------------------- |
-| 1. Hand-tool evolution | Carried, verified 0/4 | Screen | Fresh start 59.6 (non-random) | 75.5 pooled (296,400 evals), 0/4 prior | Unbuilt, A-09, A-18, A-20 |
-| 2. Fluid-screen search | Carried, recount + p | Screen | Equal-budget random | C1: 8/8 at 768,384/arm, C2: 0/10 (-0.805) at 450/arm | Unpooled, dry screen, A-18, A-20 |
-| 3. EEG adaptive fusion | Carried corporate report | Report | Gradient-boosted 0.9008 | 1/7 tables, +6.3% ens., +7.0% evolved | Mock stub, self-run, A-08, A-20 |
-| 4. Data compiler | Verified v3, carried v4 | Screen or dev | Baselines (29/33 exposed) | +0.5 to +3.4 TS, 6 panels (1 diag.) | HOLD under v4 bar (E-8) |
-| 5. Speech recognizer | Verified README, carried | Screen, live | Streaming baseline (deferred) | Missed registered edit gates | Owner decision release, A-20 |
-| 6. Feature search null | Carried (read as doc) | Screen | Original baseline | 356 formulas, diff-AUC CIs cross 0 | Baseline kept, blank, A-21 |
-| 7. Learned first moves | Carried, unseen manuscript | Screen, MS | 473-recipe ensemble | 353/1,649 (~21%), 600 atlas selected | E-7 unrun, A-08 |
-| 8. Single-shot source | Carried, partial manuscript | Screen, MS | Separate utility pilot | 13.26 ms median, 10/10 built (0.394 s) | No joint file, E-7, A-07 |
+| 1. Hand-tool evolution | Held (verified 0/4 wave) | Screen | Cold start (non-random) | Prior wave 0/4; later scores held | Unbuilt, A-09, A-18 |
+| 2. Fluid-screen search | Structured 9-field recount | Screen | Equal-budget random | C1: 8/8 (768,384/arm), C2: 0/10 (-0.805) | Unpooled, dry screen, A-20 |
+| 3. EEG adaptive fusion | Held vendor report | Report | Unaudited internal table | Unverified lifts held off card | Mock stub, self-run, A-08 |
+| 4. Data compiler | Structured 9-field hold | Screen or dev | Baselines (29/33 exposed) | +0.5 to +3.4 TS across 6 panels | HOLD under v4 bar (E-8) |
+| 5. Speech recognizer | Structured 9-field override | Screen, live | Streaming baseline (Ch. 18) | Missed registered edit gates | Owner decision release |
+| 6. Feature search null | Structured 9-field null | Screen | Original baseline | 356 formulas, diff-AUC CIs cross 0 | Baseline kept, A-21 |
+| 7. Learned first moves | Held track (details Ch. 17) | Screen, MS | Canonical recipe ensemble | Outcome-selected atlas; split ranks | Ch. 17 pilot; replay open |
+| 8. Single-shot source | Held track (details Ch. 17) | Screen, MS | Separate utility pilot | Speed split from utility track | Ch. 17 pilot; A-07 open |
 
 ### The Control Decides {#sec-16-7-1}
 
@@ -25,7 +25,7 @@ Field eight inherits field two's ceiling, keeping nouns honest ahead of the real
 
 ### Warm Starts Matter {#sec-16-7-3}
 
-Treat a warm start as a baseline, never as a universal law. Inside the unread, computational-only hand-tool file, warm-started islands rose from 63.4 to 75.5 beside a 59.6 fresh start. <!-- R-OT-04 --> If your card hides a warm start, you credit prior geometry to the search loop itself.
+Treat a warm start as a baseline, never as a universal law. Comparing warm-started islands against a cold-start anchor measures initialization lift instead of equal-budget search skill. <!-- R-OT-04 --> If your card hides a warm start in field three or drops the equal-budget comparator from field five, you credit prior engineering straight to the search loop itself.
 
 ### A Null Is an Asset {#sec-16-7-4}
 
@@ -33,6 +33,6 @@ Retaining the baseline across 356 feature formulas protects future budgets and c
 
 ### Rights Travel with the Artifact {#sec-16-7-5}
 
-Field nine stays blank across uncleared candidates because open inputs block reuse alongside publication. This chapter grants zero licenses and decides zero ownership or inventorship questions for a design nobody typed [COUNSEL] [DECISION: D-15]. <!-- spine --> Chapter 20 examines Dynamic IP and multi-jurisdiction legal posture. <!-- spine --> Scan the five separated horizontal bands in Figure 16-5, where every lesson links to card fields with zero summing bracket. <!-- spine --> <!-- index: campaign card; pooling prohibition; five lessons -->
+Field nine stays blank across held tracks because open inputs block reuse alongside publication. This chapter grants zero licenses and decides zero ownership or inventorship questions for a design nobody typed. <!-- COUNSEL spine --> Chapter 20 examines Dynamic IP and multi-jurisdiction legal posture. <!-- spine --> Scan the five separated horizontal bands in Figure 16-5, where every lesson links to card fields with zero summing bracket. <!-- spine --> <!-- index: campaign card; pooling prohibition; five lessons -->
 
 ![Figure 16-5. Five operational lessons across the candidate records, each anchored to its campaign-card fields and the reporting failure it blocks.](../figures/ch16/fig-16-5-five-lessons-guardrails.svg){#fig-16-5 alt="Five separated horizontal bands stacked vertically with no merging arrow or total box. Band 1 reads Control decides, fields F5 and F6, prevents story without baseline, two-lane fluid screen. Band 2 reads Tier bounds the noun, fields F2 and F8, prevents calling screen or override a pass, hand tool, compiler, and recognizer. Band 3 reads Warm start is a baseline, fields F3 and F5, prevents crediting prior design to search, warm-started hand-tool islands. Band 4 reads Null is an asset, fields F6 and F7, prevents file-drawer bias by omission, held feature-search baseline. Band 5 reads Rights travel with artifact, field F9, prevents unshippable or uncleared output, open clearance fields for counsel. A full-width bottom bar states that the tracks are independent and rows must never be summed into a pooled campaign success rate."}

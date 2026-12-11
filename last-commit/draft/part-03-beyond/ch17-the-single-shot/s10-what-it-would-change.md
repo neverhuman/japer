@@ -12,6 +12,6 @@ On the routing ladder, a qualified solver adds a lowest-latency tier beneath sma
 
 ### The Firm's Generator {#sec-17-10-3}
 
-Operational know-how shifts steadily from static source files into the training pipeline that refreshes your solver's weights. Every validated receipt and hard failure trace feeds the next release cycle, pointing toward Dynamic IP later in Part III and turning your offline curation loop into the compounding engine behind future weights. <!-- spine --> <!-- index: Dynamic IP -->
+Operational know-how shifts steadily from static source files into the training pipeline that refreshes your solver's weights. Every validated receipt and hard failure trace feeds the next release cycle, pointing toward Dynamic IP later in Part IV and turning your offline curation loop into the compounding engine behind future weights. <!-- spine --> <!-- index: Dynamic IP -->
 
 > **Asset Note.** *A solver is the most compressed form of a generator.* Turning search into weights makes each emission cheap, while the weights themselves decay as workloads drift. The durable asset remains your task generator, curated training lineage, protected evaluator, and retraining pipeline capable of rebuilding fresh weights on demand. <!-- spine --> <!-- index: Asset Note -->

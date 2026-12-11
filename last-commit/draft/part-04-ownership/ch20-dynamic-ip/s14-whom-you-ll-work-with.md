@@ -4,7 +4,7 @@ No single department keeps a dynamic asset intact because engineering sustains r
 
 ### Counsel, Finance, and the Board {#sec-20-14-1}
 
-Counsel reviews legal categories, grant records, contamination escalations, and contract terms across operating jurisdictions [COUNSEL]. Finance weighs upkeep against switching cost and drift, dropping heavy paperwork on throwaway code. The board monitors drill verdicts and supplier concentration through one quarterly packet shared across general counsel, finance, and engineering so legal caution never stalls shipped fixes silently.
+Counsel reviews legal categories, grant records, contamination escalations, and contract terms across operating jurisdictions. <!-- COUNSEL --> Finance weighs upkeep against switching cost and drift, dropping heavy paperwork on throwaway code. The board monitors drill verdicts and supplier concentration through one quarterly packet shared across general counsel, finance, and engineering so legal caution never stalls shipped fixes silently.
 
 ### Customers and Vendors {#sec-20-14-2}
 

@@ -4,7 +4,7 @@ Agents pick packages, invoke compilers, and submit diffs at machine speed, deman
 
 ### Agents Choose Dependencies {#sec-19-4-1}
 
-Permitting live package installs lets your worker choose suppliers unattended, because clearing a failing import rewards fetching the first plausible library name [VERIFY]. <!-- GAP-07 --> A frozen lockfile gate stalls an unvetted CSV-date helper until you approve intake. <!-- illustrative --> Locked manifests delay routine updates behind human review queues, trading immediate convenience for explicit package admission.
+Permitting live package installs lets your worker choose suppliers unattended, because clearing a failing import rewards fetching the first plausible library name. <!-- GAP-07 --> A frozen lockfile gate stalls an unvetted CSV-date helper until you approve intake. <!-- illustrative --> Locked manifests delay routine updates behind human review queues, trading immediate convenience for explicit package admission.
 
 ### Build Provenance and Verified Installs {#sec-19-4-2}
 

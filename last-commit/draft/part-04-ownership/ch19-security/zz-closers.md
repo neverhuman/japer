@@ -5,8 +5,8 @@ One named person answers for every accepted change, owns every authority grant a
 ## Open Problems {#sec-19-open}
 
 - **GAP-06.** Non-human workers still operate under shared or borrowed credentials. Closure requires moving the reference forge off its single phase 0 account and logging revocation (B-03). <!-- GAP-06 R-JY-09 B-03 -->
-- **GAP-07.** Prompt injection and unattended agent dependency selection remain open [VERIFY]. Technical closure remains open, and primary-source verification remains required before print. <!-- GAP-07 -->
-- **GAP-16.** Copyright protectability for generated code, patent inventorship, and legal liability stay unresolved [A-06] [COUNSEL]. Closure awaits counsel review across the United States, United Kingdom, and European Union (B-07). <!-- GAP-16 X-22 B-07 -->
+- **GAP-07.** Prompt injection and unattended agent dependency selection remain open without a complete technical defense. <!-- GAP-07 -->
+- **GAP-16.** Copyright protectability for generated code, patent inventorship, and legal liability stay unresolved [A-06]. Closure awaits qualified counsel review across the United States, United Kingdom, and European Union (B-07). <!-- COUNSEL GAP-16 X-22 B-07 -->
 
 ## Half-Life {#sec-19-halflife}
 

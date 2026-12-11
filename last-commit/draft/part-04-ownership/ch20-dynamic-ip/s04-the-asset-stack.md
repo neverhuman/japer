@@ -16,11 +16,11 @@ Execution encodes prior fixes as harness rules, preventing recurring mistakes wi
 
 ### Traces, Tuned Weights, Solvers {#sec-20-4-4}
 
-Orchestration contributes fixed-cohort routing records across tiers. Specialization adds canon-anchored weights paired with the Model Cards discipline from Chapter 14. Invention yields search setups coupled to evaluators, and Single-Shot adds compressed solvers. Document trace corpora with standardized sheets following Timnit Gebru and her coauthors [@gebru2021-datasheets]. <!-- spine --> Reserved slot for author worked example two [A-06]. <!-- A-06 --> <!-- index: tuned weights; solver -->
+Orchestration contributes fixed-cohort routing records across tiers. Specialization adds canon-anchored weights paired with the Model Cards discipline from Chapter 14. Invention yields search setups coupled to evaluators, and Single-Shot adds compressed solvers. Document trace corpora with standardized sheets following Timnit Gebru and her coauthors [@gebru2021-datasheets]. <!-- spine --> <!-- index: tuned weights; solver -->
 
 ### Provenance Records {#sec-20-4-5}
 
-Integration retains release records, Campaigns keep experiment cards, and Voice logs what was heard and done, handing off to Chapter 19 for provenance capture and the OpenSSF SLSA v1.2 specification released November 24, 2025 [@slsa-v1-2] [VERIFY]. <!-- X-21 --> Discard ephemeral scratch prompts while retaining versioned artifacts that constrain, test, build, or evidence releases. Table 20-1 maps each layer to its source, and Figure 20-2 aligns the stack with a per-component rights ledger template. <!-- index: provenance record -->
+Integration retains release records, Campaigns keep experiment cards, and Voice logs what was heard and done, handing off to Chapter 19 for provenance capture and the OpenSSF SLSA v1.2 specification released November 24, 2025 [@slsa-v1-2]. <!-- X-21 --> Discard ephemeral scratch prompts while retaining versioned artifacts that constrain, test, build, or evidence releases. Table 20-1 maps each layer to its source, and Figure 20-2 aligns the stack with a per-component rights ledger template. <!-- index: provenance record -->
 
 Table: Table 20-1. The five generator stack layers mapped to earlier Asset Notes, action rights, and update signals.
 

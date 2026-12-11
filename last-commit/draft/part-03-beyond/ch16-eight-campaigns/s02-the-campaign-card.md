@@ -4,7 +4,7 @@ Each bounded search run defined in the preceding chapter pairs an objective, an 
 
 ### Nine Fields {#sec-16-2-1}
 
-Recording a run requires a *campaign card*{.def}, a fixed nine-field table holding one bounded campaign in standard order, including nulls, holds, and overrides. <!-- spine --> Finished cards cap at ninety words and use Appendix B's full template instead of ad-hoc prose. <!-- spine --> Like clinical forms, flight-test cards, or reproducibility checklists, fixed slots expose missing inputs fast [@pineau2021]. <!-- spine --> All eight campaigns draft from carried cards, and uncleared cards stay blank [DECISION: D-35]. <!-- spine --> Earlier archived cards are absent from the supplied archive, so you'll walk eight candidate groups without claiming a closed final roster. <!-- spine --> An engineer rushing a wiki edit drops fields five and seven first.
+Recording a run requires a *campaign card*{.def}, a fixed nine-field table holding one bounded campaign in standard order, including nulls, holds, and overrides. <!-- spine --> Finished cards cap at ninety words and use Appendix B's full template instead of ad-hoc prose. <!-- spine --> Like clinical forms, flight-test cards, or reproducibility checklists, fixed slots expose missing inputs fast [@pineau2021]. <!-- spine --> Across the eight campaign tracks that follow, four reproducible records fill all nine fields in structured order, while four uncleared or split tracks keep unverified private scores off the printed card until provenance and replay close. <!-- spine --> An engineer rushing a wiki edit drops fields five and seven first.
 
 Table: Table 16-1. The nine fields of a campaign card and how uncleared or null entries are recorded.
 
