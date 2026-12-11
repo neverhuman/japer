@@ -1,8 +1,8 @@
 # Grayscale paperback figure review
 
-The inspected 538-page typeset proof has SHA-256 `c9922547bacc94ab49a31c324305bc7447899c3577d4c0fb2a3e78c572e91961`. The joined manuscript has SHA-256 `f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45`.
+The inspected 538-page typeset proof has SHA-256 `a1408ae9a0815dfdbd415413b1e74331e1911e859f3486eb67f8e986494c02d6`. The joined manuscript has SHA-256 `1f7498a07b5dc3aeefd9f34e395f97b1224386e00dfd85e80442682e28f57cc5`.
 
-All 103 numbered figure placements were cropped from their actual typeset pages using the PDF drawing transforms at 144 dpi. Eighty-six crops matched the preceding visual review pixel for pixel. Seventeen differed and received a fresh grayscale visual review. Every placement remained within the page, with its numbered caption beginning 6.03–6.05 points below the art. The smallest figure placement scale was 98.55% of its source size. The sheets showed all diagram panels, chart boundaries and legends. No missing or visibly clipped figure was found.
+All 103 numbered figure placements were cropped from their actual typeset pages using the PDF drawing transforms at 144 dpi. All 103 crops matched the preceding grayscale visual review pixel for pixel. Every placement remained within the page, with its numbered caption beginning 6.03–6.05 points below the art. The smallest figure placement scale was 98.55% of its source size. The sheets showed all diagram panels, chart boundaries and legends. No missing or visibly clipped figure was found.
 
 | Full-size grayscale detail | Printed folio | Observation |
 | --- | --- | --- |
