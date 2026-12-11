@@ -62,7 +62,17 @@
   "scorecard_and_template_appendices": 2,
   "templates": 9,
   "full_protocols_open": 10,
-  "protocols_with_pilots": 6,
+  "protocols_with_pilots": 8,
+  "pilot_protocol_ids": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10
+  ],
   "open_gaps": 20,
   "ranked_blockers": 14,
   "lab_stations": 21,
