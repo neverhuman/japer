@@ -530,7 +530,7 @@ def draw() -> str:
     pill_w, pill_h = 70.0, 14.8
     pill_x, pill_y = mx + cw - pill_w, 10.6
     body.append(rect(pill_x, pill_y, pill_w, pill_h, fill=TINT, stroke=INK, sw=0.90, rx=7.4, dash="3.0,1.8"))
-    body.append(text(pill_x + pill_w / 2.0, 20.4, "Unrun protocol", size=8.0, weight="bold", fill=INK, anchor="middle"))
+    body.append(text(pill_x + pill_w / 2.0, 20.4, "Protocol design", size=8.0, weight="bold", fill=INK, anchor="middle"))
 
     body.append(text(mx, 33.8, SUBTITLE, size=8.0, fill=GRAY_DARK, anchor="start"))
     body.append(line(mx, 40.5, mx + cw, 40.5, stroke=INK, sw=1.00))
@@ -886,7 +886,7 @@ def draw() -> str:
     rec_x, rec_y = c4_cx - rec_w / 2.0, rp_y + rp_h - rec_h - 10.0
     body.append(rect(rec_x, rec_y, rec_w, rec_h, fill=TINT, stroke=INK, sw=0.95, rx=2.8, dash="3.0,1.8"))
     body.append(text(c4_cx, rec_y + 13.2, "E-7 record", size=8.0, weight="bold", fill=INK, anchor="middle"))
-    body.append(text(c4_cx, rec_y + 23.4, "(not run)", size=8.0, style="italic", fill=GRAY_DARK, anchor="middle"))
+    body.append(text(c4_cx, rec_y + 23.4, "Fig. 17-5 pilot", size=8.0, style="italic", fill=GRAY_DARK, anchor="middle"))
 
     # ── Bottom dashed rail carrying frozen manifest + budgets to replay ──────
     rail_y = 456.5
@@ -952,7 +952,7 @@ def draw() -> str:
         f'<text x="{mx + 7.5:.2f}" y="{sn_y + 11.8:.2f}" font-family="Linux Biolinum O" font-size="8.0" '
         f'fill="{INK}" text-anchor="start">'
         f'<tspan font-weight="bold">Note:</tspan> '
-        f"Proposed evaluation protocol (not yet run; zero measured outcomes plotted). Every candidate,</text>"
+        f"Protocol schematic (4-arm pilot in Fig. 17-5; human arm &amp; replay open). Every candidate,</text>"
     )
     body.append(
         text(

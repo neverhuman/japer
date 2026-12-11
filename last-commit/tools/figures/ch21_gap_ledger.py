@@ -226,7 +226,7 @@ ROWS: list[tuple[str, bool, list[str], list[str]]] = [
         ["Single-shot solver: first commitment,", "novelty, held-out utility on one artifact"],
         ["E-7, A-07"],
     ),
-    ("GAP-20", True, ["No regeneration drill has been run for this book"], ["E-9, A-06"]),
+    ("GAP-20", True, ["W-17 lab drill partial hold;", "field drill and counsel open"], ["E-9, A-06"]),
 ]
 
 # Horizontal layout (pt)
@@ -413,7 +413,7 @@ def build_svg() -> str:
     body.append(box(ML, Y_KPI_TOP, ctx_w, KPI_H, fill=SHADE, stroke=INK, sw=0.95, rx=1.2))
     body.append(fill_rect(ML + 0.48, Y_KPI_TOP + 0.48, 3.2, KPI_H - 0.96, INK))
     body.append(text(ML + 10.2, Y_KPI_TOP + 10.9, "Press-time count: December 11, 2026", size=8.2, weight="bold", fill=INK, anchor="start"))
-    body.append(text(ML + 10.2, Y_KPI_TOP + 21.3, "Baseline: first draft; E-1 to E-10 all not run.", size=8.0, fill=INK, anchor="start"))
+    body.append(text(ML + 10.2, Y_KPI_TOP + 21.3, "8 public pilots archived (App. C); 0 prod rows closed.", size=8.0, fill=INK, anchor="start"))
 
     tile_gap = 4.1
     tile_w = (MR - X_OPEN - 2.0 * tile_gap) / 3.0  # 48.20 pt
@@ -512,11 +512,11 @@ def build_svg() -> str:
     # 16. Bottom Total bar text.
     tot_y = y_total_top + TOTAL_H * 0.5 + BASELINE_OFFSET
     body.append(text(TX_ID, tot_y, "Total", size=8.0, weight="bold", fill=INK, anchor="start"))
-    body.append(text(TX_GAP, tot_y, "20 rows unchanged since first draft", size=8.0, weight="bold", fill=INK, anchor="start"))
+    body.append(text(TX_GAP, tot_y, "20 prod/legal rows open (8 public pilots run)", size=8.0, weight="bold", fill=INK, anchor="start"))
     body.append(text(CX_OPEN, tot_y, "20", size=8.0, weight="bold", fill=PAPER, anchor="middle"))
     body.append(text(CX_NARR, tot_y, "0", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
     body.append(text(CX_CLSD, tot_y, "0", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
-    body.append(text(TX_GATE, tot_y, "E-1 to E-10: 0 run", size=8.0, fill=INK, anchor="start"))
+    body.append(text(TX_GATE, tot_y, "8 pilots; prod open", size=8.0, fill=INK, anchor="start"))
 
     # 17. Single-row monochrome-safe legend (symmetrically balanced across [ML, MR]).
     leg_cy = 507.0

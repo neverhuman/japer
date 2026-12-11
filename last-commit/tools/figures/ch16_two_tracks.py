@@ -81,10 +81,10 @@ HEAD_HALF_W = 2.75  # filled triangular arrowhead half-width
 SHAFT_TUCK = 0.80  # tuck shaft into arrowhead base to prevent anti-alias seam
 MIN_STROKE_PT = 0.80
 
-TITLE = "Separated pilot tracks versus the unrun joint test"
+TITLE = "Separated pilot tracks versus the joint E-7 test"
 SUBTITLE = (
     "Two carried manuscripts split speed, selection, and utility; "
-    "only unrun E-7 tests all three together"
+    "only E-7 tests all three on identical bytes"
 )
 
 CAPTION = (
@@ -710,13 +710,13 @@ def draw() -> str:
     # ── Divider separating carried pilots above from unrun protocol below ────
     mid_div_y = 310.0
     body.append(line(mx, mid_div_y, W - mx, mid_div_y, stroke=GRAY_DARK, sw=0.90, dash="2.8,2.4"))
-    ko_w, ko_h = 236.0, 12.6
+    ko_w, ko_h = 264.0, 12.6
     body.append(rect(W / 2.0 - ko_w / 2.0, mid_div_y - ko_h / 2.0, ko_w, ko_h, fill=PAPER, stroke="none", sw=0))
     body.append(
         text(
             W / 2.0,
             mid_div_y + 2.7,
-            "Above: carried split pilots  |  Below: proposed protocol (not run)",
+            "Above: split pilots  |  Below: E-7 joint protocol (Ch. 17 pilot)",
             size=8.0,
             weight="bold",
             fill=GRAY_DARK,
@@ -743,7 +743,7 @@ def draw() -> str:
         text(
             p3_x + p3_w / 2.0,
             p3_y + 9.2,
-            "Unrun: pending [A-08]/[A-09]",
+            "4-arm pilot; human arm open",
             size=8.0,
             weight="bold",
             fill=PAPER,
@@ -838,8 +838,8 @@ def draw() -> str:
             [
                 ("Independent", 8.0, "bold", INK, "normal"),
                 ("replay", 8.0, "bold", INK, "normal"),
-                ("Not run", 8.0, "bold", ACCENT, "normal"),
-                ("[A-08] / [A-09]", 8.0, "normal", GRAY_DARK, "normal"),
+                ("Replay open", 8.0, "bold", ACCENT, "normal"),
+                ("(Ch. 17 pilot)", 8.0, "normal", GRAY_DARK, "normal"),
             ],
             leading=9.6,
         )
@@ -889,7 +889,7 @@ def draw() -> str:
     lx4 = 287.0
     body.append(line(lx4, leg_yc, lx4 + 13.2, leg_yc, stroke=ACCENT, sw=1.40, dash="3.8,1.9"))
     body.append(filled_triangle([(lx4 + 12.4, leg_yc - 2.6), (lx4 + 12.4, leg_yc + 2.6), (lx4 + 17.2, leg_yc)], ACCENT))
-    body.append(text(lx4 + 21.2, leg_ty, "Unrun protocol", size=8.0, fill=INK, anchor="start"))
+    body.append(text(lx4 + 21.2, leg_ty, "E-7 protocol", size=8.0, fill=INK, anchor="start"))
 
     # ── Bordered two-line footnote / scope strip ─────────────────────────────
     fn_y, fn_h = 455.0, 29.0
@@ -904,7 +904,7 @@ def draw() -> str:
         text(
             mx + 6.8,
             fn_y + 22.6,
-            "E-7 is an unrun protocol pending clearance [A-08]/[A-09]. See the sources in the caption.",
+            "Ch. 17 runs a 4-arm automated E-7 pilot; human arm and third-party replay stay open. See caption.",
             size=8.0,
             fill=INK,
             anchor="start",

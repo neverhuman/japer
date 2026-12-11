@@ -831,7 +831,7 @@ def build_svg() -> str:
         text(
             cx_mid,
             522.4,
-            "Protocol schematic (no drill run for this book). Operational test only, not a legal clean-room protocol.",
+            "Protocol schematic (W-17 lab receipt: Fig. 20-6; field drill & counsel open). Not a legal protocol.",
             size=8.0,
             weight="normal",
             fill=GRAY_DARK,

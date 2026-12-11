@@ -121,7 +121,7 @@ def clip_diag_hatch(
     step: float = 5.0,
     slope: int = 1,
     stroke: str = INK,
-    sw: float = 0.75,
+    sw: float = 0.85,
 ) -> list[str]:
     """Emit analytically clipped diagonal pure-vector hatch segments inside (x, y, w, h).
 
@@ -177,7 +177,7 @@ def draw_oracle_frame(px: float, pw: float, y: float, h: float) -> tuple[list[st
         # Outer black frame and inner accent frame create a double border legible in B&W
         rect(ox, y, ow, h, fill=PAPER, stroke=INK, sw=1.15),
         rect(ix, iy, iw, ih, fill=PAPER, stroke=ACCENT, sw=0.85),
-        rect(ix, iy, iw, hdr_h, fill=ACCENT, stroke=ACCENT, sw=0.75),
+        rect(ix, iy, iw, hdr_h, fill=ACCENT, stroke=ACCENT, sw=0.85),
         text(cx, iy + 11.1, "Oracle's hidden cases", size=8.0, weight="bold", fill=PAPER, anchor="middle"),
     ]
     return elems, ox, ow
@@ -202,11 +202,11 @@ def draw_worker_box(
     elems: list[str] = [
         rect(wx, y, ww, h, fill=PAPER, stroke="none", sw=0),
         rect(wx + stripe_w, y, ww - stripe_w, hdr_h, fill=GRAY_LIGHT, stroke="none", sw=0),
-        line(wx + stripe_w, y + hdr_h, wx + ww, y + hdr_h, stroke=INK, sw=0.75),
+        line(wx + stripe_w, y + hdr_h, wx + ww, y + hdr_h, stroke=INK, sw=0.85),
     ]
     if hatched_stripe:
         elems.append(rect(wx, y, stripe_w, h, fill=TINT, stroke="none", sw=0))
-        elems.extend(clip_diag_hatch(wx, y, stripe_w, h, step=5.0, slope=1, stroke=INK, sw=0.75))
+        elems.extend(clip_diag_hatch(wx, y, stripe_w, h, step=5.0, slope=1, stroke=INK, sw=0.85))
         elems.append(line(wx + stripe_w, y, wx + stripe_w, y + h, stroke=INK, sw=0.8))
 
     # Crisp outer border drawn last so inner fills and hatch termini sit flush inside it
@@ -277,7 +277,7 @@ def draw() -> str:
         if i == 0:
             # Panel 1: The worker can read it
             sub_w = 90.0
-            body.append(rect(cx - sub_w / 2.0, 95.5, sub_w, 28.0, fill=TINT, stroke=GRAY_LIGHT, sw=0.75))
+            body.append(rect(cx - sub_w / 2.0, 95.5, sub_w, 28.0, fill=TINT, stroke=GRAY_LIGHT, sw=0.85))
             body.append(text(cx, 107.2, "Hidden inputs &", size=8.0, fill=INK, anchor="middle"))
             body.append(text(cx, 117.7, "expected results", size=8.0, fill=INK, anchor="middle"))
 
@@ -364,7 +364,7 @@ def draw() -> str:
             body.append(rect(cx0, cy, cw, ch, fill=PAPER, stroke=INK, sw=1.1))
             body.append(rect(cx0, cy, cw, 3.6, fill=INK, stroke="none", sw=0))
             body.append(text(cx, cy + 16.5, "Write path open", size=8.15, weight="bold", fill=INK, anchor="middle"))
-            body.append(line(cx0 + 7.0, cy + 21.8, cx0 + cw - 7.0, cy + 21.8, stroke=GRAY_LIGHT, sw=0.75))
+            body.append(line(cx0 + 7.0, cy + 21.8, cx0 + cw - 7.0, cy + 21.8, stroke=GRAY_LIGHT, sw=0.85))
             body.append(text(cx, cy + 33.8, "Alters the oracle's", size=8.0, fill=INK, anchor="middle"))
             body.append(text(cx, cy + 44.2, "expected results", size=8.0, fill=INK, anchor="middle"))
             body.append(text(cx, cy + 55.2, "so the check passes", size=8.0, style="italic", fill=GRAY_DARK, anchor="middle"))
@@ -378,7 +378,7 @@ def draw() -> str:
             tag_y = 104.5
             st_w = 8.0
             body.append(rect(tag_x, tag_y, tag_w, tag_h, fill=TINT, stroke="none", sw=0))
-            body.extend(clip_diag_hatch(tag_x, tag_y, st_w, tag_h, step=5.0, slope=1, stroke=INK, sw=0.75))
+            body.extend(clip_diag_hatch(tag_x, tag_y, st_w, tag_h, step=5.0, slope=1, stroke=INK, sw=0.85))
             body.append(line(tag_x + st_w, tag_y, tag_x + st_w, tag_y + tag_h, stroke=INK, sw=0.8))
             body.append(rect(tag_x, tag_y, tag_w, tag_h, fill="none", stroke=INK, sw=1.0))
             tag_tx = tag_x + st_w + (tag_w - st_w) / 2.0
@@ -397,11 +397,11 @@ def draw() -> str:
             band_h = 6.0
             body.append(rect(cx0, cy, cw, ch, fill=PAPER, stroke="none", sw=0))
             body.append(rect(cx0, cy, cw, band_h, fill=TINT, stroke="none", sw=0))
-            body.extend(clip_diag_hatch(cx0, cy, cw, band_h, step=5.0, slope=1, stroke=INK, sw=0.75))
-            body.append(line(cx0, cy + band_h, cx0 + cw, cy + band_h, stroke=INK, sw=0.75))
+            body.extend(clip_diag_hatch(cx0, cy, cw, band_h, step=5.0, slope=1, stroke=INK, sw=0.85))
+            body.append(line(cx0, cy + band_h, cx0 + cw, cy + band_h, stroke=INK, sw=0.85))
             body.append(rect(cx0, cy, cw, ch, fill="none", stroke=INK, sw=1.0))
             body.append(text(cx, cy + 17.8, "Same author", size=8.15, weight="bold", fill=INK, anchor="middle"))
-            body.append(line(cx0 + 7.0, cy + 22.8, cx0 + cw - 7.0, cy + 22.8, stroke=GRAY_LIGHT, sw=0.75))
+            body.append(line(cx0 + 7.0, cy + 22.8, cx0 + cw - 7.0, cy + 22.8, stroke=GRAY_LIGHT, sw=0.85))
             body.append(text(cx, cy + 34.4, "Cases carry the", size=8.0, fill=INK, anchor="middle"))
             body.append(text(cx, cy + 44.8, "worker's own reading", size=8.0, fill=INK, anchor="middle"))
             body.append(text(cx, cy + 55.6, "even if locked later", size=8.0, style="italic", fill=GRAY_DARK, anchor="middle"))
@@ -413,9 +413,9 @@ def draw() -> str:
         bar_w = 3.2
         body.append(rect(px, fix_y, pw, fix_h, fill=TINT, stroke="none", sw=0))
         body.append(rect(px + bar_w, fix_y, pw - bar_w, fix_hdr_h, fill=GRAY_LIGHT, stroke="none", sw=0))
-        body.append(line(px + bar_w, fix_y + fix_hdr_h, px + pw, fix_y + fix_hdr_h, stroke=INK, sw=0.75))
+        body.append(line(px + bar_w, fix_y + fix_hdr_h, px + pw, fix_y + fix_hdr_h, stroke=INK, sw=0.85))
         body.append(rect(px, fix_y, bar_w, fix_h, fill=ACCENT, stroke="none", sw=0))
-        body.append(line(px + bar_w, fix_y, px + bar_w, fix_y + fix_h, stroke=INK, sw=0.75))
+        body.append(line(px + bar_w, fix_y, px + bar_w, fix_y + fix_h, stroke=INK, sw=0.85))
         body.append(rect(px, fix_y, pw, fix_h, fill="none", stroke=INK, sw=0.95))
         body.append(text(px + bar_w + 5.6, fix_y + 10.8, "What closes it", size=8.0, weight="bold", fill=INK, anchor="start"))
 
@@ -433,7 +433,7 @@ def draw() -> str:
 
     # Compact visual encoding key (grayscale-safe patterns and arrow weights)
     sep_y = 421.5
-    body.append(line(mx, sep_y, right, sep_y, stroke=GRAY_LIGHT, sw=0.75))
+    body.append(line(mx, sep_y, right, sep_y, stroke=GRAY_LIGHT, sw=0.85))
     leg_y = 432.5
     arr_len = 20.0  # > 12 pt bare shaft even excluding arrowhead triangle
 
@@ -457,7 +457,7 @@ def draw() -> str:
     sw_w, sw_h = 12.0, 8.6
     sy = leg_y - sw_h / 2.0
     body.append(rect(lx, sy, sw_w, sw_h, fill=TINT, stroke="none", sw=0))
-    body.extend(clip_diag_hatch(lx, sy, sw_w, sw_h, step=5.0, slope=1, stroke=INK, sw=0.75))
+    body.extend(clip_diag_hatch(lx, sy, sw_w, sw_h, step=5.0, slope=1, stroke=INK, sw=0.85))
     body.append(rect(lx, sy, sw_w, sw_h, fill="none", stroke=INK, sw=0.8))
     body.append(text(lx + sw_w + 4.8, leg_y + 2.7, "Shared author", size=8.0, fill=INK, anchor="start"))
 

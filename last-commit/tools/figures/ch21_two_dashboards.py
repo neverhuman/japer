@@ -399,7 +399,7 @@ def build_svg() -> str:
     body.append(line(lin_x, 140.2, lin_x + in_w, 140.2, stroke=GRAY_LIGHT, sw=0.85))
 
     body.extend(dashboard_bezel(rin_x, bezel_y, in_w))
-    body.append(text(rcx, 134.8, "Same badge; minute unstated", size=8.0, fill=GRAY_DARK))
+    body.append(text(rcx, 134.8, "Same green badge (illustrative)", size=8.0, fill=GRAY_DARK))
     body.append(line(rin_x, 140.2, rin_x + in_w, 140.2, stroke=GRAY_LIGHT, sw=0.85))
 
     # Center gutter motif between identical bezels: Same / [=] / view.
@@ -490,7 +490,7 @@ def build_svg() -> str:
     body.append(text(r_due + 4.0, 163.0, "Due 06:00", size=8.0, weight="bold", fill=INK, anchor="start"))
     body.append(text(r_due + 4.0, 172.0, "New York", size=8.0, fill=GRAY_DARK, anchor="start"))
 
-    body.append(text(rcx, 202.0, "Job-green minute: unstated", size=8.0, style="italic", fill=GRAY_DARK))
+    body.append(text(rcx, 202.0, "Arrives 8 min before cutoff", size=8.0, style="italic", fill=GRAY_DARK))
 
     # Station 21 outcome badge: white double-bordered pill + teal circle-check glyph.
     body.append(rect(rin_x, out_y, in_w, out_h, fill=PAPER, stroke=ACCENT, sw=1.40, rx=2.0))
@@ -544,7 +544,7 @@ def build_svg() -> str:
     body.append(text(rin_x + in_w, 307.6, "uncounted", size=8.0, style="italic", fill=GRAY_DARK, anchor="end"))
     body.extend(scorecard_strip(rin_x, sc_y, in_w, filled_count=4, total=6))
     body.append(text(rcx, 340.5, "Fewer cells unknown", size=8.0, weight="bold", fill=INK))
-    body.append(text(rcx, 350.0, "(which cells filled: unstated)", size=8.0, style="italic", fill=GRAY_DARK))
+    body.append(text(rcx, 350.0, "(e.g. tokens, 14-day, stop drill)", size=8.0, style="italic", fill=GRAY_DARK))
 
     # Outer card frames stroked last for crisp, unclipped rounded corners.
     body.append(rect(lx, card_y, card_w, card_h, fill="none", stroke=INK, sw=l_sw, rx=card_r))
@@ -635,14 +635,14 @@ def build_svg() -> str:
     body.append(text(58.0, leg2_y, "Unknown scorecard cell (schematic)", size=8.0, fill=GRAY_DARK, anchor="start"))
 
     body.append(rect(198.0, leg2_y - 7.2, sw_w, sw_h, fill=SHADE, stroke=INK, sw=0.88, rx=1.0))
-    body.append(text(214.0, leg2_y, "Filled cell (which cells: unstated)", size=8.0, fill=GRAY_DARK, anchor="start"))
+    body.append(text(214.0, leg2_y, "Filled cell (illustrative closed metric)", size=8.0, fill=GRAY_DARK, anchor="start"))
 
     # 6. Footer disclaimer rule and three-line note.
     body.append(line(ML, 455.2, W - MR, 455.2, stroke=GRAY_LIGHT, sw=0.85))
     footer_lines = [
         "All clocks, outcomes, and scorecard strips are constructed Lab illustrations for order W-17:",
-        "not a firm record and not an E-9 drill. Station 21 states no calendar year and leaves the",
-        "job-green minute and filled scorecard cells unstated. See the sources in the caption.",
+        "not a firm record and not an E-9 drill. Station 21 states no calendar year and shows",
+        "illustrative closed scorecard cells (tokens, 14-day window, stop drill). See caption.",
     ]
     for i, fl in enumerate(footer_lines):
         body.append(text(ML, 465.5 + i * 9.5, fl, size=8.0, style="italic", fill=GRAY_DARK, anchor="start"))

@@ -277,7 +277,7 @@ def draw() -> str:
         ry_mid = code_y + (i + 0.5) * row_step
         if i > 0:
             sep_y = code_y + i * row_step
-            body.append(line(code_x + 6.0, sep_y, code_x + code_w - 6.0, sep_y, stroke=GRAY_LIGHT, sw=0.75))
+            body.append(line(code_x + 6.0, sep_y, code_x + code_w - 6.0, sep_y, stroke=GRAY_LIGHT, sw=0.85))
         body.append(text(code_x + 9.0, ry_mid + 2.8, key, size=8.0, weight="bold", fill=GRAY_DARK, anchor="start"))
         body.append(text(code_x + 58.5, ry_mid + 2.8, val, size=8.1, fill=INK, anchor="start"))
 
@@ -300,8 +300,8 @@ def draw() -> str:
         else:
             body.append(rect(ref_x, pill_y, ref_w, ref_h, fill=PAPER, stroke="none", sw=0))
             body.append(rect(ref_x, pill_y, 5.4, ref_h, fill=TINT, stroke="none", sw=0))
-            body.extend(clip_diag_hatch(ref_x, pill_y, 5.4, ref_h, step=5.2, slope=1, stroke=GRAY_DARK, sw=0.75))
-            body.append(line(ref_x + 5.4, pill_y, ref_x + 5.4, pill_y + ref_h, stroke=GRAY_DARK, sw=0.75))
+            body.extend(clip_diag_hatch(ref_x, pill_y, 5.4, ref_h, step=5.2, slope=1, stroke=GRAY_DARK, sw=0.85))
+            body.append(line(ref_x + 5.4, pill_y, ref_x + 5.4, pill_y + ref_h, stroke=GRAY_DARK, sw=0.85))
             body.append(rect(ref_x, pill_y, ref_w, ref_h, fill="none", stroke=GRAY_DARK, sw=0.80))
             lbl_weight = "normal"
         body.append(text(ref_x + 10.0, ry_mid + 2.7, target_lbl, size=8.0, weight=lbl_weight, fill=INK, anchor="start"))
@@ -356,7 +356,7 @@ def draw() -> str:
     body.append(text(col_own_x, hdr2_y, "Owner field", size=8.0, weight="bold", fill=GRAY_DARK, anchor="start"))
     body.append(text(col_cnt_x, hdr2_y, "Count", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
     body.append(text(col_chk_cx, hdr2_y, "Tool check result", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
-    body.append(line(card_x, hdr2_y + 3.8, card_x + card_w, hdr2_y + 3.8, stroke=GRAY_DARK, sw=0.75))
+    body.append(line(card_x, hdr2_y + 3.8, card_x + card_w, hdr2_y + 3.8, stroke=GRAY_DARK, sw=0.85))
 
     owner_rows = [
         ("src/billing/", "billing-lead", "1", "one owner: valid", "valid"),
@@ -376,7 +376,7 @@ def draw() -> str:
         if status == "valid":
             body.append(rect(card_x, ry, card_w, r2_h, fill=PAPER, stroke=GRAY_DARK, sw=0.80))
             # Single solid ACCENT vertical bar = 1 accountable owner
-            body.append(rect(card_x, ry, 5.2, r2_h, fill=ACCENT, stroke=INK, sw=0.75))
+            body.append(rect(card_x, ry, 5.2, r2_h, fill=ACCENT, stroke=INK, sw=0.85))
             body.append(text(col_dir_x, ym + 2.9, dirpath, size=8.2, weight="bold", fill=INK, anchor="start"))
             body.append(text(col_own_x, ym + 2.9, owner_txt, size=8.1, fill=INK, anchor="start"))
             body.append(text(col_cnt_x, ym + 2.9, count_txt, size=8.4, weight="bold", fill=ACCENT, anchor="middle"))
@@ -389,8 +389,8 @@ def draw() -> str:
             # Dashed bold INK row frame = missing owner
             body.append(rect(card_x, ry, card_w, r2_h, fill=PAPER, stroke=INK, sw=1.15, dash="3.8,2.2"))
             # Hollow diagonal-hatched vertical strip = 0 owners
-            body.append(rect(card_x, ry, 7.6, r2_h, fill=PAPER, stroke=INK, sw=0.75))
-            body.extend(clip_diag_hatch(card_x, ry, 7.6, r2_h, step=5.0, slope=1, stroke=GRAY_DARK, sw=0.75))
+            body.append(rect(card_x, ry, 7.6, r2_h, fill=PAPER, stroke=INK, sw=0.85))
+            body.extend(clip_diag_hatch(card_x, ry, 7.6, r2_h, step=5.0, slope=1, stroke=GRAY_DARK, sw=0.85))
             body.append(text(col_dir_x, ym + 2.9, dirpath, size=8.2, weight="bold", fill=INK, anchor="start"))
             body.append(text(col_own_x, ym + 2.9, owner_txt, size=8.1, style="italic", fill=GRAY_DARK, anchor="start"))
             body.append(text(col_cnt_x, ym + 2.9, count_txt, size=8.4, weight="bold", fill=INK, anchor="middle"))
@@ -411,7 +411,7 @@ def draw() -> str:
             body.append(text(col_cnt_x, ym + 2.9, count_txt, size=8.4, weight="bold", fill=INK, anchor="middle"))
             # Stark double-bordered PAPER badge with overlapping twin circles
             body.append(rect(pill_x, by, pill_w, badge_h, fill=PAPER, stroke=INK, sw=1.20, rx=2.5))
-            body.append(rect(pill_x + 2.2, by + 2.2, pill_w - 4.4, badge_h - 4.4, fill="none", stroke=INK, sw=0.75, rx=1.2))
+            body.append(rect(pill_x + 2.2, by + 2.2, pill_w - 4.4, badge_h - 4.4, fill="none", stroke=INK, sw=0.85, rx=1.2))
             body.extend(icon_twin_circles(pill_x + 12.2, ym, r=2.65, stroke=INK, sw=0.90))
             body.append(text(pill_x + 21.5, ym + 2.8, badge_txt, size=8.0, weight="bold", fill=INK, anchor="start"))
 
@@ -458,7 +458,7 @@ def draw() -> str:
     body.append(text(t_dir_x + 8.0, hdr3_y, "Directory", size=8.0, weight="bold", fill=GRAY_DARK, anchor="start"))
     body.append(text(t_fast_x + t_fast_w / 2.0, hdr3_y, "Fast lane (on edit)", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
     body.append(text(t_full_x + t_full_w / 2.0, hdr3_y, "Full lane (before merge)", size=8.0, weight="bold", fill=GRAY_DARK, anchor="middle"))
-    body.append(line(t_dir_x, hdr3_y + 3.6, right - 9.0, hdr3_y + 3.6, stroke=GRAY_LIGHT, sw=0.75))
+    body.append(line(t_dir_x, hdr3_y + 3.6, right - 9.0, hdr3_y + 3.6, stroke=GRAY_LIGHT, sw=0.85))
 
     test_rows = [
         ("src/billing/", "billing-unit", "billing-integration"),
@@ -529,7 +529,7 @@ def draw() -> str:
         ym = g_y + (i + 0.5) * g_step
         if i > 0:
             sy = g_y + i * g_step
-            body.append(line(g_left_x + 7.0, sy, g_left_x + g_left_w - 7.0, sy, stroke=GRAY_LIGHT, sw=0.75))
+            body.append(line(g_left_x + 7.0, sy, g_left_x + g_left_w - 7.0, sy, stroke=GRAY_LIGHT, sw=0.85))
         body.append(text(g_left_x + 10.0, ym + 2.8, k, size=8.0, weight="bold", fill=GRAY_DARK, anchor="start"))
         body.append(
             text(
@@ -546,11 +546,11 @@ def draw() -> str:
     # Caution policy card with top/bottom diagonal vector hatch strips
     band_h = 6.2
     body.append(rect(g_right_x, g_y, g_right_w, g_h, fill=PAPER, stroke=INK, sw=1.20))
-    body.append(rect(g_right_x, g_y, g_right_w, band_h, fill=TINT, stroke=INK, sw=0.75))
-    body.extend(clip_diag_hatch(g_right_x, g_y, g_right_w, band_h, step=5.6, slope=1, stroke=GRAY_DARK, sw=0.75))
-    body.append(rect(g_right_x, g_y + g_h - band_h, g_right_w, band_h, fill=TINT, stroke=INK, sw=0.75))
+    body.append(rect(g_right_x, g_y, g_right_w, band_h, fill=TINT, stroke=INK, sw=0.85))
+    body.extend(clip_diag_hatch(g_right_x, g_y, g_right_w, band_h, step=5.6, slope=1, stroke=GRAY_DARK, sw=0.85))
+    body.append(rect(g_right_x, g_y + g_h - band_h, g_right_w, band_h, fill=TINT, stroke=INK, sw=0.85))
     body.extend(
-        clip_diag_hatch(g_right_x, g_y + g_h - band_h, g_right_w, band_h, step=5.6, slope=1, stroke=GRAY_DARK, sw=0.75)
+        clip_diag_hatch(g_right_x, g_y + g_h - band_h, g_right_w, band_h, step=5.6, slope=1, stroke=GRAY_DARK, sw=0.85)
     )
     gcx = g_right_x + g_right_w / 2.0
     body.extend(icon_barred_circle(gcx, g_y + 15.0, r=4.4, stroke=INK, sw=1.15))
@@ -559,7 +559,7 @@ def draw() -> str:
 
     # ── Compact monochrome-safe legend and footer note ───────────────────────
     leg_rule_y = p4_y + p4_h + 8.0
-    body.append(line(mx, leg_rule_y, right, leg_rule_y, stroke=GRAY_LIGHT, sw=0.75))
+    body.append(line(mx, leg_rule_y, right, leg_rule_y, stroke=GRAY_LIGHT, sw=0.85))
 
     ly = leg_rule_y + 6.0
     sh = 9.0
@@ -567,13 +567,13 @@ def draw() -> str:
 
     # 1. Valid single owner
     x1 = mx + 1.0
-    body.append(rect(x1, ly, 4.8, sh, fill=ACCENT, stroke=INK, sw=0.75))
+    body.append(rect(x1, ly, 4.8, sh, fill=ACCENT, stroke=INK, sw=0.85))
     body.append(text(x1 + 9.2, lbase, "Valid (1 owner)", size=8.0, fill=INK, anchor="start"))
 
     # 2. No owner defect
     x2 = mx + 86.0
     body.append(rect(x2, ly, 7.6, sh, fill=PAPER, stroke=INK, sw=0.80, dash="2.4,1.4"))
-    body.extend(clip_diag_hatch(x2, ly, 7.6, sh, step=5.0, slope=1, stroke=GRAY_DARK, sw=0.75))
+    body.extend(clip_diag_hatch(x2, ly, 7.6, sh, step=5.0, slope=1, stroke=GRAY_DARK, sw=0.85))
     body.append(text(x2 + 12.0, lbase, "No owner (defect)", size=8.0, fill=INK, anchor="start"))
 
     # 3. Two owners defect
@@ -584,8 +584,8 @@ def draw() -> str:
 
     # 4. Generated zone
     x4 = mx + 286.0
-    body.append(rect(x4, ly, 10.5, sh, fill=TINT, stroke=INK, sw=0.75))
-    body.extend(clip_diag_hatch(x4, ly, 10.5, sh, step=5.2, slope=1, stroke=GRAY_DARK, sw=0.75))
+    body.append(rect(x4, ly, 10.5, sh, fill=TINT, stroke=INK, sw=0.85))
+    body.extend(clip_diag_hatch(x4, ly, 10.5, sh, step=5.2, slope=1, stroke=GRAY_DARK, sw=0.85))
     body.append(text(x4 + 14.8, lbase, "Generated zone", size=8.0, fill=INK, anchor="start"))
 
     # Two-line explanatory footer note

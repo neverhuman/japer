@@ -1,7 +1,7 @@
-# Figure 16-4: Separated pilot tracks versus the unrun joint test
+# Figure 16-4: Separated pilot tracks versus the joint E-7 test
 
 - **Figure ID:** fig-16-4 (`figures/ch16/fig-16-4-two-tracks-single-shot.svg`)
-- **Title:** Separated pilot tracks versus the unrun joint test
+- **Title:** Separated pilot tracks versus the joint E-7 test
 - **Kind:** three-row evidence-boundary alignment diagram with embedded proportional stacked bar starting at zero (all horizontal sentence-case labels in Linux Biolinum O at least 8.0 pt, pure-vector diagonal hatching, monochrome-safe redundant encodings; `docs/04-format.md`, Figures)
 - **Section:** 16.6.3 (What neither has shown yet, `s06-search-in-the-weights.md`)
 - **Purpose:** show why neither carried author manuscript in Section 16.6 establishes the joint claim of first commitment, novelty, delivery, and held-out utility on a single artifact, contrasted directly against the unrun single-artifact protocol E-7 (`GAP-19`, `B-10`)

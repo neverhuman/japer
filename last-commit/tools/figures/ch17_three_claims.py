@@ -455,7 +455,7 @@ def draw() -> str:
         text(
             rib_x + 15.8,
             rib_y + 12.7,
-            "Joint test: not run",
+            "Pilot: Fig. 17-5",
             size=8.0,
             weight="bold",
             fill=INK,
@@ -765,7 +765,7 @@ def draw() -> str:
         text(
             jtxt_x,
             ban_y + 16.2,
-            "Joint claim on one committed artifact: E-7 not run",
+            "Joint test on one committed artifact (4-arm pilot: Fig. 17-5)",
             size=8.4,
             weight="bold",
             fill=INK,
@@ -776,7 +776,7 @@ def draw() -> str:
         text(
             jtxt_x,
             ban_y + 28.0,
-            "No independent replay on record; separate pilots never test the same bytes.",
+            "Human arm and replay stay open; separate tracks never test the same bytes.",
             size=8.0,
             fill=GRAY_DARK,
             anchor="start",

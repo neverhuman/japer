@@ -59,7 +59,7 @@ TIMES = "\u00d7"
 FIG_ID = "fig-08-6"
 TITLE = "Experiment E-2 planner-by-worker design"
 DISPLAY_TITLE = "Experiment E-2: planner by worker"
-DISPLAY_SUBTITLE = "Factorial protocol design and single-agent control; zero results recorded"
+DISPLAY_SUBTITLE = "Factorial protocol design and control (60-run pilot in Fig. 8-7)"
 
 CAPTION = (
     "Figure 8-6. Design of experiment E-2: two planner tiers crossed with "
@@ -250,7 +250,7 @@ def draw() -> str:
         text(
             rib_x + 17.6,
             rib_y + rib_h / 2.0 + 2.7,
-            "Protocol only: not run",
+            "Design (see Fig. 8-7)",
             size=8.0,
             weight="bold",
             fill=INK,
@@ -271,7 +271,7 @@ def draw() -> str:
     body.append(rect(lx1, sw_y, sw_w, sw_h, fill=PAPER, stroke="none", sw=0))
     body.extend(clip_diag_hatch(lx1, sw_y, sw_w, sw_h, step=5.0, slope=1, stroke=GRAY_LIGHT, sw=0.85))
     body.append(rect(lx1, sw_y, sw_w, sw_h, fill="none", stroke=GRAY_DARK, sw=0.90))
-    body.append(text(lx1 + sw_w + 4.8, leg_ty, "Pending cell (unrun)", size=8.0, fill=INK, anchor="start"))
+    body.append(text(lx1 + sw_w + 4.8, leg_ty, "Design cell (see Fig. 8-7)", size=8.0, fill=INK, anchor="start"))
 
     # Item 2: opposing hatch + double accent/ink border + diamond = T-03 target cell
     lx2 = 122.0
@@ -587,7 +587,7 @@ def draw() -> str:
         text(
             val_x,
             sb_y + 25.0,
-            "Protocol E-2 is not run; zero cells hold results. A null outcome also settles the question.",
+            "Pre-collection design (60-run pilot in Fig. 8-7; matched-spend cohort open).",
             size=8.0,
             fill=INK,
             anchor="start",
