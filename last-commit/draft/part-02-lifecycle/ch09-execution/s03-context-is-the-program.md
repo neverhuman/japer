@@ -12,19 +12,19 @@ Omnibus repository handbooks fill the fixed base of every turn with rules irrele
 
 ### Maps Beat Prose {#sec-9-3-3}
 
-Structured owner maps and test maps outperform narrative path guides. A lookup table stays compact, drops synonym ambiguity, and ties straight to the directory tree so lint fails when files move, unlike prose tutorials that drift quietly [@jankurai-standard]. <!-- R-JK-17 --> Both map types also anchor the compact context pack shown in the constructed station after Section 9.9. <!-- index: owner map; test map -->
+Structured owner maps and test maps outperform narrative path guides. A lookup table stays compact, drops synonym ambiguity, and ties straight to the directory tree so your lint fails when files move, unlike prose tutorials that drift quietly [@jankurai-standard]. <!-- R-JK-17 --> Those lookup maps stay compact enough for every turn while feeding the constructed station you examine after Section 9.9. <!-- index: owner map; test map -->
 
 ### Retrieval and Progressive Disclosure {#sec-9-3-4}
 
-Spend the window in slices through scoped search and map lookups so secondary detail arrives when a step calls for it. Call that pattern *progressive disclosure*{.def}: loading task detail on demand instead of stuffing the opening window. The term goes back at least to 1982, when the Xerox Star designers used and defined it as "hiding complexity until it is needed" [@smith1982, p. 262]. <!-- L-63 --> Applying that interface rule to agent context loading is this book's extension. Watch the opposite edge, context starvation: withholding a cross-module invariant forces extra search turns that burn more tokens than preloading, and retrieval falters wherever directory naming is inconsistent. <!-- index: progressive disclosure; Smith, David Canfield; Xerox Star -->
+Spend the window in slices through scoped search and map lookups so secondary detail arrives when a step calls for it. Call that pattern *progressive disclosure*{.def}, loading task detail on demand instead of stuffing the opening window. The term goes back at least to 1982, when the Xerox Star designers used and defined it as "hiding complexity until it is needed" [@smith1982, p. 262]. <!-- L-63 --> Applying that interface rule to agent context loading is this book's extension. Watch the opposite edge, context starvation, because withholding a cross-module invariant forces extra search turns that burn more tokens than preloading, and retrieval falters wherever directory naming is inconsistent. <!-- index: progressive disclosure; Smith, David Canfield; Xerox Star -->
 
 ### Managing the Window over a Long Task {#sec-9-3-5}
 
-Multi-step loops quickly flood the window with test logs and raw file reads, forcing truncation, disk offloading, or lossy compaction. Pin structural invariants, namely the baseline commit, contract excerpt, and active authority grant, as non-evictable entries. Log every compaction cut with what dropped and at which turn, because a summary that strips the baseline silently rewrites the task world. <!-- index: compaction -->
+Multi-step loops quickly flood the window with test logs and raw file reads, forcing truncation, disk offloading, or lossy compaction. Pin structural invariants, namely the baseline commit, contract excerpt, and active authority grant, as non-evictable entries. Log every compaction cut with what dropped and at which turn, because a summary that strips the baseline silently rewrites the world you assigned. <!-- index: compaction -->
 
 ### Memory, and What Should Not Be Remembered {#sec-9-3-6}
 
-Separate within-task context from cross-task memory. Apply a strict exclusion list to memory: exclude secrets, one-time credentials, raw bodies of untrusted external text, and unverified guesses from failed attempts. If a fact is unneeded for resuming the leaf or unqualified as governed canon, drop it at exit. Table 9-1 contrasts all five context layers by lifecycle cost and cut boundary. <!-- spine --> <!-- index: memory; Table 9-1 -->
+Separate within-task context from cross-task memory. Apply a strict exclusion list to memory by dropping secrets, one-time credentials, raw bodies of untrusted external text, and unverified guesses from failed attempts. If you do not need a fact to resume the leaf and it lacks governed canon status, drop it at exit. Table 9-1 contrasts all five context layers by lifecycle cost and cut boundary. <!-- spine --> <!-- index: memory; Table 9-1 -->
 
 Table: Table 9-1. Five context layers compared by load time, reread cost, cut rule, and retention boundary.
 

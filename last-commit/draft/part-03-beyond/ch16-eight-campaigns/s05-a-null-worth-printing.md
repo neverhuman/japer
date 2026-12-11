@@ -1,6 +1,6 @@
 ## A Null Worth Printing {#sec-16-5}
 
-This shortest campaign section anchors the book's discipline. A bounded search spent its full budget and kept the starting baseline. <!-- R-OT-06 -->
+A bounded search that spends its full budget and keeps the starting baseline belongs on the same footing as any win. <!-- R-OT-06 -->
 
 ### Three Hundred Fifty-Six Formulas and No Winner {#sec-16-5-1}
 

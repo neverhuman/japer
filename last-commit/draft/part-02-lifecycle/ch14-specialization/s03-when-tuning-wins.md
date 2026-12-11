@@ -10,11 +10,11 @@ Walk the escalation ladder in strict order because each rung drives reversal cos
 
 ### Volume, Stability, and Privacy as Reasons {#sec-14-3-2}
 
-Repeating bulky style instructions across every leaf call burns input tokens continuously, even when prompt caching softens part of the bill. Tuning counters that recurring prefix tax once sustained volume spreads fixed GPU and training spend beneath hosted per-leaf rates. Three drivers justify a trial, namely heavy routine traffic, durable repository conventions, and residency mandates blocking outside APIs. Air-gapped embedded firmware groups trigger the privacy driver at modest volume because external endpoints remain off limits. Fast-shifting web interfaces rarely clear the stability bar before adapters fall behind.
+Repeating bulky style instructions across every leaf call burns input tokens continuously, even when prompt caching softens part of the bill. Tuning counters that recurring prefix tax once sustained volume spreads fixed GPU and training spend beneath hosted per-leaf rates. Heavy routine traffic, durable repository conventions, and residency mandates blocking outside APIs form the three credible drivers for a trial. Air-gapped embedded firmware groups trigger the privacy driver at modest volume because external endpoints remain off limits. Fast-shifting web interfaces rarely clear the stability bar before adapters fall behind.
 
 ### The Half-Life of a Tune {#sec-14-3-3}
 
-Repository edits age a trained checkpoint silently in the background. A developer adapts immediately after code review cites a revised policy, whereas tuned weights keep emitting retired error payloads until you retrain and requalify them. Weekly tax-calculation schema churn stales an adapter faster than a prompt fragment drifts, and I avoid tuning any interface whose contract changes monthly [AUTHOR: approve]. Treat weights strictly as behavioral priors so your live repository contract and permission gate always outrank parameter habits. <!-- index: policy override; Questions to Ask -->
+Repository edits age a trained checkpoint silently in the background. A developer adapts immediately after code review cites a revised policy, whereas tuned weights keep emitting retired error payloads until you retrain and requalify them. Weekly tax-calculation schema churn outpaces an adapter faster than a prompt fragment drifts, and I avoid tuning any interface whose contract changes monthly [AUTHOR: approve]. Treat weights strictly as behavioral priors so your live repository contract and permission gate always outrank parameter habits. <!-- index: policy override; Questions to Ask -->
 
 > **Questions to Ask.** Before tuning any model:
 >

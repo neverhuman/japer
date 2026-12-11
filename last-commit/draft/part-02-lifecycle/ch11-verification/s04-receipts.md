@@ -4,7 +4,7 @@ Rung labels carry zero enforcement power until your gate confirms that the exact
 
 ### What a Receipt Binds: Check, Revision, Result, Identity {#sec-11-4-1}
 
-A *receipt*{.def} is a stored, checkable record that a named check ran on a named revision with a named result. <!-- spine --> As Figure 11-3's right panel illustrates, one record locks four fields together for replay tracing. It binds check identity with digest, target commit SHA, outcome with log hash and executed case count, and pinned verifier key. Drop one field and attribution snaps. Omit the commit revision on a webhook signature-expiry parser, and yesterday's green console output silently attaches itself after a broken force-push. <!-- illustrative --> Below sits a nine-line YAML template built solely from placeholder tokens. <!-- illustrative --> <!-- index: receipts; provenance -->
+Chapter 2 defines a *receipt*{.def} at the stage boundary, and a verification gate puts that definition to work by binding hash-checked test outputs directly to the exact candidate commit. <!-- spine --> As Figure 11-3's right panel illustrates, one record locks four fields together for replay tracing. It ties check identity with its digest, target commit SHA, execution outcome with output log hash and executed case count, and pinned verifier key. Drop one field and attribution snaps. Omit the commit revision on a webhook signature-expiry parser, and yesterday's green console output silently attaches itself after a broken force-push. <!-- illustrative --> Below sits a nine-line YAML template built solely from placeholder tokens. <!-- illustrative --> <!-- index: receipts; provenance -->
 
 ```yaml
 receipt_version: 1

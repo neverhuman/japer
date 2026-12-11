@@ -16,15 +16,15 @@ Diff provenance depends on stamping the context manifest digest beside every can
 
 ### Observability: Traces and Truthful Stops {#sec-9-13-4}
 
-Execution shares deep observability responsibility with Integration. Logging the worker's declared exit separately from the independent check's verdict, alongside observed provider identity, converts silent failures into inspectable records for downstream reviewers and on-call staff. <!-- spine --> <!-- index: Observability -->
+Execution shares deep observability responsibility with Integration. Logging the worker's declared exit separately from the independent check's verdict, alongside observed provider identity, converts silent failures into records reviewers and on-call staff can inspect. <!-- spine --> <!-- index: Observability -->
 
 ### Economics: Context as a Recurring Line Item {#sec-9-13-5}
 
-This book's ledger reports no measured share of spend for context, so no percentage appears here. The cost pressure is structural: active prefix tokens repeat on every turn (Run the Numbers). Over-cutting still backfires: dropping a test map from a 25-turn task saves a small prefix yet burns extra search turns, inflating total input tokens and trace length. <!-- illustrative --> <!-- index: Economics -->
+This book's ledger reports no measured share of spend for context, so no percentage appears here. The cost pressure remains structural because active prefix tokens repeat on every turn (Run the Numbers). Over-cutting still backfires when dropping a test map from a 25-turn task saves a small prefix yet burns extra search turns, inflating total input tokens and trace length. <!-- illustrative --> <!-- index: Economics -->
 
 ### Entropy: Fewer Choices, Shorter Traces {#sec-9-13-6}
 
-Short root pointers, structured owner and test maps, and narrow typed tools trim the variety resolved before each call. Shorter traces inspect faster, though shorter does not automatically mean correct. Because tighter egress adds friction and redaction trims debug detail, balance all six undercurrents explicitly by policy. <!-- spine --> <!-- index: Entropy -->
+Short root pointers, structured owner and test maps, and narrow typed tools trim the variety your worker resolves before each call. Shorter traces inspect faster, though shorter does not automatically mean correct. Because tighter egress adds friction and redaction trims debug detail, balance all six undercurrents explicitly by policy. <!-- spine --> <!-- index: Entropy -->
 
 > **Questions to Ask.** Before leaving a worker alone, ask:
 >

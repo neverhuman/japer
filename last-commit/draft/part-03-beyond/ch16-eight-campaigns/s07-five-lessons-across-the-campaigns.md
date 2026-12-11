@@ -7,7 +7,7 @@ Table: Table 16-3. Eight candidate campaign record groups by class, evaluator ti
 | Candidate record | Class and mark | Tier | Control | Reported outcome (unpooled) | Status or gate |
 | ---------------------- | --------------------------- | ------------- | ----------------------------- | -------------------------------------- | ------------------------------- |
 | 1. Hand-tool evolution | Carried, verified 0/4 | Screen | Fresh start 59.6 (non-random) | 75.5 pooled (296,400 evals), 0/4 prior | Unbuilt, A-09, A-18, A-20 |
-| 2. Fluid-screen search | Carried, p recomputed | Screen | Equal-budget random | Lane A 8/8, repaired lane missed | Dry screen, A-18, A-20 |
+| 2. Fluid-screen search | Carried, recount + p | Screen | Equal-budget random | C1: 8/8 at 768,384/arm, C2: 0/10 (-0.805) at 450/arm | Unpooled, dry screen, A-18, A-20 |
 | 3. EEG adaptive fusion | Carried corporate report | Report | Gradient-boosted 0.9008 | 1/7 tables, +6.3% ens., +7.0% evolved | Mock stub, self-run, A-08, A-20 |
 | 4. Data compiler | Verified v3, carried v4 | Screen or dev | Baselines (29/33 exposed) | +0.5 to +3.4 TS, 6 panels (1 diag.) | HOLD under v4 bar (E-8) |
 | 5. Speech recognizer | Verified README, carried | Screen, live | Streaming baseline (deferred) | Missed registered edit gates | Owner decision release, A-20 |
@@ -17,7 +17,7 @@ Table: Table 16-3. Eight candidate campaign record groups by class, evaluator ti
 
 ### The Control Decides {#sec-16-7-1}
 
-Without an equal-budget random control, both fluid-screen lanes read like plausible updates. Paired with matched random search, that same run splits into two opposite verdicts [@bergstra2012]. <!-- R-OT-05 --> Keep your comparator locked to fields five and six. Borrowing another task's denominator breaks both readings.
+Without an equal-budget random control, both fluid-screen campaigns read like plausible updates. Tested against matched random search inside their own budgets, Campaign 1 wins all 8 pairs while Campaign 2's repaired screen loses all 10 [@bergstra2012]. <!-- R-OT-05 --> Keep your comparator locked to fields five and six, and never borrow another campaign's denominator or pool across distinct budgets.
 
 ### The Evaluator's Tier Bounds the Claim {#sec-16-7-2}
 
@@ -29,7 +29,7 @@ Treat a warm start as a baseline, never as a universal law. Inside the unread, c
 
 ### A Null Is an Asset {#sec-16-7-4}
 
-Retaining the baseline across 356 feature formulas protects future budgets and counters file-drawer bias [A-21] [@rosenthal1979]. <!-- R-OT-06 --> I read a held negative result as a finished asset, because a record that prints only winning lanes has already pooled by omission [DECISION: D-17] [AUTHOR: approve]. <!-- spine --> Executives often ask you for one hit-rate KPI. Yet averaging a null, a screen, and a hold copies merging preclinical assays with shelved biotech drugs into one recovery rate. Hand them the table instead.
+Retaining the baseline across 356 feature formulas protects future budgets and counters file-drawer bias [A-21] [@rosenthal1979]. <!-- R-OT-06 --> I read a held negative result as a finished asset, because a record that prints only winning campaigns has already pooled by omission [DECISION: D-17] [AUTHOR: approve]. <!-- spine --> Executives often ask you for one hit-rate KPI. Yet averaging a null, a screen, and a hold copies merging preclinical assays with shelved biotech drugs into one recovery rate. Hand them the table instead.
 
 ### Rights Travel with the Artifact {#sec-16-7-5}
 

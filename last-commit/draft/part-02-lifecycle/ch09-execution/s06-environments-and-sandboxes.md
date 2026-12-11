@@ -4,11 +4,11 @@ Prompts ask for restraint. Execution environments hold boundaries firm when inst
 
 ### One Worktree per Task {#sec-9-6-1}
 
-Per-attempt Git worktrees and branches separate parallel edits and shield the main checkout. Admiralty's opt-in `trusted_local` profile combines isolated worktrees and commit trailers (`Agent-Task`, `Agent-Model`, `Agent-Session`) with detached verification, serialized merges, and exit-revoked per-run tools [@admiralty-harness]. <!-- R-AD-03 --> That's version-control hygiene while sharing the host kernel, user ID, environment variables, and sockets. <!-- R-AD-03 --> <!-- index: Git worktree; trusted_local -->
+Per-attempt Git worktrees and branches separate parallel edits and shield the main checkout. Admiralty's opt-in `trusted_local` profile combines isolated worktrees and commit trailers (`Agent-Task`, `Agent-Model`, `Agent-Session`) with detached verification, serialized merges, and exit-revoked per-run tools [@admiralty-harness]. <!-- R-AD-03 --> Worktrees deliver version-control hygiene while still sharing your host kernel, user ID, environment variables, and sockets with every local process on the machine. <!-- R-AD-03 --> <!-- index: Git worktree; trusted_local -->
 
 ### Designing for Blast Radius {#sec-9-6-2}
 
-Start from the tightest blast radius the order needs, assuming untrusted text in issues, fixtures, or dependencies may steer shell calls. A CSV-parser worker inside one worktree keeps the main branch clean, yet outer boundaries are what block reading host keys or opening outbound sockets. <!-- illustrative --> Each ring expands what one mistaken call can reach (Figure 9-3). <!-- index: sandbox; blast radius; Figure 9-3 -->
+Start from the tightest blast radius your order needs, assuming untrusted text in issues, fixtures, or dependencies may steer shell calls. A CSV-parser worker inside one worktree keeps your main branch clean, yet outer boundaries are what block reading host keys or opening outbound sockets. <!-- illustrative --> Each ring expands what one mistaken call can reach (Figure 9-3). <!-- index: sandbox; blast radius; Figure 9-3 -->
 
 ![Figure 9-3. Nested blast-radius rings separating a task worktree from host and production surfaces.](../figures/ch09/fig-09-3-blast-radius-rings.svg){#fig-9-3 alt="Four nested rounded rectangles representing execution blast-radius rings from innermost to outermost. Ring 1, outlined heavily in the accent color, is Task Git worktree, holding one isolated checkout and branch per attempt. Ring 2, with a solid gray border, is Scoped tools and local verification, showing per-run credentials revoked on exit and a detached check lane. A bracket beneath Rings 1 and 2 notes that a worktree-only trusted_local profile stops at Ring 2. Ring 3, shaded light gray with a dashed border, is Process boundary, such as a jail, container, or microVM, bounding the host filesystem, kernel calls, privilege escalation, and resource limits, failing closed on denial. Ring 4, hatched diagonally with a dotted border, is Network, secrets, and production, covering egress, shared credentials, live queues, and deploys, kept outside worker reach unless separately gated. A horizontal arrow along the bottom indicates wider blast radius moving outward."}
 
@@ -29,7 +29,7 @@ Table: Table 9-3. Single-worker isolation profiles compared by blast-radius ring
 | Folder jail or OCI container | Rings 1 to 3 (design) | Kernel limits, fail closed | Body design or Phase 3 |
 | Verified microVM runner | Rings 1 to 3 (gated 4) | Denies unverified selectors | Admission target, pending |
 
-> **Engine Room.** Admiralty, 0.1.0 source preview, revision 56e97250b487, read December 10 and 11, 2026 [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
+> **Engine Room.** Read on December 10 and December 11, 2026 against commit `56e97250b487` of the `0.1.0` Admiralty source preview [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
 >
 > **What it is.** Reference harness and fleet controller, opt-in under `trusted_local` [DECISION: D-13]. <!-- R-AD-03 -->
 >

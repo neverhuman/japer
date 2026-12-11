@@ -4,15 +4,15 @@ Five pre-flight gates stop premature training because weight tuning magnifies we
 
 ### Have Context and Harness Changes Been Exhausted First? {#sec-14-2-1}
 
-Classical model pipelines verify feature freshness first, whereas agent specialization checks harness maturity first. Confirm that updated documentation, retrieved examples, clean tool schemas, and explicit stop rules stall on your eval suite before altering weights.
+Classical model pipelines verify feature freshness first, whereas agent specialization checks harness maturity first. Confirm that updated documentation, retrieved examples, clean tool schemas, and explicit stop rules stall on your eval suite before altering weights. Skipping that check bakes prompt and tool flaws straight into model weights.
 
 ### Is There Enough Accepted, Rights-Cleared Work to Train On? {#sec-14-2-2}
 
-Training demands verified, rights-cleared coding episodes instead of raw chat transcripts. If your ledger-reconciliation repository lacks third-party contractor trace grants, you'll pause right here because muddled provenance voids every downstream checkpoint. <!-- B-07 -->
+Training demands verified, rights-cleared coding episodes instead of raw chat transcripts. If your ledger-reconciliation repository lacks third-party contractor trace grants, you'll pause right here because muddled provenance voids every downstream checkpoint. <!-- B-07 --> Keep failed retries beside passing fixes only when independent receipts separate real repairs from noise.
 
 ### Which Base Model, at What Size and License, Can the Team Run? {#sec-14-2-3}
 
-Match total weight memory, active per-token compute, effective context window, and license duties to hardware your organization controls. Every term governing internal redistribution and commercial output applies to the tuned descendant.
+Match total weight memory, active per-token compute, effective context window, and license duties to hardware your organization controls. Every term governing internal redistribution and commercial output applies to the tuned descendant. Oversizing a checkpoint forces aggressive quantization or multi-node serving before you establish quality.
 
 ### What Result, Fixed in Advance, Would Let the Model Take Traffic? {#sec-14-2-4}
 

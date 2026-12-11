@@ -4,7 +4,7 @@ Checking an agent's output helps only outside its trust boundary. Shared credent
 
 ### Verifier Compromise {#sec-19-9-1}
 
-Extending the verification chapter's oracle failure modes, an identity or toolchain compromise merges judge and doer into one party (Principle 7). <!-- spine --> Thompson's 1983 lecture (published August 1984) showed a subverted compiler compromises checks built with it, and this book extends that lesson to agent verifiers [@thompson1984]. <!-- L-Ch19-4 --> In Jeryu's phase 0 document, one shared service account keeps logs from separating `Jarvi` from a coding session [@jeryu-agent-forge]. <!-- R-JY-09 R-OT-01 --> Auditing verifiers still terminates at a trust anchor you periodically re-check.
+Extending the verification chapter's oracle failure modes, an identity or toolchain compromise merges judge and doer into one party under Principle 7. <!-- spine --> Thompson's 1983 lecture (published August 1984) showed a subverted compiler compromises checks built with it, and this book extends that lesson to agent verifiers [@thompson1984]. <!-- L-Ch19-4 --> In Jeryu's phase 0 document, one shared service account keeps logs from separating `Jarvi` from a coding session [@jeryu-agent-forge]. <!-- R-JY-09 R-OT-01 --> Every verifier audit still terminates at a root trust anchor that your team has to inspect and re-check periodically.
 
 ### Independent Paths {#sec-19-9-2}
 

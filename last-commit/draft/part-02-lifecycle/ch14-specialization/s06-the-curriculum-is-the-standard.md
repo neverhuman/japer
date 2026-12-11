@@ -8,7 +8,9 @@ Start with tagged snapshots of repositories that conform to your current canon. 
 
 ### Accepted Trajectories {#sec-14-6-2}
 
-Static snapshots reveal finished shape yet hide how to recover from a failing build. Executable coding trajectories fill that gap by recording reads, searches, edits, command diagnostics, repair turns, and truthful stops. Peer-reviewed Python benchmarks illustrate synthetic and executable collection at small-repo scope, as SWE-smith constructs synthetic test-breaking bugs at scale [@yang2025-swesmith] and SWE-Gym gathers executable interactive trajectories inside containerized Python tasks [@pan2024-swegym] [VERIFY]. <!-- X-20 --> Both cover Python suites and establish zero results for private canonical estates [VERIFY]. <!-- X-20 --> Include right abstentions in your own mix, because an episode that halts cleanly over an ambiguous tax-jurisdiction field teaches restraint better than a forced patch. Slice long runs at tool-state boundaries while keeping the failing traceback attached so every recovery stays grounded.
+Static snapshots reveal finished shape yet hide how to recover from a failing build. Executable coding trajectories fill that gap by recording reads, searches, edits, command diagnostics, repair turns, and truthful stops. Peer-reviewed Python benchmarks illustrate synthetic and executable collection at small-repo scope, as SWE-smith constructs synthetic test-breaking bugs at scale [@yang2025-swesmith] and SWE-Gym gathers executable interactive trajectories inside containerized Python tasks [@pan2024-swegym] [VERIFY]. <!-- X-20 --> Both cover Python suites and establish zero results for private canonical estates [VERIFY]. <!-- X-20 -->
+
+Include valid abstentions in your own mix, because an episode that halts cleanly over an ambiguous tax-jurisdiction field teaches restraint better than a forced patch. Slice long runs at tool-state boundaries while keeping the failing traceback attached so every recovery stays grounded.
 
 ### Rights, Deduplication, Leakage {#sec-14-6-3}
 

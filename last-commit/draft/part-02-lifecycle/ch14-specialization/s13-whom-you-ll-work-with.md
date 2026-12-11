@@ -8,4 +8,4 @@ Conventional backend services coordinate upstream with product owners. Agent tun
 
 ### Downstream: Fleet Operators, Finance, Capacity Owners {#sec-14-13-2}
 
-Downstream, you'll hand signed policy bundles to fleet operators, who watch canary dashboards and pull rollback switches when metrics dip. Finance reviews the amortized unit-cost sheet beside hosted invoices to confirm savings cover failed trials. Capacity owners allocate dedicated training bursts and reserved inference GPUs before shadow schedules lock.
+Downstream, you'll hand signed policy bundles to fleet operators, who watch canary dashboards and pull rollback switches when metrics dip. Finance reviews the amortized unit-cost sheet beside hosted invoices to confirm savings cover failed trials. Capacity owners allocate dedicated training bursts and reserved inference GPUs before shadow schedules lock. Clear handoffs across those three roles keep qualified checkpoints from idling on unallocated racks.

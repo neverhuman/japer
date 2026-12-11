@@ -12,7 +12,7 @@ General coding models reserve vast capacity for frameworks your repositories rej
 
 ### What Would Make It True {#sec-14-1-2}
 
-Clean demos on familiar folders fall short of proof. On unseen repository families from a later time window, a tuned checkpoint must beat its base on canonical tasks because tuning cut per-leaf inference entropy instead of memorizing filenames. <!-- E-4 B-09 --> Gains must also beat a named hosted baseline once compute, evaluation, and failed runs enter cost per validated outcome. <!-- E-4 B-09 -->
+Clean demos on familiar folders establish nothing about generalization. On unseen repository families from a later time window, a tuned checkpoint must beat its base on canonical tasks because tuning cut per-leaf inference entropy instead of memorizing filenames. <!-- E-4 B-09 --> Those gains must also clear a named hosted baseline once compute, evaluation, and failed runs enter amortized cost per validated outcome. <!-- E-4 B-09 -->
 
 ### What Would Make It False {#sec-14-1-3}
 

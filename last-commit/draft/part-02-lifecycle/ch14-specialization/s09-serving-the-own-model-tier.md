@@ -12,7 +12,7 @@ Dedicated accelerators cut marginal spend per token and keep proprietary diffs i
 
 ### A Slot at the Bottom of the Ladder {#sec-14-9-3}
 
-Assign a qualified specialist exclusively to tier 0 for narrow, low-blast-radius leaves backed by automated receipts, keeping frontier planners untouched above it. <!-- R-AD-08 --> When a morning batch burst saturates two reserved inference GPUs, your router spills overflow leaves smoothly to the cheapest hosted tier and escalates any failing task upward without stalling the queue. <!-- illustrative --> <!-- index: Engine Room; Failure File -->
+Assign a qualified specialist exclusively to tier 0 for narrow, low-blast-radius leaves backed by automated receipts, keeping frontier planners untouched above it. <!-- R-AD-08 --> When a morning batch burst saturates two reserved inference GPUs, your router spills overflow leaves to the cheapest hosted tier and escalates failing tasks upward without stalling the queue. <!-- illustrative --> <!-- index: Engine Room; Failure File -->
 
 > **Engine Room.** Own-model tier (Admiralty 0.1.0 source preview, rev. `56e97250b487`, read December 10, 2026, with qualification re-read December 11, 2026). <!-- R-AD-08 R-AD-09 -->
 >

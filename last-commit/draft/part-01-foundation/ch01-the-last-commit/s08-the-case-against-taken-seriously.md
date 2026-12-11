@@ -22,15 +22,15 @@ Promotional claims in software regularly outrun measured delivery, and coding ag
 
 ### Why This Book Still Argues for Going Forward, and Under What Conditions {#sec-1-8-5}
 
-Those four objections remain standing. This book moves forward strictly inside four operational conditions, offered as deployment requirements instead of rebuttals or promised speedups. First, one named person answers for every merged change. <!-- spine --> Second, you declare the allowed class of work before delegating it. <!-- spine --> Third, completion checks sit outside the worker's write path, stopping it from altering its judge. <!-- spine --> Fourth, unknown scorecard cells stay visibly blank. <!-- spine --> On order W-17, those rules block unattended runs until station 1's obligations become protected checks. <!-- spine --> I still advocate agentic engineering inside those rails, and I accept that stepping outside them leaves the skeptic right [AUTHOR: approve]. <!-- index: accountability; oracle; conditions; W-17 -->
+Those four objections remain standing. This book proceeds strictly inside four operational gates, offered as stop-or-go rules rather than rebuttals or speedups. First, one named person answers for every merged change, blocking anonymous bot merges. <!-- spine --> Second, you declare the allowed work class beforehand, holding out-of-scope tasks for people. <!-- spine --> Third, completion checks sit outside the worker's write path, stopping it from altering its judge. <!-- spine --> Fourth, unknown scorecard cells stay visibly blank. <!-- spine --> On order W-17, those gates block unattended runs until station 1's obligations become protected checks. <!-- spine --> I still advocate agentic engineering inside those rails, and I accept that stepping outside them leaves the skeptic right [AUTHOR: approve]. <!-- index: accountability; oracle; conditions; W-17 -->
 
-> **Questions to Ask.** Is your team practicing agentic engineering or using agents?
+> **Questions to Ask.** Is your team practicing agentic engineering or using agents? Test one active workflow against six operational criteria:
 >
-> - Which written contract states the outcome before the agent runs?
-> - Does the harness bound reads, writes, and commands instead of sharing a human token?
-> - Does a check separate from the worker verify completion?
-> - Do dashboards measure the customer's clock instead of the job's exit code?
-> - Which named person answers if a machine-written change fails after release?
-> - Can a reviewer inspect the stored verification receipt next month? <!-- spine --> <!-- index: Questions to Ask -->
+> - Before dispatching a worker, can you open a written contract naming outcome, non-goals, and stop rule, or does intent still reside in an improvised prompt?
+> - If an input file held hostile instructions today, would the harness block forbidden writes and credential reads, or does the agent share a personal token?
+> - Which protected check outside the worker's write scope can fail a flawed patch even when the worker's own tests exit green?
+> - On your strictest customer cutoff, does alerting fire on external arrival timing or stop at an internal job status?
+> - When an agent-authored change breaks production overnight, does the commit record name one accountable human owner rather than a tool handle?
+> - Later in the release cycle, can an auditor pull a stored verification receipt tying a check digest to that exact revision rather than a chat screenshot? <!-- spine --> <!-- index: Questions to Ask -->
 
-> **Try It.** Write down the last code change you typed by hand and one sentence explaining why typing beat delegating. Next, pick one spoken or chat request you received this week and split it into separate testable obligations. Circle any ambiguous word, like "once," that you won't guess without the requester's sign-off. <!-- spine --> <!-- index: Try It -->
+> **Try It.** Tomorrow morning, log the last code change you typed by hand and the concrete threshold (narrow blast radius, unfamiliar invariant, or outage urgency) that made typing beat delegating. Next, take one spoken or chat request from this week and split it into distinct testable obligations, naming the protected check that verifies each one. Circle every undefined word, like "once," and record the exact blocking question you will hold open until the requester signs it off. <!-- spine --> <!-- index: Try It -->

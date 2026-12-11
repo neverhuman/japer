@@ -4,8 +4,8 @@ You retain authority over the verification frame. People own the protected oracl
 
 ## Open Problems {#sec-11-open}
 
-- **GAP-02.** Self-reported success: passing checks do not always establish the changed behavior. Paired with blocker `B-01` (independent behavioral acceptance, stopping on any false accept or editable oracle), closed by held-back replay, re-verification agreement, and `E-1` [EXPERIMENT NOT RUN]. <!-- GAP-02 B-01 E-1 -->
-- **GAP-03.** Work with no oracle: judgment-heavy tasks [@metr2026-q4]. Closed by a check the worker can't edit, where feasible. <!-- GAP-03 X-06 -->
+- **GAP-02.** Self-reported success, where green checks alone leave modified behavior unestablished. Paired with blocker `B-01` (independent behavioral acceptance, stopping on any false accept or editable oracle), closed by held-back replay, re-verification agreement, and `E-1` [EXPERIMENT NOT RUN]. <!-- GAP-02 B-01 E-1 -->
+- **GAP-03.** Judgment-heavy work lacking an oracle [@metr2026-q4]. Closed by a check the worker can't edit, where feasible. <!-- GAP-03 X-06 -->
 - **GAP-14.** Span of supervision and comprehension debt [@osmani-agentic-eng]. Closed by counting human attention per validated outcome. <!-- GAP-14 X-01 -->
 
 ## Half-Life {#sec-11-halflife}
@@ -14,7 +14,7 @@ You retain authority over the verification frame. People own the protected oracl
 
 ## Conclusion {#sec-11-conclusion}
 
-You now hold the concrete blueprint for a verification gate that stops flawed code hiding behind passing lights. You can place every check on its proper rung across the trust boundary, keeping static scans separate from runtime behavioral execution. You can bind check identity, exact commit revision, outcome hash, executed case count, and pinned verifier key inside durable receipts, then feed them past hard caps into a closed five-value merge witness free of weighted averages. You can inspect active pipelines against six common false-green modes and run offline seeded faults to verify that the gate rejects real failures. Finally, you can route bounded work through risk-tiered automation backed by recorded human sampling while budgeting comprehension debt openly as an operating cost. A change has earned a witness. Chapter 12 carries it to production and back.
+A green status light loses its ability to mislead once you split doer from judge and force every check to justify its trust rung. You now hold a verification gate built on an evidence ladder across the trust boundary and four-field receipts locking hash-checked outputs to an exact commit. Behind those receipts sit a closed five-value merge witness under hard caps, a six-mode false-green audit, and offline seeded faults exercising the gate. Pre-diff risk tiers, recorded human sampling, and an explicit comprehension budget keep human attention aimed where judgment still lacks an oracle. Even a clean pass confirms only one revision against its sealed contract, before merge queues, progressive release, live observation, or rollback begin. A change has earned a witness. Chapter 12 carries it to production and back.
 
 ## Additional Resources {#sec-11-resources}
 

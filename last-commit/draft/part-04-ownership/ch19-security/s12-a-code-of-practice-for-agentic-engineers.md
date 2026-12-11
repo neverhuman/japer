@@ -13,7 +13,7 @@ Audit each of these ten lines against a concrete artifact in your repository or 
 5. Sensitive external sinks default to read-only access, matching the constructed W-17 Lab check in this chapter. <!-- spine -->
 6. Published-release installers verify checksums and signatures against a pinned signer identity with explicit configuration and zero defaults [@jeryu-readme]. <!-- R-JY-16 -->
 7. Each accepted change names one human holding knowledge, power, and time, or visibly marks that owner slot nominal. <!-- spine -->
-8. Merge workflows stay honest: approvals remain human-issued, and any deleted approval requirement stays deleted [@admiralty-playbook]. <!-- R-AD-21 -->
+8. Merge workflows stay honest because approvals remain human-issued, and any deleted approval requirement stays deleted [@admiralty-playbook]. <!-- R-AD-21 -->
 9. Single-provider standing orders pair written text with an inspectable, logged guard artifact, closing the unscripted gap seen in the snapshot [@admiralty-playbook]. <!-- R-AD-21 -->
 10. Statements covering copyright, inventorship, privacy law, or liability remain gated on qualified counsel [@usco2025-copyrightability] [COUNSEL]. <!-- X-22 GAP-16 -->
 

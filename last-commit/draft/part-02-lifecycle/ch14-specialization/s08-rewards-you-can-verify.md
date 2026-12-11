@@ -1,6 +1,6 @@
 ## Rewards You Can Verify {#sec-14-8}
 
-Supervised cloning caps a specialist near its demonstration pool, so reinforcement tuning needs a scalar score for each attempt. Executable build and verification checks beat learned preference models because they inspect running code instead of grading persuasive style. Even so, optimization pressures every gap left between a check and its contract. <!-- index: verifiable reward; RLVR; receipts; reward hacking -->
+Supervised cloning caps a specialist near its demonstration pool, so reinforcement tuning needs a scalar score for each attempt. Executable build and verification checks beat learned preference models because they inspect running code instead of grading persuasive style. Even so, optimization pressures every gap left between a check and its contract. Every unchecked edge case in your suite turns into a training target. <!-- index: verifiable reward; RLVR; receipts; reward hacking -->
 
 ### Receipts as Rewards {#sec-14-8-1}
 

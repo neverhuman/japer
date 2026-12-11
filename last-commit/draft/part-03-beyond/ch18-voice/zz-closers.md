@@ -12,7 +12,7 @@ GAP-18 names the chapter's open problem for the reference speech stack: End-to-e
 
 ## Conclusion {#sec-18-conclusion}
 
-The opening showed a runtime logging emitted words alongside buffered text discarded at barge-in. <!-- R-VX-07 --> That single habit anchors this entire chapter. You can now treat voice as a disciplined real-time loop instead of a microphone bolted onto a chat box. You know how to overlap streaming recognition, endpointing, shallow reasoning, and streaming synthesis, and when a cascaded text seam buys stronger auditability than direct speech-to-speech. You can set median and tail latency budgets checked acoustically, separate CPU-register energy readings from whole-device power across all three duty cycles, and trace how compute and weight fetch bound single-stream decoding speed. You can also pair targeted spoken read-back with typed contracts and the independent gate, then tie every hash-chained turn directly back to the deployed release digest. Intent can now enter by voice. Part IV asks how to secure, own, and staff what has been built. <!-- spine -->
+The opening showed a runtime logging emitted words alongside buffered text discarded at barge-in. <!-- R-VX-07 --> That discipline anchors your whole voice loop. When you treat speech as a real-time system, you overlap streaming recognition, endpointing, shallow reasoning, and streaming synthesis while keeping a cascaded text seam wherever tools need deterministic inspection. Budget latency at median and tail from acoustic onset to speaker output, meter whole-device energy across silence, sparse, and dense speech instead of stopping at CPU registers, and balance compute against weight fetch on single-stream hardware. Pair spoken read-back with typed contracts and the independent gate, then join all six hash-chained lanes directly to your deployed release digest so every dispatched action stays reconstructable. Yet an auditable voice loop cannot verify who shares the room or constrain ambient host credentials on its own. Intent can now enter by voice. Part IV asks how to secure, own, and staff what has been built. <!-- spine -->
 
 ## Additional Resources {#sec-18-resources}
 
@@ -20,6 +20,6 @@ The opening showed a runtime logging emitted words alongside buffered text disca
 - ISR README [@isr-readme]: full-duplex floor control and six-lane causal record architecture.
 - ITU-T Recommendation G.114 [@itu2003-g114]: one-way telecommunication transmission delay planning bands.
 - Dean and Barroso [@dean2013]: why interactive services manage tail latency beyond the median.
-- Williams, Waterman, and Patterson [@williams2009]: the Roofline model of compute versus memory-bandwidth ceilings.
+- Williams, Waterman, and Patterson [@williams2009]: the Roofline model of compute and memory bandwidth.
 - Clark and Brennan [@clark1991]: medium-dependent constraints and costs of conversational grounding.
 - Carlini and coauthors [@carlini2016]: foundational demonstration of hidden acoustic command injection.

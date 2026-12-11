@@ -4,7 +4,7 @@ Every working search wires four parts inside a fixed spending cap.
 
 ### Generator, Evaluator, Selector, Archive {#sec-15-2-1}
 
-An *invention loop*{.def} is a four-part closed search loop combining a generator, an evaluator, a selector, and an archive under a fixed budget. <!-- spine --> Omit one part and the loop loses justification, because proposing without scoring guesses blindly, scoring without selecting stalls, and selecting without archiving replays dead ends. The generator emits a concrete edit, such as a regex reduction or warehouse slotting rule, and the evaluator scores it against a locked check. Next, the selector keeps or drops it by rule, while the archive records metadata so future rounds explore fresh geometry. Keeping only the champion saves trivial disk space while destroying provenance and diversity.
+An *invention loop*{.def} is a four-part closed search loop combining a generator, an evaluator, a selector, and an archive under a fixed budget. <!-- spine --> Omit one part and the loop loses justification, because proposing without scoring guesses blindly, scoring without selecting stalls, and selecting without archiving replays dead ends. The generator emits a concrete edit, such as a regex reduction or warehouse slotting rule, and the evaluator scores it against a locked check. Next, the selector keeps or drops it by rule, while the archive logs both the candidate diff and its failure mode so future rounds explore fresh geometry. Keeping only the champion saves trivial disk space while destroying provenance and diversity.
 
 ### The Budget {#sec-15-2-2}
 

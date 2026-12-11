@@ -1,6 +1,6 @@
 ## Methods {#sec-14-7}
 
-Walk post-training as a controlled ladder instead of hunting for one permanent recipe. Freeze your base checkpoint, tokenizer, chat template, tool schema, and harness before the cheapest run, so you don't mistake a JSON schema flaw for weak optimization. Bill every discarded trial straight into program cost. <!-- index: supervised fine-tuning; parameter-efficient tuning; QLoRA; reinforcement tuning -->
+Walk post-training as a controlled ladder instead of hunting for one permanent recipe. Freeze your base checkpoint, tokenizer, chat template, tool schema, and harness before the cheapest run, so you don't mistake a JSON schema flaw for weak optimization. Isolating one variable per trial keeps optimization gains distinct from prompt or schema drift. Bill every discarded trial straight into program cost. <!-- index: supervised fine-tuning; parameter-efficient tuning; QLoRA; reinforcement tuning -->
 
 ### Supervised Tuning on Trajectories {#sec-14-7-1}
 

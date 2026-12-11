@@ -8,7 +8,9 @@ Treat 30 to 100 billion total parameters as a working bracket instead of a presc
 
 ### Dense and Mixture-of-Experts: Total and Active Parameters {#sec-14-5-2}
 
-Dense transformers evaluate every stored weight per token, while sparse mixture-of-experts models route each token through selected subnetworks. Shazeer and colleagues introduced the sparsely gated mixture-of-experts layer in 2017, building on earlier theory of "Conditional computation, where parts of the network are active on a per-example basis" [@shazeer2017]. <!-- L-96 --> Their paper compares parameter counts against operations per timestep, keeping compute sublinear as capacity scales. <!-- L-96 --> Current model cards call that routed slice *active parameters*{.def}, the subset of a sparse mixture-of-experts model's stored parameters evaluated for a single token, smaller than total parameter count while all weights still occupy memory. Flint, documented in Recursive's October 18, 2026 note, stores 40B weights overall while routing 2.5B per token [@recursive2026-flint] [VERIFY]. <!-- X-16 --> Table 14-1 compares projected decimal weight-memory floors (`parameters × bits / 8`), omitting KV cache, activations, and runtime overhead. <!-- illustrative -->
+Dense transformers evaluate every stored weight per token, while sparse mixture-of-experts models route each token through selected subnetworks. Shazeer and colleagues introduced the sparsely gated mixture-of-experts layer in 2017, building on earlier theory of "Conditional computation, where parts of the network are active on a per-example basis" [@shazeer2017]. <!-- L-96 --> Their paper compares parameter counts against operations per timestep, keeping compute sublinear as capacity scales. <!-- L-96 -->
+
+Current model cards call that routed slice *active parameters*{.def}, the subset of a sparse mixture-of-experts model's stored parameters evaluated for a single token, smaller than total parameter count while all weights still occupy memory. Flint, documented in Recursive's October 18, 2026 note, stores 40B weights overall while routing 2.5B per token [@recursive2026-flint] [VERIFY]. <!-- X-16 --> Table 14-1 compares projected decimal weight-memory floors (`parameters × bits / 8`), omitting KV cache, activations, and runtime overhead. <!-- illustrative -->
 
 Table: Table 14-1. Projected weight-memory floor by total parameters, excluding KV cache, activations, and runtime overhead. <!-- illustrative -->
 
@@ -19,7 +21,7 @@ Table: Table 14-1. Projected weight-memory floor by total parameters, excluding 
 | 70 (dense) | 70 | 140 | 35 |
 | 100 (dense) | 100 | 200 | 50 |
 
-In binary units, those 16-bit floors equal roughly 59.6, 74.5, 130.4, and 186.3 GiB before loading any prompt token. <!-- illustrative -->
+In binary units, those 16-bit floors equal roughly 59.6, 74.5, 130.4, and 186.3 GiB before loading any prompt token. <!-- illustrative --> Long transcripts and parallel sessions push live memory far past those floors once KV cache enters the budget.
 
 ### License, Context Length, Hardware {#sec-14-5-3}
 

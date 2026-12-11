@@ -1,10 +1,10 @@
 ## Identity {#sec-19-5}
 
-Downstream controls rely on knowing which machine acted. Give each worker its own name first.
+Downstream controls rely on knowing which machine acted, so start by giving each worker its own distinct name.
 
 ### One Identity per Agent {#sec-19-5-1}
 
-Assign every non-human worker a dedicated, revocable principal distinct from your personal login, because audit trails, scoped grants, and revocation join on actor identity. <!-- spine --> Figure 19-3 contrasts one collapsed shared account with separated identity, authority, and accountability. Issuing separate short-lived tokens for triage and release-notes bots protects maintainer logins while adding broker and rotation upkeep. <!-- illustrative -->
+Assign every non-human worker a dedicated, revocable principal distinct from your personal login, because audit trails, scoped grants, and revocation join on actor identity. <!-- spine --> Figure 19-3 contrasts one collapsed shared account with separated identity, authority, and accountability. Issuing separate short-lived tokens for triage and release-notes agents protects maintainer logins while adding broker and rotation upkeep. <!-- illustrative -->
 
 ![Figure 19-3. Comparison between a collapsed shared-account pattern and a separated design linking distinct agent identity, bounded authority, and one accountable human.](../figures/ch19/fig-19-3-identity-authority-accountability.svg){#fig-19-3 alt="Two stacked horizontal comparison panels. The top shaded panel, tagged X for collapsed pattern, shows Session A, Session B, and another service feeding into one hatched box labeled shared service account plus one standing token plus self-reachable scope, pointing to three failure cards: log cannot tell actors apart, revoking halts all work, and name on change is nominal. The bottom white panel, tagged OK for separated pattern, shows three solid linked boxes from left to right. Box 1, Identity, holds a unique per-agent or per-session principal with requested model and served model logged separately. Box 2, Authority, holds a scoped action list, hard expiry, independent stop, and a rule that a worker never submits approval. Box 3, Accountable human, highlighted with a dark accent header, names one person per change and lists knowledge, power, and time. A bottom bracket joins all three boxes as linked in the accountability ledger for every accepted change."}
 
@@ -12,7 +12,7 @@ Assign every non-human worker a dedicated, revocable principal distinct from you
 
 ### Why a Shared Account Defeats Everything After It {#sec-19-5-2}
 
-Reusing one credential collapses attribution, receipt trust, and selective revocation, because logs record the shared bucket instead of the caller (GAP-06, B-03). <!-- GAP-06 B-03 --> Chapter 12 describes the reference forge's architecture. In Jeryu's phase 0 document, coding-agent sessions and `Jarvi` share one dedicated service account and token [@jeryu-agent-forge] [A-18]. <!-- R-JY-09 R-OT-01 --> Because that file doesn't define `Jarvi`, treat it as an unspecified sharer. <!-- R-OT-01 --> Organization-owned bots remain a stated target, trading later audit clarity for faster day-one setup. <!-- R-JY-09 -->
+Reusing one credential collapses attribution, receipt trust, and selective revocation, because logs record the shared bucket instead of the caller (GAP-06, B-03). <!-- GAP-06 B-03 --> Chapter 12 describes the reference forge's architecture, where identity separation remains incomplete. In Jeryu's phase 0 document, coding-agent sessions and `Jarvi` share one dedicated service account and token [@jeryu-agent-forge] [A-18]. <!-- R-JY-09 R-OT-01 --> Because that file doesn't define `Jarvi`, treat it as an unspecified sharer. <!-- R-OT-01 --> Organization-owned bots remain a stated target in design notes, yet the shared account still trades later audit clarity for faster day-one setup. <!-- R-JY-09 -->
 
 ### Requested Model and Served Model {#sec-19-5-3}
 

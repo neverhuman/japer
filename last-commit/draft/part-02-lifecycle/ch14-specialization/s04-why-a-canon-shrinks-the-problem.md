@@ -1,6 +1,6 @@
 ## Why a Canon Shrinks the Problem {#sec-14-4}
 
-Training on a sprawling polyglot estate teaches a compact model to hedge its bets. A tool-enforced canon narrows the target distribution because deterministic checks collapse arbitrary variation into repeatable structure. Style guides once ended formatting debates among reviewers. For an agent coder, a canon lowers label variance during optimization. <!-- index: canon; entropy; one obvious way; errors as labels -->
+Training on a sprawling polyglot estate teaches a compact model to hedge its bets. A tool-enforced canon narrows the target distribution because deterministic checks collapse arbitrary variation into repeatable structure. Style guides once ended formatting debates among reviewers. For an agent coder, a canon lowers label variance during optimization. Every convention settled at the repository gate removes another arbitrary branch the model must predict at runtime. <!-- index: canon; entropy; one obvious way; errors as labels -->
 
 ### One Obvious Way as a Training Signal {#sec-14-4-1}
 
