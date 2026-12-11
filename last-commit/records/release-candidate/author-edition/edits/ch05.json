@@ -1,0 +1,14 @@
+[
+  {
+    "old": "Use a change you expect to fail for the demonstration, then ask how the team would recover evidence of that refusal after canceling the service.",
+    "new": "Use a change you expect to fail for the demonstration, then ask how the team could recover evidence of that refusal after canceling the service. For the W-17 notification sink, ask the vendor to show what happens when delivery is uncertain and how the operator can reconcile the record before retrying."
+  },
+  {
+    "old": "Choose an agent system you operate. Walk its most recent change through the twelve principles and write down the first violation you can demonstrate.",
+    "new": "Choose an agent system you operate and walk its most recent change through the twelve principles. Alternatively, review the proposed W-17 design in the Lab. Write down the first violation you can demonstrate."
+  },
+  {
+    "old": "Then list each layer of your stack, mark it durable or perishable, and write the date you will next re-evaluate it.",
+    "new": "Then list the layers of the chosen system, mark each durable or perishable, and set a date to re-evaluate it."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "old": "Daily coding with agents quickly turns into personal habit, and those habits outrun a team's shared rules for ownership, risk, and verification [DECISION: D-30]. The opening scene recording the author's own last hand-written commit is still pending, so we skip any reconstructed anecdote and open straight on the problem [A-14] [AUTHOR] [SCENE NEEDED].",
+    "new": "The nightly export finished at 05:58. The customer's file arrived at 06:07, seven minutes past the cutoff. Which clock would you use to sign off the job? The export is constructed. The decision belongs to anyone who delegates work and accepts the result [DECISION: D-30]. <!-- illustrative --> [AUTHOR: Supply your own last hand-written commit for the personal opening.] [A-14] [SCENE NEEDED]"
+  },
+  {
+    "old": "By the end of these pages, you'll be able to define agentic engineering in one sentence, locate your own responsibilities inside it, and state the strongest case against it at full strength. <!-- spine --> First, we look at what ends when routine hand-typing leaves the critical path and what remains attached to a person. Next, a single constructed incident sets an internal job clock beside a customer delivery clock to show why green status can still miss a contract. From there, we fix the core definitions and practice taxonomy, examine why loop closure moves the bottleneck from code generation to validation, map the appreciating skills and team interfaces, and confront the opposing evidence before deciding how to proceed. <!-- spine -->",
+    "new": "By the end of these pages, you'll be able to define agentic engineering in one sentence, locate your own responsibilities inside it, and state the strongest case against it at full strength. <!-- spine -->"
+  },
+  {
+    "old": "Because the author's own recorded commit is pending, we reconstruct no afternoon, diff, or conversation here. ",
+    "new": ""
+  },
+  {
+    "old": "Next, pick one spoken or chat request you received this week and split it into separate testable obligations.",
+    "new": "Split the export operator's three-sentence request, or a request from your week, into separate testable obligations."
+  },
+  {
+    "old": "On this reference stack, closing GAP-17 requires joined records capturing tokens and human attention under B-02, alongside an independent acceptance baseline from E-1 [E-1] [EXPERIMENT NOT RUN].",
+    "new": "Appendix C reports independent scores for the E-1 pilot submissions [E-1]. To measure leverage on the reference stack, we still need the attention and token records for the same orders from intake through the observation window [EXPERIMENT NOT RUN]."
+  },
+  {
+    "old": "Once hand-typing stops being the fastest way to produce a right change, engineering widens instead of vanishing. You can now state the core definitions cleanly, link repository commits to organizational commitment, and separate internal green status from customer delivery on constructed order W-17 while keeping both honest clocks intact. <!-- spine --> You can sort autocomplete, assisted coding, vibe coding, agentic engineering, and AI engineering by loop closure and verification owner, trace how cheap generation shifts the constraint onto rejection and receipts, and match five appreciating skills to the inspectable artifacts they leave behind. Inside an organization, you now carry four deliverables to promise leaders and four shortcuts you refuse to sign without evidence. You also hold the strongest opposing case, spanning benchmark limits, skill erosion, early-career pipelines, and survivor bias, kept strictly separate from the four operational conditions required to proceed. You have a definition and its strongest objections. Chapter 2 draws the map the rest of the book uses. <!-- spine -->",
+    "new": "Before you accept the next automated change, identify who set its limits and what record would show that it reached the customer. In W-17 the worker can point to a successful job. The person answering for delivery needs the arrival time. Chapter 2 follows those responsibilities through the lifecycle, from the original request to the evidence kept after release. <!-- spine -->"
+  }
+]

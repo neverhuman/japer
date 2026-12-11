@@ -1,0 +1,22 @@
+[
+  {
+    "old": "> **Failure File.** A sourced case of a hand-edited generated file, overwritten at the next regeneration, belongs here [SCENE NEEDED]. <!-- index: Failure File -->",
+    "new": "In the constructed example, find the generated entry in Figure 6-4 and follow it back to its source. Which file would you edit? Which check would tell the next reviewer that the output was regenerated from that edit? <!-- illustrative --> [AUTHOR: The historical overwrite case still needs a source.] [SCENE NEEDED]"
+  },
+  {
+    "old": "> **Evidence today.** A mechanism. A pre-1.0 standard and a static auditor. <!-- R-JK-01 R-JK-11 --> Stack scores that the project calls synthesis scores, not measurements. <!-- T-02 -->",
+    "new": "> **Evidence today.** A mechanism. A pre-1.0 standard and a static auditor. <!-- R-JK-01 R-JK-11 --> Stack scores that the project calls synthesis scores, not measurements. <!-- T-02 --> In the matched Appendix C pilot, twelve of twelve first submissions passed in the canonical layout and nine of twelve in each alternative. The paired interval includes zero. <!-- E-3 -->"
+  },
+  {
+    "old": "A matched pilot in Appendix C gave one worker tier twelve tasks in each layout. <!-- E-3 --> Twelve first submissions passed in the canonical Python repository and nine in each alternative. <!-- E-3 --> The paired interval includes zero. <!-- E-3 --> Compare the failures by task before deciding which convention to standardize. <!-- E-3 -->",
+    "new": "Before making a convention mandatory, compare the failures by task in Appendix C and identify the maintenance cost the pilot leaves unmeasured. <!-- E-3 -->"
+  },
+  {
+    "old": "Pick one directory you know well and draft two short files: an owner map and a test map.",
+    "new": "Pick one directory you know well and draft two short files: an owner map and a test map. To work from the chapter, use Figure 6-4 and mark any quantity the diagram leaves unknown."
+  },
+  {
+    "old": "You can now open an unfamiliar repository, count the branches a worker would face inside it, and shrink them using maps, checks a tool runs, and exceptions that expire. Before admitting another language, you can price it in tokens, CI minutes, and an owner's hours, separating which currency draws on human attention. You can tell a repository's score from the decision one change must pass. On legacy code, the opening hour goes to observing, advising, mapping, and recording a baseline, while characterization tests fence logic nobody can explain. Each remaining source of variety receives one of three answers: standardize, wrap, or retain, each paired with a stop signal. The repository can now reject wrong code quickly. Chapter 7 defines what right means for one request.",
+    "new": "Choose one changed path. Can the worker identify its owner, find the smallest check that covers the risk, and tell whether the file was generated? Resolve any gaps before handing it over. Even a repository with complete answers can accept an export that misses the customer's deadline. Chapter 7 turns that obligation into a signed contract and an independent check."
+  }
+]

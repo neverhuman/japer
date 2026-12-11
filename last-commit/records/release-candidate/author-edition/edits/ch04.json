@@ -1,0 +1,18 @@
+[
+  {
+    "old": "predict how a given tier will fail before you run it",
+    "new": "record a failure you expect, identify where the tiers make indistinguishable predictions"
+  },
+  {
+    "old": "Take three failed agent tasks from your team.",
+    "new": "Use the first qualification attempt in the Failure File, or take three failed agent tasks from your team."
+  },
+  {
+    "old": "If most fit neither a class nor a mismatch, write down what this chapter is missing.",
+    "new": "If a case fits neither a class nor a mismatch, record which observation you would need before assigning a cause."
+  },
+  {
+    "old": "You can predict how each tier should fail on your work, seal the forecast, and score it later.",
+    "new": "Seal your forecast before the run. Mark the cells where you lack grounds to distinguish the tiers and compare each prediction with the observed failure."
+  }
+]

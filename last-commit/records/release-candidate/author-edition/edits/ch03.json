@@ -1,0 +1,10 @@
+[
+  {
+    "old": "The vertical axis shows leverage, ticked at each power of ten",
+    "new": "The vertical axis shows attention gain at fixed validation yield, T divided by A, a dimensionless multiple of the baseline rate. It is ticked at each power of ten"
+  },
+  {
+    "old": "Fill in the autonomy scorecard for one class of your work over the last 30 days.",
+    "new": "Fill in the autonomy scorecard for one class of your work over the last 30 days, or use the hypothetical month in Run the Numbers."
+  }
+]

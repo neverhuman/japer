@@ -1,0 +1,18 @@
+[
+  {
+    "old": "An operator of a nightly export service makes a request in three sentences. <!-- spine --> Prediction comes first.",
+    "new": "The nightly export operator makes three requests. <!-- spine -->"
+  },
+  {
+    "old": "Next comes \"Warn me once.\" <!-- spine --> The third reads, \"Leave the queue alone.\"",
+    "new": "\"Warn me once.\" <!-- spine --> \"Leave the queue alone.\""
+  },
+  {
+    "old": "Take one request from this week. Write its contract in under 40 lines.",
+    "new": "Take one request from this week, or use the export operator's three sentences. Write its contract in under 40 lines."
+  },
+  {
+    "old": "You can now translate an ambiguous request from your own week into a concise contract, pairing a check and custodian with every machine-checkable line and assigning a named judge to everything else. That single signed page is the prerequisite for delegating real work safely. Rather than supervising every edit step by step, you inspect finished outcomes against written clauses set before execution began, judged by cases the worker never saw, inside a credentialed grant capping what it may touch or spend. That page outlives the source code, because every regenerated revision faces the same clauses, oracle, and authority boundary. Before launching a run, compare each new draft against Table 7-1 so familiar specification flaws get caught ahead of execution rather than afterward. You have a contract and an oracle. Chapter 8 divides the contract into pieces a small model can pass.",
+    "new": "Before dispatch, have the product owner show you the signed meaning of “once,” the deciding case outside the worker's reach, and the credential that refuses queue writes. If a forecast changes, the warning key stays the same. If the contractual deadline changes, the new revision gets its own key. Chapter 8 divides that contract into work orders while preserving the owner's decisions and the worker's grant. <!-- spine -->"
+  }
+]
