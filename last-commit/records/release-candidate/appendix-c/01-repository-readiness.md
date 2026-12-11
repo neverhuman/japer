@@ -1,0 +1,3 @@
+### What did repository structure predict?
+
+At the 60 recorded public revisions, 43 repositories had at least eight of the ten selected properties (Wilson 95% interval, 59.2% to 81.5%). Each language supplied ten repositories. Nine qualified in C++, six in Go, eight in Java, nine in Python, three in Rust and eight in TypeScript. Replaying the individual commits reproduced all 600 binary checks. The registration fixed the language strata. The first dated list of project names accompanies the results. Selection limits inference beyond these projects. The scanner inspected files without running a build or measuring a worker's success. <!-- GAP-09 -->

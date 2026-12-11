@@ -2,6 +2,13 @@
 from pathlib import Path
 
 
+def study_summary():
+    cards = sorted((Path(__file__).parent / "appendix-c").glob("*.md"))
+    if len(cards) != 9:
+        raise ValueError("Appendix C needs nine result sections")
+    return "\n".join(card.read_text() for card in cards)
+
+
 def update(name, content):
     if name == "draft/front-matter/02-preface.md":
         marker = "## How This Book Was Made"
@@ -27,7 +34,7 @@ def update(name, content):
         "Country holdout pilot below.": "Country holdout and corrected matched-byte pilots below.",
         "Ledger rebuild pilot below.": "Ledger and W-17 service replays below.",
         "## Pre-Registration and Reporting Rules": (
-            (Path(__file__).parent / "appendix-results.md").read_text().strip()
+            study_summary().strip()
             + "\n\n## Pre-Registration and Reporting Rules"
         ),
     }

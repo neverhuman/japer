@@ -1,0 +1,3 @@
+### Which resource limits are still real?
+
+The training harness passed 21 fixture tests. The authoring host reported a 24 GiB GPU. The full study still needs the licensed corpus, checkpoint, repository-family and time split, and an allocated training budget. Sixteen forge tests exercised fixture clients and Git migration and restore. Establishing production parity requires pinned consumer workloads and measurements of missing operations. Twenty-six voice tests exercised power and acoustic analysis on fixtures. Measuring a device requires paired whole-device power readings, a fixed duty cycle and a physical speaker-to-microphone path. <!-- E-4 E-5 E-6 -->

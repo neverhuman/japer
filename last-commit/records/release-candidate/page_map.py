@@ -10,6 +10,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+from matter import study_summary
+
 RECORD = Path(__file__).resolve().parent
 ROOT = RECORD.parents[1]
 HISTORY = "b0ba570af7009ff4494991333d50cb301c245f5c6d55d3bfa725690f000f3fbf"
@@ -131,7 +133,7 @@ def main():
             tags = (changed_chapter_passages("author-review", "full-experiment-edition")
                     if name == "candidate-to-historical" else
                     changed_chapter_passages("full-experiment-edition", "author-review"))
-            appendix_titles = (re.findall(r"(?m)^### (.+)$", (RECORD / "appendix-results.md").read_text())
+            appendix_titles = (re.findall(r"(?m)^### (.+)$", study_summary())
                                if name == "candidate-to-historical" else [])
             rows = entries(a, b, tags, appendix_titles)
             with (work / f"{name}.tsv").open("w", newline="") as handle:

@@ -7,6 +7,9 @@ import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
+from editorial.source_audit import assembled_bytes
+from matter import study_summary
+
 ROOT = Path(__file__).resolve().parents[2]
 RECORD = Path(__file__).resolve().parent
 OUT = ROOT / "build/author-review"
@@ -50,7 +53,11 @@ The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnin
         result = Path(scratch) / "author-review.zip"
         with ZipFile(result, "w", compression=ZIP_DEFLATED, compresslevel=4) as package:
             package.write(OUT / "author-review.md.txt", "README.md")
-            package.write(RECORD / "appendix-results.md", "experiments.md")
+            cold = RECORD / "receipts/cold-render.json"
+            if cold.is_file() and json.loads(cold.read_text()).get("matched_files") == proof["files"]:
+                package.write(cold, "cold-render.json")
+            package.writestr("experiments.md", study_summary())
+            package.writestr("editorial/source-audit.tsv", assembled_bytes())
             package.write(ROOT / "docs/05-evidence-ledger-release.md", "docs/05-evidence-ledger-release.md")
             package.write(RECORD / "resources.md", "records/release-candidate/resources.md")
             package.write(RECORD / "figure-review.md", "records/release-candidate/figure-review.md")
@@ -63,7 +70,7 @@ The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnin
                          "physical-margins.json", "matter-verification.json"]:
                 package.write(OUT / name, name)
             for name in ("reader-review.md", "reader-group-1.md", "reader-group-2.md", "reader-group-3.md",
-                         "reader-group-4.md", "source-review.md", "source-audit.tsv", "closing-review.md"):
+                         "reader-group-4.md", "source-review.md", "closing-review.md"):
                 package.write(RECORD / "editorial" / name, f"editorial/{name}")
             for directory in [comparison, OUT / "editorial"]:
                 for path in sorted(directory.iterdir()):
