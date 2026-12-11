@@ -1,0 +1,29 @@
+# Decisions for the evidence owner
+
+The 538-page author proof uses 69 proposed ledger labels at 159 locations. The tables pair each proposed scope with its bibliography key, live chapter locations and the two Git passages the reader checked. The evidence owner decides which rows to enter in the authoritative ledger. The ten chapter-level source-adoption checks remain open pending that decision.
+
+| Chapter | Adopt scope | Limit scope | Hold | Proof uses |
+| --- | ---: | ---: | ---: | ---: |
+| [1](ch01.tsv) | 4 | 1 | 1 | 16 |
+| [8](ch08.tsv) | 1 | 3 | 0 | 13 |
+| [9](ch09.tsv) | 6 | 2 | 0 | 14 |
+| [11](ch11.tsv) | 4 | 3 | 0 | 18 |
+| [12](ch12.tsv) | 2 | 4 | 0 | 21 |
+| [13](ch13.tsv) | 3 | 4 | 0 | 13 |
+| [14](ch14.tsv) | 5 | 3 | 0 | 15 |
+| [17](ch17.tsv) | 1 | 2 | 1 | 8 |
+| [18](ch18.tsv) | 4 | 4 | 0 | 14 |
+| [19](ch19.tsv) | 2 | 9 | 0 | 27 |
+| **Total** | **32** | **35** | **2** | **159** |
+
+## Recording a decision
+
+For **Adopt scope**, compare the proposed sentence with the research passage and the checker’s correction. For **Limit scope**, also inspect the named application, measurement boundary or project-specific example in the listed chapter sections. Enter the permitted proposition and its qualification together. The two **Hold** rows identify the missing primary passage and the affected use. Keep their verification markers until someone records the missing check.
+
+Section anchors and source line numbers refer to the joined manuscript at `f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45`. Repeated section and line entries mean the paragraph uses the label more than once. For a Git locator such as `40a534e:last-commit/records/wave3-research.md:808`, open the named file at that revision and go to line 808. The chapter audit retains the original sentence hashes and notes. The [per-chapter audits](../chapters/) and [quotation inventory in the author proof](../../../../build/author-review/editorial/quotation-checks.tsv) support a closer read.
+
+Apply the ledger’s source-class and quotation rules to accepted entries. Record the exact source examined, verification date, section and scope in the evidence owner’s checkout. A borrowed-term credit can justify a lineage entry beyond the usual chapter allowance. A prospective direct quotation needs its own verified wording and locator. A source entry grants no permission for a personal account or an unpublished case. After an owner commit, pin its revision, regenerate the affected evidence packs and rerun the chapter checks.
+
+The original crosswalk contains 73 labels. L-39, L-40, L-42 and L-43 already have Chapter 6 ledger entries at `700603b`. Together they account for the other six locations in the current proof. The earlier per-use audit recorded three additional uses, one each for L-64, L-Ch19-1 and L-Ch19-5. The current text separates the adjacent project claims and author application from those external-source attributions.
+
+From the render checkout’s book directory, run `python3 records/release-candidate/editorial/ledger-handoff/verify.py` after building the named proof. It checks coverage, the source and checker locators, the chapter scopes and every listed trace location.
