@@ -10,6 +10,7 @@
 PY       ?= python3
 CHAPTERS ?= 2,10
 NAME     ?= anchors
+MODE     ?= review
 
 .PHONY: all check test figures assemble evidence pdf html tally clean
 
@@ -49,5 +50,5 @@ clean:
 
 .PHONY: paperback
 paperback:
-	$(PY) tools/build_book.py --name $(NAME) --chapters $(CHAPTERS) --formats pdf --skip-figures $(if $(filter 1,$(MATTER)),--reader-matter)
+	$(PY) tools/build_book.py --name $(NAME) --chapters $(CHAPTERS) --formats pdf --skip-figures --mode $(MODE) $(if $(filter 1,$(MATTER)),--reader-matter)
 	$(PY) tools/kdp_proof.py build/$(NAME).tex build/$(NAME)-kdp

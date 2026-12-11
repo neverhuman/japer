@@ -70,10 +70,11 @@ def joined_markdown(name: str, chapters: list[int], include_matter: bool = False
     return out
 
 
-def pandoc_common(name: str) -> list[str]:
+def pandoc_common(name: str, mode: str = "review") -> list[str]:
     args = [
         "pandoc", "--from=markdown+smart", "--citeproc", "--csl", str(CSL),
-        "--metadata", f"lc-root={ROOT}", "--metadata", "suppress-bibliography=true",
+        "--metadata", f"lc-root={ROOT}", "--metadata", f"lc-mode={mode}",
+        "--metadata", "suppress-bibliography=true",
         "--lua-filter", str(SRC / "filters" / "book.lua"), "--resource-path", f"{ROOT / 'manuscript'}:{ROOT}",
     ]
     for bib in BIBS:
@@ -84,10 +85,10 @@ def pandoc_common(name: str) -> list[str]:
     return args
 
 
-def build_pdf(name: str, md: Path) -> dict:
+def build_pdf(name: str, md: Path, mode: str = "review") -> dict:
     tex = BUILD / f"{name}.tex"
-    r = run(pandoc_common(name) + ["--top-level-division=chapter", "--template", str(SRC / "book.latex"),
-                                   "-o", str(tex), str(md)])
+    r = run(pandoc_common(name, mode=mode) + ["--top-level-division=chapter", "--template", str(SRC / "book.latex"),
+                                              "-o", str(tex), str(md)])
     if r.returncode:
         print(r.stderr)
         raise SystemExit("pandoc (latex) failed")
@@ -109,11 +110,11 @@ def build_pdf(name: str, md: Path) -> dict:
             "overfull_vboxes": overfull_vboxes, "oversized_floats": oversized_floats, "pandoc_warnings": warnings}
 
 
-def build_html(name: str, md: Path) -> dict:
+def build_html(name: str, md: Path, mode: str = "review") -> dict:
     out = BUILD / f"{name}.html"
-    r = run(pandoc_common(name) + ["--to=html5", "--standalone", "--embed-resources", "--section-divs",
-                                   "--template", str(SRC / "book.html"), "--toc", "--toc-depth=2",
-                                   "--reference-location=section", "-o", str(out), str(md)])
+    r = run(pandoc_common(name, mode=mode) + ["--to=html5", "--standalone", "--embed-resources", "--section-divs",
+                                              "--template", str(SRC / "book.html"), "--toc", "--toc-depth=2",
+                                              "--reference-location=section", "-o", str(out), str(md)])
     if r.returncode:
         print(r.stderr)
         raise SystemExit("pandoc (html) failed")
@@ -138,6 +139,7 @@ def main() -> int:
     ap.add_argument("--formats", default="pdf,html")
     ap.add_argument("--skip-figures", action="store_true")
     ap.add_argument("--reader-matter", action="store_true", help="Include the preface, appendices, glossary and colophon")
+    ap.add_argument("--mode", choices=("review", "reader"), default="review", help="review renders workflow tokens; reader strips pipeline tokens for clean print")
     args = ap.parse_args()
     chapters = [int(x) for x in args.chapters.split(",") if x.strip()]
     if not args.skip_figures:
@@ -151,9 +153,9 @@ def main() -> int:
     if "pdf" in args.formats:
         if not shutil.which("latexmk"):
             raise SystemExit("latexmk is required")
-        report.update(build_pdf(args.name, md))
+        report.update(build_pdf(args.name, md, mode=args.mode))
     if "html" in args.formats:
-        report.update(build_html(args.name, md))
+        report.update(build_html(args.name, md, mode=args.mode))
     for k, v in report.items():
         print(f"{k}: {v}")
     return int(bool(report.get("undefined_references") or report.get("overfull_vboxes") or report.get("oversized_floats")))

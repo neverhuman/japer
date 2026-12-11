@@ -13,6 +13,7 @@
 local FORMAT_LATEX = FORMAT:match("latex") ~= nil
 local FORMAT_HTML = FORMAT:match("html") ~= nil
 local ROOT = "."
+local MODE = "review" -- "review" shows workflow tokens; "reader" omits build-pipeline tokens for clean reading.
 
 local LABELS = {
   ["The Lab (constructed)."] = { kind = "lab", color = "accent" },
@@ -81,6 +82,23 @@ local function def_inline(emph)
   return pandoc.RawInline("html", '<dfn id="def-' .. term:lower():gsub("[^%w]+", "-") .. '">' .. html_escape(term) .. "</dfn>")
 end
 
+local READER_STRIP_PATTERNS = {
+  "^%[DECISION: D%-%d%d%]$",
+  "^%[A%-%d%d[^%]]*%]$",
+  "^%[AUTHOR: approve%]$",
+  "^%[VERIFY%]$",
+  "^%[E%-%d+%a?%]$",
+  "^%[COUNSEL%]$",
+  "^%[EXPERIMENT NOT RUN%]$",
+}
+
+local function should_strip_in_reader(tok)
+  for _, p in ipairs(READER_STRIP_PATTERNS) do
+    if tok:match(p) then return true end
+  end
+  return false
+end
+
 local function Inlines(inlines)
   local out = pandoc.List()
   local i = 1
@@ -112,8 +130,22 @@ local function Inlines(inlines)
         j = j + 1
       end
       if found then
-        out:insert(token_inline(found.tok))
-        if #found.rest > 0 then out:insert(pandoc.Str(found.rest)) end
+        if MODE == "reader" and should_strip_in_reader(found.tok) then
+          -- Avoid dangling space before punctuation or double spaces when stripping workflow tokens
+          if #out > 0 and out[#out].t == "Space" then
+            if #found.rest > 0 and found.rest:match("^[%.,;:%?!%)%]]") then
+              out:remove(#out)
+            elseif found.j + 1 <= #inlines and inlines[found.j + 1].t == "Space" then
+              out:remove(#out)
+            elseif found.j + 1 > #inlines then
+              out:remove(#out)
+            end
+          end
+          if #found.rest > 0 then out:insert(pandoc.Str(found.rest)) end
+        else
+          out:insert(token_inline(found.tok))
+          if #found.rest > 0 then out:insert(pandoc.Str(found.rest)) end
+        end
         i = found.j + 1
       else
         out:insert(el)
@@ -225,10 +257,10 @@ local tall_two_line_figures = {
 
 -- Reserve caption space for tall exhibits identified in the full ordinary proof.
 local full_book_portraits = {
-  ["fig-8-4"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
+  ["fig-8-4"] = true, ["fig-8-7"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
   ["fig-13-6"] = true, ["fig-14-3"] = true, ["fig-16-2"] = true,
   ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-18-2"] = true,
-  ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-21-3"] = true,
+  ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-20-6"] = true, ["fig-21-3"] = true,
 }
 
 local function Figure(fig)
@@ -318,6 +350,7 @@ end
 
 local function Meta(meta)
   if meta["lc-root"] then ROOT = pandoc.utils.stringify(meta["lc-root"]) end
+  if meta["lc-mode"] then MODE = pandoc.utils.stringify(meta["lc-mode"]) end
   return nil
 end
 
