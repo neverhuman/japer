@@ -2,7 +2,7 @@
 """Draw Figure 10-2 (provisional number): The count behind the headline.
 
 Chapter 10 signature exhibit built strictly from printable ledger numbers
-(R-AD-07, R-AD-18, R-AD-24) using tools/figures/theme.py:
+(R-AD-07, R-AD-17, R-AD-18, R-AD-24) using tools/figures/theme.py:
 - 351 judged task labels on October 18, 2026: 223 first judged on the cheapest tier
   (216 passed, 7 did not; 5 of the 7 later passed on the same tier) and 128 first
   judged elsewhere (78 mid tier, 50 other providers).
@@ -11,7 +11,7 @@ Chapter 10 signature exhibit built strictly from printable ledger numbers
   projects.
 - 95% Wilson interval 93.7-98.5%, labeled "sampling error only", plotted on a
   full 0-100% axis.
-- Judge note and verbatim R-AD-07 warning label.
+- Judge note, verbatim R-AD-07 warning label, and R-AD-17 last dashboard snapshot note (96.8 at 17:21:45 UTC).
 
 Intentionally excludes held L-13/L-14 counts, the tie-sensitive non-pass split,
 tie-sensitive mid-tier pass count, and log model names (D-24).
@@ -59,7 +59,9 @@ ALT = (
     "axis: 216 of 223 (96.9 percent) with a 95 percent Wilson interval from 93.7 to "
     "98.5 percent, labeled sampling error only. "
     "A boxed warning label at the bottom quotes the source metric dictionary: "
-    "Do not present as independently verified acceptance."
+    "Do not present as independently verified acceptance. "
+    "A footer note records that the dashboard's last snapshot, at 17:21:45 UTC, read 96.8: "
+    "the dashboard's own number, taken at a different instant from this count."
 )
 
 SPEC = """# Figure 10-2: {title}
@@ -68,8 +70,8 @@ SPEC = """# Figure 10-2: {title}
 - **Title:** {title}
 - **Kind:** multi-panel horizontal bar and interval chart (docs/04-format.md, Figures)
 - **Purpose:** show the full denominator, project breakdown, sampling interval, and warning label behind the headline cheapest-tier first-judgment count
-- **Data:** Admiralty (`repository admiralty`, revision `56e97250b487`), `data/history/ledger/model_usage.csv` and `docs/architecture/legacy-metric-dictionary.md`, October 18, 2026 (ledger entries R-AD-07, R-AD-18, R-AD-24; `evidence/cohort-tally.json`; independent check `records/cohort-sensitivity-check-agy.md`). Prints ledger-approved counts only: omits held L-13/L-14 counts, the tie-sensitive non-pass split, tie-sensitive mid-tier pass counts, and model names (D-24).
-- **Elements:** header naming the cohort size (351 judged task labels), date (October 18, 2026), and judge (fleet leads judged their own fleet's work); Panel 1, a stacked bar starting at zero partitioning all 351 judged task labels into cheapest tier passed (216, solid accent), cheapest tier did not pass (7, stark open white with bold dark border, annotated that 5 of the 7 later passed on the same tier), mid tier (78, tinted bar with 45-degree vector hatching), and other providers (50, light gray with -45-degree sparse vector hatching), bracketed above as 223 first judged on cheapest tier (63.5%) and 128 first judged elsewhere (36.5%); Panel 2, horizontal bars starting at zero for the five named projects (P1 61/61, P2 47/47, P3 39/41, P4 35/36, P5 33/36), separated by a dashed divider from "A lead's own label" (1/2, drawn apart as not a sixth project); Panel 3, a 0% to 100% scale showing 216 of 223 (96.9%) with a capped 95% Wilson interval from 93.7% to 98.5% labeled "sampling error only"; a shaded footer box carrying the source metric dictionary's single 7-word warning quotation ("Do not present as independently verified acceptance.", per docs/04-format.md:93, leaving the pre-unification `started` boundary to section 10.6 prose as a paraphrase). Solid dark accent, open white, and opposing pure-vector diagonal hatch directions ensure color is never the sole carrier of meaning in monochrome print.
+- **Data:** the Admiralty repository (revision `56e97250b487`), `data/history/ledger/model_usage.csv`, `data/history/timeseries/history.csv`, and `docs/architecture/legacy-metric-dictionary.md`, October 18, 2026 (ledger entries R-AD-07, R-AD-17, R-AD-18, R-AD-24; `evidence/cohort-tally.json`; independent check `records/cohort-sensitivity-check-agy.md`). Prints ledger-approved counts only: omits held L-13/L-14 counts, the tie-sensitive non-pass split, tie-sensitive mid-tier pass counts, and model names (D-24).
+- **Elements:** header naming the cohort size (351 judged task labels), date (October 18, 2026), and judge (fleet leads judged their own fleet's work); Panel 1, a stacked bar starting at zero partitioning all 351 judged task labels into cheapest tier passed (216, solid accent), cheapest tier did not pass (7, stark open white with bold dark border, annotated that 5 of the 7 later passed on the same tier), mid tier (78, tinted bar with 45-degree vector hatching), and other providers (50, light gray with -45-degree sparse vector hatching), bracketed above as 223 first judged on cheapest tier (63.5%) and 128 first judged elsewhere (36.5%); Panel 2, horizontal bars starting at zero for the five named projects (P1 61/61, P2 47/47, P3 39/41, P4 35/36, P5 33/36), separated by a dashed divider from "A lead's own label" (1/2, drawn apart as not a sixth project); Panel 3, a 0% to 100% scale showing 216 of 223 (96.9%) with a capped 95% Wilson interval from 93.7% to 98.5% labeled "sampling error only"; a shaded footer box carrying the source metric dictionary's single 7-word warning quotation ("Do not present as independently verified acceptance.", per docs/04-format.md:93, leaving the pre-unification `started` boundary to section 10.6 prose as a paraphrase); a two-line footer note recording the dashboard's last exported snapshot (96.8 at 17:21:45 UTC, a different instant from this count, per Ch 10 contract line 52 and R-AD-17). Solid dark accent, open white, and opposing pure-vector diagonal hatch directions ensure color is never the sole carrier of meaning in monochrome print.
 - **The one thing to see:** The 216-of-223 cheapest-tier count covers roughly two-thirds of a single self-judged day's 351 judged task labels, excludes 128 first judged elsewhere, varies across projects (with 1/2 coming from a lead's own label, not a project), and carries a narrow sampling interval that leaves selection and self-judging unmeasured.
 - **Alt text:** {alt}
 - **Source:** `tools/figures/ch10_count.py`. Do not redraw or relabel; change the generator.
@@ -146,7 +148,7 @@ def draw() -> str:
     body: list[str] = []
 
     # Clean paper backdrop
-    H = 410.0
+    H = 434.0
     body.append(rect(0, 0, W, H, fill=PAPER, stroke="none", sw=0))
 
     # ── Header ───────────────────────────────────────────────────────────────
@@ -493,12 +495,32 @@ def draw() -> str:
         )
     )
 
-    # Compact footer note
+    # Compact footer note (dashboard snapshot note per Ch 10 line 52 / R-AD-17, then source line)
     body.append(
         text(
             mx,
             box_y + box_h + 12.0,
-            "Source: public fleet usage export, October 18, 2026 (n = 351 judged task labels).",
+            "The dashboard's last snapshot, at 17:21:45 UTC, read 96.8:",
+            size=8.0,
+            fill=INK,
+            anchor="start",
+        )
+    )
+    body.append(
+        text(
+            mx,
+            box_y + box_h + 22.0,
+            "the dashboard's own number, taken at a different instant from this count.",
+            size=8.0,
+            fill=INK,
+            anchor="start",
+        )
+    )
+    body.append(
+        text(
+            mx,
+            box_y + box_h + 34.5,
+            "Source: public fleet usage and dashboard exports, October 18, 2026 (n = 351 judged task labels).",
             size=8.0,
             fill=GRAY_DARK,
             anchor="start",
