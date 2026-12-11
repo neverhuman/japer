@@ -1,0 +1,109 @@
+{
+  "study_id": "GAP-09",
+  "title": "Dated Public-Repository Agent-Readiness Scan",
+  "frozen_date": "2026-12-11",
+  "preregistration_ref": "experiments/PREREGISTRATION.md",
+  "languages": [
+    "Python",
+    "Rust",
+    "TypeScript",
+    "Go",
+    "Java",
+    "C++"
+  ],
+  "per_language_target": 10,
+  "total_target": 60,
+  "repos": [
+    {"id": "py-01", "language": "Python", "slug": "pallets/click", "url": "https://github.com/pallets/click.git"},
+    {"id": "py-02", "language": "Python", "slug": "pydantic/pydantic", "url": "https://github.com/pydantic/pydantic.git"},
+    {"id": "py-03", "language": "Python", "slug": "psf/requests", "url": "https://github.com/psf/requests.git"},
+    {"id": "py-04", "language": "Python", "slug": "pytest-dev/pytest", "url": "https://github.com/pytest-dev/pytest.git"},
+    {"id": "py-05", "language": "Python", "slug": "fastapi/fastapi", "url": "https://github.com/fastapi/fastapi.git"},
+    {"id": "py-06", "language": "Python", "slug": "encode/httpx", "url": "https://github.com/encode/httpx.git"},
+    {"id": "py-07", "language": "Python", "slug": "Textualize/rich", "url": "https://github.com/Textualize/rich.git"},
+    {"id": "py-08", "language": "Python", "slug": "pallets/flask", "url": "https://github.com/pallets/flask.git"},
+    {"id": "py-09", "language": "Python", "slug": "python-attrs/attrs", "url": "https://github.com/python-attrs/attrs.git"},
+    {"id": "py-10", "language": "Python", "slug": "yaml/pyyaml", "url": "https://github.com/yaml/pyyaml.git"},
+
+    {"id": "rs-01", "language": "Rust", "slug": "BurntSushi/ripgrep", "url": "https://github.com/BurntSushi/ripgrep.git"},
+    {"id": "rs-02", "language": "Rust", "slug": "serde-rs/serde", "url": "https://github.com/serde-rs/serde.git"},
+    {"id": "rs-03", "language": "Rust", "slug": "tokio-rs/tokio", "url": "https://github.com/tokio-rs/tokio.git"},
+    {"id": "rs-04", "language": "Rust", "slug": "clap-rs/clap", "url": "https://github.com/clap-rs/clap.git"},
+    {"id": "rs-05", "language": "Rust", "slug": "rayon-rs/rayon", "url": "https://github.com/rayon-rs/rayon.git"},
+    {"id": "rs-06", "language": "Rust", "slug": "dtolnay/anyhow", "url": "https://github.com/dtolnay/anyhow.git"},
+    {"id": "rs-07", "language": "Rust", "slug": "seanmonstar/reqwest", "url": "https://github.com/seanmonstar/reqwest.git"},
+    {"id": "rs-08", "language": "Rust", "slug": "hyperium/hyper", "url": "https://github.com/hyperium/hyper.git"},
+    {"id": "rs-09", "language": "Rust", "slug": "sharkdp/fd", "url": "https://github.com/sharkdp/fd.git"},
+    {"id": "rs-10", "language": "Rust", "slug": "rust-lang/regex", "url": "https://github.com/rust-lang/regex.git"},
+
+    {"id": "ts-01", "language": "TypeScript", "slug": "colinhacks/zod", "url": "https://github.com/colinhacks/zod.git"},
+    {"id": "ts-02", "language": "TypeScript", "slug": "honojs/hono", "url": "https://github.com/honojs/hono.git"},
+    {"id": "ts-03", "language": "TypeScript", "slug": "vitest-dev/vitest", "url": "https://github.com/vitest-dev/vitest.git"},
+    {"id": "ts-04", "language": "TypeScript", "slug": "sindresorhus/got", "url": "https://github.com/sindresorhus/got.git"},
+    {"id": "ts-05", "language": "TypeScript", "slug": "trpc/trpc", "url": "https://github.com/trpc/trpc.git"},
+    {"id": "ts-06", "language": "TypeScript", "slug": "immerjs/immer", "url": "https://github.com/immerjs/immer.git"},
+    {"id": "ts-07", "language": "TypeScript", "slug": "pmndrs/zustand", "url": "https://github.com/pmndrs/zustand.git"},
+    {"id": "ts-08", "language": "TypeScript", "slug": "ajv-validator/ajv", "url": "https://github.com/ajv-validator/ajv.git"},
+    {"id": "ts-09", "language": "TypeScript", "slug": "date-fns/date-fns", "url": "https://github.com/date-fns/date-fns.git"},
+    {"id": "ts-10", "language": "TypeScript", "slug": "dsherret/ts-morph", "url": "https://github.com/dsherret/ts-morph.git"},
+
+    {"id": "go-01", "language": "Go", "slug": "gin-gonic/gin", "url": "https://github.com/gin-gonic/gin.git"},
+    {"id": "go-02", "language": "Go", "slug": "spf13/cobra", "url": "https://github.com/spf13/cobra.git"},
+    {"id": "go-03", "language": "Go", "slug": "stretchr/testify", "url": "https://github.com/stretchr/testify.git"},
+    {"id": "go-04", "language": "Go", "slug": "uber-go/zap", "url": "https://github.com/uber-go/zap.git"},
+    {"id": "go-05", "language": "Go", "slug": "labstack/echo", "url": "https://github.com/labstack/echo.git"},
+    {"id": "go-06", "language": "Go", "slug": "go-chi/chi", "url": "https://github.com/go-chi/chi.git"},
+    {"id": "go-07", "language": "Go", "slug": "sirupsen/logrus", "url": "https://github.com/sirupsen/logrus.git"},
+    {"id": "go-08", "language": "Go", "slug": "gorilla/mux", "url": "https://github.com/gorilla/mux.git"},
+    {"id": "go-09", "language": "Go", "slug": "spf13/viper", "url": "https://github.com/spf13/viper.git"},
+    {"id": "go-10", "language": "Go", "slug": "charmbracelet/bubbletea", "url": "https://github.com/charmbracelet/bubbletea.git"},
+
+    {"id": "java-01", "language": "Java", "slug": "google/gson", "url": "https://github.com/google/gson.git"},
+    {"id": "java-02", "language": "Java", "slug": "junit-team/junit5", "url": "https://github.com/junit-team/junit5.git"},
+    {"id": "java-03", "language": "Java", "slug": "FasterXML/jackson-core", "url": "https://github.com/FasterXML/jackson-core.git"},
+    {"id": "java-04", "language": "Java", "slug": "apache/commons-lang", "url": "https://github.com/apache/commons-lang.git"},
+    {"id": "java-05", "language": "Java", "slug": "apache/commons-io", "url": "https://github.com/apache/commons-io.git"},
+    {"id": "java-06", "language": "Java", "slug": "ben-manes/caffeine", "url": "https://github.com/ben-manes/caffeine.git"},
+    {"id": "java-07", "language": "Java", "slug": "mockito/mockito", "url": "https://github.com/mockito/mockito.git"},
+    {"id": "java-08", "language": "Java", "slug": "assertj/assertj", "url": "https://github.com/assertj/assertj.git"},
+    {"id": "java-09", "language": "Java", "slug": "resilience4j/resilience4j", "url": "https://github.com/resilience4j/resilience4j.git"},
+    {"id": "java-10", "language": "Java", "slug": "qos-ch/slf4j", "url": "https://github.com/qos-ch/slf4j.git"},
+
+    {"id": "cpp-01", "language": "C++", "slug": "nlohmann/json", "url": "https://github.com/nlohmann/json.git"},
+    {"id": "cpp-02", "language": "C++", "slug": "fmtlib/fmt", "url": "https://github.com/fmtlib/fmt.git"},
+    {"id": "cpp-03", "language": "C++", "slug": "catchorg/Catch2", "url": "https://github.com/catchorg/Catch2.git"},
+    {"id": "cpp-04", "language": "C++", "slug": "gabime/spdlog", "url": "https://github.com/gabime/spdlog.git"},
+    {"id": "cpp-05", "language": "C++", "slug": "google/googletest", "url": "https://github.com/google/googletest.git"},
+    {"id": "cpp-06", "language": "C++", "slug": "CLIUtils/CLI11", "url": "https://github.com/CLIUtils/CLI11.git"},
+    {"id": "cpp-07", "language": "C++", "slug": "jbeder/yaml-cpp", "url": "https://github.com/jbeder/yaml-cpp.git"},
+    {"id": "cpp-08", "language": "C++", "slug": "google/benchmark", "url": "https://github.com/google/benchmark.git"},
+    {"id": "cpp-09", "language": "C++", "slug": "abseil/abseil-cpp", "url": "https://github.com/abseil/abseil-cpp.git"},
+    {"id": "cpp-10", "language": "C++", "slug": "doctest/doctest", "url": "https://github.com/doctest/doctest.git"}
+  ],
+  "backups": {
+    "Python": [
+      {"slug": "urllib3/urllib3", "url": "https://github.com/urllib3/urllib3.git"},
+      {"slug": "pallets/jinja", "url": "https://github.com/pallets/jinja.git"}
+    ],
+    "Rust": [
+      {"slug": "dtolnay/thiserror", "url": "https://github.com/dtolnay/thiserror.git"},
+      {"slug": "crossbeam-rs/crossbeam", "url": "https://github.com/crossbeam-rs/crossbeam.git"}
+    ],
+    "TypeScript": [
+      {"slug": "fabian-hiller/valibot", "url": "https://github.com/fabian-hiller/valibot.git"},
+      {"slug": "unjs/ofetch", "url": "https://github.com/unjs/ofetch.git"}
+    ],
+    "Go": [
+      {"slug": "rs/zerolog", "url": "https://github.com/rs/zerolog.git"},
+      {"slug": "google/uuid", "url": "https://github.com/google/uuid.git"}
+    ],
+    "Java": [
+      {"slug": "FasterXML/jackson-databind", "url": "https://github.com/FasterXML/jackson-databind.git"},
+      {"slug": "apache/commons-cli", "url": "https://github.com/apache/commons-cli.git"}
+    ],
+    "C++": [
+      {"slug": "jarro2783/cxxopts", "url": "https://github.com/jarro2783/cxxopts.git"},
+      {"slug": "pybind/pybind11", "url": "https://github.com/pybind/pybind11.git"}
+    ]
+  }
+}

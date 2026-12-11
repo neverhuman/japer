@@ -1,0 +1,336 @@
+{
+  "study_id": "GAP-09",
+  "title": "Dated Public-Repository Agent-Readiness Scan",
+  "frozen_date": "2026-12-11",
+  "scan_completed_utc": "2026-12-11T20:46:07Z",
+  "total_repos": 60,
+  "clone_ok_count": 60,
+  "clone_failed_count": 0,
+  "clone_failures": [],
+  "overall": {
+    "n": 60,
+    "ready_ge_8": {
+      "passed": 43,
+      "n": 60,
+      "rate": 0.7167,
+      "ci95_lower": 0.5923,
+      "ci95_upper": 0.8149
+    },
+    "score_median": 8.0,
+    "score_q25": 7.0,
+    "score_q75": 9.0,
+    "score_iqr": 2.0,
+    "score_mean": 8.02,
+    "score_min": 5,
+    "score_max": 10,
+    "p95_source_lines_median": 744.15,
+    "p95_source_lines_q25": 448.76,
+    "p95_source_lines_q75": 1144.04,
+    "p95_source_lines_iqr": 695.27,
+    "p95_source_lines_p95": 2808.65,
+    "test_ratio_median": 0.7787,
+    "test_ratio_iqr": 0.932,
+    "disconfirming_threshold_0_75_met": false,
+    "disconfirming_assessment": "BELOW_DISCONFIRMING_THRESHOLD: < 75% of scanned repositories score >= 8/10."
+  },
+  "per_check": {
+    "has_lockfile": {
+      "passed": 43,
+      "n": 60,
+      "rate": 0.7167,
+      "ci95_lower": 0.5923,
+      "ci95_upper": 0.8149
+    },
+    "has_ci": {
+      "passed": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95_lower": 0.9398,
+      "ci95_upper": 1.0
+    },
+    "has_test_dir": {
+      "passed": 60,
+      "n": 60,
+      "rate": 1.0,
+      "ci95_lower": 0.9398,
+      "ci95_upper": 1.0
+    },
+    "has_single_cmd_entry": {
+      "passed": 58,
+      "n": 60,
+      "rate": 0.9667,
+      "ci95_lower": 0.8864,
+      "ci95_upper": 0.9908
+    },
+    "has_lint_or_format": {
+      "passed": 49,
+      "n": 60,
+      "rate": 0.8167,
+      "ci95_lower": 0.7008,
+      "ci95_upper": 0.8944
+    },
+    "has_type_discipline": {
+      "passed": 55,
+      "n": 60,
+      "rate": 0.9167,
+      "ci95_lower": 0.8193,
+      "ci95_upper": 0.9639
+    },
+    "has_agent_or_arch_doc": {
+      "passed": 47,
+      "n": 60,
+      "rate": 0.7833,
+      "ci95_lower": 0.6638,
+      "ci95_upper": 0.8688
+    },
+    "has_security_or_codeowners": {
+      "passed": 31,
+      "n": 60,
+      "rate": 0.5167,
+      "ci95_lower": 0.3931,
+      "ci95_upper": 0.6382
+    },
+    "bounded_file_size": {
+      "passed": 25,
+      "n": 60,
+      "rate": 0.4167,
+      "ci95_lower": 0.3006,
+      "ci95_upper": 0.5427
+    },
+    "healthy_test_ratio": {
+      "passed": 53,
+      "n": 60,
+      "rate": 0.8833,
+      "ci95_lower": 0.7782,
+      "ci95_upper": 0.9423
+    }
+  },
+  "by_language": {
+    "Python": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 9,
+        "n": 10,
+        "rate": 0.9,
+        "ci95_lower": 0.5958,
+        "ci95_upper": 0.9821
+      },
+      "score_median": 9.0,
+      "score_q25": 8.0,
+      "score_q75": 9.0,
+      "score_iqr": 1.0,
+      "score_mean": 8.3,
+      "p95_source_lines_median": 1120.83,
+      "p95_source_lines_iqr": 279.85,
+      "test_ratio_median": 1.3011,
+      "per_check_passed": {
+        "has_lockfile": 9,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 10,
+        "has_lint_or_format": 9,
+        "has_type_discipline": 9,
+        "has_agent_or_arch_doc": 9,
+        "has_security_or_codeowners": 6,
+        "bounded_file_size": 1,
+        "healthy_test_ratio": 10
+      }
+    },
+    "Rust": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 3,
+        "n": 10,
+        "rate": 0.3,
+        "ci95_lower": 0.1078,
+        "ci95_upper": 0.6032
+      },
+      "score_median": 6.5,
+      "score_q25": 6.0,
+      "score_q75": 7.75,
+      "score_iqr": 1.75,
+      "score_mean": 6.6,
+      "p95_source_lines_median": 1067.5,
+      "p95_source_lines_iqr": 791.92,
+      "test_ratio_median": 0.3634,
+      "per_check_passed": {
+        "has_lockfile": 3,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 10,
+        "has_lint_or_format": 8,
+        "has_type_discipline": 10,
+        "has_agent_or_arch_doc": 6,
+        "has_security_or_codeowners": 3,
+        "bounded_file_size": 1,
+        "healthy_test_ratio": 5
+      }
+    },
+    "TypeScript": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 8,
+        "n": 10,
+        "rate": 0.8,
+        "ci95_lower": 0.4902,
+        "ci95_upper": 0.9433
+      },
+      "score_median": 8.0,
+      "score_q25": 8.0,
+      "score_q75": 9.0,
+      "score_iqr": 1.0,
+      "score_mean": 8.3,
+      "p95_source_lines_median": 421.12,
+      "p95_source_lines_iqr": 163.4,
+      "test_ratio_median": 0.6634,
+      "per_check_passed": {
+        "has_lockfile": 7,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 10,
+        "has_lint_or_format": 8,
+        "has_type_discipline": 6,
+        "has_agent_or_arch_doc": 8,
+        "has_security_or_codeowners": 7,
+        "bounded_file_size": 8,
+        "healthy_test_ratio": 9
+      }
+    },
+    "Go": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 6,
+        "n": 10,
+        "rate": 0.6,
+        "ci95_lower": 0.3127,
+        "ci95_upper": 0.8318
+      },
+      "score_median": 8.0,
+      "score_q25": 7.0,
+      "score_q75": 9.0,
+      "score_iqr": 2.0,
+      "score_mean": 7.7,
+      "p95_source_lines_median": 544.95,
+      "p95_source_lines_iqr": 496.01,
+      "test_ratio_median": 0.7864,
+      "per_check_passed": {
+        "has_lockfile": 8,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 8,
+        "has_lint_or_format": 7,
+        "has_type_discipline": 10,
+        "has_agent_or_arch_doc": 6,
+        "has_security_or_codeowners": 3,
+        "bounded_file_size": 6,
+        "healthy_test_ratio": 9
+      }
+    },
+    "Java": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 8,
+        "n": 10,
+        "rate": 0.8,
+        "ci95_lower": 0.4902,
+        "ci95_upper": 0.9433
+      },
+      "score_median": 9.0,
+      "score_q25": 8.25,
+      "score_q75": 9.0,
+      "score_iqr": 0.75,
+      "score_mean": 8.5,
+      "p95_source_lines_median": 534.65,
+      "p95_source_lines_iqr": 468.34,
+      "test_ratio_median": 1.0696,
+      "per_check_passed": {
+        "has_lockfile": 6,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 10,
+        "has_lint_or_format": 7,
+        "has_type_discipline": 10,
+        "has_agent_or_arch_doc": 9,
+        "has_security_or_codeowners": 8,
+        "bounded_file_size": 5,
+        "healthy_test_ratio": 10
+      }
+    },
+    "C++": {
+      "n": 10,
+      "clone_ok_count": 10,
+      "ready_ge_8": {
+        "passed": 9,
+        "n": 10,
+        "rate": 0.9,
+        "ci95_lower": 0.5958,
+        "ci95_upper": 0.9821
+      },
+      "score_median": 9.0,
+      "score_q25": 8.0,
+      "score_q75": 9.0,
+      "score_iqr": 1.0,
+      "score_mean": 8.7,
+      "p95_source_lines_median": 750.85,
+      "p95_source_lines_iqr": 449.15,
+      "test_ratio_median": 0.4902,
+      "per_check_passed": {
+        "has_lockfile": 10,
+        "has_ci": 10,
+        "has_test_dir": 10,
+        "has_single_cmd_entry": 10,
+        "has_lint_or_format": 10,
+        "has_type_discipline": 10,
+        "has_agent_or_arch_doc": 9,
+        "has_security_or_codeowners": 4,
+        "bounded_file_size": 4,
+        "healthy_test_ratio": 10
+      }
+    }
+  },
+  "diagnostics": {
+    "score_distribution": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 4,
+      "6": 5,
+      "7": 8,
+      "8": 16,
+      "9": 23,
+      "10": 4
+    },
+    "doc_subtypes": {
+      "dedicated_agent_doc": {
+        "passed": 14,
+        "n": 60,
+        "rate": 0.2333,
+        "ci95_lower": 0.1444,
+        "ci95_upper": 0.3544
+      },
+      "architecture_doc": {
+        "passed": 2,
+        "n": 60,
+        "rate": 0.0333,
+        "ci95_lower": 0.0092,
+        "ci95_upper": 0.1136
+      },
+      "contributing_doc": {
+        "passed": 44,
+        "n": 60,
+        "rate": 0.7333,
+        "ci95_lower": 0.6099,
+        "ci95_upper": 0.8287
+      }
+    },
+    "clone_size_mb_median": 4.66,
+    "clone_size_mb_max": 197.93
+  }
+}
