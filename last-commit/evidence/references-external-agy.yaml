@@ -2,15 +2,15 @@
 # Maintained in agy's disjoint lane so Waves 2-5 can cherry-pick or merge keys
 # into evidence/references.yaml without conflict. Do not edit references.yaml here.
 #
-# Verification boundary (see evidence/external-reverification.md, checked December 10, 2026):
+# Verification boundary (see evidence/external-reverification.md, updated December 11, 2026):
 # - Every live entry below corresponds to a ledger X-01..X-30 row or blueprint v0.1 carryover
-#   item corroborated by web-search indexing (and URLs recorded in docs/05-evidence-ledger.md).
-# - Web-search verification confirms existence, bibliographic identity, and identifiers, NOT
-#   a line-by-line read of the full PDF or raw HTML page. Open the primary source before
+#   item corroborated by public records (and URLs recorded in docs/05-evidence-ledger.md).
+# - On December 11, 2026: Claude cross-checked 26/38 entries against primary records (RT-claude-01..05
+#   applied in 28d25a5); agy verified 16/16 arXiv entries against export.arxiv.org/api/query (0 author
+#   name/order diffs; all 16 arXiv URLs pinned to explicit vN revisions) and fetched 18/19 non-arXiv
+#   URLs (HTTP 200; osmani-agentic-eng returned HTTP 403 on O'Reilly and was left unretried; 3 entries
+#   carry no URL). Metadata checks do NOT substitute for reading the full PDF/article body before
 #   printing a verbatim quotation (max 14 words, one per source) or secondary statistics.
-# - Author/byline metadata comes from indexed/primary records as noted per entry (no "others"
-#   stubs; 26 of 38 entries cross-checked against primary pages by Claude on December 11, 2026,
-#   and RT-claude-01..05 applied). Still check unversioned pages for updates before Wave 6 lock.
 # - Already present in evidence/references.yaml (not duplicated here):
 #     * L-02 -> bockeler2026 (harness-engineering article)
 #     * L-12 / X-21 (part) -> dora2026 (DORA metrics guide)
@@ -51,12 +51,12 @@ references:
 - id: mindstudio2026-eureka
   type: webpage
   author: [{literal: MindStudio}]
-  title: "Recursive AI Eureka Machine and Flint Explainer"
+  title: "What Is the Eureka Machine? Inside Recursive AI's Self-Improving Builder"
   container-title: "[MindStudio Blog]{.nocase}"
-  issued: {date-parts: [[2026]]}
+  issued: {date-parts: [[2026, 10, 24]]}
   URL: https://www.mindstudio.ai/blog/recursive-ai-eureka-machine-self-improvement
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-03. Secondary explainer; prefer primary Recursive posts (recursive2026-research, recursive2026-flint). Confirm exact headline and publication date if cited."
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-03. Title and datePublished (2026-10-24) verified from live page on December 11, 2026. Secondary explainer; prefer primary Recursive posts (recursive2026-research, recursive2026-flint)."
 
 - id: decoder2026-flint
   type: webpage
@@ -74,9 +74,9 @@ references:
   title: First Steps Toward Automated AI Research
   event-title: "AI Engineer World's Fair 2026"
   issued: {date-parts: [[2026]]}
-  URL: https://ai.engineer/talks/first-steps-toward-automated-ai-research
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-05. Open official talk page before quoting verbatim."
+  URL: https://ai.engineer/talks/pWXUkLP9uWM-first-steps-toward-automated-ai-research
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-05. Canonical redirect URL, title, and speaker confirmed from live page on December 11, 2026; check transcript/video before quoting verbatim."
 
 - id: metr2026-q4
   type: webpage
@@ -151,7 +151,7 @@ references:
   publisher: arXiv
   number: "arXiv:2605.23204"
   issued: {date-parts: [[2026, 5]]}
-  URL: https://arxiv.org/abs/2605.23204
+  URL: https://arxiv.org/abs/2605.23204v1
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-08. Open primary arXiv PDF before quoting in Chapter 15."
 
@@ -182,7 +182,7 @@ references:
   publisher: arXiv
   number: "arXiv:2605.18661"
   issued: {date-parts: [[2026, 5]]}
-  URL: https://arxiv.org/abs/2605.18661
+  URL: https://arxiv.org/abs/2605.18661v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-08. Open primary arXiv PDF before quoting in Chapter 15."
 
@@ -201,7 +201,7 @@ references:
   publisher: arXiv
   number: "arXiv:2606.13662"
   issued: {date-parts: [[2026, 6]]}
-  URL: https://arxiv.org/abs/2606.13662
+  URL: https://arxiv.org/abs/2606.13662v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-09. Open primary arXiv PDF before quoting in Chapter 15."
 
@@ -219,7 +219,7 @@ references:
   publisher: arXiv
   number: "arXiv:2610.05334"
   issued: {date-parts: [[2026, 10]]}
-  URL: https://arxiv.org/abs/2610.05334
+  URL: https://arxiv.org/abs/2610.05334v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-10. Confirm author diacritics and full PDF before quoting in Chapters 15 or 17."
 
@@ -233,7 +233,7 @@ references:
   publisher: arXiv
   number: "arXiv:2605.15221"
   issued: {date-parts: [[2026, 5]]}
-  URL: https://arxiv.org/abs/2605.15221
+  URL: https://arxiv.org/abs/2605.15221v1
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-11. Open primary arXiv record before quoting in Chapter 15."
 
@@ -272,7 +272,7 @@ references:
   publisher: arXiv
   number: "arXiv:2510.22075"
   issued: {date-parts: [[2025, 10]]}
-  URL: https://arxiv.org/abs/2510.22075
+  URL: https://arxiv.org/abs/2510.22075v1
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-13. Open primary arXiv PDF before citing lift percentages in Chapter 14."
 
@@ -295,7 +295,7 @@ references:
   publisher: arXiv
   number: "arXiv:2508.03501"
   issued: {date-parts: [[2025, 8]]}
-  URL: https://arxiv.org/abs/2508.03501
+  URL: https://arxiv.org/abs/2508.03501v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-14. Open primary arXiv PDF before citing SWE-bench Verified scores in Chapter 14."
 
@@ -352,7 +352,7 @@ references:
   publisher: arXiv
   number: "arXiv:2405.15793"
   issued: {date-parts: [[2024, 5]]}
-  URL: https://arxiv.org/abs/2405.15793
+  URL: https://arxiv.org/abs/2405.15793v3
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-18. Also published at NeurIPS 2024. Open primary record before quoting."
 
@@ -387,7 +387,7 @@ references:
   publisher: arXiv
   number: "arXiv:2407.16741"
   issued: {date-parts: [[2024, 7]]}
-  URL: https://arxiv.org/abs/2407.16741
+  URL: https://arxiv.org/abs/2407.16741v3
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-18. Repository: https://github.com/OpenHands/OpenHands. Open primary record before citing versioned benchmarks."
 
@@ -430,7 +430,7 @@ references:
   publisher: arXiv
   number: "arXiv:2504.21798"
   issued: {date-parts: [[2025, 4]]}
-  URL: https://arxiv.org/abs/2504.21798
+  URL: https://arxiv.org/abs/2504.21798v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-20. Open primary arXiv PDF before quoting in Chapter 14."
 
@@ -448,7 +448,7 @@ references:
   publisher: arXiv
   number: "arXiv:2412.21139"
   issued: {date-parts: [[2024, 12]]}
-  URL: https://arxiv.org/abs/2412.21139
+  URL: https://arxiv.org/abs/2412.21139v2
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-20. Also published at ICML 2025. Open primary arXiv PDF before quoting in Chapter 14."
 
@@ -463,7 +463,7 @@ references:
   publisher: arXiv
   number: "arXiv:2305.14314"
   issued: {date-parts: [[2023, 5]]}
-  URL: https://arxiv.org/abs/2305.14314
+  URL: https://arxiv.org/abs/2305.14314v1
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger X-20. Also presented at NeurIPS 2023. Open primary arXiv PDF before quoting in Chapter 14."
 
@@ -510,14 +510,14 @@ references:
 
 - id: github2026-octoverse
   type: report
-  author: [{literal: GitHub}]
+  author: [{literal: "GitHub Staff"}]
   title: "Octoverse: Commits, Pushes, Reach New Highs in 2026 as Developers Build with Agents"
   container-title: The GitHub Blog
   publisher: GitHub
   issued: {date-parts: [[2026, 10, 28]]}
-  URL: https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-28. [VERIFY] Indexed URL (github.blog redirects to blog.github.com; companion portal https://octoverse.github.com/). Open primary page directly before clearing the ledger's 'do not print without it' gate. Note wording nuance: >40% of pull requests in September 2026 started with a detectable agent-generated first draft (up from 17% in March 2026), not simply unsupervised 'opened by agents'."
+  URL: https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-28. Primary page fetched directly on December 11, 2026 (canonical blog.github.com URL; companion portal https://octoverse.github.com/; byline GitHub Staff). Live page wording reports that as of September 2026 developers start more than 40% of pull requests with an agent (up from 17% in March 2026), and 17.9 billion pushes in the prior 12 months — do not overstate as autonomous/unsupervised PRs. Ledger dagger awaits owner review before Wave 3."
 
 - id: raman2026-github-git-storage
   type: webpage
@@ -527,9 +527,9 @@ references:
   title: "Inside GitHub's New Git Storage Architecture"
   container-title: The GitHub Blog
   issued: {date-parts: [[2026, 11, 5]]}
-  URL: https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-29. [VERIFY] Project Rubicon (github.blog redirects to blog.github.com). Open primary blog post directly before clearing [VERIFY] or printing throughput figures; covers GitHub only (do not pluralize to 'incumbents' without a second pinned platform source)."
+  URL: https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-29. Primary blog post fetched directly on December 11, 2026 (canonical blog.github.com URL; confirms title, date, Karthik Raman and Brian Celenza byline, Spokes, and Project Rubicon). Read full body before printing throughput figures; covers GitHub only (do not pluralize to 'incumbents' without a second pinned platform source). Ledger dagger awaits owner review before Wave 3."
 
 - id: agents-md-spec
   type: standard
@@ -553,7 +553,7 @@ references:
   publisher: arXiv
   number: "arXiv:2604.06241"
   issued: {date-parts: [[2026, 4]]}
-  URL: https://arxiv.org/abs/2604.06241
+  URL: https://arxiv.org/abs/2604.06241v1
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger line 243 carryover. Author's own group (VEOX Research Group) — disclose affiliation if cited in Chapter 19. Open primary arXiv PDF before quoting."
 
@@ -568,7 +568,7 @@ references:
   publisher: arXiv
   number: "arXiv:2510.14150"
   issued: {date-parts: [[2025, 10]]}
-  URL: https://arxiv.org/abs/2510.14150
+  URL: https://arxiv.org/abs/2510.14150v6
   accessed: {date-parts: [[2026, 12, 10]]}
   note: "Ledger line 243 carryover. Confirm diacritics and open primary arXiv PDF before quoting in Chapter 15."
 
