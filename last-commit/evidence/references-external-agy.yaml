@@ -6,18 +6,19 @@
 # - Every live entry below corresponds to a ledger X-01..X-30 row or blueprint v0.1 carryover
 #   item corroborated by public records (and URLs recorded in docs/05-evidence-ledger.md).
 # - On December 11, 2026: Claude cross-checked 26/38 entries against primary records (RT-claude-01..05
-#   applied in 28d25a5); agy verified 16/16 arXiv entries against export.arxiv.org/api/query (0 author
-#   name/order diffs; all 16 arXiv URLs pinned to explicit vN revisions) and fetched 18/19 non-arXiv
-#   URLs (HTTP 200; osmani-agentic-eng returned HTTP 403 on O'Reilly and was left unretried; 3 entries
-#   carry no URL). Metadata checks do NOT substitute for reading the full PDF/article body before
-#   printing a verbatim quotation (max 14 words, one per source) or secondary statistics.
+#   applied in 28d25a5); agy verified 17/17 arXiv entries against export.arxiv.org/api/query (0 author
+#   name/order diffs; all 17 arXiv URLs pinned to explicit vN revisions) and fetched 20/21 non-arXiv
+#   URLs directly (HTTP 200; osmani-agentic-eng returned HTTP 403 on O'Reilly and was left unretried;
+#   wipo-trade-secrets remains at wipo.int after tind.wipo.int returned HTTP 202 and was left unretried).
+#   38/38 live entries now carry a URL. Metadata checks do NOT substitute for reading the full PDF/article
+#   body before printing a verbatim quotation (max 14 words, one per source) or secondary statistics.
 # - Already present in evidence/references.yaml (not duplicated here):
 #     * L-02 -> bockeler2026 (harness-engineering article)
 #     * L-12 / X-21 (part) -> dora2026 (DORA metrics guide)
 # - Intentionally omitted as live entries (keep [VERIFY] until primary source is pinned):
 #     * X-24 (unpinned experiment E-4 model-card slot: ~32B dense + ~40B-total MoE coder)
 #     * X-25 (veox.ai/resources/unnatural-selection — no direct indexed match Dec 10, 2026)
-#     * X-26 (Karpathy Feb 2026 post on "agentic engineering" — pin exact X post permalink/day)
+#     * X-26 (Karpathy Feb 4, 2026 post on "agentic engineering" — pin exact X status permalink)
 #     * X-27 (GitHub June 2026 rollout / AI Credits — pin exact changelog or blog URL)
 #     * Seven unnamed carryover items at docs/05-evidence-ledger.md line 243 (title-overlap
 #       findings, "1,000,000x engineers" quote, additional harness articles, five-levels
@@ -404,14 +405,15 @@ references:
 - id: mueller2025-mothernet
   type: paper-conference
   author:
-    - {family: Mueller, given: Andreas}
+    - {family: Müller, given: Andreas}
     - {family: Curino, given: Carlo}
     - {family: Ramakrishnan, given: Raghu}
   title: "MotherNet: Fast Training and Inference via Hyper-Network Transformers"
   container-title: "Proceedings of the Thirteenth International Conference on Learning Representations (ICLR)"
   issued: {date-parts: [[2025]]}
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-19. Generates child tabular classifier weights (not source code) in one forward pass. Add OpenReview URL when opened for Chapter 17."
+  URL: https://arxiv.org/abs/2312.08598v2
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-19. Generates child tabular classifier weights (not source code) in one forward pass. arXiv:2312.08598v2 (updated 2025-05-09; ICLR 2025 poster) title and author spelling verified via arXiv API December 11, 2026."
 
 - id: yang2025-swesmith
   type: article
@@ -495,8 +497,9 @@ references:
   volume: "90"
   page: "54636"
   issued: {date-parts: [[2025, 11, 28]]}
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-22. 90 FR 54636 (rescinds February 2024 guidance). [COUNSEL] Retain legal review token in Chapters 19 and 20."
+  URL: https://www.federalregister.gov/documents/2025/11/28/2025-21457/revised-inventorship-guidance-for-ai-assisted-inventions
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-22. 90 FR 54636 (FR Doc. 2025-21457; rescinds February 2024 guidance); verified via Federal Register API December 11, 2026. [COUNSEL] Retain legal review token in Chapters 19 and 20."
 
 - id: wipo-trade-secrets
   type: report
@@ -600,5 +603,6 @@ references:
   authority: "U.S. Supreme Court"
   number: "No. 25-449"
   issued: {date-parts: [[2026, 3, 2]]}
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger line 243 carryover. Certiorari denied March 2, 2026, leaving intact the D.C. Circuit ruling. [COUNSEL] Retain legal review token in Chapter 20."
+  URL: https://www.supremecourt.gov/docket/docketfiles/html/public/25-449.html
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger line 243 carryover. Certiorari denied March 2, 2026 (verified against supremecourt.gov public docket 25-449 on December 11, 2026), leaving intact the D.C. Circuit ruling. [COUNSEL] Retain legal review token in Chapter 20."
