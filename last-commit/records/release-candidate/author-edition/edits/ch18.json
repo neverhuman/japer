@@ -6,5 +6,13 @@
   {
     "old": "Intent can now enter by voice. Part IV asks how to secure, own, and staff what has been built.",
     "new": "Carry the narrowed request, the playback cursor and the deployed digest into Chapter 19. If someone later disputes the action, the operator can reconstruct which words reached the room and which grant allowed the query."
+  },
+  {
+    "old": "Interactive speech runs on a tight synchronous clock, while real engineering jobs take seconds or minutes. Separate those two speeds deliberately.",
+    "new": "I want to be able to interrupt an agent whenever a question occurs to me, ask it to show me what it means, and keep talking while it works. For a quick question about an export, it could show the latest delivery record and answer aloud. If I ask why the delivery was late, I want it to follow the evidence, call on a stronger reasoner when needed, and come back with what it found. That longer investigation should leave me free to interrupt or change the question. <!-- spine illustrative -->"
+  },
+  {
+    "old": "GAP-18 names the chapter's open problem for the reference speech stack:",
+    "new": "My next question is how much the agent should remember when I come back to a previous turn. I would test a direct speech-to-response path alongside a transcription cascade: interrupt both at the same point, resume the conversation and check which version recalls the latest correction. For a proposed action, also check that the remembered request still fits the current grant. This is the conversational experience I want to build. Its speed, recall and action accuracy still need measurement. <!-- E-6 GAP-18 -->\n\nGAP-18 names the chapter's open problem for the reference speech stack:"
   }
 ]

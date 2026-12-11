@@ -6,5 +6,13 @@
   {
     "old": "The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->",
     "new": "The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->\n\nOn twelve families per arm, 12 frontier-tier single emissions and 0 catalog retrievals passed delivery, novelty and utility together. <!-- E-7 --> The mid-tier best-of-four arm passed all 12 and mid-tier refinement passed 11. <!-- E-7 --> The one-family difference mixes model tier and generation strategy. <!-- E-7 --> The catalog arm delivered a file in every family. None cleared novelty. <!-- E-7 --> When diversity scoring was unavailable, the best-of-four selector ranked valid files by length. The human comparison and independent generation under enforced feedback isolation remain open. Appendix C gives the arm-by-arm counts. <!-- E-7 -->"
+  },
+  {
+    "old": "Honest roadmaps draw a firm border between concepts you can apply today and empirical bets awaiting verification. Three concrete unknowns keep single-shot code synthesis firmly in projection status. <!-- T-07 E-7 -->",
+    "new": "I would keep frontier models on planning and exploratory research. To try a project-trained planner, give both planners the same order, hold worker resources fixed and compare the integrated changes that pass. <!-- E-2 T-07 -->"
+  },
+  {
+    "old": "Fast emission and held-out wins sit on separate experimental tracks today, leaving blocker B-10 open",
+    "new": "The author’s two manuscripts separate speed from utility. The automated pilot scores the same artifact on all three measures. <!-- E-7 --> A separate team must still enforce the feedback boundary during generation and compare the result with a human submission"
   }
 ]
