@@ -8,7 +8,7 @@ Fast delivery checks emission mechanics alone. Did your solver emit syntacticall
 
 ### It Is New {#sec-17-5-2}
 
-Originality separates genuine construction from picking off an existing shelf. In 1976, John Rice formalized *algorithm selection* across four spaces `(P, F, A, Y)`, mapping instances `x` in `P` through features `F` and performance map `p: A x P -> Y` onto an existing algorithm set `A` [@rice1976]. <!-- L-63c --> Selection over closed `A` generalizes thoughtfully instead of caching blindly, the way a cache-eviction selector picking LRU over LFU on unseen workloads extracts strong efficiency from known code. Catalog choice often meets operational targets, yet constructive novelty requires an artifact outside closed `A`, gauged by syntax-tree or edit distance. <!-- index: algorithm selection -->
+Originality separates genuine construction from picking off an existing shelf. In 1976, John Rice formalized *algorithm selection* across four spaces `(P, F, A, Y)`, using problem features `F` to select an algorithm from set `A` while performance map `p: A x P -> Y` sends each algorithm-instance pair to performance measures in `Y` [@rice1976]. <!-- L-63c --> Selection over closed `A` generalizes thoughtfully instead of caching blindly, the way a cache-eviction selector picking LRU over LFU on unseen workloads extracts strong efficiency from known code. Catalog choice often meets operational targets, yet constructive novelty requires an artifact outside closed `A`, gauged by syntax-tree or edit distance. <!-- index: algorithm selection -->
 
 ### It Is Useful on Problems It Has Not Seen {#sec-17-5-3}
 
