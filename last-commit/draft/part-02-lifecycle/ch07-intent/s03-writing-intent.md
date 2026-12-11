@@ -18,6 +18,4 @@ Given an overloaded word, separate stateless runs pick competing keys and pass t
 
 Meeting an unsettled term, a stateless session picks a default so it can emit runnable code, and the resulting patch hides that assumption from reviewers. An agent may draft candidate readings, while the accountable person chooses among them and logs who decided, what won, and when on the contract itself. Because the diff displays what got built without recording who authorized that reading, write the decider's name beside each settled term, as W-17's product owner settled the wording of the operator's request.
 
-> **From the Floor.** A product owner on how they decide what a word like "once" means in their own system: who decides, from what evidence, and what does not reset the meaning [INTERVIEW].
-
-<!-- index: From the Floor -->
+> **My Advice.** Skip a formal contract for reversible single-file explorations, throwaway spikes, and local diagnostic scripts where reading the diff takes less effort than specifying the rule. As of December 2026, I reach for a signed contract the moment a task crosses one of three lines: an irreversible external action, a shared schema or boundary other modules depend on, or an unattended loop running across multiple turns [AUTHOR: approve]. <!-- spine --> If you notice yourself reprompting the same wording twist twice in one afternoon, stop iterating in chat and lock the term on one signed page. <!-- index: My Advice -->

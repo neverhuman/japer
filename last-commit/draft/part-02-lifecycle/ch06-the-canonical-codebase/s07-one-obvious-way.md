@@ -8,7 +8,7 @@ Anchor each recurring concern in one canonical file a worker can imitate, becaus
 
 ### A Catalog of the Failures Agents Produce Most {#sec-6-7-2}
 
-Pair recurring agent slips in a catalog with the check blocking each or the exception permitting it, flagging oversized files past whole-file reading and stale docs trailing public behavior changes. This chapter keeps no count of how often agents emit each defect. Unlike you, stateless workers miss last week's review, so a catalog turns past review notes into automated checks every session hits.
+Pair recurring agent slips in a catalog with the check blocking each or the exception permitting it, flagging oversized files past whole-file reading and stale docs trailing public behavior changes. This chapter keeps no count of how often agents emit each defect. Turning last week's review comments into automated catalog checks ensures every later session hits the same boundary instead of repeating settled mistakes.
 
 ### Entropy Control: Ratchets, Deduplication, Exceptions That Expire {#sec-6-7-3}
 

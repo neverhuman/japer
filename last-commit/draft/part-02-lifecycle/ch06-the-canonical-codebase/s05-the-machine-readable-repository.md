@@ -22,13 +22,11 @@ When a test or service call fails mid-run, the returned error payload is the lon
 
 ### Determinism: One Command, Hermetic Builds, No Flakes {#sec-6-5-5}
 
-One validation command inside a hermetic build, stripped of stray host state, keeps failures reproducible across parallel workers. Flaky suites inflict quieter harm across an entire fleet. You step past tests that intermittently misfire, while a stateless worker starts clean every run and chases order-dependent failures into innocent code or retry-until-green loops across every touching order.
+One validation command inside a hermetic build, stripped of stray host state, keeps failures reproducible across parallel workers. Flaky suites inflict quieter harm across an entire fleet. Intermittent test failures get shrugged off at a human desk, yet an unattended loop treats every red exit as a real regression and chases order-dependent flakes into innocent files or retry-until-green spirals across every touching order.
 
 ### Size Limits and Locality {#sec-6-5-6}
 
-Grouping files that change together reduces traversal, and capping file and function lengths bounds unrelated logic spilled into context per read. Keep your root instruction file a short pointer to the maps instead of prose layout notes. You skim a sprawling module once, whereas each fresh worker pays input cost to reload that whole oversized file for every small patch.[^ch06-ctx]
+Grouping files that change together reduces traversal, and capping file and function lengths bounds unrelated logic spilled into context per read. Keep your root instruction file a short pointer to the maps instead of prose layout notes. A sprawling 1,500-line module carries hidden recurring tax because every small patch reloads that entire file into context on every edit loop.[^ch06-ctx] <!-- illustrative -->
 
-> **Failure File.** A sourced case of a hand-edited generated file, overwritten at the next regeneration, belongs here [SCENE NEEDED]. <!-- index: Failure File -->
-
-[^ch06-ch4-err]: Chapter 4 uses a stable-error-code constraint to illustrate how repository rules persist across sessions; here the focus is payload actionability inside one run.
+[^ch06-ch4-err]: Chapter 4 uses a stable-error-code constraint to illustrate how repository rules persist across sessions, while here the focus is payload actionability inside one run.
 [^ch06-ctx]: Chapter 9 examines how repeated file reads press against the execution context budget.

@@ -22,7 +22,12 @@ Suppose you rename a REST pagination cursor across twelve endpoint handlers, or 
 
 <!-- illustrative -->
 
-> **Run the Numbers.** Assume every leaf execution pass and every replan pass costs 1 equal illustrative unit, serving strictly as a placeholder instead of a measured billing rate or real token tariff. <!-- illustrative --> One faulty worker edit stays pinned to a single leaf and costs 1 unit to rerun after fixing. <!-- illustrative --> One shared plan error spanning 7 leaves burns 7 leaf units plus 1 replan pass, totaling 8 units. <!-- illustrative --> At 70 leaves, that single mistake burns 70 leaf units plus 1 replan pass, totaling 71 units, while review hours climb alongside it. <!-- illustrative -->
+> **Run the Numbers.** Price one shared plan error against one isolated worker error across three separate operational currencies (every figure below is illustrative). <!-- illustrative -->
+>
+> - Each rerun leaf spends 12,000 tokens, 4 CI minutes, and 15 minutes of human triage. <!-- illustrative -->
+> - One replan pass spends 20,000 tokens and 30 minutes of human review. <!-- illustrative -->
+>
+> One faulty worker edit stays local to 1 leaf, costing 12,000 tokens, 4 CI minutes, and 0.25 triage hours. <!-- illustrative --> One shared plan error across 7 leaves burns 104,000 tokens, 28 CI minutes, and 2.25 human hours (1.75 triage plus 0.50 review). <!-- illustrative --> Across 70 leaves, that same mistake burns 860,000 tokens, 280 CI minutes, and 18.0 human hours, where engineering attention caps recovery speed. <!-- illustrative -->
 
 <!-- index: Run the Numbers -->
 

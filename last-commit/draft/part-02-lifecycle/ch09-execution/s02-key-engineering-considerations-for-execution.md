@@ -1,6 +1,6 @@
 ## Key Engineering Considerations for Execution {#sec-9-2}
 
-Following the model book's ingestion chapter, settle five questions before you launch an unattended worker [@reis2022]. <!-- M-01 --> Retroactive logs miss unpinned inputs, live side effects, and skipped checkpoints that vanish while the run executes. <!-- index: Execution; engineering considerations -->
+Settle five engineering considerations before launching an unattended worker. Retroactive logs miss unpinned inputs, live side effects, and skipped checkpoints that vanish while the run executes. <!-- index: Execution; engineering considerations -->
 
 ### Which World Will the Worker See: Which Checkout, Baseline, and Tests? {#sec-9-2-1}
 
@@ -8,7 +8,7 @@ Pin the checkout path, baseline commit, and visible tests before dispatch rather
 
 ### What Can the Worker Reach, and What Is the Worst It Can Do There? {#sec-9-2-2}
 
-An authority grant bounds reach, while blast radius names the worst call inside that boundary. <!-- spine --> Compare a read-only dependency audit (a noisy report) with a webhook worker holding a live signing key (duplicate customer notices) in Sections 9.5 through 9.7. <!-- illustrative --> <!-- index: blast radius -->
+An authority grant bounds reach, while blast radius names the worst call inside that boundary. <!-- spine --> Compare a read-only dependency audit (a noisy report) with a webhook worker holding a live signing key (duplicate customer notices) in Sections 9.5 through 9.7. <!-- index: blast radius -->
 
 ### How Does the Worker Know It Is Done, and How Do You Know It Told the Truth? {#sec-9-2-3}
 

@@ -12,7 +12,7 @@ Extra languages swap toolchains, rival frameworks split APIs, competing patterns
 
 ### Human Entropy: Habit, Preference, History {#sec-6-3-3}
 
-Human entropy is the part that comes from habit, preference, and history. <!-- spine --> A past squad's naming habit lingers in one package, a library chosen by taste sits in another, and a stalled migration splits error handling across two styles. Those layers are unpriced, not wrong. Engineers who remember the migration filter the old style effortlessly, while every worker reads both sides as current precedent. <!-- index: human entropy -->
+Human entropy is the part that comes from habit, preference, and history. <!-- spine --> A past squad's naming habit lingers in one package, a library chosen by taste sits in another, and a stalled migration splits error handling across two styles. Those layers are unpriced rather than wrong. Institutional memory silently filters out the older half for long-tenured teammates, yet nothing on disk tells an incoming run which half is retired. <!-- index: human entropy -->
 
 ### Observable Proxies: Paths Inspected, Choices Offered, Disagreement, Tokens {#sec-6-3-4}
 

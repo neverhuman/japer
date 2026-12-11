@@ -21,5 +21,5 @@ You can now translate an ambiguous request from your own week into a concise con
 - Meyer [@meyer1992]: the caller-and-supplier routine contract, and the rule against hidden clauses.
 - Weyuker [@weyuker1982]: programs whose output no practical oracle can check.
 - Fowler [@fowler2004]: specification by example, and why tests stay incomplete.
-- METR [@metr2026-q4]: measured agent results on its tasks without clear empirical feedback.
+- Admiralty README [@admiralty-readme]: separating local check output from accepted work.
 - Barr and colleagues [@barr2015]: a survey of the oracle problem in software testing.

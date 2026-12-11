@@ -18,16 +18,12 @@ Hit with a vague verb, a worker picks a reading silently and executes against it
 
 ### Specifying the Solution {#sec-7-9-2}
 
-Pinning a method inside the contract binds every future regeneration to that route. A worker can execute dictated steps faithfully, miss the real outcome, and still satisfy the clause. Keep a method constraint strictly where it shields an outcome property, stating why.
+Pinning an internal method locks every future regeneration onto that route. Prescribe a five-minute polling loop instead of a miss-detection SLA, and a worker obeys the loop while missing fast bursts and still passing checks. <!-- illustrative --> Keep a method rule only where it protects an external property, stating why.
 
 ### The Stale Specification {#sec-7-9-3}
 
-Regenerated modules rebuild straight from written intent, so a hotfix made solely in source code vanishes on the next pass as the stale clause returns. Give each requirement a staleness trigger, updating and re-signing the clause beside its check.
+Regenerated modules rebuild straight from written intent, so a source-only hotfix vanishes on the next pass when the outdated clause returns. Bind each requirement to a concrete staleness trigger, such as a schema migration or a new customer time zone, so teams update and re-sign the clause beside its check.
 
 ### The Specification That Passes and Is Wrong {#sec-7-9-4}
 
 Green output paired with a broken result is the pattern Chapter 4 calls specification gaming. By analogy with the simulated block in Table 7-1, a worker looping on a visible check can satisfy literal wording while missing the goal behind it, which is why hidden checks decide acceptance. Admiralty, the reference harness, states the same boundary in its README, noting that a green subset of checks "does not establish executed or accepted work" [@admiralty-readme] [A-18]. <!-- R-AD-02 --> Chapter 11 covers telling accepted work from a green report. <!-- index: specification gaming -->
-
-> **Failure File.** A contract with no non-goals, from a sourced case: what happened, what it cost, and what changed [SCENE NEEDED].
-
-<!-- index: Failure File -->

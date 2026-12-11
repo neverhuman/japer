@@ -1,4 +1,4 @@
-## Whom You’ll Work With {#sec-9-12}
+## Whom You'll Work With {#sec-9-12}
 
 Single-worker execution touches six neighboring roles asynchronously. Three artifacts carry that seam (context manifest, execution trace, and handoff note) instead of a morning status call.
 
@@ -8,4 +8,4 @@ Planners deliver scoped work orders with disjoint owned paths and a failing base
 
 ### Downstream: Verifiers, Fleet Operators, and On-Call Engineers {#sec-9-12-2}
 
-Verifiers pair each candidate change with its execution trace and run independent checks outside the worker's reach. Fleet operators schedule concurrent leaves and rely on truthful stops, idle quiescence, and compact handoff notes. On-call engineers read the stop record, grant revocation, and any unresolved receipts after a 03:00 UTC crash instead of paging a vanished process. <!-- illustrative --> Even on a three-person team where one engineer plays all six roles, preserving those three artifacts stops duplicate webhook incidents from bouncing across boundaries. <!-- illustrative --> <!-- index: verifiers; fleet operators; on-call engineers -->
+Verifiers pair each candidate change with its execution trace and run independent checks outside the worker's reach. Fleet operators schedule concurrent leaves and rely on truthful stops, idle quiescence, and compact handoff notes. On-call engineers read the stop record, grant revocation, and any unresolved receipts after a 03:00 UTC crash instead of paging a vanished process. <!-- illustrative --> Even on a small team where one engineer plays all six roles, preserving those three artifacts stops duplicate webhook incidents from bouncing across boundaries. <!-- index: verifiers; fleet operators; on-call engineers -->

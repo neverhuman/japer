@@ -1,10 +1,10 @@
 ## What a Canonical Standard Is {#sec-6-4}
 
-An instructions file tells a worker what you want, and a canon tells it what the repository accepts. In this book, *canon*{.def} means a normative, versioned, tool-enforced standard for how code in a repository is shaped. <!-- spine --> <!-- index: canon -->
+Prose guidelines express preference, and a canon enforces what your repository will merge. In this book, *canon*{.def} means a normative, versioned, tool-enforced standard for how code in a repository is shaped. <!-- spine --> <!-- index: canon -->
 
 ### One Obvious Way {#sec-6-4-1}
 
-Tim Peters stated the ethic in the Zen of Python, writing "There should be one\-\- and preferably only one \-\-obvious way to do it." [@peters2004] <!-- L-39 --> That line expresses human taste. People learn house idiom once, whereas fresh workers re-derive idiom every run from neighboring files, so a canon pins the chosen way and blocks the second. <!-- index: Peters, Tim -->
+Tim Peters stated the ethic in the Zen of Python, writing "There should be one\-\- and preferably only one \-\-obvious way to do it." [@peters2004] <!-- L-39 --> That aphorism relied on shared taste across a team. Because an automated run infers convention strictly from neighboring files on disk, a canon turns that preference into a pinned default and blocks any rival pattern from entering the tree. <!-- index: Peters, Tim -->
 
 ### Must, Should, May {#sec-6-4-2}
 
@@ -32,7 +32,7 @@ Table: Table 6-1. An entropy inventory pairs each variety source with its decisi
 
 | Source | What a worker must resolve | What to count in the repository | The canon's answer |
 |------------|----------------------------|--------------------------------|-------------|
-| Languages | Which toolchain and tests apply | Languages in a build or CI lane | One profile; each extra priced |
+| Languages | Which toolchain and tests apply | Languages in a build or CI lane | One profile, each extra priced |
 | Frameworks | Which library does this job | Libraries doing one job | One approved choice, checked |
 | Patterns | Which shape to copy | Patterns per concern | One canonical example |
 | Layouts | Where a new file goes | Paths with no owner | The owner map |

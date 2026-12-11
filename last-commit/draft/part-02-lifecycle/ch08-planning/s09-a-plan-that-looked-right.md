@@ -1,19 +1,15 @@
 ## A Plan That Looked Right {#sec-8-9}
 
-Clean lint breeds false comfort when green boxes share one wrong semantic assumption, so trace how quickly one missing unit spreads. <!-- index: plan failure; fan-out cost -->
+Clean lint breeds false comfort when green boxes share one wrong semantic assumption, so trace how quickly an unnamed rounding rule spreads. <!-- index: plan failure; fan-out cost -->
 
 ### The Failure, Told in Order {#sec-8-9-1}
 
-Because no cleared workplan postmortem enters this provisional draft yet, walk through a constructed counterfactual in the export-warning domain, separate from the Lab [SCENE NEEDED]. <!-- illustrative --> A seven-leaf workplan passes static lint with disjoint write paths, base-failing checks, and zero blockers, so a rushed reviewer signs off right away. <!-- illustrative --> Although the contract promises customer-local deadlines, the predictor leaf assumes UTC and omits an explicit timezone field from its output schema. Downstream ledger and fixture leaves lock UTC stamps into passing unit tests. Every producer turns green until cross-zone acceptance data misfires at integration. A warehouse cutover treating local midnight as UTC across four scripts fails identically. <!-- illustrative -->
+Walk through a constructed illustration from multi-currency invoice settlement. A seven-leaf billing workplan clears static lint with disjoint write paths, base-failing unit checks, and zero open blockers, so a rushed reviewer approves dispatch immediately. <!-- illustrative --> Although the signed contract requires line-item taxes and net payouts to balance to the minor currency unit across Euro and Yen invoices, the shared invoice-item interface omits an explicit rounding-mode field. Working in parallel, the tax-calculator leaf applies half-up rounding while the payout-settlement leaf applies half-even (banker's) rounding. Every producer passes its isolated unit suite green because each leaf checks internal arithmetic against its own fixture assumptions, until multi-currency reconciliation fails at integration on half-cent settlement drift across split invoices. <!-- illustrative -->
 
 ### What It Cost per Leaf {#sec-8-9-2}
 
-Measure rework using the equal-unit placeholder from earlier, where catching that missing timezone unit in review costs a single replan pass. Letting it escape across dispatch forces a predictor rewrite, regenerated ledger fixtures, updated sink assertions, and a fresh integration order run, alongside the replan pass and another full review cycle. Even when four of seven leaves survive untouched, one omitted format multiplies rework because isolated unit tests faithfully cemented the wrong seam in parallel. <!-- illustrative -->
+Price that escape using Section 8.1's illustrative operational currencies. Catching the missing rounding field during plan review costs one replan pass (20,000 tokens and half an hour of review). <!-- illustrative --> Letting it slip past review forces rewrites across the tax leaf, settlement leaf, fixture generator, and integration order alongside a replan and second review cycle, spending 68,000 tokens, 16 CI minutes, and 1.5 human hours across 4 rerun leaves plus replanning. <!-- illustrative --> Even when 3 of 7 leaves survive untouched, one omitted schema field multiplies rework because isolated unit suites faithfully cemented incompatible rounding habits in parallel. <!-- illustrative -->
 
 ### What Changed Afterwards {#sec-8-9-3}
 
-Patching the predictor alone feels faster until a later feature re-reads the unchanged template and repeats the slip, so under Principle 11 harden the template and checklist instead. <!-- spine --> Add a mandatory timezone-unit field on every interface edge transporting timestamps, add a direct UTC-versus-local question to the review pass, and require at least one cross-zone base-failing fixture whenever deadlines appear. Now the same defect hits the gate before any worker boots.
-
-> **Failure File.** Overlapping writers from a sourced run: parallel workers edited the same path, what the failure cost, and what guard changed afterwards [SCENE NEEDED]. <!-- spine -->
-
-<!-- index: Failure File -->
+Hand-patching the settlement leaf feels quicker until a future billing feature re-reads the same loose template and repeats the slip, so under Principle 11 harden the template and checklist instead. <!-- spine --> Require an explicit rounding-mode and minor-unit precision field on every monetary interface edge, add a rounding-parity check to plan review, and require at least one mixed-currency half-cent fixture that fails on base code. The next missing rounding rule now stops at admission before any worker boots.

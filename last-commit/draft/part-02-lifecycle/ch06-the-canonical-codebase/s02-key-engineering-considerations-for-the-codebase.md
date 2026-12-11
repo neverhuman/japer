@@ -18,9 +18,8 @@ Reading prose alone, a worker treats a hard requirement like advice unless a fai
 
 Every extra runtime bills across each fleet-month, one month of everything the fleet runs.[^ch06-fleet-month] When nobody can name who absorbs the second toolchain's upgrade hours, Run the Numbers lays out the bill.
 
-### What Must Be Characterized Before Anything Changes? {#sec-6-2-5}
-<!-- [VERIFY: heading s02:56 uses 'characterized' before 6.9.3 credits Feathers; see owner ask] -->
+### What Must Be Recorded Before Anything Changes? {#sec-6-2-5}
 
-Editing old code before capturing its live output strips workers of a regression baseline. The sequence is inverted whenever a worker's opening edit lands on legacy logic before anything records what the code outputs today.
+Editing old code before recording its live outputs strips workers of a regression baseline. The sequence is inverted whenever a worker's opening edit lands on legacy logic before an automated check measures what the code returns today.
 
-[^ch06-fleet-month]: The unit echoes the classic man-month metaphor; Chapter 10 gives the lineage credit to Brooks.
+[^ch06-fleet-month]: The unit echoes the classic man-month metaphor, and Chapter 10 gives the lineage credit to Brooks.

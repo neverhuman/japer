@@ -20,7 +20,7 @@ Execution shares deep observability responsibility with Integration. Logging the
 
 ### Economics: Context as a Recurring Line Item {#sec-9-13-5}
 
-This book's ledger reports no measured share of spend for context, so no percentage appears here. The cost pressure remains structural because active prefix tokens repeat on every turn (Run the Numbers). Over-cutting still backfires when dropping a test map from a 25-turn task saves a small prefix yet burns extra search turns, inflating total input tokens and trace length. <!-- illustrative --> <!-- index: Economics -->
+No measured share of spend is available for context, so no percentage appears here. The cost pressure remains structural because active prefix tokens repeat on every turn (Run the Numbers). Over-cutting still backfires when dropping a test map from a 25-turn task saves a small prefix yet burns extra search turns, inflating total input tokens and trace length. <!-- illustrative --> <!-- index: Economics -->
 
 ### Entropy: Fewer Choices, Shorter Traces {#sec-9-13-6}
 

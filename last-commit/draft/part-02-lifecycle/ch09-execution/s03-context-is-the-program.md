@@ -4,11 +4,11 @@ During an execution run, model weights stay frozen. That turns the input window 
 
 ### Context as a Budget {#sec-9-3-1}
 
-Define *context*{.def} as the bounded set of instructions, maps, repository excerpts, tool schemas, and prior turn outputs assembled inside a worker's model window for one turn. Because every autoregressive turn conditions on the full active prefix, bloated prose repeats its token cost on every step and invites the context rot you've seen earlier. Prefix caching trims billing, yet it doesn't shrink window occupancy or free attention. Run the Numbers below works out an illustrative reread comparison, since this book's ledger holds no measured spend share for context. <!-- spine --> <!-- index: context; context rot -->
+Define *context*{.def} as the bounded set of instructions, maps, repository excerpts, tool schemas, and prior turn outputs assembled inside a worker's model window for one turn. Because every autoregressive turn conditions on the full active prefix, bloated prose repeats its token cost on every step and invites the context rot you've seen earlier. Prefix caching trims billing, yet it doesn't shrink window occupancy or free attention. Run the Numbers below works out an illustrative reread comparison, since no measured context share of spend is available here. <!-- spine --> <!-- index: context; context rot -->
 
 ### Instruction Files as Pointers {#sec-9-3-2}
 
-Omnibus repository handbooks fill the fixed base of every turn with rules irrelevant to the leaf at hand. Root instruction files belong as tight routing tables pointing down to deeper documents. Jankurai, the reference coding standard, states in section 16 that root instruction files should act as short pointers, not full manuals [@jankurai-standard]. <!-- R-JK-17 --> Treat that clause as a normative design rule, since it states a standard instead of measuring deployed repositories. <!-- R-JK-17 --> <!-- index: instruction files; Jankurai -->
+Omnibus repository handbooks fill the fixed base of every turn with rules irrelevant to the leaf at hand. Root instruction files belong as tight routing tables pointing down to deeper documents. Section 16 of Jankurai, the reference coding standard, prescribes short root pointer files rather than full manuals, setting a normative design rule rather than a field measurement [@jankurai-standard]. <!-- R-JK-17 --> <!-- index: instruction files; Jankurai -->
 
 ### Maps Beat Prose {#sec-9-3-3}
 
@@ -36,7 +36,7 @@ Table: Table 9-1. Five context layers compared by load time, reread cost, cut ru
 | Prior turn tool output | After each call | Remaining turns | Summarize and keep tail | Archived in trace |
 | Persistent memory | Task start | Fixed base | Drop if unneeded | No secrets or raw text |
 
-> **Run the Numbers.** Input-token reread cost across one work order (illustrative, since no spend share exists in this book's ledger): <!-- illustrative -->
+> **Run the Numbers.** Input-token reread cost across one work order (illustrative, because no measured share of spend is available): <!-- illustrative -->
 >
 > - Order length: 40 turns. <!-- illustrative -->
 > - Full root manual: 4,000 tokens per turn. <!-- illustrative -->

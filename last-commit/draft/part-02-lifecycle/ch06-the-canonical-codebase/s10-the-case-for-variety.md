@@ -16,6 +16,4 @@ Tomorrow's better canon learns from today's deliberate exceptions. A fleet obeyi
 
 Accepting that case leaves no reason to mix rivals inside every folder. Hold variety at service or package boundaries behind one accountable owner, one automated check, and one exit rule. Table 6-2's wrap and retain rows summarize both moves, shifting debates from taste to testable daily operations because workers verify boundary checks automatically.
 
-> **From the Floor.** A practitioner whose team cut its language count, or chose not to, in their own words, with their role and the date [INTERVIEW]. <!-- index: From the Floor -->
-
 > **My Advice.** The best case for another language is a job whose libraries, people, or working code already live in it, where a port risks a rewrite. As of December 2026, I'd start every repository with an owner map and a test map, admitting another language only where the job needs it, behind one owner, CI lane, and interface, priced in the inventory [AUTHOR: approve]. <!-- spine --> <!-- index: My Advice -->
