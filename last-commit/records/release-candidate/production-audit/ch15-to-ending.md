@@ -2,21 +2,13 @@
 
 Page references below use printed folios in the 538-page paperback, SHA-256 prefix `468704883770`. Add 22 for the PDF viewer page. I used the 21-chapter outline for the promised decisions and the storytelling tips for the sequence from a concrete example to a mechanism, consequence and next decision.
 
-| Chapter | What the reader encounters | Revision for production |
-| --- | --- | --- |
-| 15 · Invention | In §15.2, p. 309, the team keeps 98 discarded query plans alongside two survivors. By §§15.4–15.5, pp. 314–318, the search choice, random comparison and evaluator have separate explanations. | Carry one of those two surviving plans through the choice of a search and the independent check. Tell the reader what would make the team keep its incumbent. Identify the query plans as illustrative throughout. Use the existing opening's zero qualifying entries again only when the reader can explain why a closed gate helped the team. |
-| 16 · Field Notes | The two fluid-screen lanes make the cost of hiding a loss visible. The formula campaign then keeps its incumbent (§16.5, pp. 338–339). The corrected E-8 comparison first appears on p. 339, five pages before Figure 16-6 on p. 344. | Give each of these three records its own decision. Keep both fluid lanes, retain the formula baseline, then choose which control answers the E-8 question. Move the figure discussion and figure together, or add a printed page reference at first mention. Replace the conclusion's second inventory of campaigns with the unanswered question that starts Chapter 17. |
-| 17 · The Single Shot | The reader has to wait from the commitment procedure (§17.6, pp. 354–356) until Open Problems (pp. 365–366) for the constructed benchmark’s four joint outcomes. Appendix C provides the arm table on p. 478. | Put the four arm counts beside the commitment procedure. Follow one catalog retrieval that delivered a file and failed the novelty check. Keep the twelve-family denominator, selector defect and outstanding human arm adjacent. Let Open Problems name the evidence needed for independent confirmation. |
-| 18 · Voice | The opening distinguishes words played from words discarded at interruption. Sections 18.7–18.9, pp. 380–383, finally show how interruption changes a proposed action. The process-energy exercise on p. 378 answers a separate deployment question. | Carry one interrupted instruction through these sections. Show the playback cursor, the narrowed request and the read-back a person hears before dispatch. End with the authorized action that Chapter 19 must account for. Keep the energy comparison beside its measurement boundary and put whole-device measurement in the decision about deployment. |
-| 19 · Security | The opening's written provider rule lacks the guard and event log that would establish enforcement. Station 19, §19.8, p. 405, supplies the missing kind of evidence in a constructed case. The controller records a denied action and delivery remains unconfirmed. | Ask at the opening what an operator could inspect after a denial. Return to that question at Figure 19-4, then stop the scene at the operator's decision to reconcile delivery before retrying. Carry that signed entry into the rights inventory in Chapter 20. |
-| 20 · Dynamic IP | In §20.8, p. 427, a freight rebuild passes until the withdrawn table exposes two missing fallback fixtures. The constructed W-17 resolver separately passes nine committed cases and fails the sealed check (Appendix C, p. 476). | Set the two verdicts next to one another, with labels for the freight rehearsal and W-17 fixture. Ask what the successor may release in each. Name the missing fixtures, the failed sealed check and the person who can clear rights. Remove the conclusion's repeat of the five-layer inventory and hand the recorded verdict to the second team. |
-| 21 · Initial Commit | Figure 21-4 gives the two dashboard times on p. 449. The second team, the new repository and the first contract follow in §§21.8–21.9, pp. 450–451. A second summary and Additional Resources run through p. 452. | Put the role, adoption and scorecard recap before the constructed dashboard scene. Keep the author’s uncertainties for the author to write. Place the Appendix D pointer with §21.5 and put resources ahead of the closing scene, subject to the chapter-format owner’s approval. End with the bounded first decision below. |
-
-**Proposed close for author review**
-
-> In the constructed export service, the file arrived at 05:52. The second team entered that time beside the 06:00 deadline. The cell for savings stayed empty. One night gave them a delivery record.
->
-> In the new repository, their first commit contained a contract and a check. The queue would stay read-only. Replaying an attempt at the same deadline revision would leave each subscriber with a single alert. Before anyone wrote the alerting code, another engineer could already say what a failed run would look like.
+- [Chapter 15. Invention: Search, Auto Research, and the Eureka Machine](chapters/ch15.md)
+- [Chapter 16. Field Notes: Eight Invention Campaigns and What They Taught](chapters/ch16.md)
+- [Chapter 17. The Single Shot: From Problem to Solution in One Pass](chapters/ch17.md)
+- [Chapter 18. Voice: Speech, Attention, and Real-Time Agents](chapters/ch18.md)
+- [Chapter 19. Security, Accountability, and Responsibility](chapters/ch19.md)
+- [Chapter 20. Dynamic IP: Owning the Generator](chapters/ch20.md)
+- [Chapter 21. Initial Commit: The Agentic Organization and What Comes Next](chapters/ch21.md)
 
 **Appendices and final pages**
 
