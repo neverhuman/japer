@@ -1,0 +1,29 @@
+workplan_id: "bad-pl002-cycle"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-A"
+    name: "Leaf A"
+    owner: "fleet_operator"
+    outcome: "Compute timezone offset."
+    contract_groups: ["miss_detection_and_timezone"]
+    contract_quote: "Deadlines in customer zone."
+    depends_on: ["W-17-B"]
+    owned_write_paths: ["service/zone_resolver.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-B"
+    name: "Leaf B"
+    owner: "fleet_operator"
+    outcome: "Predict missed arrival."
+    contract_groups: ["miss_detection_and_timezone"]
+    contract_quote: "Tell me which exports will miss."
+    depends_on: ["W-17-A", "W-17-NONEXISTENT"]
+    owned_write_paths: ["service/predictor.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}

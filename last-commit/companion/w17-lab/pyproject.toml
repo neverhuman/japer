@@ -1,0 +1,13 @@
+[project]
+name = "w17-lab"
+version = "0.1.0"
+description = "Constructed W-17 Reference Lab (Six O'Clock Customer Export Service) for The Last Commit"
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"

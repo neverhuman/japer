@@ -1,0 +1,21 @@
+workplan_id: "bad-pl007-to-pl011-failures"
+contract_id: "W-17"
+open_blockers: ["awaiting-timezone-rule-signoff"]
+required_contract_groups:
+  - "read_only_queue"
+  - "miss_detection_and_timezone"
+  - "warn_once_idempotency"
+  - "sink_record_and_reconcile"
+  - "non_goals_csv_parity_and_no_deploy"
+leaves:
+  - id: "W-17-1"
+    name: "Oversized unquoted mid leaf"
+    owner: "fleet_operator"
+    outcome: "Implement queue read."
+    contract_groups: ["read_only_queue"]
+    depends_on: []
+    owned_write_paths: ["service/queue_reader.py"]
+    tier: "mid"
+    context_token_cap: 4000
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "pass"}

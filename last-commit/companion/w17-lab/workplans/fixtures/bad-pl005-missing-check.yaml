@@ -1,0 +1,29 @@
+workplan_id: "bad-pl005-missing-check"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Unchecked leaf"
+    owner: "fleet_operator"
+    outcome: "Read export queue snapshots."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave the queue alone."
+    depends_on: []
+    owned_write_paths: ["service/queue_reader.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "", on_base: "fail"}
+  - id: "W-17-2"
+    name: "Disallowed binary check"
+    owner: "product_owner"
+    outcome: "Wire service."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Integration check."
+    depends_on: ["W-17-1"]
+    owned_write_paths: ["service/wire.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: true
+    acceptance_check: {command: "kubectl apply -f manifest.yaml", on_base: "fail"}

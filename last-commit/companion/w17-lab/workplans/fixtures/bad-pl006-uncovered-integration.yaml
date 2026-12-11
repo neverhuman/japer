@@ -1,0 +1,42 @@
+workplan_id: "bad-pl006-uncovered-integration"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Queue reader"
+    owner: "fleet_operator"
+    outcome: "Read queue snapshots."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave queue alone."
+    depends_on: []
+    owned_write_paths: ["service/queue_reader.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-2"
+    name: "Orphaned CSV guard"
+    owner: "fleet_operator"
+    outcome: "Check CSV byte parity."
+    contract_groups: ["non_goals_csv_parity_and_no_deploy"]
+    contract_quote: "CSV bytes unchanged."
+    depends_on: []
+    owned_write_paths: ["service/csv_parity.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-3"
+    name: "Incomplete integration leaf"
+    owner: "product_owner"
+    outcome: "Wire queue only, omitting W-17-2."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Parent integration."
+    depends_on: ["W-17-1"]
+    owned_write_paths: ["service/wire.py"]
+    tier: "mid"
+    tier_rationale: "Integration leaf wiring upstream queue module."
+    context_token_cap: 1200
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}

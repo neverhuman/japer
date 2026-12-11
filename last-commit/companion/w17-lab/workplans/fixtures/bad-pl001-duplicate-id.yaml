@@ -1,0 +1,29 @@
+workplan_id: "bad-pl001-duplicate-id"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Queue reader A"
+    owner: "fleet_operator"
+    outcome: "Expose read-only queue snapshots."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave the queue alone."
+    depends_on: []
+    owned_write_paths: ["service/queue_reader.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-1"
+    name: "Duplicate ID leaf"
+    owner: "fleet_operator"
+    outcome: "Duplicate ID should fail PL001."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave the queue alone."
+    depends_on: []
+    owned_write_paths: ["service/other.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}

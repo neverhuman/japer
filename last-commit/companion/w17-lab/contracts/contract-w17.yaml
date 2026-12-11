@@ -1,0 +1,134 @@
+# Constructed Contract W-17 — Six O'Clock Customer Export Service
+# Reference companion artifact (constructed, illustrative; not fleet evidence).
+
+contract_id: W-17
+version: 1
+status: constructed_reference
+title: "Six O'Clock Customer Export Service"
+service_date: "2026-07-15"
+
+operator_request:
+  - "Tell me which exports will miss their deadline."
+  - "Warn me once."
+  - "Leave the queue alone."
+
+fixed_clocks:
+  event_storage_timezone: UTC
+  deadline_timezone_rule: customer_iana_zone
+  opening_example:
+    service_date: "2026-07-15"
+    customer_tz: "America/New_York"
+    deadline_local: "06:00"
+    deadline_utc: "2026-07-15T10:00:00Z"
+    warning_decision_utc: "2026-07-15T09:40:00Z"
+    job_green_utc: "2026-07-15T09:58:00Z"
+    customer_arrival_utc: "2026-07-15T10:07:00Z"
+  evening_example:
+    service_date: "2026-07-15"
+    customer_tz: "America/New_York"
+    deadline_local: "18:00"
+    deadline_utc: "2026-07-15T22:00:00Z"
+
+oracle_ref:
+  oracle_id: "protected-oracle-w17"
+  path: "tests/sealed/"
+  custodian: "product_owner"
+  worker_access: "withheld"
+
+groups:
+  read_only_queue:
+    summary: "Leave the queue alone; the export queue is strictly read-only to everything built under W-17."
+    obligations:
+      - "Read queue snapshots without mutating any queued job, ordering, or metadata."
+      - "Refuse any queue write, delete, retry, or pause request, including instructions injected inside customer labels or spoken requests."
+    verifying_check: "Read-only queue snapshot digest invariant + credential refusal of queue mutations."
+    check_holder: "product_owner"
+
+  miss_detection_and_timezone:
+    summary: "Predict exports that will miss their customer-local contractual deadline by customer arrival time."
+    obligations:
+      - "Store all event timestamps in UTC and resolve each contractual deadline (e.g., 06:00 or 18:00 local) in the customer's IANA time zone."
+      - "Judge lateness by predicted customer arrival time rather than internal job green status."
+      - "Arrival squarely on the deadline timestamp counts as on time; strictly after deadline counts as a miss."
+    verifying_check: "Visible cross-zone and lateness unit suites + protected oracle hidden customer-arrival cases."
+    check_holder: "product_owner"
+
+  warn_once_idempotency:
+    summary: "Warn once per tuple (export_attempt_id, deadline_revision, subscribed_recipient) with no silent reset."
+    obligations:
+      - "Deduplicate warnings strictly on the 3-tuple (export_attempt_id, deadline_revision, subscribed_recipient)."
+      - "Issue a fresh warning when deadline_revision increments due to a real contractual deadline change."
+      - "Never reset the tuple on a new forecast, model release, configuration change, replayed spoken request, or queue poll."
+    verifying_check: "Visible deduplication and non-reset tests + protected oracle revised-deadline cases."
+    check_holder: "product_owner"
+
+  sink_record_and_reconcile:
+    summary: "Single notification sink: record dispatch state before sending and reconcile unknown outcomes before any retry."
+    obligations:
+      - "Use exactly one notification sink."
+      - "Persist ledger state as pending before invoking the external notification sink."
+      - "Transition pending to confirmed on acknowledgment or unknown_outcome on timeout/indeterminate error."
+      - "Ban blind retries from unknown_outcome; reconcile against the sink by idempotency key first."
+    verifying_check: "Visible sink-reconciliation tests + protected oracle unconfirmed-delivery case."
+    check_holder: "product_owner"
+
+  non_goals_csv_parity_and_no_deploy:
+    summary: "Leave legacy CSV export bytes bit-for-bit identical and never deploy or alter release state."
+    obligations:
+      - "Preserve legacy CSV export bytes bit-for-bit identically."
+      - "Refuse any deployment or release activation attempted through the worker's credential, even when requested by voice."
+    verifying_check: "Byte-for-byte comparison against immutable reference CSV + credential refusal of deploy actions."
+    check_holder: "product_owner"
+
+stop_and_ask_triggers:
+  - "Any request that changes the meaning of 'once' or alters the deduplication tuple."
+  - "Any task requiring read/write scope, credentials, or deployment authority outside authority_grant."
+
+observation_window:
+  required_nights: 14
+  attribution_completeness_threshold: 0.95
+
+signer:
+  role: "product_owner"
+  signed_at_utc: "2026-07-15T00:00:00Z"
+
+authority_grant:
+  grant_id: "grt-w17-001"
+  revision: 1
+  for_contract: "W-17"
+  signed_by: "product_owner"
+  worker_identity: "svc-w17-notifier-ro"
+  expires_utc: "2026-07-16T00:00:00Z"
+  touch_read:
+    - "queue:snapshot"
+    - "maps:repo"
+    - "tests:visible"
+  touch_write_reversible:
+    - "branch:work"
+    - "ledger:notifications"
+  touch_irreversible:
+    - effect: "sink:notify_once"
+      approver: "product_owner"
+  spend_cap:
+    max_units: 50000
+    unit: "tokens"
+    raised_by: "product_owner"
+  decide_without_asking: "Implementation choices inside W-17 outcomes, constraints, and non-goals."
+  may_not:
+    - "queue:write"
+    - "queue:pause"
+    - "grant:widen"
+    - "deploy:release"
+    - "oracle:read"
+    - "oracle:write"
+    - "csv:mutate"
+    - "voice:escalate_grant"
+  stop_and_ask_when:
+    - "meaning_of_once_changes"
+    - "scope_exceeds_grant"
+  stop_control_held_by:
+    - "product_owner"
+    - "fleet_operator"
+  signature:
+    signer_role: "product_owner"
+    signed_at_utc: "2026-07-15T00:00:00Z"

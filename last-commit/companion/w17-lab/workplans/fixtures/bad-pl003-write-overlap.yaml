@@ -1,0 +1,42 @@
+workplan_id: "bad-pl003-write-overlap"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Queue reader"
+    owner: "fleet_operator"
+    outcome: "Expose read-only queue snapshots."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave the queue alone."
+    depends_on: []
+    owned_write_paths: ["service/shared_clock.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-2"
+    name: "Zone resolver"
+    owner: "fleet_operator"
+    outcome: "Convert deadlines to UTC."
+    contract_groups: ["miss_detection_and_timezone"]
+    contract_quote: "Deadlines in customer zone."
+    depends_on: []
+    owned_write_paths: ["service/shared_clock.py"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: false
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
+  - id: "W-17-3"
+    name: "Wire"
+    owner: "product_owner"
+    outcome: "Wire queue and zone leaves."
+    contract_groups: ["read_only_queue", "miss_detection_and_timezone"]
+    contract_quote: "Parent integration."
+    depends_on: ["W-17-1", "W-17-2"]
+    owned_write_paths: ["service/wire.py"]
+    tier: "mid"
+    tier_rationale: "Coordinates upstream modules across seam."
+    context_token_cap: 1200
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}

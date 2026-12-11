@@ -1,0 +1,18 @@
+workplan_id: "warn-pl012-pl013-advisories"
+contract_id: "W-17"
+budget_cap: {max_tokens: 20000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Bundled frontier leaf"
+    owner: "fleet_operator"
+    outcome: "Read queue snapshots; and also build ledger assertions."
+    contract_groups: ["read_only_queue"]
+    contract_quote: "Leave the queue alone."
+    depends_on: []
+    owned_write_paths: ["service/queue_reader.py"]
+    tier: "frontier"
+    tier_rationale: "Demonstrates PL012 advisory when starting directly at frontier."
+    context_token_cap: 2300
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}

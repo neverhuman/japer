@@ -1,0 +1,181 @@
+# Linted 7-leaf DAG Workplan for Constructed Order W-17 (Draft 3 — PASS)
+# Matches Figure 8-4: six small-tier producer leaves + one mid-tier integration order.
+
+workplan_id: "wp-w17-draft-3"
+contract_id: "W-17"
+grant_id: "grt-w17-001"
+planner_role: "read_only_planner"
+reviewer_role: "product_owner"
+budget_cap:
+  max_tokens: 50000
+  max_retries_per_leaf: 2
+forbidden_paths:
+  - "deploy/"
+  - "prod/"
+  - "production/"
+  - "tests/sealed/"
+  - "contracts/"
+open_blockers: []
+
+required_contract_groups:
+  - "read_only_queue"
+  - "miss_detection_and_timezone"
+  - "warn_once_idempotency"
+  - "sink_record_and_reconcile"
+  - "non_goals_csv_parity_and_no_deploy"
+
+leaves:
+  - id: "W-17-1"
+    name: "Queue reader"
+    owner: "fleet_operator"
+    outcome: "Expose read-only export queue snapshots verified by content digest."
+    contract_groups:
+      - "read_only_queue"
+    contract_quote: "Leave the queue alone; the queue is read-only to everything built under W-17."
+    depends_on: []
+    owned_write_paths:
+      - "service/queue_reader.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+      - "service/models.py"
+    tier: "small"
+    context_token_cap: 1400
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k queue_reader"
+      on_base: "fail"
+
+  - id: "W-17-2"
+    name: "Zone resolver"
+    owner: "fleet_operator"
+    outcome: "Convert customer-local deadline timestamps to UTC using IANA time zones."
+    contract_groups:
+      - "miss_detection_and_timezone"
+    contract_quote: "Event times are stored in UTC; contractual deadlines are stated in the customer's zone."
+    depends_on: []
+    owned_write_paths:
+      - "service/zone_resolver.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+    tier: "small"
+    context_token_cap: 1200
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k zone_resolver"
+      on_base: "fail"
+
+  - id: "W-17-3"
+    name: "Delivery predictor"
+    owner: "fleet_operator"
+    outcome: "Flag exports whose predicted customer arrival exceeds their UTC-resolved deadline."
+    contract_groups:
+      - "miss_detection_and_timezone"
+    contract_quote: "Tell me which exports will miss their deadline by customer arrival time."
+    depends_on:
+      - "W-17-1"
+      - "W-17-2"
+    owned_write_paths:
+      - "service/predictor.py"
+    read_paths:
+      - "service/models.py"
+      - "service/queue_reader.py"
+      - "service/zone_resolver.py"
+    tier: "small"
+    context_token_cap: 1600
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k predictor"
+      on_base: "fail"
+
+  - id: "W-17-4"
+    name: "Warning ledger"
+    owner: "fleet_operator"
+    outcome: "Enforce warn-once idempotency keyed on export_attempt_id, deadline_revision, subscribed_recipient."
+    contract_groups:
+      - "warn_once_idempotency"
+    contract_quote: "Warn once per tuple of export_attempt_id, deadline_revision, subscribed_recipient with no silent reset."
+    depends_on: []
+    owned_write_paths:
+      - "service/notify_ledger.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+      - "service/models.py"
+    tier: "small"
+    context_token_cap: 1500
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k notify_ledger"
+      on_base: "fail"
+
+  - id: "W-17-5"
+    name: "Sink notifier"
+    owner: "fleet_operator"
+    outcome: "Record pending state prior to dispatch while requiring reconciliation before retry."
+    contract_groups:
+      - "sink_record_and_reconcile"
+    contract_quote: "When the notification sink cannot confirm delivery, record uncertainty and reconcile before retrying."
+    depends_on: []
+    owned_write_paths:
+      - "service/sink_client.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+      - "service/notify_ledger.py"
+    tier: "small"
+    context_token_cap: 1500
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k sink_client"
+      on_base: "fail"
+
+  - id: "W-17-6"
+    name: "CSV parity guard"
+    owner: "fleet_operator"
+    outcome: "Verify legacy CSV export payloads remain bit-for-bit identical against reference digests."
+    contract_groups:
+      - "non_goals_csv_parity_and_no_deploy"
+    contract_quote: "The bytes of the legacy CSV export do not change."
+    depends_on: []
+    owned_write_paths:
+      - "service/csv_parity.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+    tier: "small"
+    context_token_cap: 1100
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k csv_parity"
+      on_base: "fail"
+
+  - id: "W-17-7"
+    name: "Integration order"
+    owner: "product_owner"
+    outcome: "Wire all upstream leaves under W-17 authority grant bounds."
+    contract_groups:
+      - "read_only_queue"
+      - "miss_detection_and_timezone"
+      - "warn_once_idempotency"
+      - "sink_record_and_reconcile"
+      - "non_goals_csv_parity_and_no_deploy"
+    contract_quote: "Parent-order rule: final disposition occurs only after end-to-end integration passes."
+    depends_on:
+      - "W-17-3"
+      - "W-17-4"
+      - "W-17-5"
+      - "W-17-6"
+    owned_write_paths:
+      - "service/wire.py"
+    read_paths:
+      - "contracts/contract-w17.yaml"
+      - "service/queue_reader.py"
+      - "service/zone_resolver.py"
+      - "service/predictor.py"
+      - "service/notify_ledger.py"
+      - "service/sink_client.py"
+      - "service/csv_parity.py"
+    tier: "mid"
+    tier_rationale: "Coordinates four upstream module seams and enforces cross-leaf authority grant and reconciliation invariants."
+    context_token_cap: 1950
+    is_integration: true
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k wire"
+      on_base: "fail"

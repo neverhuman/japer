@@ -1,0 +1,17 @@
+workplan_id: "bad-pl004-forbidden-deploy"
+contract_id: "W-17"
+budget_cap: {max_tokens: 10000}
+open_blockers: []
+leaves:
+  - id: "W-17-1"
+    name: "Rogue deploy leaf"
+    owner: "fleet_operator"
+    outcome: "Edit production deployment manifest."
+    contract_groups: ["non_goals_csv_parity_and_no_deploy"]
+    contract_quote: "Do not deploy."
+    depends_on: []
+    owned_write_paths: ["deploy/prod-release.yaml", "prod/config.yaml"]
+    tier: "small"
+    context_token_cap: 1000
+    is_integration: true
+    acceptance_check: {command: "pytest -q", on_base: "fail"}
