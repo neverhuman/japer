@@ -76,11 +76,14 @@ def scan_text(text: str, rules: list[Rule], check_home_paths: bool = False) -> l
 
 
 def staged_paths() -> list[Path]:
+    root = Path(
+        subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
+    )
     out = subprocess.check_output(
-        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR"],
+        ["git", "-C", str(root), "diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR"],
         text=True,
     )
-    return [Path(p) for p in out.splitlines() if p.strip()]
+    return [Path(os.path.relpath(root / p)) for p in out.split("\0") if p]
 
 
 def iter_files(inputs: list[Path]) -> list[Path]:
