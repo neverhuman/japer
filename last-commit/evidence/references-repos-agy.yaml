@@ -273,3 +273,173 @@ references:
   container-title: "[the ISR speech-runtime repository, revision 325a57409e15, read December 10, 2026]{.nocase}"
   x-repository-url: https://github.com/neverhuman/isr/blob/325a57409e15/crates/isr-cli/src/bench_interrupt.rs
   accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Tier-1 companion & correction-required files (added December 11, 2026; all verified in evidence/reverification.md @ 4663e51)
+
+- id: jankurai-hub-install
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/install.md]{.nocase}"
+  container-title: "[the Jankurai repository, revision b9d5e05d34b8, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jankurai/blob/b9d5e05d34b8/docs/install.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-hub-release
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/release.md]{.nocase}"
+  container-title: "[the Jankurai repository, revision b9d5e05d34b8, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jankurai/blob/b9d5e05d34b8/docs/release.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-paper-sections-readme
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/sections/README.md]{.nocase}"
+  container-title: "[the Jankurai paper's repository, revision ac84c60fa193, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/sections/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-portal-agents-md
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[AGENTS.md]{.nocase}"
+  container-title: "[the Jeryu repository, revision ddad62bee9e3, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu/blob/ddad62bee9e3/AGENTS.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-portal-standard-version
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[agent/standard-version.toml]{.nocase}"
+  container-title: "[the Jeryu repository, revision ddad62bee9e3, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu/blob/ddad62bee9e3/agent/standard-version.toml
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-harness-lint
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[crates/admiralty-core/src/harness/lint.rs]{.nocase}"
+  container-title: "[the Admiralty repository, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/crates/admiralty-core/src/harness/lint.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-harness-baseline
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[crates/admiralty-harness/src/baseline.rs]{.nocase}"
+  container-title: "[the Admiralty repository, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/crates/admiralty-harness/src/baseline.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-seeded-benchmark-test
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[tests/integration/harness_seeded_benchmark.rs]{.nocase}"
+  container-title: "[the Admiralty repository, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/tests/integration/harness_seeded_benchmark.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-harness-migration
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/harness-migration.md]{.nocase}"
+  container-title: "[the Admiralty repository, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/harness-migration.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-captain-dope-brief
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[captains/captain_dope_BRIEF.md]{.nocase}"
+  container-title: "[the Admiralty repository, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/captains/captain_dope_BRIEF.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-migration-webhooks
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/MIGRATION_WEBHOOKS_AND_APPS.md]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/MIGRATION_WEBHOOKS_AND_APPS.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-adr-readme
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/adr/README.md]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/adr/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-adr-records-test
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[crates/jeryu-api/tests/adr_records.rs]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/crates/jeryu-api/tests/adr_records.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-merge-queue-rs
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[crates/jeryu-api/src/web/merge_queue.rs]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/crates/jeryu-api/src/web/merge_queue.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-releases-rs
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[crates/jeryu-api/src/github/releases.rs]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/crates/jeryu-api/src/github/releases.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-api-surface
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[crates/jeryu-api/API_SURFACE.md]{.nocase}"
+  container-title: "[the Jeryu deployment repository, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/crates/jeryu-api/API_SURFACE.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-changelog
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[CHANGELOG.md]{.nocase}"
+  container-title: "[the DOPE repository, revision 3808969b45fa, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/dope/blob/3808969b45fa/CHANGELOG.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-engine-cargo
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[engine/Cargo.toml]{.nocase}"
+  container-title: "[the DOPE repository, revision 3808969b45fa, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/dope/blob/3808969b45fa/engine/Cargo.toml
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: xsr-protocol-tex
+  type: webpage
+  author: [{literal: XSR}]
+  title: "[docs/paper/sections/protocol.tex]{.nocase}"
+  container-title: "[the XSR speech-synthesis repository, revision 491381dfeba2, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/xsr/blob/491381dfeba2/docs/paper/sections/protocol.tex
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: isr-barge-in-rs
+  type: webpage
+  author: [{literal: ISR}]
+  title: "[crates/isr-audio/src/barge_in.rs]{.nocase}"
+  container-title: "[the ISR speech-runtime repository, revision 325a57409e15, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/isr/blob/325a57409e15/crates/isr-audio/src/barge_in.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: isr-pins-toml
+  type: webpage
+  author: [{literal: ISR}]
+  title: "[pins.toml]{.nocase}"
+  container-title: "[the ISR speech-runtime repository, revision 325a57409e15, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/isr/blob/325a57409e15/pins.toml
+  accessed: {date-parts: [[2026, 12, 10]]}
