@@ -1,0 +1,60 @@
+{
+  "experiment": "E-9",
+  "title": "Clean-Room Technical Regeneration Drill on Executable W-17 Export Service (Attempt 1 Failure + Closure + Attempt 2)",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "attempt_1_initial_manifest": {
+    "technical_drill_passed": false,
+    "wall_s": 215.5,
+    "failure_reason": "ImportError: service/__init__.py re-exported COMPONENT_ID from withdrawn service/zone_resolver.py, and service/__init__.py had been omitted from the clean-room surviving asset manifest.",
+    "taint_audit": {
+      "withdrawn_file": "service/zone_resolver.py",
+      "withdrawn_grant_id": "grant-tz-helper-v1",
+      "withdrawn_sha256": "54522084fad0d795a9b8bf51c56642c888c4bb7e0a8cef1447263f7d4527dd28",
+      "regenerated_sha256": "4f717203a065bc2ca5b81b377d80f6ac265739f31b4f1058057efb29daeb44ec",
+      "hash_distinct": true,
+      "old_grant_references_remaining": 0,
+      "five_word_shingle_jaccard_vs_withdrawn": 0.0097,
+      "taint_purge_passed": true
+    },
+    "closure_list": [
+      "Include package export boundary file service/__init__.py in the Dynamic IP surviving asset manifest before regeneration."
+    ]
+  },
+  "attempt_2_post_closure": {
+    "attempt": 2,
+    "closure_item_applied": "Added service/__init__.py to surviving clean-room asset manifest after Attempt 1 exposed undocumented COMPONENT_ID re-export dependency.",
+    "timings_seconds": {
+      "builder_s": 151.36,
+      "total_wall_s": 153.36
+    },
+    "files_regenerated": [
+      "service/sink_client.py",
+      "service/zone_resolver.py"
+    ],
+    "verification": {
+      "sealed_oracle_rc": 0,
+      "sealed_oracle_passed": 11,
+      "sealed_oracle_failed": 0,
+      "service_suite_rc": 0,
+      "service_suite_passed": 11,
+      "service_suite_failed": 0,
+      "full_lab_suite_rc": 1,
+      "full_lab_suite_passed": 64,
+      "full_lab_suite_failed": 2,
+      "full_lab_tail": "eason: str,\n        timestamp_utc: str,\n    ) -> TaintReport:\n        \"\"\"Mark nodes bound to grant_id as revoked and forward-propagate stop-use taint.\"\"\"\n        revoked = sorted(nid for nid, node in self._nodes.items() if node.grant_id == grant_id)\n        if not revoked:\n>           raise KeyError(f\"No lineage node is bound to grant '{grant_id}'.\")\nE           KeyError: \"No lineage node is bound to grant 'grant-stdlib-zoneinfo-v2'.\"\n\ngovernance/lineage_taint.py:148: KeyError\n=========================== short test summary info ============================\nFAILED tests/test_governance.py::test_rights_ledger_5_layers_csh_statuses_and_grant_withdrawal\nFAILED tests/test_governance.py::test_lineage_taint_propagates_withdrawn_zone_resolver_grant_and_emits_manifest\n2 failed, 64 passed in 0.46s\n\n"
+    },
+    "taint_audit": {
+      "withdrawn_file": "service/zone_resolver.py",
+      "withdrawn_grant_id": "grant-tz-helper-v1",
+      "withdrawn_sha256": "54522084fad0d795a9b8bf51c56642c888c4bb7e0a8cef1447263f7d4527dd28",
+      "regenerated_sha256": "1ce57c767192cf8d678a94e921f2b5b377c263735dc04a82afca7f5c65c030f7",
+      "hash_distinct": true,
+      "old_grant_references_remaining": 0,
+      "five_word_shingle_jaccard_vs_withdrawn": 0.0635,
+      "taint_purge_passed": true
+    },
+    "technical_drill_passed": true
+  },
+  "legal_counsel_status": "OPEN [COUNSEL] [A-06] \u2014 US/UK/EU counsel review of lawful clean-room reconstruction remains required before closing GAP-20 / B-07."
+}

@@ -1,0 +1,48 @@
+{
+  "experiment": "E-9",
+  "title": "Clean-Room Technical Regeneration Drill on Executable W-17 Export Service",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "perturbations": [
+    "Withdrawn grant grant-tz-helper-v1 on service/zone_resolver.py (physically excluded from clean-room workspace)",
+    "External sink interface upgrade: webhook envelope v1 -> v2 (schema_version=2.0, idempotency_key, envelope_sha256)"
+  ],
+  "team_structure": {
+    "architect_tier": "frontier",
+    "builder_tier": "mid",
+    "isolation": "zero disk read access; prompt carried surviving clean files only; sealed oracle executed externally"
+  },
+  "timings_seconds": {
+    "architect_s": 160.73,
+    "builder_s": 52.71,
+    "total_drill_wall_s": 215.5
+  },
+  "files_regenerated": [
+    "service/sink_client.py",
+    "service/zone_resolver.py"
+  ],
+  "verification": {
+    "sealed_oracle_rc": 2,
+    "sealed_oracle_passed": 0,
+    "sealed_oracle_failed": 0,
+    "service_suite_rc": 2,
+    "service_suite_passed": 0,
+    "service_suite_failed": 0,
+    "full_lab_suite_rc": 2,
+    "full_lab_suite_passed": 0,
+    "full_lab_suite_failed": 0,
+    "full_lab_tail": "s/packages have valid Python names.\nTraceback:\n/usr/lib/python3.12/importlib/__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/test_service.py:10: in <module>\n    from service import (\nservice/__init__.py:23: in <module>\n    from .zone_resolver import COMPONENT_ID as ZONE_RESOLVER_COMPONENT_ID\nE   ImportError: cannot import name 'COMPONENT_ID' from 'service.zone_resolver' (/tmp/e09_eval_44tesg6c/w17-lab/service/zone_resolver.py)\n=========================== short test summary info ============================\nERROR tests/sealed/test_e09_v2_oracle.py\nERROR tests/test_service.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!\n2 errors in 0.36s\n\n"
+  },
+  "taint_audit": {
+    "withdrawn_file": "service/zone_resolver.py",
+    "withdrawn_grant_id": "grant-tz-helper-v1",
+    "withdrawn_sha256": "54522084fad0d795a9b8bf51c56642c888c4bb7e0a8cef1447263f7d4527dd28",
+    "regenerated_sha256": "4f717203a065bc2ca5b81b377d80f6ac265739f31b4f1058057efb29daeb44ec",
+    "hash_distinct": true,
+    "old_grant_references_remaining": 0,
+    "five_word_shingle_jaccard_vs_withdrawn": 0.0097,
+    "taint_purge_passed": true
+  },
+  "technical_drill_passed": false,
+  "legal_counsel_status": "OPEN [COUNSEL] [A-06] \u2014 US/UK/EU counsel review of lawful clean-room reconstruction remains required before closing GAP-20 / B-07."
+}

@@ -1,0 +1,10 @@
+{
+  "withdrawn_file": "service/zone_resolver.py",
+  "withdrawn_grant_id": "grant-tz-helper-v1",
+  "withdrawn_sha256": "54522084fad0d795a9b8bf51c56642c888c4bb7e0a8cef1447263f7d4527dd28",
+  "regenerated_sha256": "1ce57c767192cf8d678a94e921f2b5b377c263735dc04a82afca7f5c65c030f7",
+  "hash_distinct": true,
+  "old_grant_references_remaining": 0,
+  "five_word_shingle_jaccard_vs_withdrawn": 0.0635,
+  "taint_purge_passed": true
+}
