@@ -68,6 +68,7 @@ def _clean_env(run_dir: Path) -> dict[str, str]:
     env: dict[str, str] = {
         "PATH": os.environ.get("PATH", ""),
         "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
         "PYTHONPATH": str(run_dir),
     }
     for key in ("HOME", "LANG", "LC_ALL", "TZ", "TZDIR"):
@@ -206,7 +207,7 @@ def _check_syntax(code: str, filename: str) -> bool:
 def evaluate_candidate_detailed(
     task_id: str,
     candidate_code: str,
-    timeout_s: float = 8.0,
+    timeout_s: float = 20.0,
 ) -> dict[str, Any]:
     """Evaluate `candidate_code` against the sealed oracle for `task_id` with full diagnostics."""
     task = _SUITE.get_task(task_id)
@@ -427,7 +428,7 @@ def evaluate_candidate_detailed(
 def evaluate_candidate(
     task_id: str,
     candidate_code: str,
-    timeout_s: float = 8.0,
+    timeout_s: float = 20.0,
 ) -> dict[str, Any]:
     """Evaluate `candidate_code` for `task_id` in an isolated temp dir via subprocess pytest.
 
