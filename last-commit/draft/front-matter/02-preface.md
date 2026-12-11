@@ -1,0 +1,95 @@
+<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; verify and freeze after all 21 chapters freeze. -->
+
+# Preface {.unnumbered}
+
+## How This Book Came to Be {#pref-p1}
+
+[AUTHOR: Write this 300-word opening in your own voice. Trace the personal path and engineering work that led you to write this book. Keep all performance multipliers out of this section (reserve 300 words in the preface budget).]
+
+## What This Book Isn't {#pref-p2}
+
+Start with what you won't find in these pages. This book isn't a tutorial for any coding tool, model tier, or commercial product, because tools turn over faster than print cycles. Specific products appear only inside dated boxes when a concrete detail earns its space. It isn't a prompt collection either, so you won't find reusable wording to coax cleaner diffs from a chat window. Nor is it an introduction to coding with agents, because you have already begun.
+
+This book isn't a forecast of job losses or an industry manifesto. It states ambitious technical positions, then binds each one to current evidence and an explicit test. It isn't a product manual for my reference stack, shown in dated boxes as a worked example with gaps beside wins. You can apply every principle here without adopting any piece of that stack.
+
+Finally, this book isn't legal advice, because Chapters 19 and 20 examine unsettled questions of liability and ownership that await counsel review before publication. It isn't finished at print time either, since its Gap Ledger tracks 20 open problems closed by evidence, with updates planned outside the bound book.
+
+## What This Book Is About {#pref-p3}
+
+Code generation became cheap, so typing stopped being the main bottleneck. Specifying outcomes, verifying behavior without line-by-line reading, and answering for releases took its place. Here, *the last commit* marks a shift in authorship, not the end of human responsibility, because a person still commits the organization to every production change.
+
+The discipline follows a six-stage lifecycle: Intent, Planning, Execution, Verification, Integration, and Learning. Intent turns a request into a bounded contract with acceptance checks, and Planning splits that contract into dependency-ordered work orders. Execution runs one worker, or a fleet, inside a constrained harness to return a change and a trace, while Verification applies an independent check to judge the outcome. Integration ships an accepted change with a rehearsed way back, and Learning retains evals, traces, sharper standards, or updated models for later cycles. When a check fails, work loops back to Execution. Impossible objectives return to Intent, and defects discovered after release reopen whichever stage missed them. All six stages sit on one substrate, the canonical codebase, above six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy.
+
+Two theses anchor the argument, and neither prints as settled fact. As an author hypothesis (T-10, a peak and not a job-wide average), a million-fold peak in *leverage* (validated outcomes per hour of human attention, against a baseline) is reachable on searchable, machine-checkable work. The central diagnosis (T-01, another thesis) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound, treats each tenfold step as a model until measured, and charts the subtitle's arc from first agent to autonomous fleet [DECISION: D-26].
+
+One stance governs the book: verification first, meaning autonomy stops where independent checks stop. Two tests filter every chapter. Would an idea hold if every tool changed tomorrow? Can you count a whole job with it on your own team?
+
+## Who Should Read This Book {#pref-p4}
+
+The primary reader is a senior engineer, staff engineer, or platform lead who runs coding agents daily and must now make them work for a team. You have seen an agent finish small tasks cleanly and stall on vague requests or undocumented repository conventions. Team delivery changes the problem, demanding durable contracts, bounded authority, independent checks, and outcome counts that survive review.
+
+The secondary reader is the engineering leader who answers for the result. You decide budgets, release policy, and risk boundaries, and you sign for what reaches users. You may never wire a harness directly, yet you need a defensible standard for judging claims about throughput, cost, and open risk.
+
+Adjacent specialists are served as well. Machine learning engineers can focus on failure modes, evals, and model tuning in Chapters 4, 13, and 14, while researchers studying bounded search and single-shot solvers will use Chapters 15 through 17. Voice and product engineers should open Chapter 18, and security, legal, and finance partners will find accountability, containment, and asset ownership in Chapters 19 and 20.
+
+## Prerequisites {#pref-p5}
+
+This book assumes two prerequisites. First, you have shipped production software and operated what you shipped, so you understand version control, automated builds, code review, staged releases, rollbacks, and the gap between a green suite and a healthy service. The chapters build on those operational habits instead of teaching them.
+
+Second, you have used a coding agent daily for a month. You already know how agents inspect repositories, call tools, propose edits, and sometimes claim completion before meeting the intended goal. You need no background in model training or compiler design, because each chapter introduces the model mechanics required for its decisions.
+
+## What You'll Learn and Be Able to Do {#pref-p6}
+
+Every chapter targets a capability you can apply at work immediately. After reading this book, you'll be able to:
+
+- Define agentic engineering, state the strongest case against it, and assign any workflow failure to its lifecycle stage (Chapters 1 and 2).
+- Count a whole job without hidden labor, measure leverage against a baseline, and pinpoint the bottleneck blocking your next rung (Chapter 3).
+- Predict how model tiers fail inside real repositories and review an agentic architecture against 12 durable principles (Chapters 4 and 5).
+- Measure accidental variety in a codebase, enforce standards for locating owners and checks, and bring legacy code along safely (Chapter 6).
+- Convert an informal request into an executable contract with bounded authority, a protected oracle, and a linted workplan (Chapters 7 and 8).
+- Leave one worker alone for a truthful stop and route a fleet from the cheapest capable tier with an auditable count (Chapters 9 and 10).
+- Build verification gates that catch behavioral defects behind green visible checks and decide what exits line-by-line human reading (Chapter 11).
+- Evaluate code platforms for agent-paced integration and ship changes with release digests, observation windows, and rehearsed rollbacks (Chapter 12).
+- Turn traces into evals, assess tuning a 30–100B specialist coder, and judge search controls, single-shot claims, and voice loops (Chapters 13 through 18).
+- Write an agent threat model with scoped identities, run a Dynamic IP regeneration drill, and plan a team pilot (Chapters 19 through 21).
+
+## Navigating This Book {#pref-p7}
+
+Twenty-one chapters span four parts, plus five appendices covering scorecards, templates, experiments, the Gap Ledger, and the Lab Dossier. *Fundamentals of Data Engineering* (Reis and Housley, 2022) inspired the lifecycle backbone and undercurrents, while the ideas, evidence, and voice remain this book's own.
+
+Part I (Chapters 1 to 5) sets out definitions, the lifecycle, whole-job counting, the diagnosis, and 12 principles. Part II (Chapters 6 to 14) is the heart of the book. It opens on the canonical codebase substrate (Chapter 6) and walks each stage in order, with two chapters each on Execution and Learning. Part III (Chapters 15 to 18) adds invention loops, single-shot solvers, and voice without adding stages. Part IV (Chapters 19 to 21) closes on security, Dynamic IP, and organizational adoption.
+
+Table P-1 lists four reading paths by role. Security and legal partners can start with Chapters 1, 19, and 20, while Chapter 3 maps a sequence by rung.
+
+Table P-1. Suggested reading paths by role.
+
+| Reader role | Chapters |
+| ------------------------ | --------------------------- |
+| Engineer starting Monday | 2, 3, 6, 7, 8, 9, and 11 |
+| Platform lead | 2, 5, 6, 10, 11, 12, and 19 |
+| Engineering leader | 1, 3, 4, 10, 20, and 21 |
+| ML or research engineer | 2, 4, 13, 14, 15, and 17 |
+
+Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts, never evidence. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+
+## How This Book Was Made {#pref-p8}
+
+A book on agentic engineering owes readers a candid record of its production (D-16). This manuscript uses a role-separated, multi-agent workflow modeled on the lifecycle it teaches. Separate roles plan budgets, build evidence packs from the ledger, draft one section file against frozen outline contracts, check continuity, and edit mechanics. The drafter of a unit never verifies that unit.
+
+Each draft undergoes cross-family blind verification in a clean context, using a different model family where available. The verifier inspects prose against governing docs, brief, and ledger without rewriting text, logging defects by section and sentence for bounded repair rounds.
+
+Assembled chapters pass a deterministic automated gate (`L01–L22`) testing length, budgets, anchors, style targets, banned terms, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, repetition, trace-to-number agreement, and cadence patterns. Working drafts attach hidden trace IDs to factual sentences, linked to pinned primary sources that researchers re-verify and stripped at build time. Unrun measurements stay behind explicit tokens.
+
+Final ownership stays human, with holds after Waves 1, 3, and 6 (any skipped hold logged as skipped, never passed) plus specialist and counsel reviews before print. Chapter counts drafted by agents and participating model families will come from the frozen chapter records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. Verifier catch totals, re-verified source counts, hold outcomes, and human edits will match the colophon from those records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. I take sole accountability for Chapters 1 and 21, every Thesis box, every My Advice box, and the finished book [AUTHOR: approve].
+
+## Conventions Used in This Book {#pref-p9}
+
+**Claim wording.** Six classes govern every claim. Measured statements carry a count, boundary, date, and judge, while project-reported items use "the project reports" wording and unpublished third-party claims are marked "reported." Projections use conditional if-then statements with stated assumptions, and author theses or constructed cases stay inside labeled boxes.
+
+**Dated exhibits and boxes.** Tools, model snapshots, and reference-stack inspections appear inside dated exhibits and boxes showing the revision or date read. Each `The Lab (constructed).` box uses present tense, unnamed roles, and illustrative numbers, supplying no evidence about a real fleet. Each `Thesis` box states a first-person claim, current evidence, and its settling test, and never reads as fact outside it.
+
+**Gaps, markers, and styling.** Identifiers `GAP-01` to `GAP-20` tie each chapter's Open Problems closer to Appendix D. The marker `[EXPERIMENT NOT RUN]` flags an Appendix C protocol awaiting a run, beside `[AUTHOR]`, `[COUNSEL]`, and `[VERIFY]`. Inline `monospace` denotes commands, paths, identifiers such as `export_attempt_id`, and tokens, while *italics* introduce defined terms and titles.
+
+## Acknowledgments {#pref-p10}
+
+[AUTHOR: Write this 200-word section thanking collaborators, technical reviewers, counsel, editors, and supporters once permissions are confirmed (reserve 200 words in the preface budget).]
