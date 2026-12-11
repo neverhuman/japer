@@ -9,27 +9,27 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 8	Contents	8	Same rendered page	
 9	Contents	9	Same rendered page	
 10	Contents	10	Changed text or pagination	
-11	Contents	11	Same rendered page	
-12	Contents	12	Same rendered page	
-13	Contents	13	Changed text or pagination	
+11	Contents	11	Changed text or pagination	
+12	Contents	12	Changed text or pagination	
+13	Contents		No distinct shared passage	
 14	Contents	14	Same rendered page	
 15	A Note on This Proof	15	Same rendered page	
 16	Preface	16	Same rendered page	
 17	Preface	17	Same rendered page	
 18	Preface	18	Same rendered page	
-19	Preface	19	Same rendered page	
-20	Preface	20	Same rendered page	
+19	Preface	19,20	Changed text or pagination	
+20	Preface	20	Changed text or pagination	
 21	Part I	21	Same rendered page	
 22	Part I	22	Same rendered page	
 23	Chapter 1	23	Same rendered page	
 24	Chapter 1	24	Same rendered page	
 25	Chapter 1	25	Same rendered page	
 26	Chapter 1	26	Same rendered page	
-27	Chapter 1	27	Same rendered page	
+27	Chapter 1	27	Changed text or pagination	Scope of attributed source claims
 28	Chapter 1	28	Same rendered page	
-29	Chapter 1	29	Same rendered page	
+29	Chapter 1	29	Changed text or pagination	Scope of attributed source claims
 30	Chapter 1	30	Same rendered page	
-31	Chapter 1	31	Same rendered page	
+31	Chapter 1	31	Changed text or pagination	Scope of attributed source claims
 32	Chapter 1	32	Same rendered page	
 33	Chapter 1	33	Same rendered page	
 34	Chapter 1	34	Same rendered page	
@@ -40,7 +40,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 39	Chapter 1	39	Same rendered page	
 40	Chapter 1	40	Same rendered page	
 41	Chapter 1	41	Same rendered page	
-42	Chapter 1	42	Same rendered page	
+42	Chapter 1	42	Changed text or pagination	
 43	Chapter 2	43	Same rendered page	
 44	Chapter 2	44	Same rendered page	
 45	Chapter 2	45	Same rendered page	
@@ -60,7 +60,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 59	Chapter 3	59	Same rendered page	
 60	Chapter 3	60	Same rendered page	
 61	Chapter 3	61	Same rendered page	
-62	Chapter 3	62	Same rendered page	
+62	Chapter 3	62	Changed text or pagination	Validation yield and Figure 3-2
 63	Chapter 3	63	Same rendered page	
 64	Chapter 3	64	Changed text or pagination	Validation yield and Figure 3-2
 65	Chapter 3	65	Changed text or pagination	Validation yield and Figure 3-2
@@ -72,11 +72,11 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 71	Chapter 3	71	Same rendered page	
 72	Chapter 3	72	Same rendered page	
 73	Chapter 3	73	Same rendered page	
-74	Chapter 3	74	Same rendered page	
-75	Chapter 3	75	Same rendered page	
+74	Chapter 3	74	Changed text or pagination	Validation yield and Figure 3-2
+75	Chapter 3	75	Changed text or pagination	Validation yield and Figure 3-2
 76	Chapter 3	76	Same rendered page	
 77	Chapter 3	77	Same rendered page	
-78	Chapter 4	78	Same rendered page	
+78	Chapter 4	78	Changed text or pagination	Observed client fallback
 79	Chapter 4	79	Same rendered page	
 80	Chapter 4	80	Same rendered page	
 81	Chapter 4	81	Same rendered page	
@@ -111,7 +111,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 110	Chapter 5	110	Changed text or pagination	Migration payback
 111	Chapter 5	111	Changed text or pagination	Migration payback
 112	Chapter 5	112	Same rendered page	
-113	Chapter 5	113	Changed text or pagination	
+113	Chapter 5	113	Changed text or pagination	Migration payback
 114	Chapter 5	114	Same rendered page	
 115	Chapter 5	115	Changed text or pagination	Migration payback
 116	Chapter 5	116	Same rendered page	
@@ -128,19 +128,19 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 127	Chapter 6	127	Same rendered page	
 128	Chapter 6	128	Same rendered page	
 129	Chapter 6	129	Same rendered page	
-130	Chapter 6	130	Same rendered page	
+130	Chapter 6	130	Changed text or pagination	Static scan scope and opening
 131	Chapter 6	131	Same rendered page	
 132	Chapter 6	132	Same rendered page	
 133	Chapter 6	133	Same rendered page	
-134	Chapter 6	134,135	Changed text or pagination	
+134	Chapter 6	134,135	Changed text or pagination	Static scan scope and opening
 135	Chapter 6	135,136	Changed text or pagination	
 136	Chapter 6	136	Changed text or pagination	
-137	Chapter 6	137,138	Changed text or pagination	
-138	Chapter 6	138,139	Changed text or pagination	
+137	Chapter 6	137,138	Changed text or pagination	Static scan scope and opening
+138	Chapter 6	138,139	Changed text or pagination	Static scan scope and opening
 139	Chapter 6	139,140	Changed text or pagination	
 140	Chapter 6	140,141	Changed text or pagination	
 141	Chapter 6	141	Changed text or pagination	
-142	Chapter 7	142	Same rendered page	
+142	Chapter 7	142	Changed text or pagination	Concrete contract and exercise language
 143	Chapter 7	143	Same rendered page	
 144	Chapter 7	144	Same rendered page	
 145	Chapter 7	145	Same rendered page	
@@ -159,7 +159,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 158	Chapter 7	158	Same rendered page	
 159	Chapter 7	159	Same rendered page	
 160	Chapter 8	160	Changed text or pagination	Playbook opening
-161	Chapter 8	161	Same rendered page	
+161	Chapter 8	161	Changed text or pagination	Playbook opening
 162	Chapter 8	162	Same rendered page	
 163	Chapter 8	163	Same rendered page	
 164	Chapter 8	164	Same rendered page	
@@ -167,19 +167,19 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 166	Chapter 8	166	Same rendered page	
 167	Chapter 8	167	Same rendered page	
 168	Chapter 8	168	Same rendered page	
-169	Chapter 8	169	Same rendered page	
-170	Chapter 8	170	Same rendered page	
-171	Chapter 8	171	Same rendered page	
+169	Chapter 8	169	Changed text or pagination	
+170	Chapter 8	170	Changed text or pagination	Playbook opening
+171	Chapter 8	171	Changed text or pagination	Playbook opening
 172	Chapter 8	172	Same rendered page	
 173	Chapter 8	173	Same rendered page	
 174	Chapter 8	174	Same rendered page	
 175	Chapter 8	175	Same rendered page	
 176	Chapter 8	176	Same rendered page	
 177	Chapter 8	177	Same rendered page	
-178	Chapter 8	178	Same rendered page	
-179	Chapter 8	179	Same rendered page	
+178	Chapter 8	178	Changed text or pagination	Playbook opening
+179	Chapter 8	179	Changed text or pagination	Playbook opening
 180	Chapter 8	180	Same rendered page	
-181	Chapter 8	181	Same rendered page	
+181	Chapter 8	181	Changed text or pagination	Playbook opening
 182	Chapter 8	182	Same rendered page	
 183	Chapter 9	183	Same rendered page	
 184	Chapter 9	184	Same rendered page	
@@ -189,20 +189,20 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 188	Chapter 9	188	Same rendered page	
 189	Chapter 9	189	Same rendered page	
 190	Chapter 9	190	Same rendered page	
-191	Chapter 9	191	Same rendered page	
+191	Chapter 9	191	Changed text or pagination	Routing replay and source holds
 192	Chapter 9	192	Same rendered page	
 193	Chapter 9	193	Same rendered page	
-194	Chapter 9	194	Same rendered page	
-195	Chapter 9	195	Same rendered page	
+194	Chapter 9	194	Changed text or pagination	Routing replay and source holds
+195	Chapter 9	195	Changed text or pagination	
 196	Chapter 9	196	Same rendered page	
-197	Chapter 9	197	Same rendered page	
+197	Chapter 9	197	Changed text or pagination	
 198	Chapter 9	198	Same rendered page	
 199	Chapter 9	199	Same rendered page	
 200	Chapter 9	200	Same rendered page	
-201	Chapter 9	201	Same rendered page	
-202	Chapter 9	202	Same rendered page	
-203	Chapter 9	203	Same rendered page	
-204	Chapter 9	204	Same rendered page	
+201	Chapter 9	201,202	Changed text or pagination	
+202	Chapter 9	202	Changed text or pagination	
+203	Chapter 9	203	Changed text or pagination	Routing replay and source holds
+204	Chapter 9	204	Changed text or pagination	
 205	Chapter 10	205	Same rendered page	
 206	Chapter 10	206	Same rendered page	
 207	Chapter 10	207	Same rendered page	
@@ -230,7 +230,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 229	Chapter 11	229	Changed text or pagination	Sampling capacity and opening
 230	Chapter 11	230	Changed text or pagination	
 231	Chapter 11	231	Same rendered page	
-232	Chapter 11	232	Same rendered page	
+232	Chapter 11	232	Changed text or pagination	Sampling capacity and opening
 233	Chapter 11	233	Same rendered page	
 234	Chapter 11	234	Same rendered page	
 235	Chapter 11	235	Same rendered page	
@@ -240,9 +240,9 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 239	Chapter 11	239	Same rendered page	
 240	Chapter 11	240	Same rendered page	
 241	Chapter 11	241	Same rendered page	
-242	Chapter 11	242	Same rendered page	
+242	Chapter 11	242	Changed text or pagination	Sampling capacity and opening
 243	Chapter 11	243	Same rendered page	
-244	Chapter 11	244	Same rendered page	
+244	Chapter 11	244	Changed text or pagination	
 245	Chapter 11	245	Same rendered page	
 246	Chapter 11	246	Same rendered page	
 247	Chapter 11	247	Same rendered page	
@@ -250,8 +250,8 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 249	Chapter 11	249	Same rendered page	
 250	Chapter 11	250	Same rendered page	
 251	Chapter 11	251	Same rendered page	
-252	Chapter 11	252	Same rendered page	
-253	Chapter 11	253	Same rendered page	
+252	Chapter 11	252	Changed text or pagination	Sampling capacity and opening
+253	Chapter 11	253	Changed text or pagination	
 254	Chapter 12	254	Changed text or pagination	Queue endpoints, source unit and opening
 255	Chapter 12	255	Same rendered page	
 256	Chapter 12	256	Same rendered page	
@@ -259,34 +259,34 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 258	Chapter 12	258	Same rendered page	
 259	Chapter 12	259	Changed text or pagination	Queue endpoints, source unit and opening
 260	Chapter 12	260	Same rendered page	
-261	Chapter 12	261	Same rendered page	
+261	Chapter 12	261	Changed text or pagination	Queue endpoints, source unit and opening
 262	Chapter 12	262	Same rendered page	
-263	Chapter 12	263	Changed text or pagination	
+263	Chapter 12	263,264	Changed text or pagination	
 264	Chapter 12	264	Changed text or pagination	
 265	Chapter 12	265,267	Changed text or pagination	
 266	Chapter 12	266	Same rendered page	
 267	Chapter 12	267,268	Changed text or pagination	
 268	Chapter 12	268,269	Changed text or pagination	
-269	Chapter 12	269,270	Changed text or pagination	
-270	Chapter 12	270,271	Changed text or pagination	
-271	Chapter 12	271,272	Changed text or pagination	
+269	Chapter 12	269,270	Changed text or pagination	Queue endpoints, source unit and opening
+270	Chapter 12	270,271	Changed text or pagination	Queue endpoints, source unit and opening
+271	Chapter 12	271,272	Changed text or pagination	Queue endpoints, source unit and opening
 272	Chapter 12	272,273	Changed text or pagination	
-273	Chapter 12	273,274	Changed text or pagination	
+273	Chapter 12	273,274	Changed text or pagination	Queue endpoints, source unit and opening
 274	Chapter 12	274,275	Changed text or pagination	
-275	Chapter 12	275,276	Changed text or pagination	
+275	Chapter 12	275,276	Changed text or pagination	Queue endpoints, source unit and opening
 276	Chapter 12	276	Changed text or pagination	
-277	Chapter 12	277,278	Changed text or pagination	
-278	Chapter 12	278	Changed text or pagination	
+277	Chapter 12	277	Same rendered page	
+278	Chapter 12	278	Same rendered page	
 279	Chapter 13	279	Same rendered page	
 280	Chapter 13	280	Same rendered page	
 281	Chapter 13	281	Same rendered page	
 282	Chapter 13	282	Same rendered page	
 283	Chapter 13	283	Same rendered page	
 284	Chapter 13	284	Same rendered page	
-285	Chapter 13	285	Same rendered page	
+285	Chapter 13	285	Changed text or pagination	
 286	Chapter 13	286	Same rendered page	
 287	Chapter 13	287	Same rendered page	
-288	Chapter 13	288	Same rendered page	
+288	Chapter 13	288	Changed text or pagination	Corrected E-8 control and live-provider scope
 289	Chapter 13	289	Same rendered page	
 290	Chapter 13	290	Same rendered page	
 291	Chapter 13	291	Same rendered page	
@@ -294,13 +294,13 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 293	Chapter 13	293	Same rendered page	
 294	Chapter 13	294	Same rendered page	
 295	Chapter 13	295	Same rendered page	
-296	Chapter 13	296	Same rendered page	
-297	Chapter 13	297	Same rendered page	
+296	Chapter 13	296	Changed text or pagination	
+297	Chapter 13	297	Changed text or pagination	Corrected E-8 control and live-provider scope
 298	Chapter 13	298	Same rendered page	
 299	Chapter 13	299	Same rendered page	
 300	Chapter 13	300	Same rendered page	
-301	Chapter 13	301	Same rendered page	
-302	Chapter 13	302	Same rendered page	
+301	Chapter 13	301,302	Changed text or pagination	
+302	Chapter 13	302	Changed text or pagination	
 303	Chapter 14	303	Changed text or pagination	Model release opening
 304	Chapter 14	304	Same rendered page	
 305	Chapter 14	305	Same rendered page	
@@ -318,7 +318,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 317	Chapter 14	317	Same rendered page	
 318	Chapter 14	318	Same rendered page	
 319	Chapter 14	319	Same rendered page	
-320	Chapter 14	320	Same rendered page	
+320	Chapter 14	320	Changed text or pagination	Model release opening
 321	Chapter 14	321	Same rendered page	
 322	Chapter 14	322	Same rendered page	
 323	Chapter 14	323	Same rendered page	
@@ -330,8 +330,8 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 329	Chapter 15	329	Same rendered page	
 330	Chapter 15	330	Same rendered page	
 331	Chapter 15	331	Same rendered page	
-332	Chapter 15	332	Same rendered page	
-333	Chapter 15	333	Same rendered page	
+332	Chapter 15	332	Changed text or pagination	Campaign transition
+333	Chapter 15	333	Changed text or pagination	Campaign transition
 334	Chapter 15	334	Same rendered page	
 335	Chapter 15	335	Same rendered page	
 336	Chapter 15	336	Same rendered page	
@@ -341,193 +341,193 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 340	Chapter 15	340	Same rendered page	
 341	Chapter 15	341	Same rendered page	
 342	Chapter 15	342	Same rendered page	
-343	Chapter 15	343	Same rendered page	
+343	Chapter 15	343	Changed text or pagination	Campaign transition
 344	Chapter 15	344	Same rendered page	
 345	Chapter 15	345	Same rendered page	
 346	Chapter 15	346	Same rendered page	
-347	Chapter 15	347	Same rendered page	
-348	Chapter 15	348	Same rendered page	
+347	Chapter 15	347	Changed text or pagination	Campaign transition
+348	Chapter 15	348	Changed text or pagination	Campaign transition
 349	Chapter 15	349	Changed text or pagination	Campaign transition
 350	Chapter 16	350	Same rendered page	
-351	Chapter 16	351	Same rendered page	
-352	Chapter 16	352	Same rendered page	
+351	Chapter 16	351	Changed text or pagination	Figure 16-6 on the E-8 comparators, campaign budgets and chapter transition
+352	Chapter 16	352	Changed text or pagination	Figure 16-6 on the E-8 comparators, campaign budgets and chapter transition
 353	Chapter 16	353	Same rendered page	
-354	Chapter 16	354	Same rendered page	
-355	Chapter 16	355	Same rendered page	
-356	Chapter 16	356	Same rendered page	
+354	Chapter 16	354	Changed text or pagination	
+355	Chapter 16	355	Changed text or pagination	Figure 16-6 on the E-8 comparators, campaign budgets and chapter transition
+356	Chapter 16	356	Changed text or pagination	
 357	Chapter 16	357	Same rendered page	
-358	Chapter 16	358	Same rendered page	
-359	Chapter 16	359	Same rendered page	
+358	Chapter 16	358	Changed text or pagination	
+359	Chapter 16	359	Changed text or pagination	
 360	Chapter 16	360,361	Changed text or pagination	
 361	Chapter 16	361,362	Changed text or pagination	
-362	Chapter 16	362	Changed text or pagination	
-363	Chapter 16	363	Same rendered page	
-364	Chapter 16	364	Changed text or pagination	
-365	Chapter 16	365	Changed text or pagination	
-366	Chapter 16	366	Changed text or pagination	
-367	Chapter 16	367	Changed text or pagination	Paired data controls and transition
-368	Chapter 16	368	Changed text or pagination	
-369	Chapter 17	369	Same rendered page	
-370	Chapter 17	370	Same rendered page	
-371	Chapter 17	371	Same rendered page	
-372	Chapter 17	372	Same rendered page	
-373	Chapter 17	373	Same rendered page	
-374	Chapter 17	374	Same rendered page	
-375	Chapter 17	375	Same rendered page	
-376	Chapter 17	376	Same rendered page	
-377	Chapter 17	377	Same rendered page	
-378	Chapter 17	378	Same rendered page	
-379	Chapter 17	379	Same rendered page	
-380	Chapter 17	380	Same rendered page	
-381	Chapter 17	381	Same rendered page	
-382	Chapter 17	382	Same rendered page	
-383	Chapter 17	383	Same rendered page	
-384	Chapter 17	384	Same rendered page	
-385	Chapter 17	385	Same rendered page	
-386	Chapter 17	386	Same rendered page	
-387	Chapter 17	387	Same rendered page	
-388	Chapter 17	388	Same rendered page	
-389	Chapter 18	389	Same rendered page	
-390	Chapter 18	390	Same rendered page	
-391	Chapter 18	391	Same rendered page	
-392	Chapter 18	392	Same rendered page	
-393	Chapter 18	393	Same rendered page	
-394	Chapter 18	394	Same rendered page	
-395	Chapter 18	395	Same rendered page	
-396	Chapter 18	396	Same rendered page	
-397	Chapter 18	397	Same rendered page	
-398	Chapter 18	398	Same rendered page	
-399	Chapter 18	399	Same rendered page	
-400	Chapter 18	400	Same rendered page	
-401	Chapter 18	401	Same rendered page	
-402	Chapter 18	402	Same rendered page	
-403	Chapter 18	403	Same rendered page	
-404	Chapter 18	404	Same rendered page	
-405	Chapter 18	405	Same rendered page	
-406	Chapter 18	406	Same rendered page	
-407	Chapter 18	407	Same rendered page	
-408	Chapter 18	408	Same rendered page	
-409	Chapter 18	409	Same rendered page	
-410	Chapter 18	410	Same rendered page	
-411	Chapter 18	411	Same rendered page	
-412	Part IV	412	Same rendered page	
-413	Chapter 19	413	Changed text or pagination	Control criteria and opening
-414	Chapter 19	414	Same rendered page	
-415	Chapter 19	415	Same rendered page	
-416	Chapter 19	416	Same rendered page	
-417	Chapter 19	417	Changed text or pagination	Control criteria and opening
-418	Chapter 19	418	Same rendered page	
-419	Chapter 19	419	Same rendered page	
-420	Chapter 19	420	Same rendered page	
-421	Chapter 19	421	Same rendered page	
-422	Chapter 19	422	Same rendered page	
-423	Chapter 19	423	Same rendered page	
-424	Chapter 19	424	Same rendered page	
-425	Chapter 19	425	Same rendered page	
-426	Chapter 19	426	Same rendered page	
-427	Chapter 19	427	Same rendered page	
-428	Chapter 19	428	Same rendered page	
-429	Chapter 19	429	Same rendered page	
-430	Chapter 19	430	Same rendered page	
-431	Chapter 19	431	Same rendered page	
-432	Chapter 19	432	Same rendered page	
-433	Chapter 20	433	Same rendered page	
-434	Chapter 20	434	Same rendered page	
-435	Chapter 20	435	Same rendered page	
-436	Chapter 20	436	Same rendered page	
-437	Chapter 20	437	Same rendered page	
-438	Chapter 20	438	Same rendered page	
-439	Chapter 20	439	Same rendered page	
-440	Chapter 20	440	Same rendered page	
-441	Chapter 20	441	Same rendered page	
-442	Chapter 20	442	Same rendered page	
-443	Chapter 20	443	Same rendered page	
-444	Chapter 20	444	Same rendered page	
-445	Chapter 20	445	Same rendered page	
-446	Chapter 20	446	Same rendered page	
-447	Chapter 20	447	Same rendered page	
-448	Chapter 20	448	Same rendered page	
-449	Chapter 20	449,450	Changed text or pagination	
-450	Chapter 20	450,451	Changed text or pagination	
-451	Chapter 20	451,452	Changed text or pagination	
-452	Chapter 20	452	Changed text or pagination	
-453	Chapter 20	453	Same rendered page	
-454	Chapter 20	454	Same rendered page	
-455	Chapter 20	455	Same rendered page	
-456	Chapter 20	456	Same rendered page	
-457	Chapter 21	457	Same rendered page	
-458	Chapter 21	458	Same rendered page	
-459	Chapter 21	459	Same rendered page	
-460	Chapter 21	460	Same rendered page	
-461	Chapter 21	461	Same rendered page	
-462	Chapter 21	462	Same rendered page	
-463	Chapter 21	463	Same rendered page	
-464	Chapter 21	464	Same rendered page	
-465	Chapter 21	465	Same rendered page	
-466	Chapter 21	466	Same rendered page	
-467	Chapter 21	467	Same rendered page	
-468	Chapter 21	468	Same rendered page	
-469	Chapter 21	469	Same rendered page	
-470	Chapter 21	470	Same rendered page	
-471	Chapter 21	471	Same rendered page	
-472	Chapter 21	472	Same rendered page	
-473	Appendix A	473	Same rendered page	
-474	Appendix A	474	Same rendered page	
-475	Appendix A	475	Same rendered page	
-476	Appendix A	476	Same rendered page	
-477	Appendix A	477	Same rendered page	
-478	Appendix A	478	Same rendered page	
-479	Appendix B	479	Same rendered page	
-480	Appendix B	480	Same rendered page	
-481	Appendix B	481	Same rendered page	
-482	Appendix B	482	Same rendered page	
-483	Appendix B	483	Same rendered page	
-484	Appendix B	484	Same rendered page	
-485	Appendix C	485	Same rendered page	
-486	Appendix C	486	Same rendered page	
-487	Appendix C	487	Same rendered page	
-488	Appendix C	488	Same rendered page	
-489	Appendix C	489	Same rendered page	
-490	Appendix C	490	Changed text or pagination	
-491	Appendix C	491	Changed text or pagination	
-492	Appendix C	492	Changed text or pagination	
-493	Appendix C	493	Same rendered page	
-494	Appendix C	494,496	Changed text or pagination	
-495	Appendix C	496	Changed text or pagination	
-496	Appendix D	497	Changed text or pagination	
-497	Appendix D	498	Changed text or pagination	
-498	Appendix D	499	Changed text or pagination	
-499	Appendix D	500	Changed text or pagination	
-500	Appendix D	501	Changed text or pagination	
-501	Appendix E	502	Changed text or pagination	
-502	Appendix E	503	Changed text or pagination	
-503	Appendix E	504	Changed text or pagination	
-504	Appendix E	505	Changed text or pagination	
-505	Appendix E	506	Changed text or pagination	
-506	Appendix E	507	Changed text or pagination	
-507	Glossary	508	Changed text or pagination	
-508	Glossary	509	Changed text or pagination	
-509	Glossary	510	Changed text or pagination	
-510	Glossary	511	Changed text or pagination	
-511	Glossary	512	Changed text or pagination	
-512	Glossary	513	Changed text or pagination	
-513	Glossary	514	Changed text or pagination	
-514	Glossary	515	Changed text or pagination	
-515	Glossary	516	Changed text or pagination	
-516	Glossary	517	Changed text or pagination	
-517	Glossary	518	Changed text or pagination	
-518	Glossary	519	Changed text or pagination	
-519	Glossary	520	Changed text or pagination	
-520	Glossary	520,521	Changed text or pagination	
-521	Colophon	522	Changed text or pagination	
-522	Index	523	Changed text or pagination	
-523	Index	524	Changed text or pagination	
-524	Index	525	Changed text or pagination	
-525	Index	526	Changed text or pagination	
-526	Index	527	Changed text or pagination	
-527	Index	528	Changed text or pagination	
-528	Index	529	Changed text or pagination	
-529	Index	530	Changed text or pagination	
-530	Index	531	Changed text or pagination	
-531	Index	532	Changed text or pagination	
-532	Index	533	Changed text or pagination	
+362	Chapter 16	362,363	Changed text or pagination	
+363	Chapter 16	364	Changed text or pagination	Figure 16-6 on the E-8 comparators, campaign budgets and chapter transition
+364	Chapter 16	363,365	Changed text or pagination	
+365	Chapter 16	365,366	Changed text or pagination	
+366	Chapter 16	366,367	Changed text or pagination	
+367	Chapter 16	367,368	Changed text or pagination	Figure 16-6 on the E-8 comparators, campaign budgets and chapter transition
+368	Chapter 16	368,369	Changed text or pagination	
+369	Chapter 17	370	Changed text or pagination	
+370	Chapter 17	371	Changed text or pagination	
+371	Chapter 17	372	Changed text or pagination	
+372	Chapter 17	373	Changed text or pagination	
+373	Chapter 17	374	Changed text or pagination	
+374	Chapter 17	375,376	Changed text or pagination	Study status, original payback and retraining arithmetic
+375	Chapter 17	376	Changed text or pagination	Study status, original payback and retraining arithmetic
+376	Chapter 17	377	Changed text or pagination	
+377	Chapter 17	378	Changed text or pagination	
+378	Chapter 17	379	Changed text or pagination	Study status, original payback and retraining arithmetic
+379	Chapter 17	380	Changed text or pagination	
+380	Chapter 17	381	Changed text or pagination	
+381	Chapter 17	382	Changed text or pagination	
+382	Chapter 17	383	Changed text or pagination	Study status, original payback and retraining arithmetic
+383	Chapter 17	384	Changed text or pagination	
+384	Chapter 17	385	Changed text or pagination	
+385	Chapter 17	386	Changed text or pagination	
+386	Chapter 17	387	Changed text or pagination	Study status, original payback and retraining arithmetic
+387	Chapter 17	388	Changed text or pagination	
+388	Chapter 17	389	Changed text or pagination	
+389	Chapter 18	390	Changed text or pagination	
+390	Chapter 18	391	Changed text or pagination	
+391	Chapter 18	392	Changed text or pagination	
+392	Chapter 18	393	Changed text or pagination	
+393	Chapter 18	394	Changed text or pagination	
+394	Chapter 18	395	Changed text or pagination	
+395	Chapter 18	396	Changed text or pagination	
+396	Chapter 18	397	Changed text or pagination	Energy exercise inputs and hardware measurement boundary
+397	Chapter 18	398	Changed text or pagination	
+398	Chapter 18	399	Changed text or pagination	
+399	Chapter 18	400,401	Changed text or pagination	
+400	Chapter 18	401,402	Changed text or pagination	
+401	Chapter 18	402,403	Changed text or pagination	
+402	Chapter 18	403,404	Changed text or pagination	
+403	Chapter 18	404,405	Changed text or pagination	
+404	Chapter 18	405,407	Changed text or pagination	
+405	Chapter 18	406	Changed text or pagination	
+406	Chapter 18	407,408	Changed text or pagination	
+407	Chapter 18	408,409	Changed text or pagination	
+408	Chapter 18	409,410	Changed text or pagination	Energy exercise inputs and hardware measurement boundary
+409	Chapter 18	410,411	Changed text or pagination	
+410	Chapter 18	411,412	Changed text or pagination	
+411	Chapter 18	412,413	Changed text or pagination	Energy exercise inputs and hardware measurement boundary
+412	Part IV	414	Changed text or pagination	
+413	Chapter 19	415	Changed text or pagination	Control criteria and opening
+414	Chapter 19	416	Changed text or pagination	Control criteria and opening
+415	Chapter 19	417	Changed text or pagination	
+416	Chapter 19	418	Changed text or pagination	
+417	Chapter 19	419	Changed text or pagination	Control criteria and opening
+418	Chapter 19	420	Changed text or pagination	
+419	Chapter 19	421	Changed text or pagination	Control criteria and opening
+420	Chapter 19	422	Changed text or pagination	
+421	Chapter 19	423	Changed text or pagination	
+422	Chapter 19	424	Changed text or pagination	
+423	Chapter 19	425	Changed text or pagination	Control criteria and opening
+424	Chapter 19	426	Changed text or pagination	Control criteria and opening
+425	Chapter 19	427	Changed text or pagination	
+426	Chapter 19	428	Changed text or pagination	
+427	Chapter 19	429	Changed text or pagination	
+428	Chapter 19	430	Changed text or pagination	
+429	Chapter 19	431	Changed text or pagination	
+430	Chapter 19	432	Changed text or pagination	
+431	Chapter 19	433	Changed text or pagination	Control criteria and opening
+432	Chapter 19	434	Changed text or pagination	
+433	Chapter 20	435	Changed text or pagination	Grant-withdrawal replay
+434	Chapter 20	436	Changed text or pagination	
+435	Chapter 20	437	Changed text or pagination	
+436	Chapter 20	438	Changed text or pagination	Grant-withdrawal replay
+437	Chapter 20	439	Changed text or pagination	
+438	Chapter 20	440	Changed text or pagination	
+439	Chapter 20	441	Changed text or pagination	
+440	Chapter 20	442	Changed text or pagination	
+441	Chapter 20	443	Changed text or pagination	
+442	Chapter 20	444	Changed text or pagination	
+443	Chapter 20	445	Changed text or pagination	
+444	Chapter 20	446	Changed text or pagination	
+445	Chapter 20	447	Changed text or pagination	
+446	Chapter 20	448	Changed text or pagination	
+447	Chapter 20	449,451	Changed text or pagination	Grant-withdrawal replay
+448	Chapter 20	450	Changed text or pagination	
+449	Chapter 20	451,452	Changed text or pagination	
+450	Chapter 20	452,453	Changed text or pagination	
+451	Chapter 20	453,454	Changed text or pagination	
+452	Chapter 20	454,455	Changed text or pagination	
+453	Chapter 20	455,456	Changed text or pagination	Grant-withdrawal replay
+454	Chapter 20	456,457	Changed text or pagination	
+455	Chapter 20	457,458	Changed text or pagination	Grant-withdrawal replay
+456	Chapter 20	458	Changed text or pagination	
+457	Chapter 21	459	Changed text or pagination	
+458	Chapter 21	460	Changed text or pagination	
+459	Chapter 21	461	Changed text or pagination	Regeneration closure conditions
+460	Chapter 21	462	Changed text or pagination	
+461	Chapter 21	463	Changed text or pagination	
+462	Chapter 21	464	Changed text or pagination	
+463	Chapter 21	465	Changed text or pagination	
+464	Chapter 21	466	Changed text or pagination	
+465	Chapter 21	467	Changed text or pagination	Regeneration closure conditions
+466	Chapter 21	468	Changed text or pagination	Regeneration closure conditions
+467	Chapter 21	469	Changed text or pagination	
+468	Chapter 21	470	Changed text or pagination	Regeneration closure conditions
+469	Chapter 21	471	Changed text or pagination	
+470	Chapter 21	472	Changed text or pagination	
+471	Chapter 21	473	Changed text or pagination	Regeneration closure conditions
+472	Chapter 21	474	Changed text or pagination	
+473	Appendix A	475	Changed text or pagination	
+474	Appendix A	476	Changed text or pagination	
+475	Appendix A	477	Changed text or pagination	
+476	Appendix A	478	Changed text or pagination	
+477	Appendix A	479	Changed text or pagination	
+478	Appendix A	480	Changed text or pagination	
+479	Appendix B	481	Changed text or pagination	
+480	Appendix B	482	Changed text or pagination	
+481	Appendix B	483	Changed text or pagination	
+482	Appendix B	484	Changed text or pagination	
+483	Appendix B	485	Changed text or pagination	
+484	Appendix B	486	Changed text or pagination	
+485	Appendix C	487	Changed text or pagination	
+486	Appendix C	488	Changed text or pagination	
+487	Appendix C	489	Changed text or pagination	
+488	Appendix C	490	Changed text or pagination	
+489	Appendix C	491	Changed text or pagination	
+490	Appendix C	492	Changed text or pagination	
+491	Appendix C	493	Changed text or pagination	
+492	Appendix C	494	Changed text or pagination	
+493	Appendix C	495	Changed text or pagination	
+494	Appendix C	496,500	Changed text or pagination	
+495	Appendix C	500,501	Changed text or pagination	
+496	Appendix D	502	Changed text or pagination	
+497	Appendix D	503	Changed text or pagination	
+498	Appendix D	504	Changed text or pagination	
+499	Appendix D	505	Changed text or pagination	
+500	Appendix D	506	Changed text or pagination	
+501	Appendix E	507	Changed text or pagination	
+502	Appendix E	508	Changed text or pagination	
+503	Appendix E	509	Changed text or pagination	
+504	Appendix E	510	Changed text or pagination	
+505	Appendix E	511	Changed text or pagination	
+506	Appendix E	512	Changed text or pagination	
+507	Glossary	513	Changed text or pagination	
+508	Glossary	514	Changed text or pagination	
+509	Glossary	515	Changed text or pagination	
+510	Glossary	516	Changed text or pagination	
+511	Glossary	517	Changed text or pagination	
+512	Glossary	518	Changed text or pagination	
+513	Glossary	519	Changed text or pagination	
+514	Glossary	520	Changed text or pagination	
+515	Glossary	521	Changed text or pagination	
+516	Glossary	522	Changed text or pagination	
+517	Glossary	523	Changed text or pagination	
+518	Glossary	524	Changed text or pagination	
+519	Glossary	525	Changed text or pagination	
+520	Glossary	526	Changed text or pagination	
+521	Colophon	527	Changed text or pagination	
+522	Index	528	Changed text or pagination	
+523	Index	529	Changed text or pagination	
+524	Index	530	Changed text or pagination	
+525	Index	531	Changed text or pagination	
+526	Index	532	Changed text or pagination	
+527	Index	533	Changed text or pagination	
+528	Index	534	Changed text or pagination	
+529	Index	535	Changed text or pagination	
+530	Index	536	Changed text or pagination	
+531	Index	537	Changed text or pagination	
+532	Index	538	Changed text or pagination	

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "author-review.pdf": "a09afd27102cbad1298f8e425e30dc775a51fa4b7a3057d05ea94037386272a5",
+    "author-review-kdp/paperback-interior-proof.pdf": "c5f322df0218f2c59cfaa76dbf1063a192a38910298beb4aa889334e2848e5e7",
+    "author-review.html": "b47892424b26e6ff88086d739889e4db4743948703ae7b29f9683f188eb771da",
+    "author-review.artifact.html": "12f80deadaff66057ba7ff705208949982bd8bdabba6c1358b89ab64f27a6a77",
+    "cover/wrap.pdf": "7139f5ae14f197de9b36d5ae91c3ffa99130c93980196c703dac903a4a158eb2"
+  },
+  "source_sha256": "f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45",
+  "bibliography_sha256": "03a2460a3ba9fede9361222cf78045936263247445fdb4847dc6e09d158cb241",
+  "ordinary_pages": 584,
+  "paperback_pages": 538,
+  "minimum_type_pt": 7.19,
+  "raster_placements": 0,
+  "embedded_fonts": 330,
+  "blank_pages": 3,
+  "printed_folios": 533,
+  "minimum_stroke_pt": 0.799,
+  "chapter_words": 118650,
+  "figures": 103,
+  "tables": 84,
+  "expected_markers": 720,
+  "tools": {
+    "pandoc": "pandoc 3.1.3",
+    "lualatex": "This is LuaHBTeX, Version 1.17.0 (TeX Live 2023/Debian)",
+    "ghostscript": "10.02.1"
+  }
+}

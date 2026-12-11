@@ -1,0 +1,65 @@
+{
+  "chapter_source_sha256": "f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45",
+  "checks": {
+    "fail": 17,
+    "pass": 340,
+    "warn": 105
+  },
+  "probes": {
+    "chapter_02_mutation_deltas": {
+      "baseline": {},
+      "unknown duration": {
+        "L21": 1
+      },
+      "transposed event durations": {},
+      "expanded scope": {},
+      "missing trace and citation": {
+        "L09": 1
+      },
+      "unrelated ledger identifier": {},
+      "faithful paraphrase": {}
+    },
+    "chapter_10_proposal": {
+      "chapter_words": 7499,
+      "thesis_words": 148
+    }
+  },
+  "quotation_checks": {
+    "Found in the cited research excerpt": 39,
+    "Bibliographic title": 1,
+    "Confirmed against published conference paper": 1
+  },
+  "adopted_wave2_labels": [
+    "L-39",
+    "L-40",
+    "L-42",
+    "L-43"
+  ],
+  "mapped_labels": 73,
+  "labels_in_edition": 73,
+  "located_uses": 165,
+  "pdf_sha256": "c5f322df0218f2c59cfaa76dbf1063a192a38910298beb4aa889334e2848e5e7",
+  "pdf_pages": 538,
+  "review_marker_uses": 720,
+  "distinct_marker_texts": 68,
+  "expected_marker_uses": 720,
+  "marker_difference": 0,
+  "anchor_review": {
+    "tokens_per_chapter": {
+      "2": 9,
+      "10": 28
+    },
+    "formats_checked": {
+      "author-review.html": "b47892424b26e6ff88086d739889e4db4743948703ae7b29f9683f188eb771da",
+      "author-review.artifact.html": "12f80deadaff66057ba7ff705208949982bd8bdabba6c1358b89ab64f27a6a77",
+      "paperback-interior-proof.pdf": "c5f322df0218f2c59cfaa76dbf1063a192a38910298beb4aa889334e2848e5e7",
+      "author-review.pdf": "a09afd27102cbad1298f8e425e30dc775a51fa4b7a3057d05ea94037386272a5"
+    },
+    "figure_10_2": "footer, warning, task-label unit, interval caveat and accessible descriptions passed",
+    "repository_bibliography_keys_checked": 29,
+    "frozen_chapter_sha256": {
+      "2": "27d6c386aefbb72f629efc0347966baa7ab7e0c92e3290756a8ca340d88af189",
+      "10": "f1eecf3fbf1d6768af1f6c3239d0be0f8b2993637c8abfb0cb24bc383a74bf62"
+    }
+  }
+}
