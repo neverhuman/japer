@@ -331,7 +331,7 @@ def draw() -> str:
         ),
         (
             "§4",
-            ["Hard size limits — example hard max: Markdown agent instruction, 180 lines."],
+            ["Hard size limits: example hard max, Markdown agent instruction, 180 lines."],
             14.8,
         ),
         (
@@ -428,7 +428,7 @@ def draw() -> str:
         text(
             mx + 6.5,
             note_y + 9.6,
-            "Level labels as the standard words them (§2) — defined by what the audit enforces:",
+            "Level labels as the standard words them (§2), defined by what the audit enforces:",
             size=8.0,
             style="italic",
             fill=GRAY_DARK,

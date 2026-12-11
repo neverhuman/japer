@@ -77,7 +77,7 @@ ALT = (
     "Five numbered horizontal bands appear in stack order, each headed with role, system name, "
     "solid-bordered blocker IDs, and dashed-bordered unrun experiment IDs aligned at the right. "
     "Band 1, Canon, Jankurai, IDs B-05 and E-3: supported, Standard 0.9.0, before version 1.0, "
-    "and 48 rule IDs with a static audit; open, no study relating conformance to agent outcomes. "
+    "and 48 rule IDs with a static audit; open, no controlled link in the inspected sources, with E-3 unrun. "
     "Band 2, Harness and fleet controller, Admiralty, IDs B-03, B-01, B-02, and E-1: supported, "
     "0.1.0 source preview, and plan lint with a routing playbook; open, general native execution "
     "unqualified, and pass labels are the fleet's own, not judged outside the fleet. "
@@ -97,8 +97,7 @@ ALT = (
     "the half-filled square for qualified, on-hold, or proposal items, the hollow circle for "
     "open items, the solid pill for blocker IDs, and the dashed pill for closing experiments, "
     "noting that none has been run as of December 10, 2026. "
-    "A footer cites the reference stack summary from the December 10, 2026 ledger for R-AD-01, "
-    "R-JY-01, and R-JY-02, and states that the stack is a worked example only and every principle "
+    "A footer cites the reference stack summary from the December 10, 2026 ledger and states that the stack is a worked example only and every principle "
     "applies without adopting any of these systems."
 )
 
@@ -110,7 +109,7 @@ SPEC = """# Figure 5-4: {title}
 - **Section:** 5.7 (*A Reference Stack, with Its Gaps*), placed after 5.7's opening paragraph
 - **Purpose:** Present the five spine reference stack roles beside their largest open items in one compact visual ledger so section 5.7's prose can stay brief and avoid restating each part cell by cell, while visually enforcing equal treatment of evidence and gaps (D-06).
 - **Data:** Five-part reference stack in `docs/02-spine.md:185-189`, ledger snapshot dated December 10, 2026 (`docs/06-systems.md:3`), confirmed repository rows `R-AD-01`, `R-JY-01`, and `R-JY-02`, ledger section 9 voice-loop wording (`docs/05-evidence-ledger.md:415`), and closing experiment IDs from the Unlocks column of `docs/07-experiments.md` (all listed experiments are not yet run). Applies Chapter 5 plan section 12 rulings and Wave 2 review #2: (1) per section 12 item 10, drops the speech-runtime README cloud-setting clause and omits `R-VX-07` from the figure and caption until its repository citation key is confirmed in the ledger; (2) per section 12 item 12, omits DOPE's conflicting version label (prints `Status: on hold` only); (3) per section 12 item 13, places the full date and confirmed ledger IDs in parentheses at the end of the caption; (4) omits a sixth system per plan section 5.7. If drafted before evidence-pack regeneration (`records/ch05.plan.md:158`), remove `B-*`, `E-6`, and `E-10` pills and render the speech closing ID as `E-6a, E-6b`.
-- **Elements:** Title, one-line subtitle giving the five-part scope and December 10, 2026 date; paired top span brackets (`50% of width` each) above flush equal-width column headers (`177.6 pt` each) joined by a centered `=` badge: left header `What the sources support` (solid accent fill, white bold type, filled square cue) and right header `Largest open item` (white fill, black bold type, hollow circle cue, diagonal-hatched right cap); dashed vertical centerline running between bands; five numbered horizontal bands in spine order (`1` Canon · Jankurai, `2` Harness and fleet controller · Admiralty, `3` Forge · Jeryu, `4` Data compiler (tables that cannot leave) · DOPE, `5` Speech (recognition, synthesis, runtime) · JSR, XSR, and ISR), each with a neutral gray header strip (`#C9C9C6`), solid dark index box, and vertically aligned right-hand pill columns for blocker IDs (solid border, bold) and closing experiment IDs (dashed border, regular); each band body split exactly down the midline (`172.1 pt` inner text width per side) with a `5.5 pt` mirror-symmetric edge rail (solid accent on left for bands 1, 2, 3, and 5; horizontally barred tint on left for on-hold band 4; pure-vector 45-degree diagonal hatching with `step = 5.2 pt`, `sw = 0.8 pt` on right for all five bands), white support panel with filled-square (`In sources / spine`) or half-filled-square (`Qualified, on hold, or proposal`) markers (plus a bordered `Status: on hold` pill in band 4), and tinted open-item panel with hollow-circle (`Open item`) markers; two-row monochrome-safe legend defining all three markers and both pill borders (noting none of the closing experiments has been run as of December 10, 2026); two-line footer giving the December 10, 2026 ledger source (`R-AD-01`, `R-JY-01`, `R-JY-02`) and the worked-example non-adoption statement. All shapes are pure vector using only `theme.py` colors, `Linux Biolinum O` at `>= 8.0 pt`, and non-zero strokes at `>= 0.8 pt`.
+- **Elements:** Title, one-line subtitle giving the five-part scope and December 10, 2026 date; paired top span brackets (`50% of width` each) above flush equal-width column headers (`177.6 pt` each) joined by a centered `=` badge: left header `What the sources support` (solid accent fill, white bold type, filled square cue) and right header `Largest open item` (white fill, black bold type, hollow circle cue, diagonal-hatched right cap); dashed vertical centerline running between bands; five numbered horizontal bands in spine order (`1` Canon · Jankurai, `2` Harness and fleet controller · Admiralty, `3` Forge · Jeryu, `4` Data compiler (tables that cannot leave) · DOPE, `5` Speech (recognition, synthesis, runtime) · JSR, XSR, and ISR), each with a neutral gray header strip (`#C9C9C6`), solid dark index box, and vertically aligned right-hand pill columns for blocker IDs (solid border, bold) and closing experiment IDs (dashed border, regular); each band body split exactly down the midline (`172.1 pt` inner text width per side) with a `5.5 pt` mirror-symmetric edge rail (solid accent on left for bands 1, 2, 3, and 5; horizontally barred tint on left for on-hold band 4; pure-vector 45-degree diagonal hatching with `step = 5.2 pt`, `sw = 0.8 pt` on right for all five bands), white support panel with filled-square (`In sources / spine`) or half-filled-square (`Qualified, on hold, or proposal`) markers (plus a bordered `Status: on hold` pill in band 4), and tinted open-item panel with hollow-circle (`Open item`) markers; two-row monochrome-safe legend defining all three markers and both pill borders (noting none of the closing experiments has been run as of December 10, 2026); two-line footer giving the December 10, 2026 ledger date and pointing to the caption for the source IDs and the worked-example non-adoption statement. All shapes are pure vector using only `theme.py` colors, `Linux Biolinum O` at `>= 8.0 pt`, and non-zero strokes at `>= 0.8 pt`.
 - **The one thing to see:** Each open item gets the exact same space as its support (D-06), so the reader weighs every reference stack part alongside what remains unqualified, unmeasured, or on hold.
 - **Caption:** {caption}
 - **Alt text:** {alt}
@@ -135,7 +134,7 @@ BANDS: list[tuple] = [
             ("solid", ["48 rule IDs; static audit"], False),
         ],
         [
-            ("open", ["No study relating conformance", "to agent outcomes"], False),
+            ("open", ["No controlled link in the", "inspected sources (E-3 unrun)"], False),
         ],
     ),
     (
@@ -539,7 +538,7 @@ def draw() -> str:
         text(
             mx,
             src_y1,
-            "Source: Reference stack summary, December 10, 2026 ledger (R-AD-01, R-JY-01, R-JY-02).",
+            "Source: Reference stack summary, December 10, 2026. See the sources in the caption.",
             size=8.0,
             fill=GRAY_DARK,
             anchor="start",
