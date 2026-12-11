@@ -63,7 +63,7 @@
     "records/release-candidate/proof_receipt.py": "b98dac0af91da5fc3573eae3a07be187509a89e8220af0c4fdbad9721ff019f1",
     "records/release-candidate/study_figure.py": "461dff08a54e004250fe0eea047a6536f5761898881630ab0df6217d3d2a4b32",
     "records/release-candidate/page_map.py": "438e9ecc302c5333c34c8254e00f39ceb3c561e64f940ba9858960fa83ebf98e",
-    "records/release-candidate/package.py": "555f7fa3ac001667d0e4bc68b344bb0c2c3533d705b4c1114167c3ddf78f2f81",
+    "records/release-candidate/package.py": "5836dffa51d0e891302b1092cfd1cb50382a0c1b3894159ffb0b3bbd33c065ba",
     "records/release-candidate/editorial/probes.py": "88435529d035c6bacb1ca6c69a23fb7f11a2bf79df8fb7d7f4564ec74c1c548c",
     "records/release-candidate/editorial/review.py": "f98cb0b78bd4504441a47c6a67d17cdb333fbc6c9bbc9cca712b02ca3d4c38b7",
     "records/release-candidate/editorial/packet.py": "dd5ef24bedaa98a71d1deb4523f38c3c9f664d7622a97f986b2ee691aadb5e57",
@@ -207,7 +207,17 @@
     "records/release-candidate/appendix-c/09-first-artifacts.md": "4e734a0c998a190bedd5c22b9b2cdd3ba8a314e9cb83b9c178e71d2b76d8bee9",
     "records/release-candidate/appendix-c/03-compiled-training-data.md": "9b8e824f4ec3a83c184936f142af47edaf90236148615f6f7146cb4fd98c560b",
     "records/release-candidate/appendix-c-index.md": "c91ae2c177205f7c233f794ee66e0b181b27dafdfdc213a2289929d70dd9f7e5",
-    "records/release-candidate/protocol_status.py": "1c7f35c19562d51a21132cc5bd00058d1b6db7addf5bd16458fba16d107242bc"
+    "records/release-candidate/protocol_status.py": "1c7f35c19562d51a21132cc5bd00058d1b6db7addf5bd16458fba16d107242bc",
+    "records/release-candidate/portable_notes.py": "86ba5179bbc3e3eb45ac1af815a5a7c33fc9766141aa934b83585f95d1e7e378",
+    "docs/04-format.md": "13164ba68be80e9683661a57374fb434f5ec659270b3feca43c82070277b2138",
+    "records/gap-lines.md": "8ecec55daccd981909f67925525e61cbb298933461a7885ab145f8400dff5cb9",
+    "records/ch01-07-reader-development-codex.md": "f9174c7ea435499764843719616b697ffc1b9d69b5bd5ad1ef0ad7833540ce9a",
+    "records/wave3-reader-development-codex.md": "abd5566bf20bb8fd2a7c4d29cbc10aaed0596008eef524883c035241458b9831",
+    "records/ch15-21-reader-development-codex.md": "bdc061e82f09f06d3bdb365c44a0bbb5f0b4702134b8922799ce8f10b9c2f766",
+    "records/full-edition-review/edition.md": "704dc2659412cb3cbc8e2f2bae8c690f12392541e28579e80c0298227fc33370",
+    "records/experiments/README.md": "412706c5d70d7ffb0c277a085fa026ab161d9b6e8e17699844613bace25a0f15",
+    "records/experiments/forge-consumer.md": "d9b3dc65f743257f91e99216da3f20c168f7b2a0bec4d51b99a96819efe5a950",
+    "records/experiments/forge-consumer.json": "4499dc2c2ec8cfd8b58c10a569a5c2342e0b3700d62be52f9180b30f51e418cc"
   },
   "changes": {
     "ch01.md": "Scope of attributed source claims",

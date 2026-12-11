@@ -9,6 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 from editorial.source_audit import assembled_bytes
 from matter import study_summary
+from portable_notes import add_notes, verify_links
 
 ROOT = Path(__file__).resolve().parents[2]
 RECORD = Path(__file__).resolve().parent
@@ -18,7 +19,7 @@ OUT = ROOT / "build/author-review"
 def evidence_handoff():
     source = RECORD / "editorial"
     guide = source / "ledger-handoff/README.md"
-    paths = [guide, *sorted(guide.parent.glob("ch??.tsv")),
+    paths = [*sorted(guide.parent.glob("*.md")), *sorted(guide.parent.glob("ch??.tsv")),
              *sorted((source / "chapters").glob("ch??/source-audit.tsv"))]
     targets = []
     for path in paths:
@@ -27,7 +28,7 @@ def evidence_handoff():
         if path == guide:
             text = guide.read_text().replace("../../../../build/author-review/editorial/quotation-checks.tsv",
                                              "../quotation-checks.tsv")
-            target.write_text(text)
+            target.write_text(text.replace("](../chapters/)", "](../chapters/README.md)"))
         else:
             shutil.copyfile(path, target)
         targets.append(target)
@@ -88,9 +89,7 @@ The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnin
             for name in [*proof["files"], "proof-receipt.json", "verification.json", "changed-chapters.json", "fresh-reassembly.json",
                          "physical-margins.json", "matter-verification.json"]:
                 package.write(OUT / name, name)
-            for name in ("reader-review.md", "reader-group-1.md", "reader-group-2.md", "reader-group-3.md",
-                         "reader-group-4.md", "source-review.md", "closing-review.md"):
-                package.write(RECORD / "editorial" / name, f"editorial/{name}")
+            add_notes(package)
             for path in evidence_handoff():
                 package.write(path, path.relative_to(OUT))
             for directory in [comparison, OUT / "editorial"]:
@@ -98,6 +97,7 @@ The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnin
                     if path.is_file():
                         package.write(path, path.relative_to(OUT))
         with ZipFile(result) as package:
+            print(f"Verified {verify_links(package)} local Markdown links in the author packet")
             if package.testzip():
                 raise ValueError("Review archive integrity check failed")
         result.replace(OUT / result.name)
