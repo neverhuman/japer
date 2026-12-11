@@ -1,0 +1,31 @@
+{
+  "experiment_id": "E-4",
+  "name": "A canon-tuned coder (30-100B open-weight drop-in harness)",
+  "status": "not_run_gpu_blocked",
+  "result": "Not run (no GPU on authoring host)",
+  "claim_class": "not-run",
+  "host_blocker": "NO_GPU; approximately 19 GiB free disk on authoring host (insufficient for 30-100B weights, checkpoints, and KV-cache serving)",
+  "protocol_references": [
+    "draft/appendices/appendix-c-experiment-protocols.md#c4-e-4-a-canon-tuned-coder",
+    "experiments/PREREGISTRATION.md#9-hardware--production-gated-drop-in-harnesses-e-4-e-5-e-6",
+    "draft/part-02-lifecycle/ch14-specialization/s10-proving-it.md"
+  ],
+  "unlocks": [
+    "A-05",
+    "B-09",
+    "GAP-11",
+    "T-01",
+    "T-06"
+  ],
+  "stop_rules": [
+    "eval_leakage",
+    "unauditable_license",
+    "retrieval_explained_gain"
+  ],
+  "harness_modules": [
+    "curriculum.py",
+    "factorial_eval.py",
+    "amortized_cost.py",
+    "test_e04.py"
+  ]
+}
