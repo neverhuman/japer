@@ -192,7 +192,7 @@
      figure=next(p for p in pages_as_text if 'Figure 10-2.' in p and '17:21:45 UTC' in p)
 --- a/verify_matter.py
 +++ b/verify_matter.py
-@@ -18,12 +18,12 @@
+@@ -18,25 +18,27 @@
          if self.current is not None: self.current.append(d)
  markers=['Preface','Appendix A: Counting the Whole Job','Appendix B: Templates','Appendix C: Experiment Protocols','Appendix D: The Gap Ledger and the Ranked Blockers','Appendix E: The Lab Dossier','Glossary','Colophon']
  proofs={}
@@ -208,7 +208,16 @@
  appendices=source[source.index('# Appendix A:'):]
  def section(start,end):return appendices.split(start,1)[1].split(end,1)[0]
  gaps=section('# Appendix D:','# Appendix E:'); lab=section('# Appendix E:','# Glossary'); glossary=section('# Glossary','# Colophon')
-@@ -36,7 +36,7 @@
+ assert len(set(re.findall(r'(?m)^\| (GAP-\d\d) \|',gaps)))==20
+ assert len(set(re.findall(r'(?m)^\| \*\*(B-\d\d)',gaps)))==14
+ assert set(int(x) for x in re.findall(r'(?m)^\| (\d+) \|',lab))==set(range(1,22))
+-protocols = re.findall(r'^\| Result \| (.+?) \[EXPERIMENT NOT RUN\] \|',section('# Appendix C:','# Appendix D:'),re.M)
+-assert len(protocols)==10 and sum(r.startswith('Full protocol open') for r in protocols)==6,protocols
++import sys
++sys.path.insert(0, str(out.parents[1] / "records/release-candidate"))
++from protocol_status import verify as verify_protocols
++pilots = verify_protocols(section('# Appendix C:', '# Appendix D:'))
+ glossary_rows=len(re.findall(r'^\| \*\*[^|]+\*\* \|',glossary,re.M))
  assert glossary_rows>=67,glossary_rows
  assert len(re.findall(r'(?m)^## B\.\d+ ',section('# Appendix B:','# Appendix C:')))==9
  assert len(re.findall(r'(?m)^# .+? \{#ch-\d+\}',source))==21
@@ -217,7 +226,7 @@
      text=subprocess.check_output(['pdftotext','-layout',str(out/f),'-'],text=True); pages=text.split('\f')[:-1]
      # Only inspect actual heading pages outside the front-matter contents.
      number={}
-@@ -46,7 +46,7 @@
+@@ -46,7 +48,7 @@
              if mark not in number and starts.startswith(mark+' '):
                  number[mark]=i
      assert [number[k] for k in markers]==sorted(number.values()),number
@@ -226,7 +235,7 @@
      index=stem.with_suffix('.ind').read_text()
      chunks=re.split(r'^\s*\\item ',index,flags=re.M)[1:]
      assert chunks and all(re.search(r'\\hyperpage\{[0-9]',c) for c in chunks),stem
-@@ -59,7 +59,7 @@
+@@ -59,8 +61,8 @@
          if term in [e.lower() for e in entries]:assert term in index_text,term
      proofs[f]={'start_pages':number,'pages':len(pages),'index_physical_start':index_first,'index_entries':len(entries)}
      assert 'warn me once' in text.lower()
@@ -234,7 +243,9 @@
 +pdf=out/'author-review-kdp/paperback-interior-proof.pdf'
  objects=subprocess.check_output(['mutool','show',pdf,'grep'],text=True)
  assert '/DeviceRGB' not in objects and '/pgfprgb' not in objects
- report={'editions':proofs, 'scorecard_and_template_appendices':2,'templates':9,'full_protocols_open':10,'protocols_with_pilots':6,'open_gaps':20,'ranked_blockers':14,'lab_stations':21,'glossary_entries':glossary_rows,'pdf_rgb_declarations':0}
+-report={'editions':proofs, 'scorecard_and_template_appendices':2,'templates':9,'full_protocols_open':10,'protocols_with_pilots':6,'open_gaps':20,'ranked_blockers':14,'lab_stations':21,'glossary_entries':glossary_rows,'pdf_rgb_declarations':0}
++report={'editions':proofs, 'scorecard_and_template_appendices':2,'templates':9,'full_protocols_open':10,'protocols_with_pilots':len(pilots),'pilot_protocol_ids':pilots,'open_gaps':20,'ranked_blockers':14,'lab_stations':21,'glossary_entries':glossary_rows,'pdf_rgb_declarations':0}
+ (out/'matter-verification.json').write_text(json.dumps(report,indent=2)+'\n')
 --- a/visual_check.py
 +++ b/visual_check.py
 @@ -3,13 +3,13 @@

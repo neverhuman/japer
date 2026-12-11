@@ -7,6 +7,11 @@
   {
     "order": 148,
     "old": "Appendix C separately reports tests on committed programs from the constructed benchmark, including a defect in its best-of-four selector.",
-    "new": "On twelve benchmark families per arm, 12 single emissions, 0 catalog retrievals, 12 best-of-four selections and 11 iterative submissions passed delivery, novelty and utility together. <!-- E-7 --> Appendix C describes the selector defect and the outstanding human comparison."
+    "new": "On twelve families per arm, 12 frontier-tier single emissions and 0 catalog retrievals passed delivery, novelty and utility together. The mid-tier best-of-four arm passed all 12 and mid-tier refinement passed 11. <!-- E-7 --> The one-family difference mixes model tier and generation strategy. <!-- E-7 -->"
+  },
+  {
+    "order": 173,
+    "old": "Closing this gap requires running experiment E-7 (the first-artifact test resolving blocker B-10) and receiving gate A-07, an immutable manuscript copy, task manifest, and independent replay [A-07] [E-7] [EXPERIMENT NOT RUN].",
+    "new": "The automated E-7 pilot is complete. <!-- E-7 --> The full test for B-10 still needs independent generation under enforced feedback isolation and a human comparator. Gate A-07 also calls for the immutable manuscript, task manifest and independent replay [A-07] [E-7] [EXPERIMENT NOT RUN]."
   }
 ]

@@ -44,11 +44,11 @@
   "inputs": {
     "records/release-candidate/chapters.patch": "318e5b96c059501760944149ea38cfe7bb1f95b34c0b7a6d097d27a6676571b8",
     "records/release-candidate/review-capacity.patch": "eb28add40e67d594ce50fb5c1ea8e53c234a59fcafa41a475f93239216b0fbd1",
-    "records/release-candidate/matter.py": "f45821c74c4ce7ee786f1be9e0ef25224c5367e4a6df7d6c010c19410966d70e",
+    "records/release-candidate/matter.py": "8ccdac784206a9b9c8f612c0f9e8ef9aaf1403206f702c138c28bd587abe8a6b",
     "records/release-candidate/operations/gap09.json": "fc773ecaeacd3d21ba8e53cb01026d07931d58b8cdcfaf3d2404c8785f6f3a37",
     "records/release-candidate/operations/e10.json": "85b2d1ff1b24be3fc7b428a548022dc78376cd890553e256c39d0d80e4b5dfe8",
     "records/release-candidate/e08/corrected.json": "4a0ec15fe82f7de9f5f8f21fae9df0983da534bce81b2e93e096911d53641d40",
-    "records/release-candidate/recipe.patch": "b49f0afff415ebfe40a94381cf6f271ee3febd2abbc65759d7cb5b0d39616d8f",
+    "records/release-candidate/recipe.patch": "44612c96e380adbed549ead737c8237a9093a3e953873854b3be8fe2981f910b",
     "records/release-candidate/cover.py": "bb94035034d777acbcbe9182bc69c19b10be042ad9f3c2081e78881d0f24a2a5",
     "records/release-candidate/w17/replay.json": "4dc26cfbce91f2617b896cf30818b47620890b15e20ec6ba32a59c520ee26942",
     "build-src/book.html": "17f4210732f55f849b39351e49d2d2c7c79262485583bd2169815f3365696991",
@@ -85,7 +85,7 @@
     "records/release-candidate/planning-artifacts/summary.py": "225dc88a3df62d3afe809cc3a194ca83328071357959852e65ac288ed6fee004",
     "records/release-candidate/planning-artifacts/e07-scored.jsonl": "1ec27464f2fadde51babe23a4591fcbe4e82956e8fc1832c9418984e3f9d537b",
     "records/release-candidate/planning-artifacts/summary.json": "301d7abb22a95ed86fb8edf0978303a98e6bc886f639922b4a38e627da7fecdd",
-    "records/release-candidate/planning-artifacts/README.md": "dc4f7417eb14d26d9e02a7251bbda6bbca3aa696e34531a71f25a1bb556bff8d",
+    "records/release-candidate/planning-artifacts/README.md": "e0bf21022892929b8db3df2fe2c56eccea11ea9aebf0bc8cf162810dc408af00",
     "records/release-candidate/w17/attempt3/input-manifest.json": "07c500dc4fb215a0a4cbc0e6e09105ab623ebbbbabf97a51cc4a105325946457",
     "records/release-candidate/w17/attempt3/submission.json": "488ac377646a8fd51ef21204478064c4bb0fbcd2022945e9236b182fc15d4a7e",
     "records/release-candidate/w17/attempt3/verify.py": "9789ea427fcf1d0ef8c7a58f4f6f7b3f733c4c163a240023d11126c167155aad",
@@ -99,7 +99,7 @@
     "tools/release_e08.py": "8dca1a7aeea000c6ecb52ef3fbae9cc23efb399065df40590cd304e0266abb98",
     "tools/release_operations_test.py": "43ba92f373492da47428abd6a8431a81991450bcfba5497c879f5de430f883f0",
     "tools/release_operations.py": "bc85a6e253ee36548f957995de195980a243a625ce31db5a90500e9ce82199b3",
-    "docs/05-evidence-ledger-release.md": "b2f94e95e273d830aabe8332ddee18afbca75155d1cf8b1c0871ab31e8d206a1",
+    "docs/05-evidence-ledger-release.md": "128e16dd577fd3a00d69d9c75443eae1cdc07b420b7e96d915564a139627cac6",
     "tools/scan_private.py": "158ff6cc143d3579f2071e0245a4c23e2fb8b58e0e5abb68d8c84558eb5fe1f1",
     "tools/experiments/chapter_claim_mutations.py": "35e790721445df7023603ccad8a471decc39c84fa3ccb356f25d1930c887bb7d",
     "evidence/experiments/ch02-claim-mutations.jsonl": "219b68090b36ec47ea87f889b77615e6e25683bb5cea96f88647184ef3cc2c3d",
@@ -147,7 +147,7 @@
     "records/release-candidate/editorial/chapters/ch06/edits.json": "4c24672dbbb699ba5323ac309dc4f22cb996b83a6035c95c222d74915881743c",
     "records/release-candidate/editorial/chapters/ch06/proposals.json": "78a40853cfc7835f132aaf5d972b417b5a5e925ad06e063bcdb0170f75964e99",
     "records/release-candidate/editorial/chapters/ch05/edits.json": "b254a41371ba7b570885d26704695ad1c4410795976a4a8df9bcb4fdcc486987",
-    "records/release-candidate/editorial/chapters/ch17/edits-open.json": "5808485207dbb5c866c4e2c430615fb8e2d9e5a450af3945d1686f9b3813a8d7",
+    "records/release-candidate/editorial/chapters/ch17/edits-open.json": "8c06685d7dddf44da451e6c5fffad72a562b5756b3a6c595446f60705284cf0b",
     "records/release-candidate/editorial/chapters/ch17/edits-05.json": "362e88e4b2db71630faafeaab06ce673e6df174a638779caad2768a08006f14e",
     "records/release-candidate/editorial/chapters/ch17/edits-06.json": "4862ec3e30ce1e4b8ebd8732ea275382979f0536eb5eecb6ae528f320e43b94b",
     "records/release-candidate/editorial/chapters/ch17/edits-07.json": "aca5139c264d4ae0fc8beb1324ec35071afc9f9fadacc7914ebaad3ebd7adb5a",
@@ -204,8 +204,10 @@
     "records/release-candidate/appendix-c/06-repository-layouts.md": "a87d2deea8dea84c388c0a336a3a455d6d2f39cdc187c89a8f68c72099b296a7",
     "records/release-candidate/appendix-c/07-training-forge-and-voice.md": "59167845ae02fede4feece9be3eb29b15809919ce93b39303f201141d655f4de",
     "records/release-candidate/appendix-c/08-planning.md": "86ccb2152d85dc551208fbf2cb39608fb1dac3aed8fc18415fc498c745fb8dd2",
-    "records/release-candidate/appendix-c/09-first-artifacts.md": "54f653a5e4b205d4a483036cc72efb22d377907ee2a24d14585601fc22804310",
-    "records/release-candidate/appendix-c/03-compiled-training-data.md": "9b8e824f4ec3a83c184936f142af47edaf90236148615f6f7146cb4fd98c560b"
+    "records/release-candidate/appendix-c/09-first-artifacts.md": "4e734a0c998a190bedd5c22b9b2cdd3ba8a314e9cb83b9c178e71d2b76d8bee9",
+    "records/release-candidate/appendix-c/03-compiled-training-data.md": "9b8e824f4ec3a83c184936f142af47edaf90236148615f6f7146cb4fd98c560b",
+    "records/release-candidate/appendix-c-index.md": "c91ae2c177205f7c233f794ee66e0b181b27dafdfdc213a2289929d70dd9f7e5",
+    "records/release-candidate/protocol_status.py": "1c7f35c19562d51a21132cc5bd00058d1b6db7addf5bd16458fba16d107242bc"
   },
   "changes": {
     "ch01.md": "Scope of attributed source claims",
@@ -237,6 +239,6 @@
     "E-7": "ea5f0867a3de2c4edbf1b1d4c190c534bd5bdb0b",
     "E-2 owner report": "252de9ee086d855ff3bce97177b3f46f375f6011"
   },
-  "joined_sha256": "f5ba720163174886e3f46c574afe8eb674e89e17730351419fae56e1695aae45",
+  "joined_sha256": "1f7498a07b5dc3aeefd9f34e395f97b1224386e00dfd85e80442682e28f57cc5",
   "bibliography_sha256": "03a2460a3ba9fede9361222cf78045936263247445fdb4847dc6e09d158cb241"
 }

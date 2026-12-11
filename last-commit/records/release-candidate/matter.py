@@ -27,9 +27,13 @@ def update(name, content):
     if name != "draft/appendices/appendix-c-experiment-protocols.md":
         return content
     text = content.decode()
+    before, index = text.split("## Summary Index", 1)
+    _, cards = index.split("### C.1 E-1:", 1)
+    index = (Path(__file__).parent / "appendix-c-index.md").read_text().rstrip()
+    text = before + index + "\n\n### C.1 E-1:" + cards
     updates = {
         "Overlap audit below.": "Overlap audit and thirty-task routing replay below.",
-        "First submissions scored below.": "First submissions and selection-control limits below.",
+        "First submissions scored below.": "Four-arm first-artifact pilot and selection-control limits below.",
         "Localization pilot below.": "Localization pilot and three-layout worker comparison below.",
         "Country holdout pilot below.": "Country holdout and corrected matched-byte pilots below.",
         "Ledger rebuild pilot below.": "Ledger and W-17 service replays below.",
@@ -43,10 +47,10 @@ def update(name, content):
             raise ValueError(f"Unexpected Appendix C source around {old!r}")
         text = text.replace(old, new)
     resource_cards = {
-        2: "Twelve-order pilot scored below. Matched-spend field comparison open.",
+        2: "Full protocol open. Twelve-order pilot scored below. Matched-spend field comparison open.",
         4: "Training open. Licensed corpus, checkpoint and compute allocation required.",
         6: "Physical study open. Fixture verification below.",
-        10: "Matched platform day open. Simulated queue replay below.",
+        10: "Full protocol open. Simulated queue replay below. Matched platform day outstanding.",
     }
     for number, result in resource_cards.items():
         heading = f"### C.{number} E-{number}:"

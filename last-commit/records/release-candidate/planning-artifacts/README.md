@@ -27,11 +27,11 @@ The owner closed the final evaluation at 21:43:57 UTC on 11 December 2026. The f
 | Arm | Delivered | Novel | Utility passed | All three | Wilson 95% interval for joint rate |
 |---|---:|---:|---:|---:|---:|
 | Catalog retrieval | 12/12 | 0/12 | 0/12 | 0/12 | 0.000–0.242 |
-| Single emission | 12/12 | 12/12 | 12/12 | 12/12 | 0.758–1.000 |
-| Best of four | 12/12 | 12/12 | 12/12 | 12/12 | 0.758–1.000 |
-| Four-turn refinement | 12/12 | 12/12 | 11/12 | 11/12 | 0.646–0.985 |
+| Single emission (frontier) | 12/12 | 12/12 | 12/12 | 12/12 | 0.758–1.000 |
+| Best of four (mid tier) | 12/12 | 12/12 | 12/12 | 12/12 | 0.758–1.000 |
+| Four-turn refinement (mid tier) | 12/12 | 12/12 | 11/12 | 11/12 | 0.646–0.985 |
 
-The iterative E7-10 candidate reduced held-out cost by 9.25%, below the 10% utility threshold. Single emission exceeded catalog retrieval by 1.00 in joint pass rate (paired 95% interval 0.657–1.000). Its advantage over refinement was 0.083 (−0.169 to 0.354). The summary records paired intervals and exact McNemar values for every arm comparison.
+The iterative E7-10 candidate reduced held-out cost by 9.25%, below the 10% utility threshold. Single emission exceeded catalog retrieval by 1.00 in joint pass rate (paired 95% interval 0.657–1.000). Its difference from refinement was 0.083 (−0.169 to 0.354). Since both the tier and the generation strategy changed, neither effect can be isolated. The owner records the arm assignments at `097c27f`. The summary records paired intervals and exact McNemar values for every arm comparison.
 
 The best-of-four screen attempted to call a missing novelty helper. Its exception handler assigned a constant diversity score to valid candidates. It then preferred a syntactically valid submission with the expected entry point and the longest source among tied candidates. This limits interpretation of the selector. A post-hoc sensitivity check ranked the same 48 submissions by syntactic validity, actual minimum normalized AST distance to the pinned catalog, then source length. A separate process froze all twelve winning SHA-256 digests before scoring those choices. Two selections changed and all twelve passed the joint bar. The original comparison had already opened the held-out cases. The iterative driver returned training-split validity, candidate score, baseline and relative margin as feedback. Independent generation, verification of builder filesystem isolation and the human comparison remain open.
 
