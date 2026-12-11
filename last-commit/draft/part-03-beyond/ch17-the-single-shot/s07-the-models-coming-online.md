@@ -22,7 +22,7 @@ A related author manuscript (`†`) reports 353 of 1,649 wins (about 21%) agains
 
 ### What Is Not yet Shown {#sec-17-7-3}
 
-Advancing from 2023 predictions to 2025 weights marks narrow progress, yet the manuscript's code link was unavailable earlier, and joint testing (`B-10`) plus replay on those tracks remain open [@hollmann2023; @mueller2025-mothernet] [E-7] [EXPERIMENT NOT RUN] [A-07] [VERIFY]. <!-- L-63b X-19 R-EZ-01 B-10 E-7 -->
+Advancing from 2023 predictions to 2025 weights marks narrow progress, yet the earlier code link was unavailable, leaving joint testing (B-10) and replay open [@hollmann2023; @mueller2025-mothernet] [E-7] [EXPERIMENT NOT RUN] [A-07] [VERIFY]. <!-- L-63b X-19 R-EZ-01 B-10 E-7 -->
 
 > **Engine Room.** Author single-shot research prototypes (unpublished, snapshot reviewed December 10, 2026, codenames held pending release) [A-18] [A-07]. <!-- B-10 E-7 --> <!-- index: Engine Room; B-10 -->
 >
