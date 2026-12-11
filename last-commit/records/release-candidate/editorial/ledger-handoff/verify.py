@@ -11,7 +11,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 BOOK = HERE.parents[3]
 PROOF = BOOK / "build/author-review"
-JOINED = "9c3612e3ea89e59aceec296d181f162615a3c287147aacdec6e4aea2243ae717"
+JOINED = "5e2e049c02680ced2f686ded57a14463f68ecc64614499d4bdf9f28ac765847e"
 ADOPTED = {"L-39", "L-40", "L-42", "L-43"}
 
 
