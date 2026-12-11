@@ -40,6 +40,7 @@
 % ---------------------------------------------------------------- headings
 \setsecnumdepth{chapter}
 \settocdepth{section}
+\setpnumwidth{2em}
 \setsecheadstyle{\sffamily\bfseries\Large\raggedright}
 \setbeforesecskip{-1.7\onelineskip plus -0.5\onelineskip minus -0.2\onelineskip}
 \setaftersecskip{0.65\onelineskip plus 0.1\onelineskip}
@@ -94,10 +95,14 @@
 \renewcommand{\footnoterule}{\kern -3pt{\color{gray2}\hrule width 0.85in height 0.4pt}\kern 2.6pt}
 
 % ---------------------------------------------------------------- figures, tables, captions
-\usepackage{graphicx}
+\usepackage{graphicx,float}
 \makeatletter
 \def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
 \def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+% A local maximum for unusually tall exhibits. Keep graphicx's width limit and aspect ratio.
+\newcommand{\lcreservefigurecaption}[1]{%
+  \def\maxheight{\ifdim\Gin@nat@height>\dimexpr\textheight-#1\relax
+    \dimexpr\textheight-#1\relax\else\Gin@nat@height\fi}}
 \def\fps@figure{htbp}
 \makeatother
 \setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
@@ -121,6 +126,8 @@
 
 % ---------------------------------------------------------------- boxes
 \usepackage[most]{tcolorbox}
+% A box starts on the next page unless about seven lines of it fit here, so no box opens at a page foot.
+\usepackage{needspace}
 \tcbset{
   lcbase/.style={enhanced, breakable, sharp corners, boxrule=0pt, frame hidden, colback=boxbg,
     left=10pt, right=10pt, top=7pt, bottom=8pt, before skip=12pt plus 2pt, after skip=12pt plus 2pt,
@@ -133,13 +140,13 @@
   before upper={{\spacedsans\scriptsize\bfseries\color{accent}\MakeUppercase{#1}}\par\vspace{0.15em}}}
 
 % ---------------------------------------------------------------- tokens and traces
-\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}[#1]}}
+\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}}}
 % A spine term at its first definition in a chapter: italic in the text, and an index entry.
 \newcommand{\lcdef}[1]{\emph{#1}\index{#1}}
 
 % ---------------------------------------------------------------- links
 \usepackage{imakeidx}
-\makeindex
+\makeindex[intoc]
 \usepackage[hidelinks]{hyperref}
 \usepackage{bookmark}
 \hypersetup{pdftitle={$pagetitle$}, pdfauthor={$author$}, pdfsubject={$subtitle$}}
@@ -160,6 +167,7 @@ $for(header-includes)$
 $header-includes$
 $endfor$
 
+\setlength{\emergencystretch}{3em}
 \begin{document}
 \frontmatter
 \begin{titlingpage}

@@ -19,3 +19,7 @@ Start from the drafter's existing claims list in the production runbook. Use the
 Identify the reviewed commit, command or source passage, observed result, remaining issue and next owner. Get the UTC time from the clock. Distinguish counting briefs, drafting prose, assembling a chapter and receiving human approval. When a correction changes what may be printed, follow it from the ledger through the section, generated pack, prose and affected figure or note. Check each existing output at the consuming revision. Name the first unbuilt output explicitly.
 
 Use the existing fault log, author queue and chapter review for their respective decisions. Keep restricted matches out of shared diagnostics. Use a path, location and category so the owner can investigate locally. Before calling a PDF or HTML correction closed, inspect the reader-facing output and its accessible text when relevant.
+
+## Paperback handoff
+
+Before drafting chapters or drawing figures, read [the paperback guide](docs/17-kdp-paperback.md). Build the current chapter selection from committed figure assets. The verified sample for this branch uses `make CHAPTERS=1,21 NAME=author-sample paperback`. At handoff record the revision, chapter selection, proof path, physical page count, print checks and remaining visual issues. Rebuild any changed figure before proofing.

@@ -36,14 +36,30 @@ local function latex_escape(s)
   return (s:gsub("\\", "\\textbackslash{}"):gsub("([#$%%&_{}])", "\\%1"):gsub("~", "\\textasciitilde{}"):gsub("%^", "\\textasciicircum{}"))
 end
 
+-- Index comments contain literal subjects. Quote makeindex's level, sort, page
+-- formatting and escape characters before writing the term to the .idx file.
+local function index_term(s)
+  return latex_escape(s):gsub('(["!@|])', '"%1')
+end
+
 local function html_escape(s)
   return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;"))
 end
 
+-- A token prints as it was typed. The reader's smart extension has already curled its quotes and joined its
+-- dots and dashes, so they go back to the source's ASCII here, and LaTeX prints them straight (the token font's
+-- TeX ligatures would curl a plain ' again). The mark on the page is then the mark in the source, which
+-- tools/check_rendered.py compares token for token.
+local function as_typed(s)
+  return (s:gsub("\u{2019}", "'"):gsub("\u{2018}", "'"):gsub("\u{201C}", '"'):gsub("\u{201D}", '"')
+           :gsub("\u{2026}", "..."):gsub("\u{2014}", "---"):gsub("\u{2013}", "--"))
+end
+
 local function token_inline(tok)
-  local inner = tok:sub(2, -2)
+  local inner = as_typed(tok:sub(2, -2))
   if FORMAT_LATEX then
-    return pandoc.RawInline("latex", "\\lctoken{" .. latex_escape(inner) .. "}")
+    local tex = latex_escape(inner):gsub("'", "\\textquotesingle{}"):gsub('"', "\\textquotedbl{}"):gsub("%-%-%-", "-{}-{}-"):gsub("%-%-", "-{}-")
+    return pandoc.RawInline("latex", "\\lctoken{" .. tex .. "}")
   end
   return pandoc.RawInline("html", '<span class="token" title="Open item for the author or a later wave">[' .. html_escape(inner) .. "]</span>")
 end
@@ -79,7 +95,10 @@ local function Inlines(inlines)
       i = i + 2
     elseif el.t == "Str" and el.text:sub(1, 1) == "[" then
       local buf, j, found = "", i, nil
-      while j <= #inlines and j < i + 12 do
+      -- Up to 40 inlines, about 20 words: an AUTHOR token may carry a short question
+      -- ("[AUTHOR: was it ever presented as acceptance]" is 13). The run still stops at
+      -- the first ']' and at any element that is not a word or a space.
+      while j <= #inlines and j < i + 40 do
         local e = inlines[j]
         if e.t == "Str" then buf = buf .. e.text
         elseif e.t == "Space" then buf = buf .. " "
@@ -130,7 +149,7 @@ local function RawInline(el)
     if FORMAT_LATEX then
       local out = {}
       for term in idx:gmatch("[^;]+") do
-        out[#out + 1] = "\\index{" .. latex_escape(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
+        out[#out + 1] = "\\index{" .. index_term(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
       end
       return pandoc.RawInline("latex", table.concat(out))
     end
@@ -170,10 +189,10 @@ local function BlockQuote(el)
   if FORMAT_LATEX then
     local open, close
     if spec.kind == "thesis" then
-      open = "\\begin{lcthesis}{" .. latex_escape(title) .. "}"
+      open = "\\needspace{7\\baselineskip}\\begin{lcthesis}{" .. latex_escape(title) .. "}"
       close = "\\end{lcthesis}"
     else
-      open = "\\begin{lcbox}{" .. spec.color .. "}{" .. latex_escape(title) .. "}"
+      open = "\\needspace{7\\baselineskip}\\begin{lcbox}{" .. spec.color .. "}{" .. latex_escape(title) .. "}"
       close = "\\end{lcbox}"
     end
     local out = pandoc.List({ pandoc.RawBlock("latex", open) })
@@ -199,6 +218,19 @@ local function bold_label(inlines, word)
   return inlines
 end
 
+-- These portrait exhibits need space for two caption lines at the ordinary trim.
+local tall_two_line_figures = {
+  ["fig-5-4"] = true, ["fig-6-3"] = true, ["fig-6-4"] = true, ["fig-7-2"] = true,
+}
+
+-- Reserve caption space for tall exhibits identified in the full ordinary proof.
+local full_book_portraits = {
+  ["fig-8-4"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
+  ["fig-13-6"] = true, ["fig-14-3"] = true, ["fig-16-2"] = true,
+  ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-18-2"] = true,
+  ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-21-3"] = true,
+}
+
 local function Figure(fig)
   local caption_blocks = fig.caption.long
   if caption_blocks and #caption_blocks > 0 and caption_blocks[1].content then
@@ -220,6 +252,16 @@ local function Figure(fig)
       return img
     end,
   })
+  if FORMAT_LATEX and full_book_portraits[fig.identifier] then
+    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{44pt}"))
+  elseif FORMAT_LATEX and tall_two_line_figures[fig.identifier] then
+    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{31pt}"))
+  end
+  -- This diagnosis grid must follow its callout and avoid stacking above the thesis box.
+  if FORMAT_LATEX and fig.identifier == "fig-4-3" then
+    return {pandoc.RawBlock("latex", "\\begingroup\\floatplacement{figure}{H}"),
+            fig, pandoc.RawBlock("latex", "\\endgroup")}
+  end
   return fig
 end
 
@@ -238,7 +280,7 @@ end
 local function CodeBlock(cb)
   if FORMAT_LATEX then
     return pandoc.RawBlock("latex",
-      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.6pt,rulecolor=\\color{gray2},framesep=0.8em]\n"
+      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.8bp,rulecolor=\\color{gray2},framesep=0.8em]\n"
       .. cb.text .. "\n\\end{Verbatim}")
   end
   return nil
@@ -279,8 +321,12 @@ local function Meta(meta)
   return nil
 end
 
+-- Inlines runs in a pass of its own, before RawInline and RawBlock, so it sees every comment still in place:
+-- the token loop stops at any element that is not a word or a space, so a comment of any kind (a trace, an
+-- index tag or an editor's note) ends an author token on screen and in print alike, as words() counts it.
 return {
   { Meta = Meta },
-  { Inlines = Inlines, RawInline = RawInline, RawBlock = RawBlock },
+  { Inlines = Inlines },
+  { RawInline = RawInline, RawBlock = RawBlock },
   { BlockQuote = BlockQuote, Figure = Figure, Table = Table, CodeBlock = CodeBlock, Header = Header },
 }
