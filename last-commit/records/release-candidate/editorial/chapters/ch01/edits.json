@@ -2,7 +2,7 @@
   {
     "order": 82,
     "old": "On February 2, 2025, Andrej Karpathy popularized *vibe coding* for exploratory prompting checked informally [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->",
-    "new": "A post attributed to Andrej Karpathy on February 2, 2025 used *vibe coding* to describe exploratory prompting with informal checks [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->"
+    "new": "On February 2, 2025, Andrej Karpathy used *vibe coding* for his own practice of prompting and accepting changes with informal checks [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b --> This chapter uses the term for that exploratory practice."
   },
   {
     "order": 83,

@@ -148,7 +148,7 @@
     "records/release-candidate/editorial/chapters/ch06/proposals.json": "78a40853cfc7835f132aaf5d972b417b5a5e925ad06e063bcdb0170f75964e99",
     "records/release-candidate/editorial/chapters/ch05/edits.json": "b254a41371ba7b570885d26704695ad1c4410795976a4a8df9bcb4fdcc486987",
     "records/release-candidate/editorial/chapters/ch17/edits-open.json": "8c06685d7dddf44da451e6c5fffad72a562b5756b3a6c595446f60705284cf0b",
-    "records/release-candidate/editorial/chapters/ch17/edits-05.json": "362e88e4b2db71630faafeaab06ce673e6df174a638779caad2768a08006f14e",
+    "records/release-candidate/editorial/chapters/ch17/edits-05.json": "13eb9e18cb95428f8d96df546ccdc208b4ffb2daefb60e2fda93853ef7c72cf1",
     "records/release-candidate/editorial/chapters/ch17/edits-06.json": "4862ec3e30ce1e4b8ebd8732ea275382979f0536eb5eecb6ae528f320e43b94b",
     "records/release-candidate/editorial/chapters/ch17/edits-07.json": "aca5139c264d4ae0fc8beb1324ec35071afc9f9fadacc7914ebaad3ebd7adb5a",
     "records/release-candidate/editorial/chapters/ch17/edits-08.json": "5f6285070e76af0c9b76ff2a3b5730c3417568c64ce063b25f272b358cb40b40",
@@ -185,7 +185,7 @@
     "records/release-candidate/editorial/chapters/ch08/proposals.json": "b0747f11ffce25c3f2d2f30655253222a13c18071c66cfe31efd823516be8e09",
     "records/release-candidate/editorial/chapters/ch08/edits-11.json": "1052caf14e17e81e8cd48f06f045760cd57a3f846743ace0292226e3c9a1abaa",
     "records/release-candidate/editorial/chapters/ch08/edits-06.json": "ab27de0f9a267fe8e7ccc4c1bdbcfde8cd4a62006bcbbba75bf5f0a8aecda60e",
-    "records/release-candidate/editorial/chapters/ch01/edits.json": "76889394c3e68584f1741789591a6f2939f7060863c18b99b2830fe1c7a63295",
+    "records/release-candidate/editorial/chapters/ch01/edits.json": "e3c0bfb6ba6dae9237bb8987c85256cc278403da430382d1de303af1de61581e",
     "records/release-candidate/editorial/chapters/ch06/source-audit.tsv": "f7940c6573774c4b092f9be4de375f55d2939e26e1466a89732f72b985691cb3",
     "records/release-candidate/editorial/chapters/ch17/source-audit.tsv": "e232ab99c48a829f78ef31577907c4715dec7a7d4bf86810cc0a463e6f1ad758",
     "records/release-candidate/editorial/chapters/ch14/source-audit.tsv": "c13f14fbeb5639bf8af385297e47f7027997e903a3f1971356510c5ef931dcf9",
@@ -249,6 +249,6 @@
     "E-7": "ea5f0867a3de2c4edbf1b1d4c190c534bd5bdb0b",
     "E-2 owner report": "252de9ee086d855ff3bce97177b3f46f375f6011"
   },
-  "joined_sha256": "1f7498a07b5dc3aeefd9f34e395f97b1224386e00dfd85e80442682e28f57cc5",
+  "joined_sha256": "9c3612e3ea89e59aceec296d181f162615a3c287147aacdec6e4aea2243ae717",
   "bibliography_sha256": "03a2460a3ba9fede9361222cf78045936263247445fdb4847dc6e09d158cb241"
 }
