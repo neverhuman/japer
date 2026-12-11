@@ -354,7 +354,7 @@ Chapter	Check	Status	Items
 17	L01	pass	1
 17	L02	pass	0
 17	L03	pass	0
-17	L04	warn	2
+17	L04	warn	3
 17	L05	pass	0
 17	L06	warn	1
 17	L07	pass	0
@@ -371,7 +371,7 @@ Chapter	Check	Status	Items
 17	L18	pass	0
 17	L19	pass	0
 17	L20	pass	0
-17	L21	warn	19
+17	L21	warn	20
 17	L22	pass	0
 18	L01	pass	1
 18	L02	pass	0

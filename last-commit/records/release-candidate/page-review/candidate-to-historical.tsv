@@ -11,7 +11,7 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 10	Contents	10	Changed text or pagination	
 11	Contents	11	Changed text or pagination	
 12	Contents	12,445,474,475	Changed text or pagination	
-13	Contents	500	Changed text or pagination	
+13	Contents		No distinct shared passage	
 14	Contents	14	Same rendered page	
 15	A Note on This Proof	15	Same rendered page	
 16	Preface	16	Same rendered page	
@@ -30,15 +30,15 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 29	Chapter 1	29	Changed text or pagination	Scope of attributed source claims
 30	Chapter 1	30	Same rendered page	
 31	Chapter 1	31	Changed text or pagination	Scope of attributed source claims
-32	Chapter 1	32	Same rendered page	
-33	Chapter 1	33	Same rendered page	
-34	Chapter 1	34	Same rendered page	
-35	Chapter 1	35	Same rendered page	
+32	Chapter 1	32,33	Changed text or pagination	
+33	Chapter 1	33,34	Changed text or pagination	
+34	Chapter 1	34	Changed text or pagination	
+35	Chapter 1	35,37	Changed text or pagination	
 36	Chapter 1	36	Same rendered page	
-37	Chapter 1	37	Same rendered page	
-38	Chapter 1	38	Same rendered page	
-39	Chapter 1	39	Same rendered page	
-40	Chapter 1	40	Same rendered page	
+37	Chapter 1	37,38	Changed text or pagination	
+38	Chapter 1	38,39	Changed text or pagination	
+39	Chapter 1	39,40	Changed text or pagination	
+40	Chapter 1	40	Changed text or pagination	
 41	Chapter 1	41	Same rendered page	
 42	Chapter 1	42	Changed text or pagination	
 43	Chapter 2	43	Same rendered page	
@@ -386,8 +386,8 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 385	Chapter 17	384	Changed text or pagination	
 386	Chapter 17	385	Changed text or pagination	
 387	Chapter 17	386	Changed text or pagination	Study status, original payback and retraining arithmetic
-388	Chapter 17	387	Changed text or pagination	
-389	Chapter 17	388	Changed text or pagination	
+388	Chapter 17	387	Changed text or pagination	Study status, original payback and retraining arithmetic
+389	Chapter 17	387,388	Changed text or pagination	
 390	Chapter 18	389	Changed text or pagination	
 391	Chapter 18	390	Changed text or pagination	
 392	Chapter 18	391	Changed text or pagination	
@@ -491,15 +491,15 @@ physical_page	section	corresponding_physical_pages	comparison	chapter_edit
 490	Appendix C	488	Changed text or pagination	
 491	Appendix C	489	Changed text or pagination	
 492	Appendix C	490	Changed text or pagination	
-493	Appendix C	491	Changed text or pagination	
-494	Appendix C	492	Changed text or pagination	
-495	Appendix C	493	Changed text or pagination	
-496	Appendix C	494	Changed text or pagination	What did repository structure predict?
-497	Appendix C		No distinct shared passage	Which queue resolved submissions sooner? / What does the matched-byte control actually teach? / What did the replacement resolver pass?
-498	Appendix C		No distinct shared passage	How often did the first submission pass? / What did three repository profiles change?
-499	Appendix C		No distinct shared passage	Which resource limits are still real? / Did the planner and worker integrate a passing parent? / Did the first committed artifact pass all three gates?
-500	Appendix C	494,495	Changed text or pagination	
-501	Appendix C	495	Changed text or pagination	
+493	Appendix C	490,491	Changed text or pagination	
+494	Appendix C	491,492	Changed text or pagination	
+495	Appendix C	492,493	Changed text or pagination	
+496	Appendix C	493,494	Changed text or pagination	
+497	Appendix C	494	Changed text or pagination	What did repository structure predict? / Which queue resolved submissions sooner? / What does the matched-byte control actually teach?
+498	Appendix C		No distinct shared passage	What did the replacement resolver pass? / How often did the first submission pass?
+499	Appendix C		No distinct shared passage	What did three repository profiles change? / Which resource limits are still real? / Did the planner and worker integrate a passing parent?
+500	Appendix C		No distinct shared passage	Did the first committed artifact pass all three gates?
+501	Appendix C	494,495	Changed text or pagination	
 502	Appendix D	496	Changed text or pagination	
 503	Appendix D	497	Changed text or pagination	
 504	Appendix D	498	Changed text or pagination	
