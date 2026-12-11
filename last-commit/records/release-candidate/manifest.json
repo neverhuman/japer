@@ -63,7 +63,7 @@
     "records/release-candidate/proof_receipt.py": "b98dac0af91da5fc3573eae3a07be187509a89e8220af0c4fdbad9721ff019f1",
     "records/release-candidate/study_figure.py": "461dff08a54e004250fe0eea047a6536f5761898881630ab0df6217d3d2a4b32",
     "records/release-candidate/page_map.py": "438e9ecc302c5333c34c8254e00f39ceb3c561e64f940ba9858960fa83ebf98e",
-    "records/release-candidate/package.py": "5836dffa51d0e891302b1092cfd1cb50382a0c1b3894159ffb0b3bbd33c065ba",
+    "records/release-candidate/package.py": "c3d0950fa04c656ed16269708ac5d9134a11b6ec42f01ba40153fe9b1b5fa40b",
     "records/release-candidate/editorial/probes.py": "88435529d035c6bacb1ca6c69a23fb7f11a2bf79df8fb7d7f4564ec74c1c548c",
     "records/release-candidate/editorial/review.py": "f98cb0b78bd4504441a47c6a67d17cdb333fbc6c9bbc9cca712b02ca3d4c38b7",
     "records/release-candidate/editorial/packet.py": "dd5ef24bedaa98a71d1deb4523f38c3c9f664d7622a97f986b2ee691aadb5e57",
@@ -217,7 +217,8 @@
     "records/full-edition-review/edition.md": "704dc2659412cb3cbc8e2f2bae8c690f12392541e28579e80c0298227fc33370",
     "records/experiments/README.md": "412706c5d70d7ffb0c277a085fa026ab161d9b6e8e17699844613bace25a0f15",
     "records/experiments/forge-consumer.md": "d9b3dc65f743257f91e99216da3f20c168f7b2a0bec4d51b99a96819efe5a950",
-    "records/experiments/forge-consumer.json": "4499dc2c2ec8cfd8b58c10a569a5c2342e0b3700d62be52f9180b30f51e418cc"
+    "records/experiments/forge-consumer.json": "4499dc2c2ec8cfd8b58c10a569a5c2342e0b3700d62be52f9180b30f51e418cc",
+    "records/release-candidate/authoring/changes-since-author-proof.md": "c6f36c3bd534246cde7aa7ddc66db1ad0e147134cb277b1077f2fab9388e5a3b"
   },
   "changes": {
     "ch01.md": "Scope of attributed source claims",

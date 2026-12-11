@@ -55,6 +55,8 @@ def main():
     mapping = json.loads((comparison / "proofs.json").read_text())
     if mapping["candidate_sha256"] != sha:
         raise ValueError("Regenerate the page map against the verified historical PDF")
+    reread = RECORD / "authoring/changes-since-author-proof.md"
+    include_reread = reread.is_file() and f"Current interior SHA-256: `{sha}`" in reread.read_text()
     counts = editorial["checks"]
     text = f"""# The Last Commit
 
@@ -68,11 +70,15 @@ The [four independent reading reports](editorial/reader-review.md) and [source d
 
 The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnings and {counts['fail']} failed checks. The [evidence-owner handoff](editorial/ledger-handoff/README.md) covers 69 proposed labels. The [chapter handoffs](editorial/chapter-handoffs.tsv) identify the required readers. The [finding list](editorial/finding-owners.tsv) assigns follow-up actions. Human and statistical review, rights decisions, publisher authorization, KDP Print Previewer and a physical proof remain open.
 """
+    if include_reread:
+        text += "\nThe [reread guide](changes-since-author-proof.md) lists pages changed since the previous author proof.\n"
     (OUT / "author-review.md.txt").write_text(text)
     with TemporaryDirectory(dir=OUT) as scratch:
         result = Path(scratch) / "author-review.zip"
         with ZipFile(result, "w", compression=ZIP_DEFLATED, compresslevel=4) as package:
             package.write(OUT / "author-review.md.txt", "README.md")
+            if include_reread:
+                package.write(reread, "changes-since-author-proof.md")
             cold = RECORD / "receipts/cold-render.json"
             if cold.is_file() and json.loads(cold.read_text()).get("matched_files") == proof["files"]:
                 package.write(cold, "cold-render.json")
