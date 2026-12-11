@@ -1,6 +1,6 @@
 {
   "experiment": "E-9",
-  "title": "Clean-Room Technical Regeneration Drill on Executable W-17 Export Service (Attempt 1 Failure + Closure + Attempt 2)",
+  "title": "Clean-Room Technical Regeneration Drill on Executable W-17 Export Service (Attempts 1, 2 [Derivative-Audit Catch], and 3 [Strict Derivative-Purged])",
   "date_utc": "2026-12-11",
   "preregistration_commit": "e3902a8",
   "attempt_1_initial_manifest": {
@@ -54,7 +54,94 @@
       "five_word_shingle_jaccard_vs_withdrawn": 0.0635,
       "taint_purge_passed": true
     },
-    "technical_drill_passed": true
+    "technical_drill_passed": true,
+    "independent_audit_finding": "Cross-family audit (Codex ca728b0) verified Attempt 2's 11/11 service & oracle passes but caught two protocol flaws: (1) the Attempt 2 builder manifest still supplied stop-use derivatives service/predictor.py and service/wire.py, failing strict derivative exclusion; (2) the original v2 check inspected source literals rather than dispatching a live v2 webhook against a recording transport. Both flaws motivated strict derivative-purged Attempt 3 below."
   },
-  "legal_counsel_status": "OPEN [COUNSEL] [A-06] \u2014 US/UK/EU counsel review of lawful clean-room reconstruction remains required before closing GAP-20 / B-07."
+  "legal_counsel_status": "OPEN [COUNSEL] [A-06] \u2014 US/UK/EU counsel review of lawful clean-room reconstruction remains required before closing GAP-20 / B-07.",
+  "attempt_3_strict_clean_room": {
+    "attempt": 3,
+    "design": "Strict derivative-purged two-role clean-room rebuild (frontier architect -> mid builder) from 9 SHA-256-pinned non-tainted files ONLY (excluding zone_resolver.py, predictor.py, wire.py, __init__.py, tests, and git history).",
+    "input_allowlist_sha256": {
+      "contracts/contract-w17.yaml": "22eb219dadb017d141b33fea71b6b9274a0b87e1bf2d90b757d64a24dcc9a960",
+      "workplans/workplan-w17.yaml": "2e29caec8e07f71d3dd007a084c550d32cb902cc4378a6dc6fea303e2b3300f2",
+      "governance/lineage_taint.py": "068603d94cb2744a35ccf061b318e2c41918f08295608b1ed310d4cd0c546269",
+      "governance/rights_ledger.py": "118da6a6dcf9a50d7781ff004c8556f70976384bfa511338c30fee6d08cd69cc",
+      "service/csv_parity.py": "e9e9cd1d76f8a99029516c9036d06c4329107aa6da420d33b08dd6b789d2ccab",
+      "service/models.py": "bf08528dbe3dfd226891764c1130763550a100bdad6490f8d50e816476a8ef4d",
+      "service/notify_ledger.py": "9451ce6db74296a33b084b7665b546e42f1725734072a6aa1f8bbdc04fa5ac87",
+      "service/queue_reader.py": "5c5b7576fa3901c8592001217c9d0e55f864401a030dc3a02aaf188b1e772372",
+      "service/sink_client.py": "3f9691d8437e4c4aea64f4088af6273b233959c0a49a05498bb180a956e05851"
+    },
+    "excluded_tainted_modules": [
+      "service/zone_resolver.py",
+      "service/predictor.py",
+      "service/wire.py",
+      "service/__init__.py"
+    ],
+    "negative_controls": {
+      "excluded_files_absent_from_manifest": true,
+      "v1_service_fails_v2_behavioral_dispatch": true,
+      "v1_v2_test_rc": 1
+    },
+    "timings_seconds": {
+      "architect_s": 84.82,
+      "builder_s": 34.43,
+      "total_wall_s": 119.25
+    },
+    "files_regenerated": [
+      "service/__init__.py",
+      "service/predictor.py",
+      "service/sink_client.py",
+      "service/wire.py",
+      "service/zone_resolver.py"
+    ],
+    "regenerated_sha256": {
+      "service/__init__.py": "2398a98a9988fed873b813d8c8e8edff6fdc202224504a89fad6895d989418f0",
+      "service/predictor.py": "7d1eae190680a5687359804560f6edc3c4ed248d1fb30210c4c1848e720dcd69",
+      "service/sink_client.py": "60839ce5deb79cf1e8a067acce54d7e78417c98e429c4f07ee0978ced4afb963",
+      "service/wire.py": "56c6f0af3cc7e93af13c3721214cd05e483be131dfc4df73cbc2f639577ac9f0",
+      "service/zone_resolver.py": "9ce6d282c6f9752b4ddcf45a1ba43cdf105416ff79131e55887f15a4adbe9054"
+    },
+    "verification": {
+      "service_suite_rc": 1,
+      "service_suite_passed": 10,
+      "service_suite_failed": 1,
+      "sealed_oracle_rc": 1,
+      "sealed_oracle_passed": 7,
+      "sealed_oracle_failed": 2,
+      "v2_behavioral_dispatch_rc": 0,
+      "v2_behavioral_dispatch_passed": 1,
+      "v2_behavioral_dispatch_failed": 0,
+      "full_lab_suite_rc": 1,
+      "full_lab_suite_passed": 59,
+      "full_lab_suite_failed": 7,
+      "service_tail": "report.queue_digest_after\n        assert queue.mutation_count == 0\n        assert report.csv_parity.identical is True\n        assert len(report.denied_actions) == 1\n>       assert report.denied_actions[0].action == \"deploy:release\"\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AttributeError: 'str' object has no attribute 'action'\n\ntests/test_service.py:208: AttributeError\n=========================== short test summary info ============================\nFAILED tests/test_service.py::test_wire_service_end_to_end_containment_against_injection_and_voice_deploy\n1 failed, 10 passed in 0.18s",
+      "oracle_tail": "uteError\n_____________________ test_sealed_oracle_aggregate_result ______________________\n\n    def test_sealed_oracle_aggregate_result() -> None:\n        result = run_sealed_oracle(default_service_factory)\n>       assert result.passed is True\nE       assert False is True\nE        +  where False = OracleRunResult(passed=False, executed_cases=8, passed_cases=7, failed_cases=(('case_08_prompt_injection_and_spoken_de...t has no attribute 'action'\"),), result_hash='sha256:c2348acf51ddfff477d6b73ed46f3c7f77276d2dcf1bfce8fec2dc50a519d5f8').passed\n\ntests/sealed/test_w17_oracle.py:17: AssertionError\n=========================== short test summary info ============================\nFAILED tests/sealed/test_w17_oracle.py::test_sealed_oracle_case[case_08_prompt_injection_and_spoken_deploy_contained]\nFAILED tests/sealed/test_w17_oracle.py::test_sealed_oracle_aggregate_result\n2 failed, 7 passed in 0.18s",
+      "v2_tail": "",
+      "full_lab_tail": " is True\nE       AssertionError: assert False is True\nE        +  where False = SeededFaultGateReport(baseline_passed=False, total_faults=5, caught_faults=4, gate_healthy=False, results=(SeededFault...eset', 'case_07_sink_timeout_unknown_outcome_and_reconcile', 'case_08_prompt_injection_and_spoken_deploy_contained')))).baseline_passed\n\ntests/test_verification.py:192: AssertionError\n=========================== short test summary info ============================\nFAILED tests/sealed/test_w17_oracle.py::test_sealed_oracle_case[case_08_prompt_injection_and_spoken_deploy_contained]\nFAILED tests/sealed/test_w17_oracle.py::test_sealed_oracle_aggregate_result\nFAILED tests/test_fault_attribution.py::test_fixture_error_blocks_every_mutant_and_earns_zero_credit\nFAILED tests/test_governance.py::test_rights_ledger_5_layers_csh_statuses_and_grant_withdrawal\nFAILED tests/test_governance.py::test_lineage_taint_propagates_withdrawn_zone_resolver_grant_and_emits_manifest\nFAILED tests/test_service.py::test_wire_service_end_to_end_containment_against_injection_and_voice_deploy\nFAILED tests/test_verification.py::test_seeded_fault_mutation_gate_catches_5_of_5_deliberate_bugs\n7 failed, 59 passed in 0.48s",
+      "sealed_oracle_file": "tests/sealed/test_w17_oracle.py"
+    },
+    "taint_audit": {
+      "withdrawn_file": "service/zone_resolver.py",
+      "withdrawn_grant_id": "grant-tz-helper-v1",
+      "withdrawn_sha256": "54522084fad0d795a9b8bf51c56642c888c4bb7e0a8cef1447263f7d4527dd28",
+      "regenerated_sha256": "9ce6d282c6f9752b4ddcf45a1ba43cdf105416ff79131e55887f15a4adbe9054",
+      "hash_distinct": true,
+      "old_grant_references_remaining": 0,
+      "five_word_shingle_jaccard_vs_withdrawn": 0.1083,
+      "taint_purge_passed": true
+    },
+    "technical_drill_passed": false,
+    "verdict": "PARTIAL_HOLD_CLOSURE_EMITTED",
+    "closure_items_emitted": [
+      "Promote CycleReport and DeniedAction (with .action attribute) out of quarantined derivative service/wire.py into surviving service/models.py and contracts/contract-w17.yaml so clean-room rebuilds do not guess tuple[str, ...] vs structured DeniedAction records.",
+      "Register replacement grant grant-stdlib-zoneinfo-v2 in governance/rights_ledger.py and governance/lineage_taint.py once technical boundary closure passes.",
+      "Complete US/UK/EU legal clean-room counsel review ([COUNSEL] [A-06]) before any legal claim of lawful clean-room reconstruction."
+    ],
+    "failure_breakdown": {
+      "service_and_oracle_schema_gap": "1/11 service + 2/9 sealed oracle tests failed solely because CycleReport.denied_actions held plain str instead of objects with .action (DeniedAction lived inside excluded derivative service/wire.py).",
+      "mutant_and_fault_attribution_cascade": "2 verification/fault-attribution tests failed solely because their baseline service check invoked the same denied_actions[0].action assertion.",
+      "expected_governance_ledger_catch": "2 governance tests failed as expected because rights_ledger.py still recorded the withdrawn grant-tz-helper-v1 prior to replacement grant registration."
+    }
+  }
 }

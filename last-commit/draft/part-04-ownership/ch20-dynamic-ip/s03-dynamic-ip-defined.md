@@ -4,7 +4,7 @@ Defining ownership through the generator, its component rights, and its improvem
 
 > **Thesis.** I believe when code can be regenerated on demand, the durable asset is the generator: Dynamic IP. <!-- T-09 -->
 >
-> **Evidence today.** An operating concept with a working definition. A live E-9 clean-room technical drill on the executable W-17 service passed Attempt 2 after Attempt 1 exposed an omitted manifest export (`service/__init__.py`), while three-jurisdiction lawfulness remains unsettled and production E-9 remains unrun [E-9] [COUNSEL] [A-06] [EXPERIMENT NOT RUN]. <!-- GAP-20 GAP-16 E-9 -->
+> **Evidence today.** An operating concept with a working definition. On the executable W-17 service, a three-attempt E-9 clean-room technical drill passed live Webhook v2 dispatch under strict derivative exclusion while exposing an undocumented `DeniedAction` boundary trapped inside a quarantined module, leaving technical closure, three-jurisdiction lawfulness, and production E-9 open [E-9] [COUNSEL] [A-06] [EXPERIMENT NOT RUN]. <!-- GAP-20 GAP-16 E-9 -->
 >
 > **Test.** Production E-9, a second-team regeneration drill on a shipped capability after one interface change and one withdrawn input grant, plus three-jurisdiction counsel review. It fails if transfer or lawful rebuildability breaks [A-06] [DECISION: D-34] [AUTHOR: approve] [COUNSEL] [E-9] [EXPERIMENT NOT RUN]. <!-- E-9 A-06 -->
 
