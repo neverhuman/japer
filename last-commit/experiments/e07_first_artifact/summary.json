@@ -1,0 +1,212 @@
+{
+  "experiment": "E-7",
+  "title": "Four-Arm Cryptographic First-Artifact Test (12 Unseen Algorithmic Families x 4 Arms)",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "suite_commit": "94cb502",
+  "ledger_verification": {
+    "ok": true,
+    "pre_commits": 48,
+    "post_results": 48,
+    "errors": []
+  },
+  "n_families": 12,
+  "total_committed_evaluations": 48,
+  "by_arm": {
+    "catalog_retrieval": {
+      "n": 12,
+      "delivered_k": 12,
+      "delivered_rate": 1.0,
+      "delivered_ci95": [
+        0.7575,
+        1.0
+      ],
+      "novel_k": 0,
+      "novel_rate": 0.0,
+      "novel_ci95": [
+        0.0,
+        0.2425
+      ],
+      "utility_k": 0,
+      "utility_rate": 0.0,
+      "utility_ci95": [
+        0.0,
+        0.2425
+      ],
+      "joint_k": 0,
+      "joint_rate": 0.0,
+      "joint_ci95": [
+        0.0,
+        0.2425
+      ],
+      "mean_utility_margin_pct": 0.0,
+      "median_ast_distance": 0.0
+    },
+    "single_shot": {
+      "n": 12,
+      "delivered_k": 12,
+      "delivered_rate": 1.0,
+      "delivered_ci95": [
+        0.7575,
+        1.0
+      ],
+      "novel_k": 12,
+      "novel_rate": 1.0,
+      "novel_ci95": [
+        0.7575,
+        1.0
+      ],
+      "utility_k": 12,
+      "utility_rate": 1.0,
+      "utility_ci95": [
+        0.7575,
+        1.0
+      ],
+      "joint_k": 12,
+      "joint_rate": 1.0,
+      "joint_ci95": [
+        0.7575,
+        1.0
+      ],
+      "mean_utility_margin_pct": 65.37,
+      "median_ast_distance": 0.9545
+    },
+    "best_of_4": {
+      "n": 12,
+      "delivered_k": 12,
+      "delivered_rate": 1.0,
+      "delivered_ci95": [
+        0.7575,
+        1.0
+      ],
+      "novel_k": 12,
+      "novel_rate": 1.0,
+      "novel_ci95": [
+        0.7575,
+        1.0
+      ],
+      "utility_k": 12,
+      "utility_rate": 1.0,
+      "utility_ci95": [
+        0.7575,
+        1.0
+      ],
+      "joint_k": 12,
+      "joint_rate": 1.0,
+      "joint_ci95": [
+        0.7575,
+        1.0
+      ],
+      "mean_utility_margin_pct": 66.43,
+      "median_ast_distance": 0.9505
+    },
+    "iterative_loop_4": {
+      "n": 12,
+      "delivered_k": 12,
+      "delivered_rate": 1.0,
+      "delivered_ci95": [
+        0.7575,
+        1.0
+      ],
+      "novel_k": 12,
+      "novel_rate": 1.0,
+      "novel_ci95": [
+        0.7575,
+        1.0
+      ],
+      "utility_k": 11,
+      "utility_rate": 0.9167,
+      "utility_ci95": [
+        0.6461,
+        0.9851
+      ],
+      "joint_k": 11,
+      "joint_rate": 0.9167,
+      "joint_ci95": [
+        0.6461,
+        0.9851
+      ],
+      "mean_utility_margin_pct": 65.44,
+      "median_ast_distance": 0.9509
+    }
+  },
+  "paired_contrasts": {
+    "single_shot__minus__catalog_retrieval": {
+      "joint_abcd": [
+        0,
+        12,
+        0,
+        0
+      ],
+      "joint_diff": 1.0,
+      "joint_newcombe_ci95": [
+        0.6571,
+        1.0
+      ],
+      "joint_mcnemar_p": 0.0005,
+      "margin_pct_diff": 65.37,
+      "margin_pct_boot_ci95": [
+        48.45,
+        81.32
+      ]
+    },
+    "single_shot__minus__best_of_4": {
+      "joint_abcd": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "joint_diff": 0.0,
+      "joint_newcombe_ci95": [
+        -0.2425,
+        0.2425
+      ],
+      "joint_mcnemar_p": 1.0,
+      "margin_pct_diff": -1.06,
+      "margin_pct_boot_ci95": [
+        -2.81,
+        0.07
+      ]
+    },
+    "single_shot__minus__iterative_loop_4": {
+      "joint_abcd": [
+        11,
+        1,
+        0,
+        0
+      ],
+      "joint_diff": 0.0833,
+      "joint_newcombe_ci95": [
+        -0.1686,
+        0.3539
+      ],
+      "joint_mcnemar_p": 1.0,
+      "margin_pct_diff": -0.07,
+      "margin_pct_boot_ci95": [
+        -2.42,
+        2.24
+      ]
+    },
+    "iterative_loop_4__minus__best_of_4": {
+      "joint_abcd": [
+        11,
+        0,
+        1,
+        0
+      ],
+      "joint_diff": -0.0833,
+      "joint_newcombe_ci95": [
+        -0.3539,
+        0.1686
+      ],
+      "joint_mcnemar_p": 1.0,
+      "margin_pct_diff": -0.99,
+      "margin_pct_boot_ci95": [
+        -4.23,
+        1.74
+      ]
+    }
+  },
+  "scope_note": "Four-arm automated public pilot with SHA-256 pre-eval cryptographic barrier (delivery, AST novelty >= 0.25, held-out utility >= +10% all measured on the exact same committed bytes). The 5th human-expert baseline arm and independent third-party replay remain open [A-07] [B-10]."
+}
