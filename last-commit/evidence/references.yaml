@@ -315,6 +315,6 @@ references:
   type: webpage
   author: [{literal: Jankurai}]
   title: "[docs/moonshot.md]{.nocase}"
-  container-title: "[the Jankurai standard's repository [A-18], revision c9ad653a1c15, read December 10, 2026]{.nocase}"
+  container-title: "[repository of the Jankurai standard, revision c9ad653a1c15, read December 10, 2026]{.nocase}"
   x-repository-url: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/moonshot.md
   accessed: {date-parts: [[2026, 12, 10]]}

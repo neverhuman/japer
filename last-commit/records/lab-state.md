@@ -26,5 +26,6 @@ The Lab is constructed. It is always inside a box labeled `The Lab (constructed)
 
 ## Notes for later stations
 
+- Station 10's escalated leaf (lead, December 11, 2026): it fails its check at the cheapest tier, moves up one rung with the failed attempt on the record, and passes there. The Lab counts it under its first judgment, a non-pass at the cheapest tier. The declined leaf is never judged: the router hands it to a person. No rate is printed.
 - Station 1 is not drafted. Station 2 opens on the request as the book map gives it and does not retell the incident: the incident belongs to Chapter 1.
 - Station 10 is drafted before stations 3 to 9 exist. It uses only what the book map says those stations produce (the contract, the linted workplan of seven leaves, the unowned legacy queue client characterized in Chapter 6). `outline/00-book-map.md` schedules a revision of Chapter 10 in Wave 3, after the Lab reaches station 14. Re-read Station 10 then.
