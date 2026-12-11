@@ -1,0 +1,2115 @@
+{
+  "experiment_id": "E-10",
+  "manifest_sha256": "c3341a05d5817a5d2ff2c868439e6ab2e42063770d8fb6744343d6ffcda66020",
+  "module_touch_counts": {
+    "mod_00": 65,
+    "mod_01": 32,
+    "mod_02": 20,
+    "mod_03": 14,
+    "mod_04": 10,
+    "mod_05": 14,
+    "mod_06": 7,
+    "mod_07": 3,
+    "mod_08": 10,
+    "mod_09": 4,
+    "mod_10": 4,
+    "mod_11": 6,
+    "mod_12": 5,
+    "mod_13": 3,
+    "mod_14": 2,
+    "mod_15": 2,
+    "mod_16": 4,
+    "mod_17": 3,
+    "mod_18": 4,
+    "mod_19": 1,
+    "mod_20": 2,
+    "mod_21": 2,
+    "mod_22": 1,
+    "mod_23": 4,
+    "mod_24": 1,
+    "mod_25": 0,
+    "mod_26": 2,
+    "mod_27": 2,
+    "mod_28": 0,
+    "mod_29": 0,
+    "mod_30": 1,
+    "mod_31": 2,
+    "mod_32": 1,
+    "mod_33": 2,
+    "mod_34": 3,
+    "mod_35": 0,
+    "mod_36": 2,
+    "mod_37": 0,
+    "mod_38": 3,
+    "mod_39": 2
+  },
+  "parameters": {
+    "bootstrap_resamples": 5000,
+    "injected_conflict": 6,
+    "injected_test_fail": 6,
+    "num_modules": 40,
+    "num_prs": 120,
+    "sim_horizon_min": 480.0,
+    "speculative_k": 4,
+    "t_gate_min": 4.0,
+    "valid_prs": 108,
+    "zipf_alpha": 1.2
+  },
+  "prs": [
+    {
+      "anchor_for_modules": [
+        "mod_00"
+      ],
+      "arrival_min": 3.815,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 0,
+      "module_indices": [
+        0,
+        5,
+        21
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_21"
+      ],
+      "pr_id": "pr_001"
+    },
+    {
+      "anchor_for_modules": [
+        "mod_01"
+      ],
+      "arrival_min": 9.7539,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 1,
+      "module_indices": [
+        0,
+        1
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "pr_id": "pr_002"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 16.4128,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 2,
+      "module_indices": [
+        8
+      ],
+      "modules": [
+        "mod_08"
+      ],
+      "pr_id": "pr_003"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 21.5695,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 3,
+      "module_indices": [
+        0,
+        6,
+        15
+      ],
+      "modules": [
+        "mod_00",
+        "mod_06",
+        "mod_15"
+      ],
+      "pr_id": "pr_004"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 22.7556,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 4,
+      "module_indices": [
+        1,
+        6,
+        7
+      ],
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_07"
+      ],
+      "pr_id": "pr_005"
+    },
+    {
+      "anchor_for_modules": [
+        "mod_02"
+      ],
+      "arrival_min": 24.4849,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 5,
+      "module_indices": [
+        0,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "pr_id": "pr_006"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 27.6309,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 6,
+      "module_indices": [
+        3,
+        39
+      ],
+      "modules": [
+        "mod_03",
+        "mod_39"
+      ],
+      "pr_id": "pr_007"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 28.73,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 7,
+      "module_indices": [
+        0,
+        2,
+        23
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "pr_id": "pr_008"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 30.5963,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 8,
+      "module_indices": [
+        1,
+        11,
+        30
+      ],
+      "modules": [
+        "mod_01",
+        "mod_11",
+        "mod_30"
+      ],
+      "pr_id": "pr_009"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 36.0967,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 9,
+      "module_indices": [
+        0,
+        1
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "pr_id": "pr_010"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 36.6681,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 10,
+      "module_indices": [
+        6,
+        17
+      ],
+      "modules": [
+        "mod_06",
+        "mod_17"
+      ],
+      "pr_id": "pr_011"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 38.9348,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 11,
+      "module_indices": [
+        1,
+        6,
+        33
+      ],
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_33"
+      ],
+      "pr_id": "pr_012"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 42.8199,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 12,
+      "module_indices": [
+        0,
+        4,
+        9
+      ],
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_09"
+      ],
+      "pr_id": "pr_013"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 44.2749,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 13,
+      "module_indices": [
+        3,
+        5
+      ],
+      "modules": [
+        "mod_03",
+        "mod_05"
+      ],
+      "pr_id": "pr_014"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 49.7414,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 14,
+      "module_indices": [
+        24
+      ],
+      "modules": [
+        "mod_24"
+      ],
+      "pr_id": "pr_015"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 54.0577,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 15,
+      "module_indices": [
+        17
+      ],
+      "modules": [
+        "mod_17"
+      ],
+      "pr_id": "pr_016"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 64.9398,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 16,
+      "module_indices": [
+        1,
+        13,
+        31
+      ],
+      "modules": [
+        "mod_01",
+        "mod_13",
+        "mod_31"
+      ],
+      "pr_id": "pr_017"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 68.0657,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 17,
+      "module_indices": [
+        11
+      ],
+      "modules": [
+        "mod_11"
+      ],
+      "pr_id": "pr_018"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 68.6166,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 18,
+      "module_indices": [
+        0,
+        14
+      ],
+      "modules": [
+        "mod_00",
+        "mod_14"
+      ],
+      "pr_id": "pr_019"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 77.7209,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 19,
+      "module_indices": [
+        2
+      ],
+      "modules": [
+        "mod_02"
+      ],
+      "pr_id": "pr_020"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 98.8678,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 20,
+      "module_indices": [
+        1,
+        4,
+        8
+      ],
+      "modules": [
+        "mod_01",
+        "mod_04",
+        "mod_08"
+      ],
+      "pr_id": "pr_021"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 100.9192,
+      "conflict_anchor_pr": "pr_002",
+      "conflict_module": "mod_01",
+      "ground_truth_fault": "conflict",
+      "index": 21,
+      "module_indices": [
+        1,
+        18,
+        23
+      ],
+      "modules": [
+        "mod_01",
+        "mod_18",
+        "mod_23"
+      ],
+      "pr_id": "pr_022"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 101.9375,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 22,
+      "module_indices": [
+        16
+      ],
+      "modules": [
+        "mod_16"
+      ],
+      "pr_id": "pr_023"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 102.4465,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 23,
+      "module_indices": [
+        0,
+        3,
+        34
+      ],
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_34"
+      ],
+      "pr_id": "pr_024"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 103.3442,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 24,
+      "module_indices": [
+        0,
+        27
+      ],
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "pr_id": "pr_025"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 104.7328,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 25,
+      "module_indices": [
+        0,
+        5,
+        12
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_12"
+      ],
+      "pr_id": "pr_026"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 107.8246,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 26,
+      "module_indices": [
+        0,
+        3
+      ],
+      "modules": [
+        "mod_00",
+        "mod_03"
+      ],
+      "pr_id": "pr_027"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 114.2394,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 27,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_028"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 117.1646,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 28,
+      "module_indices": [
+        3
+      ],
+      "modules": [
+        "mod_03"
+      ],
+      "pr_id": "pr_029"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 121.5672,
+      "conflict_anchor_pr": "pr_006",
+      "conflict_module": "mod_02",
+      "ground_truth_fault": "conflict",
+      "index": 29,
+      "module_indices": [
+        2
+      ],
+      "modules": [
+        "mod_02"
+      ],
+      "pr_id": "pr_030"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 124.9207,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 30,
+      "module_indices": [
+        0,
+        1,
+        17
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_17"
+      ],
+      "pr_id": "pr_031"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 126.686,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 31,
+      "module_indices": [
+        0,
+        1,
+        18
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_18"
+      ],
+      "pr_id": "pr_032"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 139.9706,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 32,
+      "module_indices": [
+        1
+      ],
+      "modules": [
+        "mod_01"
+      ],
+      "pr_id": "pr_033"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 143.4082,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 33,
+      "module_indices": [
+        16
+      ],
+      "modules": [
+        "mod_16"
+      ],
+      "pr_id": "pr_034"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 156.5277,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 34,
+      "module_indices": [
+        5
+      ],
+      "modules": [
+        "mod_05"
+      ],
+      "pr_id": "pr_035"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 156.8108,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 35,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_036"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 159.4242,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 36,
+      "module_indices": [
+        6,
+        32
+      ],
+      "modules": [
+        "mod_06",
+        "mod_32"
+      ],
+      "pr_id": "pr_037"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 162.0446,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 37,
+      "module_indices": [
+        0,
+        2,
+        23
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "pr_id": "pr_038"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 162.2084,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 38,
+      "module_indices": [
+        2,
+        3
+      ],
+      "modules": [
+        "mod_02",
+        "mod_03"
+      ],
+      "pr_id": "pr_039"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 169.8535,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 39,
+      "module_indices": [
+        3
+      ],
+      "modules": [
+        "mod_03"
+      ],
+      "pr_id": "pr_040"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 171.3133,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 40,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_041"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 190.2724,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 41,
+      "module_indices": [
+        38
+      ],
+      "modules": [
+        "mod_38"
+      ],
+      "pr_id": "pr_042"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 190.884,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 42,
+      "module_indices": [
+        0,
+        4,
+        6
+      ],
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_06"
+      ],
+      "pr_id": "pr_043"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 191.4822,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 43,
+      "module_indices": [
+        0,
+        12,
+        18
+      ],
+      "modules": [
+        "mod_00",
+        "mod_12",
+        "mod_18"
+      ],
+      "pr_id": "pr_044"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 192.7546,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 44,
+      "module_indices": [
+        0,
+        23,
+        31
+      ],
+      "modules": [
+        "mod_00",
+        "mod_23",
+        "mod_31"
+      ],
+      "pr_id": "pr_045"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 196.3145,
+      "conflict_anchor_pr": "pr_001",
+      "conflict_module": "mod_00",
+      "ground_truth_fault": "conflict",
+      "index": 45,
+      "module_indices": [
+        0,
+        1,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "pr_id": "pr_046"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 196.7102,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 46,
+      "module_indices": [
+        0,
+        12
+      ],
+      "modules": [
+        "mod_00",
+        "mod_12"
+      ],
+      "pr_id": "pr_047"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 197.374,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 47,
+      "module_indices": [
+        0,
+        10,
+        12
+      ],
+      "modules": [
+        "mod_00",
+        "mod_10",
+        "mod_12"
+      ],
+      "pr_id": "pr_048"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 204.2559,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 48,
+      "module_indices": [
+        0,
+        5
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05"
+      ],
+      "pr_id": "pr_049"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 209.6848,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 49,
+      "module_indices": [
+        0,
+        5,
+        6
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_06"
+      ],
+      "pr_id": "pr_050"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 210.1292,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 50,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_051"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 217.1103,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 51,
+      "module_indices": [
+        9
+      ],
+      "modules": [
+        "mod_09"
+      ],
+      "pr_id": "pr_052"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 223.5834,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 52,
+      "module_indices": [
+        2,
+        39
+      ],
+      "modules": [
+        "mod_02",
+        "mod_39"
+      ],
+      "pr_id": "pr_053"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 227.846,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 53,
+      "module_indices": [
+        4
+      ],
+      "modules": [
+        "mod_04"
+      ],
+      "pr_id": "pr_054"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 231.2044,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 54,
+      "module_indices": [
+        13
+      ],
+      "modules": [
+        "mod_13"
+      ],
+      "pr_id": "pr_055"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 232.0491,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 55,
+      "module_indices": [
+        0,
+        1,
+        5
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_05"
+      ],
+      "pr_id": "pr_056"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 234.2541,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 56,
+      "module_indices": [
+        19
+      ],
+      "modules": [
+        "mod_19"
+      ],
+      "pr_id": "pr_057"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 234.255,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 57,
+      "module_indices": [
+        0,
+        22
+      ],
+      "modules": [
+        "mod_00",
+        "mod_22"
+      ],
+      "pr_id": "pr_058"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 237.3792,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 58,
+      "module_indices": [
+        0,
+        1
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "pr_id": "pr_059"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 249.6124,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 59,
+      "module_indices": [
+        1
+      ],
+      "modules": [
+        "mod_01"
+      ],
+      "pr_id": "pr_060"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 252.2003,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 60,
+      "module_indices": [
+        0,
+        3,
+        36
+      ],
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_36"
+      ],
+      "pr_id": "pr_061"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 252.3267,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 61,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_062"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 254.4041,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 62,
+      "module_indices": [
+        10,
+        16
+      ],
+      "modules": [
+        "mod_10",
+        "mod_16"
+      ],
+      "pr_id": "pr_063"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 261.9578,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 63,
+      "module_indices": [
+        34
+      ],
+      "modules": [
+        "mod_34"
+      ],
+      "pr_id": "pr_064"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 266.7058,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 64,
+      "module_indices": [
+        0,
+        1
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "pr_id": "pr_065"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 276.6126,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 65,
+      "module_indices": [
+        0,
+        38
+      ],
+      "modules": [
+        "mod_00",
+        "mod_38"
+      ],
+      "pr_id": "pr_066"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 289.3421,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 66,
+      "module_indices": [
+        2,
+        18
+      ],
+      "modules": [
+        "mod_02",
+        "mod_18"
+      ],
+      "pr_id": "pr_067"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 296.3458,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 67,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_068"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 296.6075,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 68,
+      "module_indices": [
+        2
+      ],
+      "modules": [
+        "mod_02"
+      ],
+      "pr_id": "pr_069"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 303.123,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 69,
+      "module_indices": [
+        0,
+        1,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "pr_id": "pr_070"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 306.7712,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 70,
+      "module_indices": [
+        8,
+        20
+      ],
+      "modules": [
+        "mod_08",
+        "mod_20"
+      ],
+      "pr_id": "pr_071"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 307.6437,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 71,
+      "module_indices": [
+        0,
+        1,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "pr_id": "pr_072"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 308.0082,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 72,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_073"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 308.0883,
+      "conflict_anchor_pr": "pr_001",
+      "conflict_module": "mod_00",
+      "ground_truth_fault": "conflict",
+      "index": 73,
+      "module_indices": [
+        0,
+        9
+      ],
+      "modules": [
+        "mod_00",
+        "mod_09"
+      ],
+      "pr_id": "pr_074"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 313.4985,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 74,
+      "module_indices": [
+        2,
+        8
+      ],
+      "modules": [
+        "mod_02",
+        "mod_08"
+      ],
+      "pr_id": "pr_075"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 318.3039,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 75,
+      "module_indices": [
+        9
+      ],
+      "modules": [
+        "mod_09"
+      ],
+      "pr_id": "pr_076"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 320.1498,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 76,
+      "module_indices": [
+        1
+      ],
+      "modules": [
+        "mod_01"
+      ],
+      "pr_id": "pr_077"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 323.0196,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 77,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_078"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 329.8378,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 78,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_079"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 332.9971,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 79,
+      "module_indices": [
+        1,
+        5,
+        11
+      ],
+      "modules": [
+        "mod_01",
+        "mod_05",
+        "mod_11"
+      ],
+      "pr_id": "pr_080"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 336.7255,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 80,
+      "module_indices": [
+        0,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "pr_id": "pr_081"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 342.1282,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 81,
+      "module_indices": [
+        4,
+        5,
+        16
+      ],
+      "modules": [
+        "mod_04",
+        "mod_05",
+        "mod_16"
+      ],
+      "pr_id": "pr_082"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 345.5485,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 82,
+      "module_indices": [
+        1
+      ],
+      "modules": [
+        "mod_01"
+      ],
+      "pr_id": "pr_083"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 349.7623,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 83,
+      "module_indices": [
+        0,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "pr_id": "pr_084"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 353.5566,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 84,
+      "module_indices": [
+        0,
+        1,
+        12
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_12"
+      ],
+      "pr_id": "pr_085"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 356.8526,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 85,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_086"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 357.1082,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 86,
+      "module_indices": [
+        0,
+        4,
+        8
+      ],
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_08"
+      ],
+      "pr_id": "pr_087"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 357.1865,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 87,
+      "module_indices": [
+        0,
+        1,
+        8
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_08"
+      ],
+      "pr_id": "pr_088"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 364.9222,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 88,
+      "module_indices": [
+        7,
+        8,
+        33
+      ],
+      "modules": [
+        "mod_07",
+        "mod_08",
+        "mod_33"
+      ],
+      "pr_id": "pr_089"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 370.0173,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 89,
+      "module_indices": [
+        1,
+        3,
+        4
+      ],
+      "modules": [
+        "mod_01",
+        "mod_03",
+        "mod_04"
+      ],
+      "pr_id": "pr_090"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 373.9898,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 90,
+      "module_indices": [
+        2,
+        5,
+        36
+      ],
+      "modules": [
+        "mod_02",
+        "mod_05",
+        "mod_36"
+      ],
+      "pr_id": "pr_091"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 374.4859,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 91,
+      "module_indices": [
+        0,
+        4,
+        26
+      ],
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_26"
+      ],
+      "pr_id": "pr_092"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 377.8977,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 92,
+      "module_indices": [
+        0,
+        34
+      ],
+      "modules": [
+        "mod_00",
+        "mod_34"
+      ],
+      "pr_id": "pr_093"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 380.0129,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "test_fail",
+      "index": 93,
+      "module_indices": [
+        0,
+        8
+      ],
+      "modules": [
+        "mod_00",
+        "mod_08"
+      ],
+      "pr_id": "pr_094"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 384.9155,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 94,
+      "module_indices": [
+        1,
+        3
+      ],
+      "modules": [
+        "mod_01",
+        "mod_03"
+      ],
+      "pr_id": "pr_095"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 385.8358,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 95,
+      "module_indices": [
+        4,
+        8
+      ],
+      "modules": [
+        "mod_04",
+        "mod_08"
+      ],
+      "pr_id": "pr_096"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 387.1947,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 96,
+      "module_indices": [
+        0,
+        4,
+        38
+      ],
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_38"
+      ],
+      "pr_id": "pr_097"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 388.1873,
+      "conflict_anchor_pr": "pr_006",
+      "conflict_module": "mod_02",
+      "ground_truth_fault": "conflict",
+      "index": 97,
+      "module_indices": [
+        2
+      ],
+      "modules": [
+        "mod_02"
+      ],
+      "pr_id": "pr_098"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 389.4582,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 98,
+      "module_indices": [
+        0,
+        1,
+        14
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_14"
+      ],
+      "pr_id": "pr_099"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 393.3126,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 99,
+      "module_indices": [
+        5,
+        26
+      ],
+      "modules": [
+        "mod_05",
+        "mod_26"
+      ],
+      "pr_id": "pr_100"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 394.0543,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 100,
+      "module_indices": [
+        8
+      ],
+      "modules": [
+        "mod_08"
+      ],
+      "pr_id": "pr_101"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 394.1332,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 101,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_102"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 405.3794,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 102,
+      "module_indices": [
+        3
+      ],
+      "modules": [
+        "mod_03"
+      ],
+      "pr_id": "pr_103"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 410.2401,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 103,
+      "module_indices": [
+        0,
+        5,
+        11
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_11"
+      ],
+      "pr_id": "pr_104"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 412.7339,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 104,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_105"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 427.2375,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 105,
+      "module_indices": [
+        0,
+        1,
+        2
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "pr_id": "pr_106"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 429.0568,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 106,
+      "module_indices": [
+        1,
+        2,
+        20
+      ],
+      "modules": [
+        "mod_01",
+        "mod_02",
+        "mod_20"
+      ],
+      "pr_id": "pr_107"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 429.31,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 107,
+      "module_indices": [
+        0,
+        2,
+        11
+      ],
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_11"
+      ],
+      "pr_id": "pr_108"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 437.181,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 108,
+      "module_indices": [
+        3,
+        10
+      ],
+      "modules": [
+        "mod_03",
+        "mod_10"
+      ],
+      "pr_id": "pr_109"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 437.4158,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 109,
+      "module_indices": [
+        0,
+        27
+      ],
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "pr_id": "pr_110"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 442.9864,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 110,
+      "module_indices": [
+        0
+      ],
+      "modules": [
+        "mod_00"
+      ],
+      "pr_id": "pr_111"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 447.1333,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 111,
+      "module_indices": [
+        15
+      ],
+      "modules": [
+        "mod_15"
+      ],
+      "pr_id": "pr_112"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 451.198,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 112,
+      "module_indices": [
+        3
+      ],
+      "modules": [
+        "mod_03"
+      ],
+      "pr_id": "pr_113"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 451.8156,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 113,
+      "module_indices": [
+        0,
+        1,
+        7
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_07"
+      ],
+      "pr_id": "pr_114"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 455.5579,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 114,
+      "module_indices": [
+        1,
+        11
+      ],
+      "modules": [
+        "mod_01",
+        "mod_11"
+      ],
+      "pr_id": "pr_115"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 457.4839,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 115,
+      "module_indices": [
+        0,
+        1,
+        10
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_10"
+      ],
+      "pr_id": "pr_116"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 458.7856,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 116,
+      "module_indices": [
+        0,
+        5,
+        13
+      ],
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_13"
+      ],
+      "pr_id": "pr_117"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 459.2645,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 117,
+      "module_indices": [
+        0,
+        1
+      ],
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "pr_id": "pr_118"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 462.4881,
+      "conflict_anchor_pr": "pr_001",
+      "conflict_module": "mod_00",
+      "ground_truth_fault": "conflict",
+      "index": 118,
+      "module_indices": [
+        0,
+        3,
+        5
+      ],
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_05"
+      ],
+      "pr_id": "pr_119"
+    },
+    {
+      "anchor_for_modules": [],
+      "arrival_min": 476.5242,
+      "conflict_anchor_pr": null,
+      "conflict_module": null,
+      "ground_truth_fault": "none",
+      "index": 119,
+      "module_indices": [
+        0,
+        21
+      ],
+      "modules": [
+        "mod_00",
+        "mod_21"
+      ],
+      "pr_id": "pr_120"
+    }
+  ],
+  "seed": 20261211,
+  "title": "Local Git Integration Friction Benchmark",
+  "top5_module_touch_share": 0.5802
+}

@@ -1,0 +1,643 @@
+{
+  "arms": {
+    "incumbent_ungated_rebase": {
+      "git_wall_ms_per_pr": {
+        "iqr": 50.6693,
+        "max": 709.063,
+        "mean": 121.2236,
+        "median": 111.8715,
+        "p25": 86.4357,
+        "p75": 137.105,
+        "p95": 182.5522
+      },
+      "merged_rate_of_submitted": {
+        "proportion": 0.9,
+        "wilson_95_ci": [
+          0.8333,
+          0.9419
+        ]
+      },
+      "merged_rate_of_valid": {
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.9657,
+          1.0
+        ]
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "queue_wait_min_all_prs": {
+        "iqr": 7.6994,
+        "max": 22.2126,
+        "mean": 7.0477,
+        "median": 6.6366,
+        "p25": 2.7641,
+        "p75": 10.4636,
+        "p95": 15.6227
+      },
+      "queue_wait_min_merged_prs": {
+        "iqr": 7.6623,
+        "max": 22.2126,
+        "mean": 7.4949,
+        "median": 7.3563,
+        "p25": 3.2785,
+        "p75": 10.9408,
+        "p95": 15.7524
+      },
+      "ratios": {
+        "gate_runs_per_merged_pr": 3.4722,
+        "rebases_per_merged_pr": 3.5185,
+        "wasted_gate_share": 0.696,
+        "wasted_gates_per_merged_pr": 2.4167
+      },
+      "rebases_per_pr_all": {
+        "iqr": 2.0,
+        "max": 7.0,
+        "mean": 3.1667,
+        "median": 3.0,
+        "p25": 2.0,
+        "p75": 4.0,
+        "p95": 5.0
+      },
+      "submitted_prs": 120,
+      "throughput": {
+        "makespan_hours": 8.1391,
+        "makespan_min": 488.3458,
+        "merged_per_hour_horizon": 13.125,
+        "merged_per_hour_makespan": 13.2693,
+        "merged_within_horizon": 105
+      },
+      "time_to_resolution_min_all_prs": {
+        "iqr": 7.6994,
+        "max": 26.2126,
+        "mean": 10.8477,
+        "median": 10.6366,
+        "p25": 6.7641,
+        "p75": 14.4636,
+        "p95": 19.6227
+      },
+      "time_to_resolution_min_merged_prs": {
+        "iqr": 7.6623,
+        "max": 26.2126,
+        "mean": 11.4949,
+        "median": 11.3563,
+        "p25": 7.2785,
+        "p75": 14.9408,
+        "p95": 19.7524
+      },
+      "totals": {
+        "decisive_gate_runs": 114,
+        "gate_wall_seconds": 26.775,
+        "git_wall_seconds": 14.547,
+        "rebases": 380,
+        "total_gate_runs": 375,
+        "wasted_gate_runs": 261
+      },
+      "valid_prs": 108,
+      "wasted_gates_per_pr_all": {
+        "iqr": 2.0,
+        "max": 6.0,
+        "mean": 2.175,
+        "median": 2.0,
+        "p25": 1.0,
+        "p75": 3.0,
+        "p95": 4.0
+      }
+    },
+    "serial_exact_head": {
+      "git_wall_ms_per_pr": {
+        "iqr": 21.7998,
+        "max": 187.634,
+        "mean": 61.0391,
+        "median": 58.8625,
+        "p25": 48.3047,
+        "p75": 70.1045,
+        "p95": 88.4607
+      },
+      "merged_rate_of_submitted": {
+        "proportion": 0.9,
+        "wilson_95_ci": [
+          0.8333,
+          0.9419
+        ]
+      },
+      "merged_rate_of_valid": {
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.9657,
+          1.0
+        ]
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "queue_wait_min_all_prs": {
+        "iqr": 8.8225,
+        "max": 30.2126,
+        "mean": 10.8926,
+        "median": 9.6327,
+        "p25": 6.5018,
+        "p75": 15.3243,
+        "p95": 23.6392
+      },
+      "queue_wait_min_merged_prs": {
+        "iqr": 8.7597,
+        "max": 30.2126,
+        "mean": 10.883,
+        "median": 9.6105,
+        "p25": 6.5646,
+        "p75": 15.3243,
+        "p95": 23.0098
+      },
+      "ratios": {
+        "gate_runs_per_merged_pr": 1.0556,
+        "rebases_per_merged_pr": 1.1019,
+        "wasted_gate_share": 0.0,
+        "wasted_gates_per_merged_pr": 0.0
+      },
+      "rebases_per_pr_all": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 0.9917,
+        "median": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.0
+      },
+      "submitted_prs": 120,
+      "throughput": {
+        "makespan_hours": 8.2724,
+        "makespan_min": 496.3458,
+        "merged_per_hour_horizon": 12.875,
+        "merged_per_hour_makespan": 13.0554,
+        "merged_within_horizon": 103
+      },
+      "time_to_resolution_min_all_prs": {
+        "iqr": 8.9501,
+        "max": 34.2126,
+        "mean": 14.6926,
+        "median": 13.5108,
+        "p25": 10.3742,
+        "p75": 19.3243,
+        "p95": 27.0621
+      },
+      "time_to_resolution_min_merged_prs": {
+        "iqr": 8.7597,
+        "max": 34.2126,
+        "mean": 14.883,
+        "median": 13.6105,
+        "p25": 10.5646,
+        "p75": 19.3243,
+        "p95": 27.0098
+      },
+      "totals": {
+        "decisive_gate_runs": 114,
+        "gate_wall_seconds": 9.077,
+        "git_wall_seconds": 7.325,
+        "rebases": 119,
+        "total_gate_runs": 114,
+        "wasted_gate_runs": 0
+      },
+      "valid_prs": 108,
+      "wasted_gates_per_pr_all": {
+        "iqr": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0
+      }
+    },
+    "speculative_batch_queue": {
+      "git_wall_ms_per_pr": {
+        "iqr": 18.051,
+        "max": 795.294,
+        "mean": 85.2304,
+        "median": 70.9015,
+        "p25": 62.8768,
+        "p75": 80.9278,
+        "p95": 144.0179
+      },
+      "merged_rate_of_submitted": {
+        "proportion": 0.9,
+        "wilson_95_ci": [
+          0.8333,
+          0.9419
+        ]
+      },
+      "merged_rate_of_valid": {
+        "proportion": 1.0,
+        "wilson_95_ci": [
+          0.9657,
+          1.0
+        ]
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "queue_wait_min_all_prs": {
+        "iqr": 0.0,
+        "max": 3.8362,
+        "mean": 0.1151,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0096
+      },
+      "queue_wait_min_merged_prs": {
+        "iqr": 0.0,
+        "max": 3.3362,
+        "mean": 0.0924,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.0
+      },
+      "ratios": {
+        "gate_runs_per_merged_pr": 1.1111,
+        "rebases_per_merged_pr": 1.1574,
+        "wasted_gate_share": 0.05,
+        "wasted_gates_per_merged_pr": 0.0556
+      },
+      "rebases_per_pr_all": {
+        "iqr": 0.0,
+        "max": 2.0,
+        "mean": 1.0417,
+        "median": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "p95": 1.05
+      },
+      "submitted_prs": 120,
+      "throughput": {
+        "makespan_hours": 8.0087,
+        "makespan_min": 480.5242,
+        "merged_per_hour_horizon": 13.375,
+        "merged_per_hour_makespan": 13.4853,
+        "merged_within_horizon": 107
+      },
+      "time_to_resolution_min_all_prs": {
+        "iqr": 0.0,
+        "max": 7.8362,
+        "mean": 3.9151,
+        "median": 4.0,
+        "p25": 4.0,
+        "p75": 4.0,
+        "p95": 4.0096
+      },
+      "time_to_resolution_min_merged_prs": {
+        "iqr": 0.0,
+        "max": 7.3362,
+        "mean": 4.0924,
+        "median": 4.0,
+        "p25": 4.0,
+        "p75": 4.0,
+        "p95": 4.0
+      },
+      "totals": {
+        "decisive_gate_runs": 114,
+        "gate_wall_seconds": 8.02,
+        "git_wall_seconds": 10.228,
+        "rebases": 125,
+        "total_gate_runs": 120,
+        "wasted_gate_runs": 6
+      },
+      "valid_prs": 108,
+      "wasted_gates_per_pr_all": {
+        "iqr": 0.0,
+        "max": 1.0,
+        "mean": 0.05,
+        "median": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "p95": 0.05
+      }
+    }
+  },
+  "benchmark_wall_seconds": 79.269,
+  "disconfirming_checks": {
+    "notes": [
+      "No speculative-vs-incumbent crossover: speculative_batch_queue (K=4) beat incumbent_ungated_rebase on wasted gates, rebases, gate runs per merged PR, and p50/p95 queue wait.",
+      "Tradeoff observed: serial_exact_head eliminated all wasted gate runs and cut rebases sharply vs incumbent_ungated_rebase, but incurred higher p95 queue wait because test-failing PRs hold the serial head-of-line lock for one gate duration while failing concurrently under incumbent."
+    ],
+    "preregistered_crossover_detected": false,
+    "serial_slower_p95_wait_than_incumbent": true,
+    "speculative_higher_wasted_gates_than_incumbent": false,
+    "speculative_slower_p95_wait_than_incumbent": false
+  },
+  "experiment_id": "E-10",
+  "manifest_sha256": "c3341a05d5817a5d2ff2c868439e6ab2e42063770d8fb6744343d6ffcda66020",
+  "paired_comparisons": {
+    "serial_vs_incumbent": {
+      "all_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            3.1129,
+            4.7068
+          ],
+          "diff_a_minus_b": 3.8449
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            4.0,
+            4.0
+          ],
+          "diff_a_minus_b": 4.0
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4417,
+            -1.9167
+          ],
+          "diff_a_minus_b": -2.175
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            3.1129,
+            4.7068
+          ],
+          "diff_a_minus_b": 3.8449
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4417,
+            -1.9167
+          ],
+          "diff_a_minus_b": -2.175
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4417,
+            -1.9167
+          ],
+          "diff_a_minus_b": -2.175
+        }
+      },
+      "arm_a": "serial_exact_head",
+      "arm_b": "incumbent_ungated_rebase",
+      "bootstrap_resamples": 5000,
+      "bootstrap_seed": 20261211,
+      "merged_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            2.813,
+            3.9879
+          ],
+          "diff_a_minus_b": 3.3881
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            4.0,
+            4.0
+          ],
+          "diff_a_minus_b": 4.0
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5648,
+            -2.0463
+          ],
+          "diff_a_minus_b": -2.3056
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            2.813,
+            3.9879
+          ],
+          "diff_a_minus_b": 3.3881
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5648,
+            -2.0463
+          ],
+          "diff_a_minus_b": -2.3056
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5648,
+            -2.0463
+          ],
+          "diff_a_minus_b": -2.3056
+        }
+      },
+      "n_all_prs": 120,
+      "n_paired_merged_prs": 108
+    },
+    "speculative_vs_incumbent": {
+      "all_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -7.9266,
+            -5.9705
+          ],
+          "diff_a_minus_b": -6.9326
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            -7.8486,
+            -5.1083
+          ],
+          "diff_a_minus_b": -6.4196
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4,
+            -1.8583
+          ],
+          "diff_a_minus_b": -2.125
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -7.9266,
+            -5.9705
+          ],
+          "diff_a_minus_b": -6.9326
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4,
+            -1.8583
+          ],
+          "diff_a_minus_b": -2.125
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.4,
+            -1.8583
+          ],
+          "diff_a_minus_b": -2.125
+        }
+      },
+      "arm_a": "speculative_batch_queue",
+      "arm_b": "incumbent_ungated_rebase",
+      "bootstrap_resamples": 5000,
+      "bootstrap_seed": 20261211,
+      "merged_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -8.4028,
+            -6.4148
+          ],
+          "diff_a_minus_b": -7.4025
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            -8.2482,
+            -5.7504
+          ],
+          "diff_a_minus_b": -7.2633
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5278,
+            -1.9907
+          ],
+          "diff_a_minus_b": -2.2593
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -8.4028,
+            -6.4148
+          ],
+          "diff_a_minus_b": -7.4025
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5278,
+            -1.9907
+          ],
+          "diff_a_minus_b": -2.2593
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            -2.5278,
+            -1.9907
+          ],
+          "diff_a_minus_b": -2.2593
+        }
+      },
+      "n_all_prs": 120,
+      "n_paired_merged_prs": 108
+    },
+    "speculative_vs_serial": {
+      "all_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -12.093,
+            -9.513
+          ],
+          "diff_a_minus_b": -10.7775
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            -10.9732,
+            -8.6284
+          ],
+          "diff_a_minus_b": -9.54
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0167,
+            0.0917
+          ],
+          "diff_a_minus_b": 0.05
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -12.093,
+            -9.513
+          ],
+          "diff_a_minus_b": -10.7775
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0167,
+            0.0917
+          ],
+          "diff_a_minus_b": 0.05
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0167,
+            0.0917
+          ],
+          "diff_a_minus_b": 0.05
+        }
+      },
+      "arm_a": "speculative_batch_queue",
+      "arm_b": "serial_exact_head",
+      "bootstrap_resamples": 5000,
+      "bootstrap_seed": 20261211,
+      "merged_prs": {
+        "queue_wait_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -12.1205,
+            -9.5178
+          ],
+          "diff_a_minus_b": -10.7906
+        },
+        "queue_wait_min_median_diff": {
+          "bootstrap_95_ci": [
+            -11.2334,
+            -8.608
+          ],
+          "diff_a_minus_b": -9.54
+        },
+        "rebase_count_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0093,
+            0.0926
+          ],
+          "diff_a_minus_b": 0.0463
+        },
+        "time_to_resolution_min_mean_diff": {
+          "bootstrap_95_ci": [
+            -12.1205,
+            -9.5178
+          ],
+          "diff_a_minus_b": -10.7906
+        },
+        "total_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0093,
+            0.0926
+          ],
+          "diff_a_minus_b": 0.0463
+        },
+        "wasted_gate_runs_mean_diff": {
+          "bootstrap_95_ci": [
+            0.0093,
+            0.0926
+          ],
+          "diff_a_minus_b": 0.0463
+        }
+      },
+      "n_all_prs": 120,
+      "n_paired_merged_prs": 108
+    }
+  },
+  "parameters": {
+    "bootstrap_resamples": 5000,
+    "injected_conflict": 6,
+    "injected_test_fail": 6,
+    "num_modules": 40,
+    "num_prs": 120,
+    "sim_horizon_min": 480.0,
+    "speculative_k": 4,
+    "t_gate_min": 4.0,
+    "valid_prs": 108,
+    "zipf_alpha": 1.2
+  },
+  "seed": 20261211,
+  "temp_dir_cleaned": true,
+  "title": "Local Git Integration Friction Benchmark"
+}
