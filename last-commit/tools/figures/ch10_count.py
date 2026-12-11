@@ -121,7 +121,7 @@ def clip_diag_hatch(
     return out
 
 
-def bracket_above(x1: float, x2: float, y: float, tip: float = 4.0, stroke: str = INK, sw: float = 0.7) -> str:
+def bracket_above(x1: float, x2: float, y: float, tip: float = 4.0, stroke: str = INK, sw: float = 0.75) -> str:
     d = f"M{x1:.2f},{y + tip:.2f} L{x1:.2f},{y:.2f} L{x2:.2f},{y:.2f} L{x2:.2f},{y + tip:.2f}"
     return path(d, stroke=stroke, sw=sw)
 
@@ -129,15 +129,15 @@ def bracket_above(x1: float, x2: float, y: float, tip: float = 4.0, stroke: str 
 def swatch(x: float, y: float, size: float, kind: str) -> list[str]:
     elems: list[str] = []
     if kind == "pass":
-        elems.append(rect(x, y, size, size, fill=ACCENT, stroke=INK, sw=0.55))
+        elems.append(rect(x, y, size, size, fill=ACCENT, stroke=INK, sw=0.75))
     elif kind == "nonpass":
-        elems.append(rect(x, y, size, size, fill=PAPER, stroke=INK, sw=0.95))
+        elems.append(rect(x, y, size, size, fill=PAPER, stroke=INK, sw=1.0))
     elif kind == "mid":
-        elems.append(rect(x, y, size, size, fill=TINT, stroke=INK, sw=0.55))
-        elems.extend(clip_diag_hatch(x, y, size, size, step=3.2, slope=1, stroke=GRAY_DARK, sw=0.55))
+        elems.append(rect(x, y, size, size, fill=TINT, stroke=INK, sw=0.75))
+        elems.extend(clip_diag_hatch(x, y, size, size, step=4.4, slope=1, stroke=GRAY_DARK, sw=0.75))
     elif kind == "other":
-        elems.append(rect(x, y, size, size, fill=GRAY_LIGHT, stroke=INK, sw=0.55))
-        elems.extend(clip_diag_hatch(x, y, size, size, step=4.0, slope=-1, stroke=GRAY_DARK, sw=0.45))
+        elems.append(rect(x, y, size, size, fill=GRAY_LIGHT, stroke=INK, sw=0.75))
+        elems.extend(clip_diag_hatch(x, y, size, size, step=5.4, slope=-1, stroke=GRAY_DARK, sw=0.75))
     return elems
 
 
@@ -221,7 +221,7 @@ def draw() -> str:
 
     # Segments
     # Cheapest tier — passed (216)
-    body.append(rect(bar_x0, bar_y, x_pass - bar_x0, bar_h, fill=ACCENT, stroke=INK, sw=0.6))
+    body.append(rect(bar_x0, bar_y, x_pass - bar_x0, bar_h, fill=ACCENT, stroke=INK, sw=0.75))
     body.append(
         text(
             (bar_x0 + x_pass) / 2.0,
@@ -239,8 +239,8 @@ def draw() -> str:
 
     # Mid tier (78)
     w_mid = x_mid - x_cheap
-    body.append(rect(x_cheap, bar_y, w_mid, bar_h, fill=TINT, stroke=INK, sw=0.6))
-    body.extend(clip_diag_hatch(x_cheap, bar_y, w_mid, bar_h, step=4.2, slope=1, stroke=GRAY_DARK, sw=0.5))
+    body.append(rect(x_cheap, bar_y, w_mid, bar_h, fill=TINT, stroke=INK, sw=0.75))
+    body.extend(clip_diag_hatch(x_cheap, bar_y, w_mid, bar_h, step=5.6, slope=1, stroke=GRAY_DARK, sw=0.75))
     # Small opaque paper pill behind "78" so hatching never obscures the digits
     mid_cx = (x_cheap + x_mid) / 2.0
     body.append(rect(mid_cx - 10.0, bar_y + 5.2, 20.0, 11.6, fill=PAPER, stroke="none", sw=0, rx=1.5))
@@ -248,8 +248,8 @@ def draw() -> str:
 
     # Other providers (50)
     w_oth = x_end - x_mid
-    body.append(rect(x_mid, bar_y, w_oth, bar_h, fill=GRAY_LIGHT, stroke=INK, sw=0.6))
-    body.extend(clip_diag_hatch(x_mid, bar_y, w_oth, bar_h, step=5.0, slope=-1, stroke=GRAY_DARK, sw=0.45))
+    body.append(rect(x_mid, bar_y, w_oth, bar_h, fill=GRAY_LIGHT, stroke=INK, sw=0.75))
+    body.extend(clip_diag_hatch(x_mid, bar_y, w_oth, bar_h, step=6.6, slope=-1, stroke=GRAY_DARK, sw=0.75))
     oth_cx = (x_mid + x_end) / 2.0
     body.append(rect(oth_cx - 10.0, bar_y + 5.2, 20.0, 11.6, fill=PAPER, stroke="none", sw=0, rx=1.5))
     body.append(text(oth_cx, bar_y + 14.0, "50", size=8.0, weight="bold", fill=INK, anchor="middle"))
@@ -261,7 +261,7 @@ def draw() -> str:
     ax1_y = bar_y + bar_h
     for tick in (0, 100, 200, 300, 351):
         tx = sx(tick)
-        body.append(line(tx, ax1_y, tx, ax1_y + 3.5, stroke=INK, sw=0.65))
+        body.append(line(tx, ax1_y, tx, ax1_y + 3.5, stroke=INK, sw=0.75))
         anc = "start" if tick == 0 else ("end" if tick == 351 else "middle")
         body.append(text(tx, ax1_y + 12.2, str(tick), size=8.0, fill=GRAY_DARK, anchor=anc))
 
@@ -271,7 +271,7 @@ def draw() -> str:
         path(
             f"M{non_cx:.2f},{ax1_y + 0.5:.2f} L{non_cx:.2f},{ax1_y + 21.0:.2f} L{non_cx - 8.0:.2f},{ax1_y + 21.0:.2f}",
             stroke=INK,
-            sw=0.65,
+            sw=0.75,
         )
     )
     body.append(
@@ -297,7 +297,7 @@ def draw() -> str:
         body.extend(swatch(lx, leg_y, 7.6, kind))
         body.append(text(lx + 11.0, leg_y + 6.7, label, size=8.0, fill=INK, anchor="start"))
 
-    body.append(line(mx, leg_y + 14.5, right, leg_y + 14.5, stroke=GRAY_LIGHT, sw=0.6))
+    body.append(line(mx, leg_y + 14.5, right, leg_y + 14.5, stroke=GRAY_LIGHT, sw=0.75))
 
     # ── Panel 2: Cheapest-tier first judgments (223), by project ─────────────
     p2_top = leg_y + 28.0  # ~172 pt
@@ -340,7 +340,7 @@ def draw() -> str:
     # Light vertical gridlines (zero-based)
     for tick in (0, 20, 40, 60):
         gx = px(tick)
-        sw_g = 0.75 if tick == 0 else 0.45
+        sw_g = 0.85 if tick == 0 else 0.75
         col_g = INK if tick == 0 else GRAY_LIGHT
         body.append(line(gx, row_y0 - 2.0, gx, ax2_y, stroke=col_g, sw=sw_g))
 
@@ -366,7 +366,7 @@ def draw() -> str:
                 anchor="end",
             )
         )
-        body.append(rect(bx0, y, w_p, row_h, fill=ACCENT, stroke=INK, sw=0.55))
+        body.append(rect(bx0, y, w_p, row_h, fill=ACCENT, stroke=INK, sw=0.75))
         if tot > passed:
             body.append(rect(bx0 + w_p, y, w_np, row_h, fill=PAPER, stroke=INK, sw=0.95))
         if halo_w > 0:
@@ -396,7 +396,7 @@ def draw() -> str:
         draw_proj_bar(ry, name, passed, tot, f"{passed}/{tot} passed{suffix}", halo_w=halo_widths[name])
 
     # Dashed separation between the five projects and the fleet lead's own label
-    body.append(line(mx + 4.0, sep_y, right - 4.0, sep_y, stroke=GRAY_DARK, sw=0.6, dash="3,2.5"))
+    body.append(line(mx + 4.0, sep_y, right - 4.0, sep_y, stroke=GRAY_DARK, sw=0.75, dash="3,2.5"))
     draw_proj_bar(
         lead_y,
         "A lead's own label",
@@ -408,10 +408,10 @@ def draw() -> str:
     )
 
     # Bottom x-axis for Panel 2
-    body.append(line(bx0, ax2_y, bx1, ax2_y, stroke=INK, sw=0.65))
+    body.append(line(bx0, ax2_y, bx1, ax2_y, stroke=INK, sw=0.75))
     for tick in (0, 20, 40, 60):
         tx = px(tick)
-        body.append(line(tx, ax2_y, tx, ax2_y + 3.2, stroke=INK, sw=0.65))
+        body.append(line(tx, ax2_y, tx, ax2_y + 3.2, stroke=INK, sw=0.75))
         body.append(text(tx, ax2_y + 11.8, str(tick), size=8.0, fill=GRAY_DARK, anchor="middle"))
     body.append(
         text(
@@ -425,7 +425,7 @@ def draw() -> str:
     )
 
     p2_end = ax2_y + 18.0
-    body.append(line(mx, p2_end, right, p2_end, stroke=GRAY_LIGHT, sw=0.6))
+    body.append(line(mx, p2_end, right, p2_end, stroke=GRAY_LIGHT, sw=0.75))
 
     # ── Panel 3: Pass share and 95% Wilson interval (full 0-100% axis) ───────
     p3_top = p2_end + 13.0
@@ -461,7 +461,7 @@ def draw() -> str:
     tr_y = p3_top + 20.5
     tr_h = 8.0
     # Full 0-100% reference bar track starting at zero
-    body.append(rect(rx0, tr_y, rw, tr_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.6))
+    body.append(rect(rx0, tr_y, rw, tr_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.75))
     # Filled magnitude from 0% to 96.86%
     pt_x = rpx(216.0 / 223.0 * 100.0)
     lo_x = rpx(93.7)
@@ -481,14 +481,14 @@ def draw() -> str:
     ax3_y = tr_y + tr_h
     for tick in (0, 25, 50, 75, 100):
         tx = rpx(tick)
-        body.append(line(tx, ax3_y, tx, ax3_y + 3.2, stroke=INK, sw=0.65))
+        body.append(line(tx, ax3_y, tx, ax3_y + 3.2, stroke=INK, sw=0.75))
         anc = "start" if tick == 0 else ("end" if tick == 100 else "middle")
         body.append(text(tx, ax3_y + 11.8, f"{tick}%", size=8.0, fill=GRAY_DARK, anchor=anc))
 
     # ── Warning label box (sole 7-word verbatim R-AD-07 quote; docs/04-format.md:93)
     box_y = ax3_y + 20.0
     box_h = 31.0
-    body.append(rect(mx, box_y, right - mx, box_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.65))
+    body.append(rect(mx, box_y, right - mx, box_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.75))
     body.append(rect(mx, box_y, 2.8, box_h, fill=INK, stroke="none", sw=0))
     body.append(
         text(
