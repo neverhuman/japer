@@ -1,4 +1,5 @@
 """Apply the exact chapter edits to the verified author proof and its art."""
+
 import hashlib
 import json
 from pathlib import Path
@@ -22,7 +23,10 @@ def axis(svg):
     if svg.count(old) != 1:
         raise ValueError("Unrecognized Figure 3-2 axis")
     svg = svg.replace(old, "Attention gain at fixed yield, T ÷ A (multiple of baseline)")
-    return svg.replace("The vertical axis shows leverage,", "The vertical axis gives a dimensionless multiple of baseline attention at fixed yield,")
+    return svg.replace(
+        "The vertical axis shows leverage,",
+        "The vertical axis gives a dimensionless multiple of baseline attention at fixed yield,",
+    )
 
 
 def assemble():
@@ -35,7 +39,7 @@ def assemble():
     shutil.copytree(BASE / "figures", OUT / "figures", dirs_exist_ok=True)
     changes = {}
     for path in sorted((HERE / "edits").glob("ch??.json")):
-        if path.stem in {"ch02","ch10"}:
+        if path.stem in {"ch02", "ch10"}:
             raise ValueError("Frozen chapter")
         original = (BASE / (path.stem + ".md")).read_text().strip()
         updated = original
@@ -43,13 +47,14 @@ def assemble():
         for row in edits:
             if updated.count(row["old"]) != 1:
                 raise ValueError(f"Ambiguous edit in {path.stem}")
-            updated = updated.replace(row["old"],row["new"])
+            updated = updated.replace(row["old"], row["new"])
         if text.count(original) != 1:
             raise ValueError(path.stem)
         text = text.replace(original, updated)
         changes[path.stem] = len(edits)
 
     seen = set()
+
     def exhibit(match):
         caption, ref, number, alt = match.groups()
         if number not in art_status.LABELS and number != "3-2":
@@ -67,16 +72,17 @@ def assemble():
             caption = art_status.caption(number, caption)
         src.write_bytes(data)
         path.write_bytes(data)
-        subprocess.run(["rsvg-convert", "-f", "pdf", "-o", path.with_suffix(".pdf"), path],check=True)
+        subprocess.run(["rsvg-convert", "-f", "pdf", "-o", path.with_suffix(".pdf"), path], check=True)
         return f'![{caption}]({ref}){{#fig-{number} alt="{alt}"}}'
-    text = FIGURE.sub(exhibit,text)
+
+    text = FIGURE.sub(exhibit, text)
     if seen != set(art_status.LABELS) | {"3-2"}:
         raise ValueError(f"Revised figure set {seen}")
     text = navigation.revise(text)
-    for n in (2,10):
+    for n in (2, 10):
         if text.count((BASE / f"ch{n:02}.md").read_text().strip()) != 1:
             raise ValueError(f"Changed frozen Chapter {n}")
     result = OUT / "author-edition.md"
     result.write_text(text)
-    print(f"{sum(changes.values())} chapter edits, {len(seen)} revised figures",flush=True)
+    print(f"{sum(changes.values())} chapter edits, {len(seen)} revised figures", flush=True)
     return result

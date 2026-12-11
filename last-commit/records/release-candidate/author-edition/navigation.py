@@ -1,4 +1,5 @@
 """Give the blank forms and measured results stable reader destinations."""
+
 import re
 
 FORMS = {
@@ -37,6 +38,9 @@ def revise(text):
     lead = "This provisional edition contains all 21 chapters, five appendices and a glossary."
     if text.count(lead) != 1:
         raise ValueError("Missing opening note")
-    return text.replace(lead, "This author working edition includes all 21 chapters, five appendices and a glossary. "
-                        "For a team reading, start with the [blank scorecard](#scorecard-form), "
-                        "[cohort record](#cohort-form) and [contract](#contract-form).")
+    return text.replace(
+        lead,
+        "This author working edition includes all 21 chapters, five appendices and a glossary. "
+        "For a team reading, start with the [blank scorecard](#scorecard-form), "
+        "[cohort record](#cohort-form) and [contract](#contract-form).",
+    )
