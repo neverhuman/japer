@@ -1,0 +1,10 @@
+[
+  {
+    "old": "shifts from reading patches to feeding checks.",
+    "new": "shifts from reading patches to feeding checks. Before quoting a review capacity, name the person whose shift covers check maintenance."
+  },
+  {
+    "old": "A change has earned a witness. Chapter 12 carries it to production and back.",
+    "new": "Give the integration owner the repaired candidate, the receipt for the case that used to fail, and the base revision used for the witness. Chapter 12 starts when that base moves."
+  }
+]

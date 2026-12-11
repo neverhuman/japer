@@ -1,0 +1,10 @@
+[
+  {
+    "old": "Count the leaves a small model could have passed.",
+    "new": "Mark the leaves you would offer a small worker first. Choose one, freeze its starting revision and acceptance check, and record whether its first submission passes."
+  },
+  {
+    "old": "You have a linted workplan. Chapter 9 gives one leaf to one worker and leaves it alone.",
+    "new": "Give the predictor worker its owned paths, the frozen interface and the check that failed at the starting revision. In Chapter 9 the worker has to finish that leaf with the context you supplied."
+  }
+]

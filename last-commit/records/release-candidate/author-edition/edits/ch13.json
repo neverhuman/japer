@@ -1,0 +1,10 @@
+[
+  {
+    "old": "Report the rate and its interval. Note how wide a ten-case Wilson interval stays and count how many tasks flip between both runs, because those flips mark your noise floor before editing a prompt or model.",
+    "new": "For each run, report passes out of ten and its Wilson interval. Pair the two results for each task and list the tasks that changed outcome. Those disagreements tell you how repeatable the current setup is before you change the prompt or model."
+  },
+  {
+    "old": "You have evals and teachable episodes. Chapter 14 asks whether the lesson belongs in the weights.",
+    "new": "Keep the protected cases in evaluation. Trace the training rights for the accepted episodes before proposing a tune in Chapter 14."
+  }
+]

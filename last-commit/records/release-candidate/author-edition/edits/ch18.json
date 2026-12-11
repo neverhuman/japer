@@ -1,0 +1,10 @@
+[
+  {
+    "old": "Next, the policy gate validates the narrowed request against contract authority.",
+    "new": "Before dispatch, read the action back with the new scope: one region, a read-only query, and the existing alert rule. The policy gate checks that request against the contract."
+  },
+  {
+    "old": "Intent can now enter by voice. Part IV asks how to secure, own, and staff what has been built.",
+    "new": "Carry the narrowed request, the playback cursor and the deployed digest into Chapter 19. If someone later disputes the action, the operator can reconstruct which words reached the room and which grant allowed the query."
+  }
+]

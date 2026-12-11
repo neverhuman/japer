@@ -1,0 +1,10 @@
+[
+  {
+    "old": "On twelve families per arm, 12 frontier-tier single emissions and 0 catalog retrievals passed delivery, novelty and utility together. <!-- E-7 --> The mid-tier best-of-four arm passed all 12 and mid-tier refinement passed 11. <!-- E-7 --> The one-family difference mixes model tier and generation strategy. <!-- E-7 --> ",
+    "new": ""
+  },
+  {
+    "old": "The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->",
+    "new": "The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->\n\nOn twelve families per arm, 12 frontier-tier single emissions and 0 catalog retrievals passed delivery, novelty and utility together. <!-- E-7 --> The mid-tier best-of-four arm passed all 12 and mid-tier refinement passed 11. <!-- E-7 --> The one-family difference mixes model tier and generation strategy. <!-- E-7 --> The catalog arm delivered a file in every family. None cleared novelty. <!-- E-7 --> When diversity scoring was unavailable, the best-of-four selector ranked valid files by length. The human comparison and independent generation under enforced feedback isolation remain open. Appendix C gives the arm-by-arm counts. <!-- E-7 -->"
+  }
+]

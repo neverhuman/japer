@@ -1,0 +1,10 @@
+[
+  {
+    "old": "Under W-17's fixed rule, the harness marks the unconfirmed outcome uncertain instead of reissuing the call.",
+    "new": "Before the replacement retries, what can it learn from the durable record? It can look up the attempted effect by its receipt key. If the record cannot settle delivery, W-17 leaves the outcome uncertain and the call stays pending."
+  },
+  {
+    "old": "Every recurring mistake feeds back into a tighter map, a sharper tool, or a firmer hook. One worker can finish one leaf. Chapter 10 runs all of them and counts what was finished.",
+    "new": "Pass the attempt identity and its unsettled receipt to the fleet controller. Chapter 10 must decide which attempts it can count as finished."
+  }
+]

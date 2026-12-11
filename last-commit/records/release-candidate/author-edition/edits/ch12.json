@@ -1,0 +1,10 @@
+[
+  {
+    "old": "Appendix C gives the gate budget so you can compare it with your own.",
+    "new": "Before using this percentile to size your own queue, compare the gate budget in Appendix C with yours. How often do changes conflict, and which submissions can change order?"
+  },
+  {
+    "old": "The change is in production and observed. Chapter 13 turns what happened into something the system can learn from.",
+    "new": "Pass the deployed artifact and configuration digest to the person building the evaluation set. Until the observation window closes and incidents are attributed, the release outcome stays pending."
+  }
+]
