@@ -1,0 +1,21 @@
+## The Real-Time Loop {#sec-18-2}
+
+A *real-time speech loop*{.def} overlaps streaming recognition, turn control, bounded reasoning, and streaming synthesis because sequential stage waits stack pause delay past comfortable human conversation. <!-- spine --> <!-- index: speech loop; streaming recognition -->
+
+### The Ear: Streaming Recognition {#sec-18-2-1}
+
+Streaming automatic speech recognition ingests short overlapping audio frames and prints partial word hypotheses while you are still completing your sentence. You trade upfront certainty for conversational speed. Offline batch recognizers score cleaner transcripts because they examine full trailing acoustic and lexical context before committing any token. An interactive ear emits provisional hypotheses promptly and revises trailing syllables as fresh waveforms arrive across frame boundaries. Explicit stability flags separate locked prefixes from tentative endings so downstream components receive early hints without triggering premature work.
+
+### The Turn: Who Has the Floor {#sec-18-2-2}
+
+Deciding when a speaker has genuinely yielded the floor instead of pausing mid-thought is called *endpointing*{.def}. <!-- index: endpointing --> Studying everyday human conversation, Sacks, Schegloff, and Jefferson showed that listeners coordinate around transition-relevance places so silent gaps and simultaneous talk both remain brief [@sacks1974]. <!-- L-Ch18-1 --> Cut the pause timer too short and your agent steps across a breathing gap mid-clause. Stretch it too wide and every reply drags awkwardly. Push-to-talk radios remove endpointing guesswork with a mechanical switch, trading effortless hands-free cadence for unambiguous turn edges.
+
+### The Mind: Reasoning Under a Deadline {#sec-18-2-3}
+
+After a spoken turn stabilizes, a reasoning layer interprets the request, gathers tightly bounded context, and streams early output tokens directly downstream. Deep multi-step deliberation breaks live pacing whenever you park it directly ahead of the microphone's reply. Keep the synchronous turn shallow and responsive. Emit a brisk acknowledgment, clarifying question, or concise confirmation immediately, while handing slower tool pipelines off to background workers away from the speaking thread.
+
+### The Voice: Streaming Synthesis {#sec-18-2-4}
+
+Streaming text-to-speech pulls opening phrase chunks straight from incremental reasoning tokens and emits playable waveform buffers long before the complete answer finishes generating. <!-- index: streaming synthesis --> Contrast that pipelined flow with batch voicemail processing, where callers wait for an entire clip to upload and decode before hearing syllable one. Figure 18-2 maps seven runtime stages from capture to playback beside project-reported component bounds, unrun end-to-end targets, and an illustrative interrupted six-lane turn. Study the unmeasured gaps between badges, along with the vertical interrupt cut dividing spoken from unspoken audio.
+
+![Figure 18-2. Stages of the real-time voice loop with project-reported component timings, unrun end-to-end targets, and an illustrative interrupted six-lane turn slice, from records dated December 4 to 10, 2026.](../figures/ch18/fig-18-2-loop-latency-record.svg){#fig-18-2 alt="Two stacked panels connected by a vertical interrupt line. The top panel shows seven boxes left to right for capture, transport, streaming ASR, turn control, reasoning, streaming TTS, and playback, with solid forward arrows and a dashed return arrow labeled barge-in cancels output. Badges under the boxes mark reported component bounds, including 160 ms ASR chunks, 160 to 900 ms turn hangover, and 82.9 ms M4 or 87.0 ms Zen 2 TTS time to first audible audio, while transport, reasoning, and acoustic playback carry target or unrun tags and a legend states no measured end-to-end acoustic bar exists because E-6b is not run. The bottom panel shows six aligned horizontal lanes labeled heard, known, thought, did, said, and meta for one illustrative interrupted turn, where the vertical interrupt line splits the said lane into a solid spoken segment and a hatched unspoken segment while meta marks interrupt logged and did holds a read-only query."}
