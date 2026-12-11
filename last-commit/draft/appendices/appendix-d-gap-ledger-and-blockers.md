@@ -1,8 +1,8 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; regenerate/verify after all 21 chapters freeze. Rebuild: python3 tools/build_appendix_d.py --git-ref 40a534e --out draft/appendices/appendix-d-gap-ledger-and-blockers.md -->
+<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; regenerate/verify after all 21 chapters freeze. Rebuild: python3 tools/build_appendix_d.py --out draft/appendices/appendix-d-gap-ledger-and-blockers.md -->
 
 # Appendix D: The Gap Ledger and the Ranked Blockers
 
-This appendix compiles the book's 20 open gaps and 14 ranked blockers from the spine gap table, the ruled printable gap lines, and Section 8 of the evidence ledger (ledger final edition 10 December 2026, repository facts read 6 December, market and model-book sources read 7 December). A gap closes on evidence, never on announcement.
+This appendix compiles the book's 20 open gaps and 14 ranked blockers from the spine gap table (fallback wording, because `records/gap-lines.md` was absent at build time) and Section 8 of the evidence ledger (ledger final edition 10 December 2026, repository facts read 6 December, market and model-book sources read 7 December). A gap closes on evidence, never on announcement.
 
 Closed during this pass: none (20 of 20 gaps remain open as of December 11, 2026 (provisional; regenerate on press date)).
 
@@ -10,28 +10,28 @@ Closed during this pass: none (20 of 20 gaps remain open as of December 11, 2026
 
 | ID | Gap | Stage | Evidence | Blocker | Ch. |
 | --------- | ----------------------------------- | --------- | -------------- | ----------- | -------- |
-| GAP-01 | Whether plans need the strongest model | PLN | R-AD-04, R-AD-06 | B-04 | 8, 10 |
-| GAP-02 | Self-reported success; passing checks do not always establish the changed behavior | VER | R-AD-02, R-AD-07, R-AD-18 | B-01, B-02 | 10, 11 |
-| GAP-03 | Work with no oracle: judgment-heavy tasks | VER | X-06 | (unassigned) | 3, 7, 11, 15 |
+| GAP-01 | Plans still need the strongest model and a human review; a plan error is the most expensive error | PLN | R-AD-04, R-AD-06 | B-04 | 8, 10 |
+| GAP-02 | Success is often self-reported; passing checks do not always prove the changed behavior | VER | R-AD-02, R-AD-07, R-AD-18 | B-01, B-02 | 10, 11 |
+| GAP-03 | Work with no oracle: judgment-heavy tasks lag verifiable ones | VER | X-06 | (unassigned) | 3, 7, 11, 15 |
 | GAP-04 | Long-horizon recovery: restart, settlement, effects whose outcome is unknown | EXE | R-AD-10, R-AD-22 | B-03 | 9, 12 |
-| GAP-05 | The reference harness's components exist, but a composed, qualified production path for native coding execution does not | EXE | R-AD-10 | B-03 | 9, 10 |
-| GAP-06 | Agent identity: shared or borrowed credentials | ITG | R-JY-09 | B-03 | 12, 19 |
-| GAP-07 | Prompt injection; agents choosing their own dependencies | ITG | carried sources `[VERIFY]` | (unassigned) | 19 |
+| GAP-05 | Harness components exist; a composed, qualified production path for native coding execution does not | EXE | R-AD-10 | B-03 | 9, 10 |
+| GAP-06 | Agents work under shared or borrowed credentials | ITG | R-JY-09 | B-03 | 12, 19 |
+| GAP-07 | Prompt injection is unsolved; agents choose their own dependencies | ITG | carried sources `[VERIFY]` | (unassigned) | 19 |
 | GAP-08 | Integration throughput: rebase storms, review queues, gate capacity | ITG | R-JY-06, R-JY-16 | B-06 | 12 |
-| GAP-09 | Whether most existing code is agent-ready | SUB | R-JK-09 | (unassigned) | 6 |
-| GAP-10 | Whether canon conformance predicts agent success | SUB | G-JK | B-05 | 4, 6 |
-| GAP-11 | Whether a canon-tuned small coder matches a hosted tier | LRN | G-TN | B-09 | 4, 14 |
-| GAP-12 | Rights and privacy in traces; the half-life of a tune | LRN | (none recorded) | B-07 | 13, 14, 20 |
-| GAP-13 | Evaluator gaming by stronger search | LRN | X-03 | (unassigned) | 13, 15, 16 |
+| GAP-09 | Most existing code is not agent-ready | SUB | R-JK-09 | (unassigned) | 6 |
+| GAP-10 | No published evidence that canon conformance predicts agent success | SUB | G-JK | B-05 | 4, 6 |
+| GAP-11 | No published evidence that a canon-tuned small coder matches a hosted tier | LRN | G-TN | B-09 | 4, 14 |
+| GAP-12 | Rights and privacy in traces; the short half-life of a tune | LRN | (none recorded) | B-07 | 13, 14, 20 |
+| GAP-13 | Evaluators get gamed by stronger search | LRN | X-03 | (unassigned) | 13, 15, 16 |
 | GAP-14 | Span of supervision and comprehension debt | attention | X-01 | (unassigned) | 3, 11, 21 |
-| GAP-15 | In the reference forge, release approval and deployment activation stay human by design | ITG | R-JY-03 | (unassigned) | 12, 21 |
+| GAP-15 | Release approval and deployment activation stay human by design | ITG | R-JY-03 | (unassigned) | 12, 21 |
 | GAP-16 | Protectability of machine-written code; inventorship; liability | firm | X-22 `[COUNSEL]` | B-07 | 19, 20 |
-| GAP-17 | Measuring leverage and cost per validated outcome | all | R-AD-12, R-AD-18, R-JY-07 | B-02 | 3, 10, 21 |
-| GAP-18 | End-to-end voice measurement: whole-device power, acoustic turn-taking, interruption and action correctness | INT | G-VX | B-11, B-12 | 18 |
-| GAP-19 | Independent measurement of a single-shot solver's first commitment, novelty and held-out utility on one artifact | EXE | A-07, X-19 | B-10 | 16, 17 |
-| GAP-20 | No regeneration drill has been run for this book | firm | A-06 | B-07 | 20, 21 |
+| GAP-17 | No shared measure of leverage; most teams do not know their cost per validated outcome | all | R-AD-12, R-AD-18, R-JY-07 | B-02 | 3, 10, 21 |
+| GAP-18 | Voice: whole-device power, acoustic turn-taking, interruption and action correctness are not measured end to end | INT | G-VX | B-11, B-12 | 18 |
+| GAP-19 | Single-shot solvers have no independent measurement of first commitment, novelty and held-out utility on one artifact | EXE | A-07, X-19 | B-10 | 16, 17 |
+| GAP-20 | No published regeneration drill | firm | A-06 | B-07 | 20, 21 |
 
-Legend: Stages are INT (Intent), PLN (Planning), EXE (Execution), VER (Verification), ITG (Integration), LRN (Learning), and SUB (Substrate), plus cross-cutting scopes (all, firm, attention). Ch. lists home chapters. Blank spine cells read (none recorded) for evidence (1 gap: GAP-12) and (unassigned) for blocker (6 gaps: GAP-03, GAP-07, GAP-09, GAP-13, GAP-14, GAP-15). Gap text uses the ruled printable scoped lines (4 rows stand verbatim from the spine: GAP-04, GAP-08, GAP-14, GAP-16).
+Legend: Stages are INT (Intent), PLN (Planning), EXE (Execution), VER (Verification), ITG (Integration), LRN (Learning), and SUB (Substrate), plus cross-cutting scopes (all, firm, attention). Ch. lists home chapters. Blank spine cells read (none recorded) for evidence (1 gap: GAP-12) and (unassigned) for blocker (6 gaps: GAP-03, GAP-07, GAP-09, GAP-13, GAP-14, GAP-15). Fallback notice: `records/gap-lines.md` was not present, so all 20 rows print verbatim spine wording.
 
 ## The 14 ranked blockers
 
