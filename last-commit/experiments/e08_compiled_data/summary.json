@@ -1,0 +1,2185 @@
+{
+  "experiment_id": "E-8",
+  "title": "Open Tabular Split-Before-Fitting Confirmation Pilot",
+  "seed": 20261211,
+  "test_split_fraction": 0.3,
+  "n_bootstrap_resamples": 5000,
+  "max_artifact_bytes": 25000,
+  "n_regimes": 6,
+  "n_evaluators": 2,
+  "n_paired_cells": 12,
+  "n_total_evaluations": 48,
+  "split_before_fitting_enforced": true,
+  "diagnostic_not_formal_dp": true,
+  "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy bound.",
+  "scope_note": "Pre-registered open/synthetic tabular confirmation pilot on 6 deterministic regimes; does NOT substitute for domain-specific private enterprise panels or formal DP audits.",
+  "preregistered_verdict": "PASS / CONFIRMED",
+  "disconfirming_triggers": [],
+  "arm_aggregates": {
+    "real_full": {
+      "n_cells": 12,
+      "roc_auc_mean": 0.923291,
+      "roc_auc_median": 0.976042,
+      "roc_auc_iqr": [
+        0.90027,
+        0.995971
+      ],
+      "macro_f1_mean": 0.873605,
+      "macro_f1_median": 0.913577,
+      "macro_f1_iqr": [
+        0.856692,
+        0.962972
+      ]
+    },
+    "real_matched_bytes": {
+      "n_cells": 12,
+      "roc_auc_mean": 0.898118,
+      "roc_auc_median": 0.947637,
+      "roc_auc_iqr": [
+        0.85276,
+        0.99241
+      ],
+      "macro_f1_mean": 0.815449,
+      "macro_f1_median": 0.8698,
+      "macro_f1_iqr": [
+        0.661022,
+        0.943577
+      ]
+    },
+    "compiled_gmm_copula_1x": {
+      "n_cells": 12,
+      "roc_auc_mean": 0.920965,
+      "roc_auc_median": 0.965308,
+      "roc_auc_iqr": [
+        0.904194,
+        0.995708
+      ],
+      "macro_f1_mean": 0.860849,
+      "macro_f1_median": 0.888627,
+      "macro_f1_iqr": [
+        0.849393,
+        0.947325
+      ]
+    },
+    "compiled_gmm_copula_4x": {
+      "n_cells": 12,
+      "roc_auc_mean": 0.922449,
+      "roc_auc_median": 0.973096,
+      "roc_auc_iqr": [
+        0.902354,
+        0.996972
+      ],
+      "macro_f1_mean": 0.866233,
+      "macro_f1_median": 0.915729,
+      "macro_f1_iqr": [
+        0.855543,
+        0.946131
+      ]
+    }
+  },
+  "paired_comparisons": {
+    "compiled_4x_minus_real_matched_bytes": {
+      "n_paired_cells": 12,
+      "metrics": {
+        "roc_auc": {
+          "mean_diff": 0.024331,
+          "mean_ci_95": [
+            0.00993,
+            0.039949
+          ],
+          "median_diff": 0.006926,
+          "median_ci_95": [
+            0.002691,
+            0.04708
+          ],
+          "iqr_diff": [
+            0.002752,
+            0.043876
+          ],
+          "min_diff": 0.000292,
+          "max_diff": 0.07469,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0,
+          "status": "WIN",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.031778,
+              "mean_ci_95": [
+                0.00967,
+                0.054658
+              ],
+              "wins": 6,
+              "ties": 0,
+              "losses": 0
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.016885,
+              "mean_ci_95": [
+                0.001527,
+                0.034419
+              ],
+              "wins": 6,
+              "ties": 0,
+              "losses": 0
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.997079,
+              "arm_b": 0.990216,
+              "diff": 0.006863
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.994451,
+              "arm_b": 0.994159,
+              "diff": 0.000292
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.996936,
+              "arm_b": 0.991827,
+              "diff": 0.005109
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.998468,
+              "arm_b": 0.996992,
+              "diff": 0.001476
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995218,
+              "arm_b": 0.988229,
+              "diff": 0.006989
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.997278,
+              "arm_b": 0.994465,
+              "diff": 0.002813
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.95174,
+              "arm_b": 0.87705,
+              "diff": 0.07469
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.909614,
+              "arm_b": 0.907045,
+              "diff": 0.002569
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.925346,
+              "arm_b": 0.857047,
+              "diff": 0.068299
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.880573,
+              "arm_b": 0.8399,
+              "diff": 0.040673
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.686332,
+              "arm_b": 0.657617,
+              "diff": 0.028715
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.736356,
+              "arm_b": 0.68287,
+              "diff": 0.053486
+            }
+          ]
+        },
+        "macro_f1": {
+          "mean_diff": 0.050784,
+          "mean_ci_95": [
+            0.012121,
+            0.099865
+          ],
+          "median_diff": 0.018845,
+          "median_ci_95": [
+            0.000772,
+            0.044641
+          ],
+          "iqr_diff": [
+            0.001159,
+            0.037404
+          ],
+          "min_diff": -0.005386,
+          "max_diff": 0.248692,
+          "wins": 9,
+          "ties": 1,
+          "losses": 2,
+          "status": "WIN",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.063401,
+              "mean_ci_95": [
+                0.014962,
+                0.139484
+              ],
+              "wins": 6,
+              "ties": 0,
+              "losses": 0
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.038167,
+              "mean_ci_95": [
+                0.000125,
+                0.104536
+              ],
+              "wins": 3,
+              "ties": 1,
+              "losses": 2
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.956436,
+              "arm_b": 0.943263,
+              "diff": 0.013173
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.943263,
+              "arm_b": 0.948649,
+              "diff": -0.005386
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.946062,
+              "arm_b": 0.944517,
+              "diff": 0.001545
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.963572,
+              "arm_b": 0.963572,
+              "diff": 0.0
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.936415,
+              "arm_b": 0.908702,
+              "diff": 0.027713
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.946338,
+              "arm_b": 0.921821,
+              "diff": 0.024517
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.877645,
+              "arm_b": 0.81853,
+              "diff": 0.059115
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.829386,
+              "arm_b": 0.830898,
+              "diff": -0.001512
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.895044,
+              "arm_b": 0.646352,
+              "diff": 0.248692
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.864262,
+              "arm_b": 0.665912,
+              "diff": 0.19835
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.626364,
+              "arm_b": 0.596197,
+              "diff": 0.030167
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.610011,
+              "arm_b": 0.596977,
+              "diff": 0.013034
+            }
+          ]
+        }
+      }
+    },
+    "compiled_4x_minus_real_full": {
+      "n_paired_cells": 12,
+      "metrics": {
+        "roc_auc": {
+          "mean_diff": -0.000841,
+          "mean_ci_95": [
+            -0.003237,
+            0.002218
+          ],
+          "median_diff": -0.001276,
+          "median_ci_95": [
+            -0.004906,
+            0.000369
+          ],
+          "iqr_diff": [
+            -0.004794,
+            0.000228
+          ],
+          "min_diff": -0.006067,
+          "max_diff": 0.012926,
+          "wins": 4,
+          "ties": 0,
+          "losses": 8,
+          "status": "HOLD / PARITY (CI spans 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": -0.00241,
+              "mean_ci_95": [
+                -0.00466,
+                7.9e-05
+              ],
+              "wins": 2,
+              "ties": 0,
+              "losses": 4
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.000727,
+              "mean_ci_95": [
+                -0.002882,
+                0.006061
+              ],
+              "wins": 2,
+              "ties": 0,
+              "losses": 4
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.997079,
+              "arm_b": 0.995181,
+              "diff": 0.001898
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.994451,
+              "arm_b": 0.995473,
+              "diff": -0.001022
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.996936,
+              "arm_b": 0.996848,
+              "diff": 8.8e-05
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.998468,
+              "arm_b": 1.0,
+              "diff": -0.001532
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995218,
+              "arm_b": 0.995752,
+              "diff": -0.000534
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.997278,
+              "arm_b": 0.996629,
+              "diff": 0.000649
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.95174,
+              "arm_b": 0.956902,
+              "diff": -0.005162
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.909614,
+              "arm_b": 0.911144,
+              "diff": -0.00153
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.925346,
+              "arm_b": 0.931413,
+              "diff": -0.006067
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.880573,
+              "arm_b": 0.867647,
+              "diff": 0.012926
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.686332,
+              "arm_b": 0.691014,
+              "diff": -0.004682
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.736356,
+              "arm_b": 0.741486,
+              "diff": -0.00513
+            }
+          ]
+        },
+        "macro_f1": {
+          "mean_diff": -0.007372,
+          "mean_ci_95": [
+            -0.015478,
+            0.001586
+          ],
+          "median_diff": -0.005922,
+          "median_ci_95": [
+            -0.017528,
+            -3e-05
+          ],
+          "iqr_diff": [
+            -0.017519,
+            -4.5e-05
+          ],
+          "min_diff": -0.031434,
+          "max_diff": 0.029056,
+          "wins": 2,
+          "ties": 1,
+          "losses": 9,
+          "status": "HOLD / PARITY (CI spans 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": -0.000919,
+              "mean_ci_95": [
+                -0.011618,
+                0.011995
+              ],
+              "wins": 2,
+              "ties": 0,
+              "losses": 4
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": -0.013825,
+              "mean_ci_95": [
+                -0.023022,
+                -0.005222
+              ],
+              "wins": 0,
+              "ties": 1,
+              "losses": 5
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.956436,
+              "arm_b": 0.962772,
+              "diff": -0.006336
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.943263,
+              "arm_b": 0.974697,
+              "diff": -0.031434
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.946062,
+              "arm_b": 0.963572,
+              "diff": -0.01751
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.963572,
+              "arm_b": 0.981117,
+              "diff": -0.017545
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.936415,
+              "arm_b": 0.949449,
+              "diff": -0.013034
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.946338,
+              "arm_b": 0.951846,
+              "diff": -0.005508
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.877645,
+              "arm_b": 0.877705,
+              "diff": -6e-05
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.829386,
+              "arm_b": 0.833981,
+              "diff": -0.004595
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.895044,
+              "arm_b": 0.865988,
+              "diff": 0.029056
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.864262,
+              "arm_b": 0.864262,
+              "diff": 0.0
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.626364,
+              "arm_b": 0.623993,
+              "diff": 0.002371
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.610011,
+              "arm_b": 0.633881,
+              "diff": -0.02387
+            }
+          ]
+        }
+      }
+    },
+    "compiled_1x_minus_real_matched_bytes": {
+      "n_paired_cells": 12,
+      "metrics": {
+        "roc_auc": {
+          "mean_diff": 0.022847,
+          "mean_ci_95": [
+            0.009472,
+            0.037972
+          ],
+          "median_diff": 0.005265,
+          "median_ci_95": [
+            0.003314,
+            0.042104
+          ],
+          "iqr_diff": [
+            0.003731,
+            0.041232
+          ],
+          "min_diff": 0.0,
+          "max_diff": 0.081105,
+          "wins": 11,
+          "ties": 1,
+          "losses": 0,
+          "status": "WIN",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.029712,
+              "mean_ci_95": [
+                0.010269,
+                0.054631
+              ],
+              "wins": 6,
+              "ties": 0,
+              "losses": 0
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.015982,
+              "mean_ci_95": [
+                0.001394,
+                0.031447
+              ],
+              "wins": 5,
+              "ties": 1,
+              "losses": 0
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995619,
+              "arm_b": 0.990216,
+              "diff": 0.005403
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.996641,
+              "arm_b": 0.994159,
+              "diff": 0.002482
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995974,
+              "arm_b": 0.991827,
+              "diff": 0.004147
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.996992,
+              "arm_b": 0.996992,
+              "diff": 0.0
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.992464,
+              "arm_b": 0.988229,
+              "diff": 0.004235
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.995218,
+              "arm_b": 0.994465,
+              "diff": 0.000753
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.920897,
+              "arm_b": 0.87705,
+              "diff": 0.043847
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.912172,
+              "arm_b": 0.907045,
+              "diff": 0.005127
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.938152,
+              "arm_b": 0.857047,
+              "diff": 0.081105
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.880261,
+              "arm_b": 0.8399,
+              "diff": 0.040361
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.697151,
+              "arm_b": 0.657617,
+              "diff": 0.039534
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.73004,
+              "arm_b": 0.68287,
+              "diff": 0.04717
+            }
+          ]
+        },
+        "macro_f1": {
+          "mean_diff": 0.0454,
+          "mean_ci_95": [
+            0.010637,
+            0.090947
+          ],
+          "median_diff": 0.013137,
+          "median_ci_95": [
+            0.00388,
+            0.037664
+          ],
+          "iqr_diff": [
+            0.005296,
+            0.035117
+          ],
+          "min_diff": -0.000138,
+          "max_diff": 0.213099,
+          "wins": 10,
+          "ties": 1,
+          "losses": 1,
+          "status": "WIN",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.051715,
+              "mean_ci_95": [
+                0.009933,
+                0.117976
+              ],
+              "wins": 5,
+              "ties": 0,
+              "losses": 1
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.039084,
+              "mean_ci_95": [
+                0.003654,
+                0.101403
+              ],
+              "wins": 5,
+              "ties": 1,
+              "losses": 0
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.956162,
+              "arm_b": 0.943263,
+              "diff": 0.012899
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.968479,
+              "arm_b": 0.948649,
+              "diff": 0.01983
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.944379,
+              "arm_b": 0.944517,
+              "diff": -0.000138
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.963572,
+              "arm_b": 0.963572,
+              "diff": 0.0
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.917803,
+              "arm_b": 0.908702,
+              "diff": 0.009101
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.922869,
+              "arm_b": 0.921821,
+              "diff": 0.001048
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.8511,
+              "arm_b": 0.81853,
+              "diff": 0.03257
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.844273,
+              "arm_b": 0.830898,
+              "diff": 0.013375
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.859451,
+              "arm_b": 0.646352,
+              "diff": 0.213099
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.859451,
+              "arm_b": 0.665912,
+              "diff": 0.193539
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.638956,
+              "arm_b": 0.596197,
+              "diff": 0.042759
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.603689,
+              "arm_b": 0.596977,
+              "diff": 0.006712
+            }
+          ]
+        }
+      }
+    },
+    "compiled_1x_minus_real_full": {
+      "n_paired_cells": 12,
+      "metrics": {
+        "roc_auc": {
+          "mean_diff": -0.002326,
+          "mean_ci_95": [
+            -0.009851,
+            0.003323
+          ],
+          "median_diff": -0.000218,
+          "median_ci_95": [
+            -0.003148,
+            0.003652
+          ],
+          "iqr_diff": [
+            -0.003078,
+            0.00241
+          ],
+          "min_diff": -0.036005,
+          "max_diff": 0.012614,
+          "wins": 6,
+          "ties": 0,
+          "losses": 6,
+          "status": "HOLD / PARITY (CI spans 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": -0.004476,
+              "mean_ci_95": [
+                -0.017455,
+                0.004219
+              ],
+              "wins": 3,
+              "ties": 0,
+              "losses": 3
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": -0.000176,
+              "mean_ci_95": [
+                -0.005858,
+                0.005765
+              ],
+              "wins": 3,
+              "ties": 0,
+              "losses": 3
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995619,
+              "arm_b": 0.995181,
+              "diff": 0.000438
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.996641,
+              "arm_b": 0.995473,
+              "diff": 0.001168
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995974,
+              "arm_b": 0.996848,
+              "diff": -0.000874
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.996992,
+              "arm_b": 1.0,
+              "diff": -0.003008
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.992464,
+              "arm_b": 0.995752,
+              "diff": -0.003288
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.995218,
+              "arm_b": 0.996629,
+              "diff": -0.001411
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.920897,
+              "arm_b": 0.956902,
+              "diff": -0.036005
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.912172,
+              "arm_b": 0.911144,
+              "diff": 0.001028
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.938152,
+              "arm_b": 0.931413,
+              "diff": 0.006739
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.880261,
+              "arm_b": 0.867647,
+              "diff": 0.012614
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.697151,
+              "arm_b": 0.691014,
+              "diff": 0.006137
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.73004,
+              "arm_b": 0.741486,
+              "diff": -0.011446
+            }
+          ]
+        },
+        "macro_f1": {
+          "mean_diff": -0.012757,
+          "mean_ci_95": [
+            -0.021096,
+            -0.004217
+          ],
+          "median_diff": -0.012078,
+          "median_ci_95": [
+            -0.027791,
+            -0.005515
+          ],
+          "iqr_diff": [
+            -0.027198,
+            -0.005866
+          ],
+          "min_diff": -0.031646,
+          "max_diff": 0.014963,
+          "wins": 2,
+          "ties": 0,
+          "losses": 10,
+          "status": "WITHIN_TOLERANCE_LOSS (<=0.05 below real_full, 95% CI excludes 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": -0.012605,
+              "mean_ci_95": [
+                -0.024545,
+                0.000593
+              ],
+              "wins": 1,
+              "ties": 0,
+              "losses": 5
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": -0.012908,
+              "mean_ci_95": [
+                -0.023854,
+                -0.001522
+              ],
+              "wins": 1,
+              "ties": 0,
+              "losses": 5
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.956162,
+              "arm_b": 0.962772,
+              "diff": -0.00661
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.968479,
+              "arm_b": 0.974697,
+              "diff": -0.006218
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.944379,
+              "arm_b": 0.963572,
+              "diff": -0.019193
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.963572,
+              "arm_b": 0.981117,
+              "diff": -0.017545
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.917803,
+              "arm_b": 0.949449,
+              "diff": -0.031646
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.922869,
+              "arm_b": 0.951846,
+              "diff": -0.028977
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.8511,
+              "arm_b": 0.877705,
+              "diff": -0.026605
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.844273,
+              "arm_b": 0.833981,
+              "diff": 0.010292
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.859451,
+              "arm_b": 0.865988,
+              "diff": -0.006537
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.859451,
+              "arm_b": 0.864262,
+              "diff": -0.004811
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.638956,
+              "arm_b": 0.623993,
+              "diff": 0.014963
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.603689,
+              "arm_b": 0.633881,
+              "diff": -0.030192
+            }
+          ]
+        }
+      }
+    },
+    "compiled_4x_minus_compiled_1x": {
+      "n_paired_cells": 12,
+      "metrics": {
+        "roc_auc": {
+          "mean_diff": 0.001484,
+          "mean_ci_95": [
+            -0.003679,
+            0.008146
+          ],
+          "median_diff": 0.001211,
+          "median_ci_95": [
+            -0.002374,
+            0.002407
+          ],
+          "iqr_diff": [
+            -0.002282,
+            0.002233
+          ],
+          "min_diff": -0.012806,
+          "max_diff": 0.030843,
+          "wins": 8,
+          "ties": 0,
+          "losses": 4,
+          "status": "HOLD / INCONCLUSIVE (CI spans 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.002066,
+              "mean_ci_95": [
+                -0.007554,
+                0.014238
+              ],
+              "wins": 4,
+              "ties": 0,
+              "losses": 2
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": 0.000903,
+              "mean_ci_95": [
+                -0.001249,
+                0.003418
+              ],
+              "wins": 4,
+              "ties": 0,
+              "losses": 2
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.997079,
+              "arm_b": 0.995619,
+              "diff": 0.00146
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.994451,
+              "arm_b": 0.996641,
+              "diff": -0.00219
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.996936,
+              "arm_b": 0.995974,
+              "diff": 0.000962
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.998468,
+              "arm_b": 0.996992,
+              "diff": 0.001476
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.995218,
+              "arm_b": 0.992464,
+              "diff": 0.002754
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.997278,
+              "arm_b": 0.995218,
+              "diff": 0.00206
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.95174,
+              "arm_b": 0.920897,
+              "diff": 0.030843
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.909614,
+              "arm_b": 0.912172,
+              "diff": -0.002558
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.925346,
+              "arm_b": 0.938152,
+              "diff": -0.012806
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.880573,
+              "arm_b": 0.880261,
+              "diff": 0.000312
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.686332,
+              "arm_b": 0.697151,
+              "diff": -0.010819
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.736356,
+              "arm_b": 0.73004,
+              "diff": 0.006316
+            }
+          ]
+        },
+        "macro_f1": {
+          "mean_diff": 0.005384,
+          "mean_ci_95": [
+            -0.004452,
+            0.015035
+          ],
+          "median_diff": 0.003247,
+          "median_ci_95": [
+            -0.006296,
+            0.02104
+          ],
+          "iqr_diff": [
+            -0.003148,
+            0.019826
+          ],
+          "min_diff": -0.025216,
+          "max_diff": 0.035593,
+          "wins": 8,
+          "ties": 1,
+          "losses": 3,
+          "status": "HOLD / INCONCLUSIVE (CI spans 0)",
+          "by_evaluator": {
+            "HistGradientBoostingClassifier": {
+              "n_cells": 6,
+              "mean_diff": 0.011686,
+              "mean_ci_95": [
+                -0.001546,
+                0.025183
+              ],
+              "wins": 5,
+              "ties": 0,
+              "losses": 1
+            },
+            "LogisticRegression": {
+              "n_cells": 6,
+              "mean_diff": -0.000917,
+              "mean_ci_95": [
+                -0.013326,
+                0.011282
+              ],
+              "wins": 3,
+              "ties": 1,
+              "losses": 2
+            }
+          },
+          "per_cell_diffs": [
+            {
+              "regime": "breast_cancer",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.956436,
+              "arm_b": 0.956162,
+              "diff": 0.000274
+            },
+            {
+              "regime": "breast_cancer",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.943263,
+              "arm_b": 0.968479,
+              "diff": -0.025216
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.946062,
+              "arm_b": 0.944379,
+              "diff": 0.001683
+            },
+            {
+              "regime": "wine_multiclass",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.963572,
+              "arm_b": 0.963572,
+              "diff": 0.0
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.936415,
+              "arm_b": 0.917803,
+              "diff": 0.018612
+            },
+            {
+              "regime": "digits_pca20",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.946338,
+              "arm_b": 0.922869,
+              "diff": 0.023469
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.877645,
+              "arm_b": 0.8511,
+              "diff": 0.026545
+            },
+            {
+              "regime": "friedman_nonlinear",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.829386,
+              "arm_b": 0.844273,
+              "diff": -0.014887
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.895044,
+              "arm_b": 0.859451,
+              "diff": 0.035593
+            },
+            {
+              "regime": "imbalanced_fraud_sim",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.864262,
+              "arm_b": 0.859451,
+              "diff": 0.004811
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "HistGradientBoostingClassifier",
+              "arm_a": 0.626364,
+              "arm_b": 0.638956,
+              "diff": -0.012592
+            },
+            {
+              "regime": "mixed_skewed_ops",
+              "evaluator": "LogisticRegression",
+              "arm_a": 0.610011,
+              "arm_b": 0.603689,
+              "diff": 0.006322
+            }
+          ]
+        }
+      }
+    }
+  },
+  "regimes": {
+    "breast_cancer": {
+      "description": "sklearn load_breast_cancer binary medical-style features",
+      "n_total": 569,
+      "n_train": 398,
+      "n_test_sealed": 171,
+      "n_features": 30,
+      "n_classes": 2,
+      "train_class_counts": {
+        "0": 148,
+        "1": 250
+      },
+      "test_class_counts": {
+        "0": 64,
+        "1": 107
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 398,
+        "pca_fitted_on_train_only": false,
+        "median_threshold_train_only": null
+      },
+      "train_sha256": "fad56072283fa03b7f7f3720f7e4890984489c282e2fd3d9a27486a6f0ef2bd2",
+      "test_sha256": "fb8e269feac104b985b78794c5c1c58809dd962fef84762b47e3692417791ae7",
+      "artifact": {
+        "compiled_json_bytes": 15703,
+        "compiled_zlib_bytes": 6118,
+        "artifact_sha256": "4335ae53689b5ad640d4d23c76c30bfab6e56a004a13cd6485ff981b2995dcf2",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 1,
+          "1": 1
+        },
+        "n_discrete_cols": 0,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 32766,
+        "real_matched_csv_zlib_bytes": 6069,
+        "next_row_csv_zlib_bytes": 6145,
+        "target_compiled_zlib_bytes": 6118,
+        "matched_n_rows": 70,
+        "full_n_rows": 398,
+        "row_retention_ratio": 0.1759,
+        "byte_match_ratio": 0.992,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "d9c2dd94c18819253ae94ffcdbeac18db6dcfc6ed422e98b18ae3f04e081a3b6"
+      },
+      "compression_ratio_real_over_compiled": 5.3557,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 398,
+        "median_d_to_train": 2.358768,
+        "median_d_to_test": 2.593932,
+        "dcr_median_ratio_train_over_test": 0.909341,
+        "dcr_pointwise_median_ratio": 0.923054,
+        "frac_closer_to_train_raw": 0.726131,
+        "median_d_to_train_size_matched": 2.538221,
+        "dcr_size_matched_ratio_train_over_test": 0.978523,
+        "frac_closer_to_train_size_matched": 0.515075,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 1592,
+        "median_d_to_train": 2.305321,
+        "median_d_to_test": 2.504717,
+        "dcr_median_ratio_train_over_test": 0.920392,
+        "dcr_pointwise_median_ratio": 0.914383,
+        "frac_closer_to_train_raw": 0.725503,
+        "median_d_to_train_size_matched": 2.474139,
+        "dcr_size_matched_ratio_train_over_test": 0.987792,
+        "frac_closer_to_train_size_matched": 0.520101,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.995181,
+            "macro_f1": 0.962772
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.995473,
+            "macro_f1": 0.974697
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.990216,
+            "macro_f1": 0.943263
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.994159,
+            "macro_f1": 0.948649
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.995619,
+            "macro_f1": 0.956162
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.996641,
+            "macro_f1": 0.968479
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.997079,
+            "macro_f1": 0.956436
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.994451,
+            "macro_f1": 0.943263
+          }
+        }
+      }
+    },
+    "wine_multiclass": {
+      "description": "sklearn load_wine 3-class chemical features",
+      "n_total": 178,
+      "n_train": 124,
+      "n_test_sealed": 54,
+      "n_features": 13,
+      "n_classes": 3,
+      "train_class_counts": {
+        "0": 41,
+        "1": 50,
+        "2": 33
+      },
+      "test_class_counts": {
+        "0": 18,
+        "1": 21,
+        "2": 15
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 124,
+        "pca_fitted_on_train_only": false,
+        "median_threshold_train_only": null
+      },
+      "train_sha256": "e8f572542eb9cc58f1e543e859cb268ea45e7700f05af02eff0e9ef30397161b",
+      "test_sha256": "46bd6318b24eea25ebba4e026d1fa945337e74f4941f24b9711d33f55777cdfa",
+      "artifact": {
+        "compiled_json_bytes": 5547,
+        "compiled_zlib_bytes": 2235,
+        "artifact_sha256": "6baf9e7b17d2ee4335251ebcb3d1649da59d31c7b5a82e3105152f3a4f98bcd7",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 1,
+          "1": 1,
+          "2": 1
+        },
+        "n_discrete_cols": 0,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 2913,
+        "real_matched_csv_zlib_bytes": 2221,
+        "next_row_csv_zlib_bytes": 2246,
+        "target_compiled_zlib_bytes": 2235,
+        "matched_n_rows": 93,
+        "full_n_rows": 124,
+        "row_retention_ratio": 0.75,
+        "byte_match_ratio": 0.9937,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "e2204efa8ba35abeebd3c746602f1548126696503b65c042314c821f905aaf3f"
+      },
+      "compression_ratio_real_over_compiled": 1.3034,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 124,
+        "median_d_to_train": 1.771052,
+        "median_d_to_test": 2.065238,
+        "dcr_median_ratio_train_over_test": 0.857553,
+        "dcr_pointwise_median_ratio": 0.851635,
+        "frac_closer_to_train_raw": 0.854839,
+        "median_d_to_train_size_matched": 2.048107,
+        "dcr_size_matched_ratio_train_over_test": 0.991705,
+        "frac_closer_to_train_size_matched": 0.637097,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 496,
+        "median_d_to_train": 1.747183,
+        "median_d_to_test": 2.114383,
+        "dcr_median_ratio_train_over_test": 0.826333,
+        "dcr_pointwise_median_ratio": 0.839397,
+        "frac_closer_to_train_raw": 0.8125,
+        "median_d_to_train_size_matched": 2.003806,
+        "dcr_size_matched_ratio_train_over_test": 0.947703,
+        "frac_closer_to_train_size_matched": 0.580645,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.996848,
+            "macro_f1": 0.963572
+          },
+          "LogisticRegression": {
+            "roc_auc": 1.0,
+            "macro_f1": 0.981117
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.991827,
+            "macro_f1": 0.944517
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.996992,
+            "macro_f1": 0.963572
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.995974,
+            "macro_f1": 0.944379
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.996992,
+            "macro_f1": 0.963572
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.996936,
+            "macro_f1": 0.946062
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.998468,
+            "macro_f1": 0.963572
+          }
+        }
+      }
+    },
+    "digits_pca20": {
+      "description": "sklearn load_digits 10-class structured features with train-only PCA(20)",
+      "n_total": 1797,
+      "n_train": 1257,
+      "n_test_sealed": 540,
+      "n_features": 20,
+      "n_classes": 10,
+      "train_class_counts": {
+        "0": 124,
+        "1": 127,
+        "2": 124,
+        "3": 128,
+        "4": 127,
+        "5": 127,
+        "6": 127,
+        "7": 125,
+        "8": 122,
+        "9": 126
+      },
+      "test_class_counts": {
+        "0": 54,
+        "1": 55,
+        "2": 53,
+        "3": 55,
+        "4": 54,
+        "5": 55,
+        "6": 54,
+        "7": 54,
+        "8": 52,
+        "9": 54
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 1257,
+        "pca_fitted_on_train_only": true,
+        "median_threshold_train_only": null,
+        "pca_shared_train_only_projection": true,
+        "pca_explained_variance_ratio_sum": 0.8956054201371035,
+        "pca_mean_sha256": "e6fe2628962b4cec960afdd4163c832990eb00ba70e6e69a2de4d732c535ac48"
+      },
+      "train_sha256": "9ac5deb3d10be6bef44c241cb412602ceb4ff4d4e6186b1afd1895fffc0df9c1",
+      "test_sha256": "6df741213465cbe359c207a6b48f4bd70570b4ac55a02b62eff9a3e268d9c629",
+      "artifact": {
+        "compiled_json_bytes": 43914,
+        "compiled_zlib_bytes": 16889,
+        "artifact_sha256": "7c82dffd3833aee041a39f1e0dd82bac5ddf5f2e614d98990e233f668654ef7a",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "n_discrete_cols": 0,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 68044,
+        "real_matched_csv_zlib_bytes": 16869,
+        "next_row_csv_zlib_bytes": 16926,
+        "target_compiled_zlib_bytes": 16889,
+        "matched_n_rows": 297,
+        "full_n_rows": 1257,
+        "row_retention_ratio": 0.2363,
+        "byte_match_ratio": 0.9988,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "1a00a068277f6b2e366d5f90af6778373027ed9908f67474c8bdfd480a01353e"
+      },
+      "compression_ratio_real_over_compiled": 4.0289,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 1257,
+        "median_d_to_train": 2.730683,
+        "median_d_to_test": 3.006112,
+        "dcr_median_ratio_train_over_test": 0.908377,
+        "dcr_pointwise_median_ratio": 0.921826,
+        "frac_closer_to_train_raw": 0.719173,
+        "median_d_to_train_size_matched": 2.92182,
+        "dcr_size_matched_ratio_train_over_test": 0.97196,
+        "frac_closer_to_train_size_matched": 0.537788,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 5028,
+        "median_d_to_train": 2.749335,
+        "median_d_to_test": 2.990214,
+        "dcr_median_ratio_train_over_test": 0.919444,
+        "dcr_pointwise_median_ratio": 0.923258,
+        "frac_closer_to_train_raw": 0.726333,
+        "median_d_to_train_size_matched": 2.952028,
+        "dcr_size_matched_ratio_train_over_test": 0.98723,
+        "frac_closer_to_train_size_matched": 0.535402,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.995752,
+            "macro_f1": 0.949449
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.996629,
+            "macro_f1": 0.951846
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.988229,
+            "macro_f1": 0.908702
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.994465,
+            "macro_f1": 0.921821
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.992464,
+            "macro_f1": 0.917803
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.995218,
+            "macro_f1": 0.922869
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.995218,
+            "macro_f1": 0.936415
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.997278,
+            "macro_f1": 0.946338
+          }
+        }
+      }
+    },
+    "friedman_nonlinear": {
+      "description": "sklearn make_friedman1 binarized at train-only median (nonlinear interactions)",
+      "n_total": 2000,
+      "n_train": 1400,
+      "n_test_sealed": 600,
+      "n_features": 10,
+      "n_classes": 2,
+      "train_class_counts": {
+        "0": 700,
+        "1": 700
+      },
+      "test_class_counts": {
+        "0": 278,
+        "1": 322
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 1400,
+        "pca_fitted_on_train_only": false,
+        "median_threshold_train_only": 14.460271797716155
+      },
+      "train_sha256": "702d67788c11246933966180c8eeb122e1d25b7cf7ef7814e6e2f154b3f24e71",
+      "test_sha256": "2a0391389d949b95acf2ca313327d8e408e928027476bc27327f3a6e9d051c5c",
+      "artifact": {
+        "compiled_json_bytes": 4097,
+        "compiled_zlib_bytes": 1541,
+        "artifact_sha256": "f21e69b01f9582d0668f85bf7b25e44c08e731fd21e5bb77d1d1f1206cea72e1",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 1,
+          "1": 1
+        },
+        "n_discrete_cols": 0,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 35215,
+        "real_matched_csv_zlib_bytes": 1514,
+        "next_row_csv_zlib_bytes": 1543,
+        "target_compiled_zlib_bytes": 1541,
+        "matched_n_rows": 54,
+        "full_n_rows": 1400,
+        "row_retention_ratio": 0.0386,
+        "byte_match_ratio": 0.9825,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "9441d61929897a5024841ee0fb55b13f55653dd9240fa82f62eac19551efc9fb"
+      },
+      "compression_ratio_real_over_compiled": 22.852,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 1400,
+        "median_d_to_train": 1.673417,
+        "median_d_to_test": 1.849987,
+        "dcr_median_ratio_train_over_test": 0.904556,
+        "dcr_pointwise_median_ratio": 0.905393,
+        "frac_closer_to_train_raw": 0.704286,
+        "median_d_to_train_size_matched": 1.849774,
+        "dcr_size_matched_ratio_train_over_test": 0.999885,
+        "frac_closer_to_train_size_matched": 0.506429,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 5600,
+        "median_d_to_train": 1.689246,
+        "median_d_to_test": 1.865018,
+        "dcr_median_ratio_train_over_test": 0.905753,
+        "dcr_pointwise_median_ratio": 0.900327,
+        "frac_closer_to_train_raw": 0.709107,
+        "median_d_to_train_size_matched": 1.86268,
+        "dcr_size_matched_ratio_train_over_test": 0.998746,
+        "frac_closer_to_train_size_matched": 0.500893,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.956902,
+            "macro_f1": 0.877705
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.911144,
+            "macro_f1": 0.833981
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.87705,
+            "macro_f1": 0.81853
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.907045,
+            "macro_f1": 0.830898
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.920897,
+            "macro_f1": 0.8511
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.912172,
+            "macro_f1": 0.844273
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.95174,
+            "macro_f1": 0.877645
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.909614,
+            "macro_f1": 0.829386
+          }
+        }
+      }
+    },
+    "imbalanced_fraud_sim": {
+      "description": "sklearn make_classification 5% positive class correlated multi-cluster binary",
+      "n_total": 3000,
+      "n_train": 2100,
+      "n_test_sealed": 900,
+      "n_features": 16,
+      "n_classes": 2,
+      "train_class_counts": {
+        "0": 1986,
+        "1": 114
+      },
+      "test_class_counts": {
+        "0": 851,
+        "1": 49
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 2100,
+        "pca_fitted_on_train_only": false,
+        "median_threshold_train_only": null
+      },
+      "train_sha256": "72f638e9587a87a898e3e32234b84588f70bc6a41e95c553f608ad2bf198a4d5",
+      "test_sha256": "1db12fd90a1b3608a21496aab48ff9cb4a06b360c8c136895f37b01bf9a5b60a",
+      "artifact": {
+        "compiled_json_bytes": 7941,
+        "compiled_zlib_bytes": 3233,
+        "artifact_sha256": "bfa1244ce9d05b65df811f2a0df9d9a0ac82e5becd3f4234754defb678410230",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 2,
+          "1": 1
+        },
+        "n_discrete_cols": 0,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 89086,
+        "real_matched_csv_zlib_bytes": 3209,
+        "next_row_csv_zlib_bytes": 3254,
+        "target_compiled_zlib_bytes": 3233,
+        "matched_n_rows": 68,
+        "full_n_rows": 2100,
+        "row_retention_ratio": 0.0324,
+        "byte_match_ratio": 0.9926,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "d300b39f30f3b4df86fd2d2619249517f72b379fa0f0412f8dc63b5673fdcd8c"
+      },
+      "compression_ratio_real_over_compiled": 27.5552,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 2100,
+        "median_d_to_train": 1.948732,
+        "median_d_to_test": 2.127252,
+        "dcr_median_ratio_train_over_test": 0.916079,
+        "dcr_pointwise_median_ratio": 0.915371,
+        "frac_closer_to_train_raw": 0.715238,
+        "median_d_to_train_size_matched": 2.121715,
+        "dcr_size_matched_ratio_train_over_test": 0.997397,
+        "frac_closer_to_train_size_matched": 0.502381,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 8400,
+        "median_d_to_train": 1.947599,
+        "median_d_to_test": 2.12765,
+        "dcr_median_ratio_train_over_test": 0.915376,
+        "dcr_pointwise_median_ratio": 0.915697,
+        "frac_closer_to_train_raw": 0.70119,
+        "median_d_to_train_size_matched": 2.134164,
+        "dcr_size_matched_ratio_train_over_test": 1.003061,
+        "frac_closer_to_train_size_matched": 0.500238,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.931413,
+            "macro_f1": 0.865988
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.867647,
+            "macro_f1": 0.864262
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.857047,
+            "macro_f1": 0.646352
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.8399,
+            "macro_f1": 0.665912
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.938152,
+            "macro_f1": 0.859451
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.880261,
+            "macro_f1": 0.859451
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.925346,
+            "macro_f1": 0.895044
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.880573,
+            "macro_f1": 0.864262
+          }
+        }
+      }
+    },
+    "mixed_skewed_ops": {
+      "description": "Synthetic heavy-tailed log-normal + categorical-coded operational telemetry (SLA breach)",
+      "n_total": 2500,
+      "n_train": 1750,
+      "n_test_sealed": 750,
+      "n_features": 14,
+      "n_classes": 2,
+      "train_class_counts": {
+        "0": 1224,
+        "1": 526
+      },
+      "test_class_counts": {
+        "0": 525,
+        "1": 225
+      },
+      "train_only_metadata": {
+        "train_n_samples_fitted": 1750,
+        "pca_fitted_on_train_only": false,
+        "median_threshold_train_only": null
+      },
+      "train_sha256": "74638a6428db36aa19510b6e98c9c111bb78a4e99f15c9230bfdaf476c506000",
+      "test_sha256": "9d9abc273950f50774c9d9aabd3252b07b47aaf3ead6f2552b07c3bfc150c116",
+      "artifact": {
+        "compiled_json_bytes": 4768,
+        "compiled_zlib_bytes": 2061,
+        "artifact_sha256": "4ec2ebb20cbb2176c19f982674fadc838b9e15f3372b40da4007c64ab5f76aa8",
+        "budget_tier_index": 0,
+        "cov_type": "full",
+        "sigfigs": 4,
+        "max_knots": 17,
+        "components_per_class": {
+          "0": 1,
+          "1": 1
+        },
+        "n_discrete_cols": 4,
+        "within_25kb_budget": true
+      },
+      "byte_matching": {
+        "real_full_csv_zlib_bytes": 49698,
+        "real_matched_csv_zlib_bytes": 2033,
+        "next_row_csv_zlib_bytes": 2064,
+        "target_compiled_zlib_bytes": 2061,
+        "matched_n_rows": 64,
+        "full_n_rows": 1750,
+        "row_retention_ratio": 0.0366,
+        "byte_match_ratio": 0.9864,
+        "capped_at_full_train": false,
+        "selected_train_indices_sha256": "a8504a53e3b2a623098b9960b2e1f171c41a571ee95782cf342f9de2bff6827d"
+      },
+      "compression_ratio_real_over_compiled": 24.1135,
+      "dcr_1x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 1750,
+        "median_d_to_train": 1.448512,
+        "median_d_to_test": 1.621395,
+        "dcr_median_ratio_train_over_test": 0.893374,
+        "dcr_pointwise_median_ratio": 0.901216,
+        "frac_closer_to_train_raw": 0.723429,
+        "median_d_to_train_size_matched": 1.597432,
+        "dcr_size_matched_ratio_train_over_test": 0.98522,
+        "frac_closer_to_train_size_matched": 0.531429,
+        "exact_duplicate_rate": 0.0
+      },
+      "dcr_4x": {
+        "diagnostic_not_formal_dp": true,
+        "privacy_disclaimer": "Nearest-neighbor DCR is an empirical memorization diagnostic only; it is NOT a formal differential privacy guarantee.",
+        "n_synth_evaluated": 7000,
+        "median_d_to_train": 1.445889,
+        "median_d_to_test": 1.606535,
+        "dcr_median_ratio_train_over_test": 0.900004,
+        "dcr_pointwise_median_ratio": 0.901126,
+        "frac_closer_to_train_raw": 0.707,
+        "median_d_to_train_size_matched": 1.60023,
+        "dcr_size_matched_ratio_train_over_test": 0.996075,
+        "frac_closer_to_train_size_matched": 0.499571,
+        "exact_duplicate_rate": 0.0
+      },
+      "scores": {
+        "real_full": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.691014,
+            "macro_f1": 0.623993
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.741486,
+            "macro_f1": 0.633881
+          }
+        },
+        "real_matched_bytes": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.657617,
+            "macro_f1": 0.596197
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.68287,
+            "macro_f1": 0.596977
+          }
+        },
+        "compiled_gmm_copula_1x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.697151,
+            "macro_f1": 0.638956
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.73004,
+            "macro_f1": 0.603689
+          }
+        },
+        "compiled_gmm_copula_4x": {
+          "HistGradientBoostingClassifier": {
+            "roc_auc": 0.686332,
+            "macro_f1": 0.626364
+          },
+          "LogisticRegression": {
+            "roc_auc": 0.736356,
+            "macro_f1": 0.610011
+          }
+        }
+      }
+    }
+  }
+}
