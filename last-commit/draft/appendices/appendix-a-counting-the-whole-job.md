@@ -1,5 +1,3 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; regenerate/verify after all 21 chapters freeze. -->
-
 # Appendix A: Counting the Whole Job {.unnumbered}
 
 This appendix collects the counting worksheets from Chapters 3 and 10 in printable form. Templates appear here once so chapters excerpt them. Each sheet covers one declared class of work over one declared window, from intake through the end of the observation window.
@@ -9,8 +7,6 @@ In every blank cell, `unknown` paired with the record that would fill it is alwa
 ## A.1 Autonomy Scorecard (Blank) {.unnumbered}
 
 Fill out Table A-1 before claiming a rung or reporting a speedup (Chapter 3). In column 3, record a dated value with its source, or `unknown` plus the missing record.
-
-<!-- Post-freeze check: Table 3-1 in the Chapter 3 plan combines rung, floor h, and ceiling in row 12 and places the four retained authorities in row 11. Confirm parity once Chapter 3 freezes. -->
 
 Table: Table A-1. Blank autonomy scorecard for one class of work and window (aligned with Table 3-1).
 
@@ -46,6 +42,8 @@ Table: Table A-2. Five companions required beside any completion claim.
 | Later failures | Prevents counting releases that fail after shipping | Post-release follow-up for each release, gaps marked `unknown` | [ ] |
 
 Compile every companion at the whole-order level (Chapter 3). Counting leaves as orders inflates the denominator and hides parent orders stalled on one failing leaf.
+
+**Worked five-companions example (illustrative).** Suppose a service team reports that agents completed 28 of 30 routine bugfix orders without hand-typed code between April 1 and April 14, 2026. Paired with all five companions, the auditable statement reads: **Coverage:** 30 of 38 arriving bugfix orders admitted to the frozen roster (8 out of scope). **Declined orders:** 3 of 30 declined before dispatch by the product owner for ambiguous specs. **Excluded risk classes:** authentication migrations and billing-ledger writes excluded by pre-routing rule. **Operating labor:** 14.5 human hours across contract writing, stop triage, and gate upkeep. **Later failures:** 2 reverts and 1 rework inside the 14-day observation window, leaving 24 of 30 validated, 1 pending, and 0 unjudged.
 
 ## A.3 Four Meanings of "Completed" {.unnumbered}
 
@@ -84,14 +82,14 @@ Table: Table A-4. Cohort record, part 1: pre-routing declaration (blank).
 
 Table: Table A-5. Cohort record, part 2: disposition log filled after routing (blank).
 
-| Order ID | Tier (req. / served) | Attempts, tokens | Escalation | Judge, sample | Disposition | Close date |
-| ----------- | ---------------- | --------------- | -------------- | --------------- | ---------------- | ------------- |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+| Order ID | Tier (req / srv) | Attempts & tokens | Escalation & judge | Disposition (UTC close) |
+| ----------- | ---------------- | ----------------- | ------------------ | ----------------------- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
-Keep one row per parent order and add blank rows as needed. Under `Tier (req. / served)`, record both requested and observed served models (summarized by tier in reports), writing `unknown` if logs record only requests. Under `Escalation`, pair each tier move with its failing check receipt. Under `Disposition`, enter one value: `validated`, `reverted`, `reworked`, `declined`, `abandoned`, `unjudged`, or `pending`. Keep `unjudged` apart from failures and abandonments, keep `pending` open until window and incident trace close, and join human attention logs by `Order ID`.
+Keep one row per parent order and add blank rows as needed. Under `Tier (req / srv)`, record both requested and observed served models (summarized by tier in reports), writing `unknown` if logs capture only requests. Under `Attempts & tokens`, record total attempts and measured token usage against the hard budget. Under `Escalation & judge`, pair any tier escalation with its failing check receipt and note whether the order entered the independent verification sample. Under `Disposition (UTC close)`, record one value (`validated`, `reverted`, `reworked`, `declined`, `abandoned`, `unjudged`, or `pending`) plus its UTC close date, keeping `unjudged` apart from failures and joining human attention logs by `Order ID`.
 
 ## A.5 Leverage Worksheet {.unnumbered}
 
@@ -117,18 +115,18 @@ Check three caveats before interpreting the result.
 
 ## A.6 Sentences That Fail the Multiplier Rule (Examples of Invalid Claims) {.unnumbered}
 
-> **Notice: invalid examples only.** *Every sentence in the left column is an example of an invalid claim, not a claim made by this book.*
+> **Notice: invalid examples only.** *Every sentence in the left column is an example of an invalid claim, not a claim made by this book. Every filled example in the right column is illustrative only.*
 
-Table A-7 maps five failure patterns to the rule or companion broken and shows a valid reportable template for each.
+Table A-7 maps five failure patterns to the rule or companion broken and pairs each reportable template with a concrete filled illustrative example.
 
-Table: Table A-7. Invalid claim examples and valid reportable templates.
+Table: Table A-7. Invalid claim examples, broken rules, and valid templates with concrete illustrative examples.
 
-| Invalid claim (example only) | Rule or companion broken | Valid reportable template |
-| ----------------------------- | ----------------------------- | ------------------------------------------ |
-| "Agents tripled output because merged pull requests tripled." | Multiplier rule and numerator. Counts merged activity, not validated outcomes, and omits attention, baseline, class, window, and judge. | "On [class] during [dates], validated parent outcomes per attention hour moved from [N0 / H0] to [N1 / H1], judged by [judge], [W]-day window." |
-| "New checks halved task time and an agent halved it again, a fourfold gain." | Multiplier rule (overlapping gains). Multiplies reductions that may save the same minutes, with no joint baseline, class, window, or judge. | "Together on [class] during [dates], both changes moved attention per validated order from [T] to [A] hours, judged by [judge]." |
-| "Our fleet ran 100% autonomously after leads sent hard work to staff." | Five companions and cohort rule. Bare percentage omits coverage, declines, excluded risks, operating labor, and later failures, and filters intake. | "On [class], [dates], [V] of [R] pre-routed orders were validated without hand-typed code: [C] of [arrived] covered, [D] declined, [E] excluded, [L] labor hours, [F] later failures, [P] pending." |
-| "Every subtask exited with passing checks, so the batch is completed." | Four meanings of "completed" and parent-order rule. Equates leaf exits and checks with validated parent orders, lacking window, trace, and judge check. | "On [dates], [X] of [Y] leaves across [R] pre-routed orders passed named checks. Order outcomes stay pending until the [W]-day window and incident trace close." |
-| "A benchmark search hit 1Mx speedup, so our team ships at 1Mx leverage." | Peak versus average (validation bound). Treats a machine-checkable peak as a job-wide average, ignoring *h*, *o*, and uncheckable work. | "On [search class], [dates], one run screened [K] candidates per attention hour vs. [baseline], judged by [evaluator]. Whole-job leverage on [broader class] is [T / A or unknown]." |
+| Invalid claim (example only) | Rule or companion broken | Valid template and concrete illustrative example |
+| ----------------------------- | ----------------------------- | -------------------------------------------------- |
+| "Agents tripled output because merged pull requests tripled." | Multiplier rule and numerator. Counts merged activity rather than validated outcomes, and omits attention, baseline, class, window, and judge. | **Template:** "On [class] during [dates], validated parent outcomes per attention hour moved from [N0 / H0] to [N1 / H1], judged by [judge], [W]-day window." **Example:** "On schema-migration orders from April 1 to April 30, 2026, validated parent outcomes per attention hour moved from 12 / 48 h to 20 / 40 h, judged by protected replay oracle and release lead, 14-day window." |
+| "New checks halved task time and an agent halved it again, a fourfold gain." | Multiplier rule (overlapping gains). Multiplies reductions that may save the same minutes, with no joint baseline, class, window, or judge. | **Template:** "Together on [class] during [dates], both changes moved attention per validated order from [T] to [A] hours, judged by [judge]." **Example:** "Together on API-endpoint orders from May 1 to May 31, 2026, static lint and worker delegation moved attention per validated order from 4.0 to 2.6 hours, judged by independent verifier." |
+| "Our fleet ran 100% autonomously after leads sent hard work to staff." | Five companions and cohort rule. Bare percentage omits coverage, declines, excluded risks, operating labor, and later failures, and filters intake. | **Template:** "On [class], [dates], [V] of [R] pre-routed orders were validated without hand-typed code: [C] of [arrived] covered, [D] declined, [E] excluded, [L] labor hours, [F] later failures, [P] pending." **Example:** "On parser bugfixes, June 1 to June 14, 2026, 22 of 25 pre-routed orders were validated without hand-typed code: 25 of 31 arriving covered, 2 declined, auth edits excluded, 11.0 labor hours, 1 later revert, 0 pending." |
+| "Every subtask exited with passing checks, so the batch is completed." | Four meanings of "completed" and parent-order rule. Equates leaf exits and checks with validated parent orders, lacking window, trace, and judge check. | **Template:** "On [dates], [X] of [Y] leaves across [R] pre-routed orders passed named checks. Order outcomes stay pending until the [W]-day window and incident trace close." **Example:** "On July 15, 2026, 19 of 21 leaves across 3 pre-routed export orders passed visible and oracle checks. Order outcomes stay pending until the 14-night window and incident trace close." |
+| "A benchmark search hit 1Mx speedup, so our team ships at 1Mx leverage." | Peak versus average (validation bound). Treats a machine-checkable peak as a job-wide average, ignoring *h*, *o*, and uncheckable work. | **Template:** "On [search class], [dates], one run screened [K] candidates per attention hour vs. [baseline], judged by [evaluator]. Whole-job leverage on [broader class] is [T / A or unknown]." **Example:** "On rule-search orders, August 4, 2026, one run screened 4,000 candidates per attention hour vs. 40 manual variants, judged by sealed replay. Whole-job leverage across all service orders is unknown (attention log missing)." |
 
 Keep every bracketed slot when reporting from column 3. Replace any missing record with `unknown` and name the record needed.

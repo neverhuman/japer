@@ -1,6 +1,6 @@
 ## What Is Agentic Engineering? {#sec-1-3}
 
-Clear practice starts with exact terms, because grouping every AI habit under one label hides where verification and ownership live. <!-- index: agentic engineering -->
+Clear practice starts with exact terms. Grouping every AI habit under one label hides where verification and ownership live. <!-- index: agentic engineering -->
 
 ### Agentic Engineering Defined {#sec-1-3-1}
 
@@ -8,7 +8,7 @@ Two definitions anchor this book. First, *agentic engineering*{.def} is the disc
 
 ### Agent = Model + Harness {#sec-1-3-2}
 
-Equating an agent with its model hides the half you control directly. An *agent*{.def} is a model plus a harness. <!-- spine --> Meanwhile, a *harness*{.def} means everything around the model that decides what it sees, what it may do, when it stops, and what counts as done. <!-- spine --> Two linting workers sharing identical weights perform differently when one uses a sandboxed branch, schema validators, and a read-only token while the other holds unrestricted shell access. Like a CNC spindle inside fixtures and interlocks, reliability depends on the enclosure. <!-- index: agent; harness -->
+Equating an agent with its model hides the half you control directly. An *agent*{.def} is a model plus a harness. <!-- spine --> Meanwhile, a *harness*{.def} means everything around the model that decides what it sees, what it may do, when it stops, and what counts as done. <!-- spine --> Two linting workers sharing identical weights diverge at once when one runs inside a sandboxed branch with schema validators and a read-only token while the other holds unrestricted shell access. Like a CNC spindle mounted inside fixtures and interlocks, dependable output rests on the enclosure around the model. <!-- index: agent; harness -->
 
 ### The Agentic Engineering Lifecycle, in One Paragraph {#sec-1-3-3}
 
@@ -16,7 +16,9 @@ Six ordered stages organize delegated work by the inspectable artifact each leav
 
 ### A Taxonomy: Autocomplete, Assisted Coding, Vibe Coding, Agentic Engineering, AI Engineering {#sec-1-3-4}
 
-Sorting adjacent practices by mechanism stops casual rebranding. On February 2, 2025, Andrej Karpathy popularized *vibe coding* for exploratory prompting checked informally [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b --> On February 4, 2026, he proposed and popularized *agentic engineering* for disciplined agent work, joining earlier 2025 uses [@karpathy2026-agentic-eng] [VERIFY]. <!-- X-26 --> Gene Kim and Steve Yegge used *vibe coding* for a 320-page book on October 21, 2025, arguing for structured production workflows [@kim2025-vibecoding]. <!-- M-04 spine --> Under the wider umbrella sits Chip Huyen's 534-page *AI Engineering*, released digitally December 4, 2024, and in print January 2025, surveying foundation-model applications, a role named earlier by others [@huyen2025-ai-engineering]. <!-- M-05 spine --> Editor categories blur as tools add loops, yet loop closure and verification owner stay durable lines. Figure 1-3 maps that progression inside the wider field. Table 1-1 pairs each practice with its output unit, linking W-17's "Leave the queue alone" straight to the harness. <!-- spine --> <!-- index: autocomplete; assisted coding; vibe coding; AI engineering -->
+Sorting neighboring practices by mechanism stops casual rebranding. On February 2, 2025, Andrej Karpathy popularized *vibe coding* for exploratory prompting checked informally [@karpathy2025-vibecoding]. <!-- L-68b --> On February 4, 2026, he proposed and popularized *agentic engineering* for disciplined agent work, joining earlier 2025 uses [@karpathy2026-agentic-eng]. <!-- X-26 --> Gene Kim and Steve Yegge applied *vibe coding* to structured production workflows in their October 2025 book [@kim2025-vibecoding]. <!-- M-04 spine --> Under the wider umbrella sits Chip Huyen's *AI Engineering* (2025), surveying foundation-model applications, a role named earlier by others [@huyen2025-ai-engineering]. <!-- M-05 spine -->
+
+Editor categories blur as tools add loops, yet loop closure and verification owner stay durable lines. Figure 1-3 maps that progression inside the wider field. Table 1-1 pairs each practice with its output unit, tying W-17's "Leave the queue alone" straight to the harness. <!-- spine --> <!-- index: autocomplete; assisted coding; vibe coding; AI engineering -->
 
 ![Figure 1-3. Conceptual taxonomy of autocomplete, assisted coding, vibe coding, and agentic engineering inside the wider field of AI engineering. <!-- spine -->](../figures/ch01/fig-01-3-taxonomy-of-practices.svg){#fig-1-3 alt="A conceptual diagram framed inside a large shaded dashed rectangle labeled AI engineering, the wider field of building applications with foundation models. Horizontal arrow reads action scope from tokens to lifecycle and vertical arrow reads structured verification rigor, with no numeric scales. Four cards appear inside with distinct borders: Autocomplete with a dotted border at lower left, Assisted coding with a dashed border slightly higher and right, Vibe coding with a dash-dot border farther right but lower on verification rigor, and Agentic engineering with a dark solid bold border at upper right. A small inset box at top left states Agent equals model plus harness. A solid bottom bar states that agentic engineering never means zero human accountability."}
 

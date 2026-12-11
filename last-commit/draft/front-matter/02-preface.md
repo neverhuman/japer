@@ -1,5 +1,3 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; verify and freeze after all 21 chapters freeze. -->
-
 # Preface {.unnumbered}
 
 ## How This Book Came to Be {#pref-p1}
@@ -8,19 +6,19 @@
 
 ## What This Book Isn't {#pref-p2}
 
-Start with what you won't find in these pages. This book isn't a tutorial for any coding tool, model tier, or commercial product, because tools turn over faster than print cycles. Specific products appear only inside dated boxes when a concrete detail earns its space. It isn't a prompt collection either, so you won't find reusable wording to coax cleaner diffs from a chat window. Nor is it an introduction to coding with agents, because you have already begun.
+Start with what you won't find in these pages. This book isn't a tutorial for any coding tool, model tier, or commercial product, since tools turn over faster than print cycles. Specific products appear only inside dated boxes when a concrete detail earns its space. It isn't a prompt collection either, so you won't find reusable wording to coax cleaner diffs from a chat window. Nor is it an introduction to coding with agents, since you have already begun.
 
 This book isn't a forecast of job losses or an industry manifesto. It states ambitious technical positions, then binds each one to current evidence and an explicit test. It isn't a product manual for my reference stack, shown in dated boxes as a worked example with gaps beside wins. You can apply every principle here without adopting any piece of that stack.
 
-Finally, this book isn't legal advice, because Chapters 19 and 20 examine unsettled questions of liability and ownership that await counsel review before publication. It isn't finished at print time either, since its Gap Ledger tracks 20 open problems closed by evidence, with updates planned outside the bound book.
+Finally, this book isn't legal advice. Chapters 19 and 20 offer engineering governance frameworks for provenance, containment, and asset inventories rather than legal opinions, and every team should review jurisdictional liability, licensing, and ownership questions with qualified counsel. This book isn't finished at print time either. Its Gap Ledger tracks 20 open problems closed by evidence, with updates maintained in the companion repository outside the bound edition.
 
 ## What This Book Is About {#pref-p3}
 
-Code generation became cheap, so typing stopped being the main bottleneck. Specifying outcomes, verifying behavior without line-by-line reading, and answering for releases took its place. Here, *the last commit* marks a shift in authorship, not the end of human responsibility, because a person still commits the organization to every production change.
+Code generation became cheap, so typing stopped being the main bottleneck. Specifying outcomes, verifying behavior without line-by-line reading, and answering for releases took its place. Here, *the last commit* marks a shift in authorship rather than the end of human responsibility, since a person still commits the organization to every production change.
 
 The discipline follows a six-stage lifecycle: Intent, Planning, Execution, Verification, Integration, and Learning. Intent turns a request into a bounded contract with acceptance checks, and Planning splits that contract into dependency-ordered work orders. Execution runs one worker, or a fleet, inside a constrained harness to return a change and a trace, while Verification applies an independent check to judge the outcome. Integration ships an accepted change with a rehearsed way back, and Learning retains evals, traces, sharper standards, or updated models for later cycles. When a check fails, work loops back to Execution. Impossible objectives return to Intent, and defects discovered after release reopen whichever stage missed them. All six stages sit on one substrate, the canonical codebase, above six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy.
 
-Two theses anchor the argument, and neither prints as settled fact. As an author hypothesis (T-10, a peak and not a job-wide average), a million-fold peak in *leverage* (validated outcomes per hour of human attention, against a baseline) is reachable on searchable, machine-checkable work. The central diagnosis (T-01, another thesis) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound, treats each tenfold step as a model until measured, and charts the subtitle's arc from first agent to autonomous fleet [DECISION: D-26].
+Two theses anchor the argument, and neither prints as settled fact. As an author hypothesis (T-10, a peak and not a job-wide average), a million-fold peak in *leverage* (validated outcomes per hour of human attention, against a baseline) is reachable on searchable, machine-checkable work. The central diagnosis (T-01, another thesis) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound, treats each tenfold step as a model until measured, and charts the subtitle's arc from first agent to autonomous fleet.
 
 One stance governs the book: verification first, meaning autonomy stops where independent checks stop. Two tests filter every chapter. Would an idea hold if every tool changed tomorrow? Can you count a whole job with it on your own team?
 
@@ -36,7 +34,7 @@ Adjacent specialists are served as well. Machine learning engineers can focus on
 
 This book assumes two prerequisites. First, you have shipped production software and operated what you shipped, so you understand version control, automated builds, code review, staged releases, rollbacks, and the gap between a green suite and a healthy service. The chapters build on those operational habits instead of teaching them.
 
-Second, you have used a coding agent daily for a month. You already know how agents inspect repositories, call tools, propose edits, and sometimes claim completion before meeting the intended goal. You need no background in model training or compiler design, because each chapter introduces the model mechanics required for its decisions.
+Second, you have used a coding agent daily for a month. You already know how agents inspect repositories, call tools, propose edits, and sometimes claim completion before meeting the intended goal. You need no background in model training or compiler design, since each chapter introduces the model mechanics required for its decisions.
 
 ## What You'll Learn and Be Able to Do {#pref-p6}
 
@@ -50,7 +48,7 @@ Every chapter targets a capability you can apply at work immediately. After read
 - Leave one worker alone for a truthful stop and route a fleet from the cheapest capable tier with an auditable count (Chapters 9 and 10).
 - Build verification gates that catch behavioral defects behind green visible checks and decide what exits line-by-line human reading (Chapter 11).
 - Evaluate code platforms for agent-paced integration and ship changes with release digests, observation windows, and rehearsed rollbacks (Chapter 12).
-- Turn traces into evals, assess tuning a 30–100B specialist coder, and judge search controls, single-shot claims, and voice loops (Chapters 13 through 18).
+- Turn traces into evals, assess tuning a 30 to 100 billion parameter specialist coder, and judge search controls, single-shot claims, and voice loops (Chapters 13 through 18).
 - Write an agent threat model with scoped identities, run a Dynamic IP regeneration drill, and plan a team pilot (Chapters 19 through 21).
 
 ## Navigating This Book {#pref-p7}
@@ -59,28 +57,37 @@ Twenty-one chapters span four parts, plus five appendices covering scorecards, t
 
 Part I (Chapters 1 to 5) sets out definitions, the lifecycle, whole-job counting, the diagnosis, and 12 principles. Part II (Chapters 6 to 14) is the heart of the book. It opens on the canonical codebase substrate (Chapter 6) and walks each stage in order, with two chapters each on Execution and Learning. Part III (Chapters 15 to 18) adds invention loops, single-shot solvers, and voice without adding stages. Part IV (Chapters 19 to 21) closes on security, Dynamic IP, and organizational adoption.
 
-Table P-1 lists four reading paths by role. Security and legal partners can start with Chapters 1, 19, and 20, while Chapter 3 maps a sequence by rung.
+Table P-1 lists five reading paths by goal and role. Security and legal partners can start with Chapters 1, 19, and 20, while Chapter 3 maps a sequence by rung.
 
-Table P-1. Suggested reading paths by role.
+Table: Table P-1. Suggested reading paths by goal and role.
 
-| Reader role | Chapters |
-| ------------------------ | --------------------------- |
+| Reading path | Chapters |
+| ------------------------------ | --------------------------- |
+| Whole argument (seven chapters) | 1, 2, 3, 4, 10, 11, and 20 |
 | Engineer starting Monday | 2, 3, 6, 7, 8, 9, and 11 |
 | Platform lead | 2, 5, 6, 10, 11, 12, and 19 |
 | Engineering leader | 1, 3, 4, 10, 20, and 21 |
 | ML or research engineer | 2, 4, 13, 14, 15, and 17 |
 
-Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts, never evidence, and ships as a runnable Python reference lab (`companion/w17-lab/`) documented in Appendix E. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, dated `Empirical Pilot (Pre-Registered, Dec 11, 2026).` exhibits report reproducible public pilots archived in Appendix C alongside still-open production gates, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts rather than evidence. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, dated `Empirical Pilot (Pre-Registered, Dec 11, 2026).` exhibits report reproducible public pilots alongside open production gates, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+
+**Companion Repository and Errata.** The companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendix E), the pre-registered public pilot harnesses and results ledger (`experiments/`, summarized in Appendix C), blank counting sheets and templates from Appendices A and B, and the live Gap Ledger and errata log. Runnable teaching code and public pilots stay separated from still-open production, hardware, and legal gates.
 
 ## How This Book Was Made {#pref-p8}
 
-A book on agentic engineering owes readers a candid record of its production (D-16). This manuscript uses a role-separated, multi-agent workflow modeled on the lifecycle it teaches. Separate roles plan budgets, build evidence packs from the ledger, draft one section file against frozen outline contracts, check continuity, and edit mechanics. The drafter of a unit never verifies that unit.
+A book on agentic engineering owes readers a candid record of its production. This manuscript uses a role-separated, multi-agent workflow modeled on the lifecycle it teaches. Separate roles plan budgets, assemble pinned evidence packs, draft individual section files against frozen outline contracts, audit cross-chapter continuity, and edit prose mechanics. No drafter verifies its own unit.
 
-Each draft undergoes cross-family blind verification in a clean context, using a different model family where available. The verifier inspects prose against governing docs, brief, and ledger without rewriting text, logging defects by section and sentence for bounded repair rounds.
+Each drafted chapter undergoes cross-family blind verification in a clean context, using a separate model family where available. Verifiers inspect prose against governing rules, outline contracts, and primary sources without rewriting text, logging defects for bounded repair rounds. Deterministic checks enforce structure, word budgets, citation integrity, sanitization, and figure standards, while final ownership and publication approval stay human. Table P-2 summarizes the production record.
 
-Assembled chapters pass a deterministic automated gate (`L01–L22`) testing length, budgets, anchors, style targets, banned terms, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, repetition, trace-to-number agreement, and cadence patterns. Working drafts attach hidden trace IDs to factual sentences, linked to pinned primary sources that researchers re-verify and stripped at build time. Unrun measurements stay behind explicit tokens.
+Table: Table P-2. Production summary for *The Last Commit*.
 
-Final ownership stays human, with holds after Waves 1, 3, and 6 (any skipped hold logged as skipped, never passed) plus specialist and counsel reviews before print. Chapter counts drafted by agents and participating model families will come from the frozen chapter records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. Verifier catch totals, re-verified source counts, hold outcomes, and human edits will match the colophon from those records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. I take sole accountability for Chapters 1 and 21, every Thesis box, every My Advice box, and the finished book [AUTHOR: approve].
+| Dimension | Production record |
+| ------------------------ | --------------------------------------------------------------- |
+| Chapters and exhibits | 21 chapters across four parts, five appendices, and 77 print-checked vector figures |
+| Drafting and review split | Role-separated multi-agent drafting paired with cross-family blind verification. No drafter verifies its own unit |
+| Verification posture | Automated checks on structure, budgets, citations, and sanitization, plus primary-source re-verification and open `[EXPERIMENT NOT RUN]` markers |
+| Human ownership | Author holds sole accountability for Chapters 1 and 21, every Thesis and My Advice box, and final print approval |
+| Print edition | December 2026, 7.00 × 10.00 in Amazon KDP paperback |
 
 ## Conventions Used in This Book {#pref-p9}
 
@@ -88,7 +95,7 @@ Final ownership stays human, with holds after Waves 1, 3, and 6 (any skipped hol
 
 **Dated exhibits and boxes.** Tools, model snapshots, and reference-stack inspections appear inside dated exhibits and boxes showing the revision or date read. Each `The Lab (constructed).` box uses present tense, unnamed roles, and illustrative numbers, supplying no evidence about a real fleet. Each `Thesis` box states a first-person claim, current evidence, and its settling test, and never reads as fact outside it.
 
-**Gaps, markers, and styling.** Identifiers `GAP-01` to `GAP-20` tie each chapter's Open Problems closer to Appendix D. The marker `[EXPERIMENT NOT RUN]` flags an Appendix C protocol awaiting a run, beside `[AUTHOR]`, `[COUNSEL]`, and `[VERIFY]`. Inline `monospace` denotes commands, paths, identifiers such as `export_attempt_id`, and tokens, while *italics* introduce defined terms and titles.
+**Gaps, markers, and styling.** Identifiers `GAP-01` to `GAP-20` tie each chapter's Open Problems closer to Appendix D. The marker `[EXPERIMENT NOT RUN]` flags an Appendix C protocol whose production, hardware, or external gate remains open. Inline `monospace` denotes commands, paths, and identifiers such as `export_attempt_id`, while *italics* introduce defined terms and book titles.
 
 ## Acknowledgments {#pref-p10}
 

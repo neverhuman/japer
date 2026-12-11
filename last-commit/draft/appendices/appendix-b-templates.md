@@ -1,5 +1,3 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; regenerate/verify after all 21 chapters freeze. -->
-
 # Appendix B: Templates {.unnumbered}
 
 Every template in this book is printed in full once here, and individual chapters excerpt the lines they need. Each example column uses the constructed Lab order W-17, so every sample entry is illustrative, uses brace placeholders where no fixed fact sets an identifier or amount, and is not evidence.
@@ -54,6 +52,22 @@ Table: Table B-3. Work order template: one outcome, owner, writer per path, and 
 | Escalation target | Next tier or human role | One tier up, or human if declined |
 | Rollback note | Discard incomplete work | Drop unmerged leaf branch |
 
+## B.3b Plan Review Checklist {.unnumbered}
+
+Run this semantic checklist after static plan lint passes and before dispatching workers (Chapter 8, Section 8.8.2). Return defective plans to the planner instead of hand-patching one leaf.
+
+Table: Table B-3b. Plan review checklist template (Chapter 8).
+
+| Check | Question answered before sign-off | Example line (The Lab, constructed: W-17) |
+| ------------------------ | ------------------------------------------ | ----------------------------------------- |
+| Contract coverage | Does every contract line map to an owned leaf? | All three W-17 obligations and CSV parity covered across seven leaves |
+| Cross-leaf units and clocks | Are time zones, units, and formats explicit across edges? | Rejected draft 3 for treating customer deadlines as UTC without zone conversion |
+| Hidden shared state | Could parallel leaves collide on a table, queue, or flag? | Queue strictly read-only. Notification ledger owned by one leaf |
+| Base-failing checks | Would each declared leaf check fail on unmodified base code? | Confirmed each of seven checks fails on base commit {base SHA} |
+| Unchanged surfaces | Are non-goals and protected files excluded from write scopes? | Legacy CSV generator paths blocked by write scope and parity check |
+| Tier and escalation clarity | Do non-small leaves state a rationale, and did planner avoid guessing? | Six leaves on small tier, integration leaf on mid tier with written rationale |
+| Sign-off and rollback | Who approves dispatch, and where does integration revert? | Fleet operator sign-off, {YYYY-MM-DD} UTC. Drop unmerged integration branch |
+
 ## B.4 Context Manifest {.unnumbered}
 
 Table: Table B-4. Context manifest template pinning what one worker run saw (Chapter 9).
@@ -68,6 +82,22 @@ Table: Table B-4. Context manifest template pinning what one worker run saw (Cha
 | Tool grants attached | Tools and B.2 grant ID | Read, edit leaf, run tests, grant {id} |
 | Token budget cap | Context and turn ceiling | {cap} tokens max (none printed) |
 | Manifest digest | Hash of serialized list | sha256:{digest} (never hand-typed) |
+
+## B.4b Handoff Note {.unnumbered}
+
+Save one compact handoff note whenever an attempt stops, crashes, or escalates so a restarted or replacement worker resumes from settled evidence rather than dead transcripts (Chapter 9, Section 9.9.2).
+
+Table: Table B-4b. Handoff note template for restart, escalation, and replacement recovery (Chapter 9).
+
+| Field | Guidance / blank entry | Example line (The Lab, constructed: W-17) |
+| ------------------------ | ------------------------------------------ | ----------------------------------------- |
+| Leaf and attempt ID | Order/leaf ID, prior and next attempt | W-17 predictor leaf, attempt 1 to attempt 2 |
+| Stop reason and grant status | Declared stop or crash, old grant revoked | Host process killed mid-task. Grant {id-1} revoked |
+| Last failing command | Exact command that failed or halted | `pytest tests/test_predictor.py -q` |
+| Bounded output tail | Last 30 to 80 lines of command output | 42-line assertion tail on customer-zone cutoff check |
+| Uncertain external receipts | Unconfirmed side effects and settlement | Notification-ledger draft marked uncertain and reconciled before retry |
+| Preserved state | Accepted files or commit kept intact | Clean base {base SHA} plus verified diff on `service/predictor.py` |
+| Next worker instruction | Concrete next step and fresh B.2 grant | Read handoff first under fresh grant {id-2}, finish cutoff fix, re-run checks |
 
 ## B.5 Verification Receipt {.unnumbered}
 
@@ -84,6 +114,22 @@ Table: Table B-5. Verification receipt template issued by an isolated verifier (
 | Environment pin | Image, runtime, clock pin | Image sha256:{digest}, UTC clock |
 | Issuer identity | Isolated verifier ID | Pinned verifier {id}, not worker |
 | Timestamp UTC | Completion time, UTC | {YYYY-MM-DD HH:MM UTC} |
+
+## B.5b Merge Witness {.unnumbered}
+
+Emit one stored merge witness per candidate revision to turn isolated receipts into a single deterministic merge decision under hard caps (Chapter 11, Section 11.5).
+
+Table: Table B-5b. Merge witness template (Chapter 11, see Figure 11-4).
+
+| Field | Guidance / blank entry | Example line (The Lab, constructed: W-17) |
+| ------------------------ | ------------------------------------------ | ----------------------------------------- |
+| Witness ID | Unique stored witness record ID | Witness {id} |
+| Target head / candidate SHA | Exact base head and candidate revision | Head {base SHA} / candidate {candidate SHA} |
+| Receipts evaluated | Pinned B.5 receipt IDs and verdicts | Audit pass, visible suite pass, protected oracle `fail` |
+| Posture score (non-gating) | Reported quality posture, never a vote | Static audit 88 of 100 (informational only) |
+| Hard caps triggered | Any non-compensable rule breached | Required protected-oracle receipt failed |
+| Closed decision | `pass`, `review`, `block`, `ratchet_fail`, or `release_fail` | `block` (routed back to Execution) |
+| Authorized issuer and time | Verifier or human role, UTC timestamp | Pinned merge gate {id}, {YYYY-MM-DD HH:MM UTC} |
 
 ## B.6 Release Record {.unnumbered}
 
@@ -116,36 +162,38 @@ Table: Table B-7. Compatibility matrix row template, one row per surface (Chapte
 
 ## B.8 Campaign Card {.unnumbered}
 
-Serves Chapters 15 to 16 (provisional pending Ch 16 freeze, when row order reconciles with Section 16.2). Exactly nine data rows.
+Serves Chapters 15 and 16 in the exact nine-field order established in Section 16.2 (Table 16-1).
 
-Table: Table B-8. Nine-row campaign card template (Chapters 15 to 16).
+Table: Table B-8. Nine-row campaign card template (Chapters 15 and 16).
 
 | Field | Guidance / blank entry | Example line (The Lab, constructed: W-17) |
 | ------------------------ | --------------------------- | ------------------------------ |
-| Campaign name, date, owner | ID, date UTC, owner role | W-17 rule search, {date UTC}, platform lead |
-| Objective and fixed metric | Target, unit, frozen metric | Warning accuracy (unchanged tuple rule) |
-| Fixed evaluator, game-check | Oracle, tier (screen, report, physical), exploit check | Protected replay (screen), revision check |
-| Equal-budget control | Unsearched baseline, same cap | Baseline W-17 rule, equal budget |
-| Search budget, stopping rule | Max evals, unit, halt rule | {N} evals (unset), stop at cap or stall |
-| Starting state / seed pin | Base SHA, method, seed pin | Gated rule {base SHA}, seeds {id} |
-| Result versus control | Denominator, interval, null or negative outcome rule | Illustrative (not evidence). Blank if uncleared |
-| Independent confirmation and artifacts | Replay receipt, provenance, artifact links | Search record {id}, replay pending |
-| Disposition, failures, limits | Keep, hold, or discard, failures, limits | Hold. One candidate gamed evaluator, discarded |
+| 1. Objective and chooser | Goal, unit, and accountable requester | Product owner: warn once per late-risk tuple before 10:00 UTC, queue read-only |
+| 2. Evaluator and tier | Frozen oracle, tier (screen, report, physical), exploit check | Held-out nightly replay (screen tier), post-export leakage check |
+| 3. Algorithm and structure | Search loop, starting state, seed pin | Rule search over warning triggers from gated {base SHA}, seeds {id} |
+| 4. Budget and compute | Evaluation cap, unit, stopping rule | 40 candidate triggers max, halt on cap or stall |
+| 5. Equal-budget control | Unsearched or random baseline at identical budget | Random trigger search capped at 40 candidates |
+| 6. Result and interval | Denominator, interval, null or negative outcome rule | Illustrative (not evidence). Blank if uncleared, baseline kept on null |
+| 7. Failures and discards | Count and causes of rejected or gaming candidates | 1 candidate read post-export timestamp, discarded and evaluator repaired |
+| 8. Status and boundary | Keep, hold, or discard, tier ceiling, scope limits | Screen-qualified hold awaiting release gate, not production tested |
+| 9. Rights and provenance | Source licenses, lineage links, open clearances | Internal synthetic telemetry under read-only grant, constructed |
 
-## B.9 Asset and Rights Inventory [COUNSEL] {.unnumbered}
+## B.9 Asset and Rights Inventory {.unnumbered}
 
-Serves Chapter 20. Legal rows require review by qualified counsel across relevant jurisdictions [COUNSEL].
+<!-- COUNSEL -->
 
-Table: Table B-9. Asset and rights inventory template [COUNSEL] (Chapter 20).
+*Legal-scope note (Chapter 20).* This template is an engineering governance inventory for tracking provenance, lineage, and permissions across generated assets. It is not legal advice. Every team should have qualified counsel review authorship, training-data, model-terms, confidentiality, and transfer rights across applicable jurisdictions before relying on an inventory for external reuse or distribution.
+
+Table: Table B-9. Asset and rights inventory template (Chapter 20).
 
 | Field | Guidance / blank entry | Example line (The Lab, constructed: W-17) |
 | ------------------------ | --------------------------- | ------------------------------ |
 | Inventory ID | ID in the asset stack | INV-W17-{n} (on lineage graph) |
 | Asset / generator description | Class, version, rebuild role | W-17 generator (contract, oracle, rules, evals) |
 | Source inputs, license, provenance | Origin, license, trace ID | Internal maps, third-party data grant {id} |
-| Human authorship and contribution [COUNSEL] | Roles, decisions, review trail | Product owner wrote contract and "once" [COUNSEL] |
-| Third-party / training-data / model terms [COUNSEL] | License, retention, output rights | Checkpoint data grant pending check [COUNSEL] |
-| Confidentiality / trade-secret class [COUNSEL] | Access tier, secrecy controls | Restricted internal. Oracle isolated [COUNSEL] |
+| Human authorship and contribution | Roles, decisions, review trail (counsel review required) | Product owner wrote contract and "once" |
+| Third-party, training-data, and model terms | License, retention, output rights (counsel review required) | Checkpoint data grant pending legal sign-off |
+| Confidentiality and trade-secret class | Access tier, secrecy controls (counsel review required) | Restricted internal. Oracle isolated |
 | Authority grants to regenerate | B.2 grant IDs for rebuild | Source read, clean build, verifier grants |
 | Last regeneration drill date | Date UTC, report, or not run | {date UTC}, deadline changed, grant cut (constructed) |
-| Accountable owner | Role answering for rights | Product owner (counsel on flagged rows) |
+| Accountable owner | Role answering for rights | Product owner (counsel on legal rows) |

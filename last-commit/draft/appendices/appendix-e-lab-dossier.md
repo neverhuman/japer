@@ -1,10 +1,8 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; regenerate/verify after all 21 chapters freeze. Rebuild: python3 tools/build_appendix_e.py --git-ref 40a534e -->
-
 # Appendix E: The Lab Dossier {#app-e}
 
-> **The Lab (constructed).** Contract W-17 and its twenty-one stations are a constructed running example. Nothing in this dossier is observed data from a live fleet, and nothing here proves a performance or reliability claim.
+> **The Lab (constructed).** Contract W-17 and its twenty-one stations are a constructed running example. Nothing in this dossier is observed data from a live fleet, and nothing here establishes a performance or reliability claim.
 
-This appendix gathers the operator's request, the fixed facts, the two timelines, and all twenty-one station artifacts for order W-17 in one place. It is a reference compiled from the book's Lab specification and introduces no new argument.
+This appendix gathers the operator's request, the fixed facts, the two timelines, and all twenty-one station artifacts for order W-17 in one place. It serves as a standalone reference for the running example carried across Chapters 1 through 21.
 
 ## E.1 The Operator's Request {#app-e-1}
 
@@ -20,7 +18,9 @@ Station 1 annotates those three sentences into three testable obligations: a pre
 
 ## E.2 Fixed Facts and Boundaries {#app-e-2}
 
-Every chapter inherits the same clocks, tuple rule, write boundary, and observation window for order W-17. The table below preserves all fixed facts and standing limits from the Lab specification.
+Every chapter inherits the same clocks, tuple rule, write boundary, and observation window for order W-17. Table E-1 preserves all fixed facts and standing limits from the Lab specification.
+
+Table: Table E-1. Fixed facts and standing boundaries for constructed Lab order W-17.
 
 | Fact | Fixed value or boundary |
 | -------- | -------- |
@@ -28,7 +28,7 @@ Every chapter inherits the same clocks, tuple rule, write boundary, and observat
 | Setting | A company runs a nightly export service. Each customer has a contractual delivery deadline. |
 | Opening (local) | On the service date, July 15, 2026, the export job turns green at 05:58. The file reaches the customer at 06:07. The contract said 06:00, America/New_York. Both clocks are honest. |
 | Opening (UTC) | Warning decision at queue entry 09:40, job green 09:58, deadline 10:00, customer arrival 10:07. |
-| Meaning of "once" | "Once" means once per tuple of `export_attempt_id`, `deadline_revision` and `subscribed_recipient`. A revision is a real change to the export's deadline. A new forecast, a model release, a configuration change, a replayed spoken request or a queue poll does not reset the tuple. |
+| Meaning of "once" | "Once" means once per tuple of `export_attempt_id`, `deadline_revision`, and `subscribed_recipient`. A revision is a real change to the export's deadline. A new forecast, a model release, a configuration change, a replayed spoken request, or a queue poll does not reset the tuple. |
 | Clocks and zones | Event times are stored in UTC. The contractual deadline is stated in the customer's zone. |
 | Queue and writes | The queue is read-only to everything built under W-17. The service may write only to its own notification ledger. A spoken request cannot widen that permission or confer deployment authority. |
 | Notification sink | One notification sink. When the notification sink cannot confirm a delivery, the service records the uncertainty and reconciles before retrying. |
@@ -36,11 +36,13 @@ Every chapter inherits the same clocks, tuple rule, write boundary, and observat
 | Observation window | The observation window after release is fourteen nightly cycles. |
 | Two timelines | There are two timelines: the engineering history of W-17, and the operator's use of the running service. They are joined by the digest of the deployed release. |
 
-No later chapter changes these fixed facts. The Lab never proves a claim. It names no real company, product or model. People have roles, not names. Its numbers are illustrative and say so. One station per chapter. The Lab is not closed by evidence, because it is not evidence.
+No later chapter changes these fixed facts. The Lab never establishes an empirical claim. It names no real company, product, or model. People hold roles rather than names, and every number is illustrative. One station appears per chapter, and the Lab is never closed by evidence because it is not evidence.
 
 ## E.3 The Two Timelines {#app-e-3}
 
-Order W-17 spans two separate histories that have no shared time scale and carry different verdicts. Figure 2-4 in Chapter 2 draws these two timelines generically with a single vertical connector for the digest of the running release. Figure 7-2 in Chapter 7 places constructed Contract W-17 on one page with each line tied to its check and named holder, keeping the build-time authority grant separate from runtime delivery events.
+Order W-17 spans two separate histories that share no time scale and carry different verdicts. Figure 2-4 in Chapter 2 draws these two timelines generically with a single vertical connector for the digest of the running release. Figure 7-2 in Chapter 7 places constructed Contract W-17 on one page with each line tied to its check and named holder, keeping the build-time authority grant separate from runtime delivery events.
+
+Table: Table E-2. The two timelines of order W-17 and the release digest joining them.
 
 | Timeline | Marks (in order) | Verdict mark | What it judges |
 | -------- | -------- | -------- | -------- |
@@ -53,6 +55,8 @@ A revision passes or fails on the upper line through its receipt. A deployed rel
 ## E.4 Twenty-One Station Artifacts (Chapters 1 to 21) {#app-e-4}
 
 Each chapter visits order W-17 once, starting where the prior station stopped and closing on its named artifact. All counts inside the stations (including the seven workplan leaves, the fourteen nightly cycles, and the fourteen eval cases) are constructed and illustrative.
+
+Table: Table E-3. All twenty-one constructed Lab stations and their primary artifacts across Chapters 1 through 21.
 
 | Ch | Stage / Chapter | What happens to W-17 | Primary artifact |
 | -----: | -------- | -------- | -------- |
@@ -78,14 +82,12 @@ Each chapter visits order W-17 once, starting where the prior station stopped an
 | 20 | Dynamic IP | Everything the order produced is inventoried. A second team regenerates the service after a change and a withdrawn grant. | Asset and rights inventory, lineage graph, drill report |
 | 21 | Initial Commit | A pilot agreement. Then a second team, the same dashboard, 05:52, an empty repository. | Pilot agreement, second scorecard, the initial commit |
 
-## E.5 Station Notes and Set-Piece Markers {#app-e-5}
+## E.5 Station Notes and Executable Reference Lab {#app-e-5}
 
-Chapters 11, 18, 20, and 21 carry the spine's three set pieces, each built strictly from the fixed facts in Section E.2:
+Chapters 11, 18, 20, and 21 carry the book's three recurring Lab set pieces, each built strictly from the fixed facts in Section E.2:
 
 1. **The green failure (Chapter 11).** Every check on W-17 passes. The protected oracle fails: a revised deadline produced no new warning. The visible tests passed because the worker wrote them.
-2. **The interruption (Chapter 18).** The operator interrupts a read-back. The record shows what was heard, what was said and what was left unspoken, and that nothing touched the queue.
-3. **The second team (Chapters 20 and 21).** A team that did not build the service regenerates it after a requirement changes and a grant is withdrawn, then makes the first commit of the next system.
+2. **The interruption (Chapter 18).** The operator interrupts a read-back. The record shows what was heard, what was said, and what was left unspoken, and confirms that nothing touched the queue.
+3. **The second team (Chapters 20 and 21).** A team that did not build the service regenerates it after a requirement changes and a grant is withdrawn, then makes the initial commit of the next system.
 
-**Executable companion reference lab (`companion/w17-lab/`).** Alongside this printed dossier, the companion repository ships a runnable Python reference implementation of the Six O'Clock Export Service (`companion/w17-lab/`, verified by 64 passing automated tests across 52 files) covering `contract-w17.yaml`, `workplan-w17.yaml` with the `PL001–PL013` static linter, the deterministic export service with `zone_resolver` isolated behind `grant-tz-helper-v1`, the execution harness and secret-redacting trace log, the 4-field HMAC receipt and closed 5-value witness with a 5-mutant seeded-fault gate, the release digest and 14-night observation/rollback simulator, and the hash-chained accountability ledger, 5-layer rights ledger, and lineage taint propagator. Readers can run `make test`, `make lint-plan`, `make witness`, and `make drill` locally. The executable lab remains a constructed teaching artifact and never supplies production fleet evidence.
-
-**Provisional status and regeneration.** This Wave 5 dossier is generated deterministically from `docs/02-spine.md`, `cards/lab-w17.md`, `cards/lab-station-01.md` through `cards/lab-station-21.md`, and `outline/00-book-map.md`. After Wave 6 freezes all twenty-one `chNN.handoff.md` files and updates `records/lab-state.md`, regenerate and verify this appendix against the frozen chapter records so every artifact label, station summary, and exhibit reference matches the print interior.
+**Executable companion reference lab (`companion/w17-lab/`).** Alongside this printed dossier, the companion repository ships a runnable Python reference implementation of the Six O'Clock Export Service (`companion/w17-lab/`, verified by 65 passing automated tests including a strict fault-attribution gate and negative control). It implements `contract-w17.yaml`, `workplan-w17.yaml` with the `PL001–PL013` static plan linter, the deterministic export service with `zone_resolver` isolated behind `grant-tz-helper-v1`, the execution harness and secret-redacting trace log, the 4-field HMAC receipt and closed 5-value merge witness with a 5-mutant seeded-fault gate, the release digest and 14-night observation and rollback simulator, and the hash-chained accountability ledger, 5-layer rights ledger, and lineage taint propagator. Readers can run `make test`, `make lint-plan`, `make witness`, and `make drill` locally. The executable lab remains a constructed teaching artifact and never supplies production fleet evidence.
