@@ -297,22 +297,26 @@ references:
     given: D. D.
   title: End-to-End Arguments in System Design
   container-title: ACM Transactions on Computer Systems
-  page: 278-288
+  volume: '2'
+  issue: '4'
+  page: 277-288
+  ISSN: 0734-2071
   DOI: 10.1145/357401.357402
   issued:
     date-parts:
     - - 1984
+      - 11
   accessed:
     date-parts:
     - - 2026
       - 12
       - 11
   note: 'Proposed lineage L-70 (section 9.9.3; fields confirmed, supports and copy page span clarified by checker, records/wave3-research.md).
-    Volume, issue, and month omitted because not printed verbatim in records/wave3-research.md or ch09.plan-agy.md; running
-    heads span pp. 278-288 per checker (confirm opening title page, volume, issue, and month against Crossref DOI 10.1145/357401.357402
-    before adoption). Revises a paper from the 2nd International Conference on Distributed Systems (TOCS footnote; authors''
-    version reads ''Distributed Computing Systems''), Paris, France, April 8-10, 1981, pp. 509-512. Per checker: write
-    ''cannot be reliably told apart'' (not ''cannot be told apart''); ''silent'' is the book''s word; TOCS spells ''acknowledgment''.'
+    Volume 2, issue 4, November 1984, ISSN 0734-2071, and full page span 277-288 (opening title page 277; running heads
+    span pp. 278-288 per checker) verified via Crossref DOI 10.1145/357401.357402. Revises a paper from the 2nd International
+    Conference on Distributed Systems (TOCS footnote; authors'' version reads ''Distributed Computing Systems''), Paris,
+    France, April 8-10, 1981, pp. 509-512. Per checker: write ''cannot be reliably told apart'' (not ''cannot be told apart'');
+    ''silent'' is the book''s word; TOCS spells ''acknowledgment''.'
   x-wave3-chapter: 9
 - id: gorman2025
   type: post-weblog
@@ -435,20 +439,23 @@ references:
     given: Christian
   title: Expectations, Outcomes, and Challenges of Modern Code Review
   container-title: 2013 35th International Conference on Software Engineering (ICSE)
+  event-place: San Francisco, CA, USA
+  publisher: IEEE
+  page: 712-721
   DOI: 10.1109/ICSE.2013.6606617
   issued:
     date-parts:
     - - 2013
+      - 5
   accessed:
     date-parts:
     - - 2026
       - 12
       - 11
   note: Proposed lineage L-75 (section 11.1.2; bibliographic fields confirmed, section title corrected by checker, records/wave3-research.md).
-    Starts on p. 712 per Crossref; closing page, publisher, and month omitted because not printed verbatim in records/wave3-research.md
-    or ch11.plan-agy.md; restore from Crossref DOI 10.1109/ICSE.2013.6606617 before adoption. Authors' unpaginated copy
-    deposited on Zenodo (record 1401198, DOI 10.5281/zenodo.1401198). Per checker, the 'not “hard evidence.”' caveat is
-    in Section VIII, 'Limitations'. Print no counts or percentages.
+    Pages 712-721, publisher IEEE, May 2013, and event location San Francisco, CA, USA verified via Crossref DOI 10.1109/ICSE.2013.6606617.
+    Authors' unpaginated copy deposited on Zenodo (record 1401198, DOI 10.5281/zenodo.1401198). Per checker, the 'not “hard
+    evidence.”' caveat is in Section VIII, 'Limitations'. Print no counts or percentages.
   x-wave3-chapter: 11
 - id: knight1986
   type: article-journal
@@ -459,21 +466,26 @@ references:
     given: Nancy G.
   title: An Experimental Evaluation of the Assumption of Independence in Multiversion Programming
   container-title: IEEE Transactions on Software Engineering
+  volume: SE-12
+  issue: '1'
+  page: 96-109
+  ISSN: 0098-5589
   DOI: 10.1109/TSE.1986.6312924
   issued:
     date-parts:
     - - 1986
+      - 1
   accessed:
     date-parts:
     - - 2026
       - 12
       - 11
   note: Proposed lineage L-76 (sections 11.7.3, 11.7.4; bibliographic fields confirmed, supports narrowed by checker,
-    records/wave3-research.md). Volume, issue, month, and full page range omitted because not printed verbatim in records/wave3-research.md
-    or ch11.plan-agy.md (starts on p. 96 per Crossref); restore from Crossref DOI 10.1109/TSE.1986.6312924 before adoption.
-    Abstract quotation read in MIT DSpace authors' copy (whose title hyphenates 'Multi-Version'); verify against IEEE
-    printing before final. Per checker, versions were written independently from one shared specification with no shared
-    working context (extending to AI verifiers is the book's own step); quote only as the rejected independence assumption.
+    records/wave3-research.md). Volume SE-12, issue 1, January 1986, pp. 96-109, and ISSN 0098-5589 verified via Crossref
+    DOI 10.1109/TSE.1986.6312924. Abstract quotation read in MIT DSpace authors' copy (whose title hyphenates 'Multi-Version');
+    verify against IEEE printing before final. Per checker, versions were written independently from one shared specification
+    with no shared working context (extending to AI verifiers is the book's own step); quote only as the rejected independence
+    assumption.
   x-wave3-chapter: 11
 - id: naur1985
   type: article-journal
@@ -782,20 +794,24 @@ references:
   title: On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation
   container-title: Journal of Machine Learning Research
   volume: '11'
+  issue: '70'
+  page: 2079-2107
+  ISSN: 1533-7928
   issued:
     date-parts:
     - - 2010
+      - 7
   URL: https://jmlr.org/papers/volume11/cawley10a/cawley10a.pdf
   accessed:
     date-parts:
     - - 2026
       - 12
       - 11
-  note: 'Proposed lineage L-90 (section 13.5.3; checker confirmed, records/wave3-research.md). JMLR assigns no DOI. Issue
-    number, month, and full page range omitted because only starting p. 2079 (plus internal pp. 2080, 2102, 2103 checked)
-    appears in records/wave3-research.md and ch13.plan-agy.md; restore issue, month, and closing page from JMLR metadata
-    before adoption. Do not call authors the discoverers of selection bias (p. 2080: ''None of the methods or algorithms
-    discussed in this paper are new''); print no effect size.'
+  note: 'Proposed lineage L-90 (section 13.5.3; checker confirmed, records/wave3-research.md). JMLR assigns no DOI. Volume
+    11, issue/article 70, pp. 2079-2107, ISSN 1533-7928, and publication month July 2010 (''Published 7/10'' on p. 2079)
+    verified via official JMLR abstract/BibTeX (https://jmlr.org/papers/v11/cawley10a.html) and open-access PDF. Do not
+    call authors the discoverers of selection bias (p. 2080: ''None of the methods or algorithms discussed in this paper
+    are new''); print no effect size.'
   x-wave3-chapter: 13
 - id: esteban2017
   type: article
@@ -837,7 +853,9 @@ references:
     given: Adam
   editor:
   - family: Halevi
+    given: Shai
   - family: Rabin
+    given: Tal
   title: Calibrating Noise to Sensitivity in Private Data Analysis
   container-title: 'Theory of Cryptography: Third Theory of Cryptography Conference, TCC 2006, New York, NY, USA, March
     4-7, 2006, Proceedings'
@@ -861,10 +879,10 @@ references:
     confirmed LNCS 3876 via Library of Congress LCCN 2006921180 and corrected naming and adjacency details, records/wave3-research.md).
     Key disambiguated as dwork2006a (from researcher draft label dwork2006) to avoid colliding with Dwork''s ICALP 2006
     Part II paper ''Differential Privacy'' (LNCS, Venice, July 10-14, 2006, pp. 1-12, DOI 10.1007/11787006_1). Editor
-    given names omitted because only ''Halevi and Rabin'' appear in records/wave3-research.md; restore from Crossref 10.1007/11681878
-    before adoption. Conference text was not opened. Per checker, TCC 2006 called the notion ''indistinguishability''
-    (dwork2017 fn. 1: ''ε-indistinguishability''); the name ''differential privacy'' was suggested by Michael Schroeder
-    and first used in Dwork (ICALP 2006). Pure-ε definition only.'
+    full names (Shai Halevi, Tal Rabin) and page range 265-284 verified via Crossref 10.1007/11681878 and 10.1007/11681878_14.
+    Conference text was not opened. Per checker, TCC 2006 called the notion ''indistinguishability'' (dwork2017 fn. 1:
+    ''ε-indistinguishability''); the name ''differential privacy'' was suggested by Michael Schroeder and first used in
+    Dwork (ICALP 2006). Pure-ε definition only.'
   x-wave3-chapter: 13
 - id: dwork2017
   type: article-journal
@@ -878,14 +896,17 @@ references:
   - family: Smith
     given: Adam
   title: Calibrating Noise to Sensitivity in Private Data Analysis
-  container-title: J. Privacy and Confidentiality
+  container-title: Journal of Privacy and Confidentiality
   volume: '7'
   issue: '3'
   page: 17-51
+  ISSN: 2575-8527
   DOI: 10.29012/jpc.v7i3.405
   issued:
     date-parts:
     - - 2017
+      - 5
+      - 30
   accessed:
     date-parts:
     - - 2026
@@ -893,11 +914,11 @@ references:
       - 11
   note: Proposed credit owed L-93 companion journal version (section 13.10.4; paired with dwork2006a; carries verified
     quotation on p. 23, §2 'Definitions'; checker corrected naming and adjacency details, records/wave3-research.md).
-    Container title kept verbatim from records/ch13.plan-agy.md:854 ('J. Privacy and Confidentiality'); expand abbreviation
-    and verify issue month/day against Crossref DOI 10.29012/jpc.v7i3.405 before adoption. Per checker (§2, p. 19), adjacency
-    uses set difference ('one additional individual', i.e., differ by one person's data — not Hamming-distance row replacement
-    as in TCC 2006). §2.2 (p. 29) credits Michael Schroeder with suggesting the name 'differential privacy', first used
-    in Dwork (ICALP 2006, DOI 10.1007/11787006_1). Pure-ε definition only.
+    Full journal title (Journal of Privacy and Confidentiality), vol. 7, no. 3, pp. 17-51, ISSN 2575-8527, and online
+    publication date May 30, 2017 (for the 2016 issue) verified via Crossref DOI 10.29012/jpc.v7i3.405. Per checker (§2,
+    p. 19), adjacency uses set difference ('one additional individual', i.e., differ by one person's data — not Hamming-distance
+    row replacement as in TCC 2006). §2.2 (p. 29) credits Michael Schroeder with suggesting the name 'differential privacy',
+    first used in Dwork (ICALP 2006, DOI 10.1007/11787006_1). Pure-ε definition only.
   x-wave3-chapter: 13
 - id: shazeer2017
   type: paper-conference
@@ -1159,6 +1180,10 @@ references:
     given: Michael D.
   title: The Protection of Information in Computer Systems
   container-title: Proceedings of the IEEE
+  volume: '63'
+  issue: '9'
+  page: 1278-1308
+  ISSN: 0018-9219
   DOI: 10.1109/PROC.1975.9939
   issued:
     date-parts:
@@ -1170,11 +1195,10 @@ references:
       - 12
       - 11
   note: Proposed credit owed L-52 (originally Ch 7 section 7.7.1; designated home Ch 19, section 19.3.1; checker confirmed,
-    records/wave2-research.md). Volume, issue, and full article page range omitted because not printed verbatim in records/wave2-research.md
-    or ch19.plan-agy.md; restore from Crossref DOI 10.1109/PROC.1975.9939 before adoption. Checker confirmed printed page
-    1282 (running head '1282 SEPTEMBER PROCEEDINGS OF THE IEEE, 1975') for Section I-A-3, principle f) 'Least privilege',
-    'eight examples of design principles', and 'limits the damage'. Author HTML transcription at https://web.mit.edu/Saltzer/www/publications/protection/.
-    Least privilege first appeared in Saltzer's Multics paper (SOSP-4, October 15-17, 1973; CACM 17(7), July 1974; earliest
-    copy opened dated August 10, 1973; do not present 1975 as first statement). Call these 'examples of design principles',
-    not eight laws.
+    records/wave2-research.md). Volume 63, issue 9, pp. 1278-1308, and ISSN 0018-9219 verified via Crossref DOI 10.1109/PROC.1975.9939;
+    September 1975 confirmed by checker on printed page 1282 (running head '1282 SEPTEMBER PROCEEDINGS OF THE IEEE, 1975')
+    for Section I-A-3, principle f) 'Least privilege', 'eight examples of design principles', and 'limits the damage'. Author
+    HTML transcription at https://web.mit.edu/Saltzer/www/publications/protection/. Least privilege first appeared in Saltzer's
+    Multics paper (SOSP-4, October 15-17, 1973; CACM 17(7), July 1974; earliest copy opened dated August 10, 1973; do
+    not present 1975 as first statement). Call these 'examples of design principles', not eight laws.
   x-wave3-chapter: 19 (wave2 L-52)

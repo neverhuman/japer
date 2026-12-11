@@ -387,7 +387,6 @@ references:
   title: Datasheets for Datasets
   container-title: Communications of the ACM
   publisher: Association for Computing Machinery
-  publisher-place: New York
   volume: '64'
   issue: '12'
   page: 86-92
@@ -921,7 +920,6 @@ references:
   title: The Tail at Scale
   container-title: Communications of the ACM
   publisher: Association for Computing Machinery
-  publisher-place: New York, NY
   volume: '56'
   issue: '2'
   page: 74-80
@@ -952,7 +950,6 @@ references:
   title: 'Roofline: An Insightful Visual Performance Model for Multicore Architectures'
   container-title: Communications of the ACM
   publisher: Association for Computing Machinery
-  publisher-place: New York, NY
   volume: '52'
   issue: '4'
   page: 65-76
@@ -1239,7 +1236,6 @@ references:
   title: 'The Confused Deputy: (or why capabilities might have been invented)'
   container-title: ACM SIGOPS Operating Systems Review
   publisher: Association for Computing Machinery
-  publisher-place: New York
   volume: '22'
   issue: '4'
   page: 36-38
@@ -1266,7 +1262,6 @@ references:
   title: A Note on the Confinement Problem
   container-title: Communications of the ACM
   publisher: Association for Computing Machinery
-  publisher-place: New York
   volume: '16'
   issue: '10'
   page: 613-615
@@ -1316,7 +1311,6 @@ references:
   title: Reflections on Trusting Trust
   container-title: Communications of the ACM
   publisher: Association for Computing Machinery
-  publisher-place: New York
   volume: '27'
   issue: '8'
   page: 761-763
@@ -1404,6 +1398,7 @@ references:
   volume: '2'
   issue: '1'
   page: 25-42
+  ISSN: 1353-3452
   DOI: 10.1007/BF02639315
   issued:
     date-parts:
@@ -1703,7 +1698,7 @@ references:
   - family: Rush
     given: Nate
   - family: Barnes
-    given: Elizabeth
+    given: Beth
   - family: Rein
     given: David
   title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
@@ -1721,10 +1716,12 @@ references:
     - - 2026
       - 12
       - 11
-  note: Proposed L-Ch21-2 (section 21.1 / 21.1.2, slowdown arm for 'studies that cut both ways'). Preprint (v1 2025-07-12,
+  note: 'Proposed L-Ch21-2 (section 21.1 / 21.1.2, slowdown arm for ''studies that cut both ways''). Preprint (v1 2025-07-12,
     v2 2025-07-25), not peer-reviewed; distinct from METR time-horizon paper kwa2025 (arXiv:2503.14499) and X-06.
-    Verify exact third-author form ('Elizabeth Barnes' on arXiv vs 'Beth Barnes' on METR blog) and open v2 PDF before
-    quoting or printing statistics.
+    Third author printed as ''Beth Barnes'' on v2 PDF p. 1 (harmonized with metr2026-q4 and becker2025-metr-rct; arXiv
+    landing page and DataCite metadata list ''Elizabeth Barnes''). Checker verified full 51-page v2 PDF (records/wave5-research-agy.md):
+    14 unique repositories (avg. 23,000 stars, 1.1M LoC), 136 AI-allowed vs. 110 AI-disallowed tasks, -20% post-study
+    estimate; numeric HC3 95% CI for +19% is plotted graphically (Figs. 1, 13, 15).'
   x-wave45-chapter: 21
 - id: cui2026
   type: article-journal
@@ -1799,6 +1796,7 @@ references:
   volume: '19'
   issue: '6'
   page: 775-779
+  ISSN: 0005-1098
   DOI: 10.1016/0005-1098(83)90046-8
   issued:
     date-parts:
@@ -1894,7 +1892,7 @@ references:
   author:
   - family: Karpathy
     given: Andrej
-  title: Post introducing 'agentic engineering' (one-year retrospective on 'vibe coding')
+  title: Post proposing 'agentic engineering' (one-year retrospective on 'vibe coding')
   container-title: X
   issued:
     date-parts:
@@ -1907,10 +1905,11 @@ references:
     - - 2026
       - 12
       - 11
-  note: Ledger X-26 (Ch 1). [VERIFY] Descriptive title; status permalink cross-corroborated via secondary web-search
-    summaries on 2026-12-11, not directly fetched from x.com. Confirm live post or web archive, UTC date, and exact
-    wording before clearing [VERIFY] or printing any quote. Credit for popularizing/proposing the term, not guaranteed
-    sole first use.
+  note: Ledger X-26 (Ch 1). [VERIFY] Descriptive title (updated from 'introducing' to 'proposing' per Wave 5 checker,
+    records/wave5-research-agy.md, because earlier 2025 uses exist, e.g., Peter Steinberger, Oct 14, 2025); status
+    permalink cross-corroborated via secondary web-search summaries on 2026-12-11, not directly fetched from x.com.
+    Confirm live post or web archive, UTC date, and exact wording before clearing [VERIFY] or printing any quote.
+    Credit for popularizing/proposing the term, not guaranteed sole first use.
   x-wave45-chapter: 1
 - id: kim2025-vibecoding
   type: book
@@ -1922,6 +1921,7 @@ references:
   title: 'Vibe Coding: Building Production-Grade Software With GenAI, Chat, Agents, and Beyond'
   publisher: IT Revolution
   publisher-place: Portland, OR
+  number-of-pages: '320'
   ISBN: '9781966280026'
   issued:
     date-parts:
@@ -1934,10 +1934,11 @@ references:
     - - 2026
       - 12
       - 11
-  note: Ledger M-04 (Ch 1). Foreword by Dario Amodei; eBook ISBN 9781966280033; audiobook ISBN 9781966280040; 2026
-    Axiom Book Awards Gold Medal Winner. Verify exact publisher slug resolution, subtitle capitalization, and page
-    count (384 pp. vs. ~320 pp. across listings) directly on itrevolution.com before print. Do not credit with coining
-    'vibe coding' (see karpathy2025-vibecoding).
+  note: 'Ledger M-04 (Ch 1). Directly verified on itrevolution.com/product/vibe-coding-book/ (HTTP 200, Wave 5 checker,
+    records/wave5-research-agy.md): canonical slug, capital ''With'' in subtitle, Oct 21, 2025, 320 pages (6 x 9 in.;
+    secondary retailer listings sometimes give 384 pp.), foreword by Dario Amodei, paperback ISBN 9781966280026, eBook
+    ISBN 9781966280033, audiobook ISBN 9781966280040, and 2026 Axiom Book Awards Gold Medal Winner. Do not credit
+    with coining ''vibe coding'' (see karpathy2025-vibecoding).'
   x-wave45-chapter: 1
 - id: huyen2025-ai-engineering
   type: book
@@ -1947,6 +1948,7 @@ references:
   title: 'AI Engineering: Building Applications with Foundation Models'
   publisher: O'Reilly Media
   publisher-place: Sebastopol, CA
+  number-of-pages: '534'
   ISBN: '9781098166304'
   issued:
     date-parts:
@@ -1958,11 +1960,13 @@ references:
     - - 2026
       - 12
       - 11
-  note: Ledger M-05 (Ch 1). Print ISBN 9781098166304 (ebook/platform ID 9781098166298); digital release late December
-    2024, print January 2025; 10 chapters, ~532 pp. O'Reilly HTML pages block automated fetches (HTTP 403); verify
-    exact copyright date/page count via O'Reilly public epub API or physical copy if needed. 'Most-read' ranking
-    is author-reported at https://huyenchip.com/. Do not credit with coining 'AI engineer' (cf. Shawn 'swyx' Wang,
-    June 30, 2023).
+  note: 'Ledger M-05 (Ch 1). Verified via O''Reilly public epub API (urn:orm:book:9781098166298, HTTP 200, Wave 5 checker,
+    records/wave5-research-agy.md): print ISBN 9781098166304 (ebook/platform ID 9781098166298); digital First Release
+    December 4, 2024 (colophon ''December 2024: First Edition'', copyright 2025; retail paperback January 2025); 10 chapters,
+    page_count 534 (virtual_pages 828; some listings give 532 pp.). O''Reilly HTML pages block automated fetches (HTTP
+    403). Author''s site (https://huyenchip.com/, HTTP 200) reports ''the most read book on the O''Reilly platform in
+    2025'' via an affiliate link (author-reported, no audited O''Reilly telemetry). Do not credit with coining ''AI engineer''
+    (cf. Shawn ''swyx'' Wang, June 30, 2023).'
   x-wave45-chapter: 1
 - id: brooks1987
   type: article-journal
@@ -1970,10 +1974,9 @@ references:
   - family: Brooks
     given: Frederick P.
     suffix: Jr.
-  title: No Silver Bullet — Essence and Accident in Software Engineering
+  title: 'No Silver Bullet: Essence and Accidents of Software Engineering'
   container-title: Computer
   publisher: IEEE Computer Society
-  publisher-place: Los Alamitos, CA
   volume: '20'
   issue: '4'
   page: 10-19
@@ -1993,9 +1996,12 @@ references:
     - - 2026
       - 12
       - 11
-  note: 'Proposed L-Ch1-1 (Ch 1.4.1 / 1.5). Distinct from L-06 and L-55 (which cite brooks1975). Originally published
-    as ''No Silver Bullet — Essence and Accidents of Software Engineering'' in H.-J. Kugler, ed., Information Processing
-    86 (Amsterdam: Elsevier Science Publishers / North-Holland, 1986), pp. 1069-1076; reprinted in The Mythical
+  note: 'Proposed L-Ch1-1 (Ch 1.4.1 / 1.5). Distinct from L-06 and L-55 (which cite brooks1975). Title verified via
+    Crossref DOI 10.1109/MC.1987.1663532 (records ''No Silver Bullet Essence and Accidents of Software Engineering''
+    — plural ''Accidents'', preposition ''of'', joined with colon per Chicago style; fixes inverted 1986/1987 title
+    per Wave 5 checker, records/wave5-research-agy.md). Originally published as ''No Silver Bullet—Essence and Accident
+    in Software Engineering'' (singular ''Accident'', ''in'') in H.-J. Kugler, ed., Information Processing 86 (Amsterdam:
+    Elsevier Science Publishers / North-Holland, 1986), pp. 1069-1076; reprinted under the 1986 title in The Mythical
     Man-Month, Anniversary Ed. (1995). Credit/paraphrase only; reopen primary PDF before quoting.'
   x-wave45-chapter: 1
 - id: backus1957
@@ -2030,6 +2036,7 @@ references:
   title: The [FORTRAN]{.nocase} Automatic Coding System
   container-title: 'Papers Presented at the February 26-28, 1957, Western Joint Computer Conference: Techniques
     for Reliability'
+  event-place: Los Angeles, CA
   publisher: Association for Computing Machinery
   publisher-place: New York, NY
   page: 188-198
@@ -2037,15 +2044,16 @@ references:
   issued:
     date-parts:
     - - 1957
-      - 2
   URL: https://doi.org/10.1145/1455567.1455599
   accessed:
     date-parts:
     - - 2026
       - 12
       - 11
-  note: Proposed L-Ch1-2 (Ch 1.4.1). Presented in Los Angeles (IRE-AIEE-ACM '57 Western). Credit/paraphrase only;
-    verify exact author-name styling and primary PDF before quoting.
+  note: Proposed L-Ch1-2 (Ch 1.4.1). Presented in Los Angeles, CA (IRE-AIEE-ACM '57 Western); 13 authors preserved
+    in printed p. 188 order (do not overwrite with Crossref's scrambled column order) and issued set to 1957 per Crossref
+    published-print and Wave 5 checker (records/wave5-research-agy.md). Credit/paraphrase only; verify exact author-name
+    styling and primary PDF before quoting.
   x-wave45-chapter: 1
 - id: karpathy2025-vibecoding
   type: post-weblog
@@ -2065,10 +2073,10 @@ references:
     - - 2026
       - 12
       - 11
-  note: Proposed L-Ch1-3 (Ch 1.3.4). Credit owed to avoid implying Kim and Yegge (M-04, October 2025) coined 'vibe
-    coding'. Descriptive title; permalink corroborated via secondary web-search summaries on 2026-12-11, not directly
-    fetched from x.com. Credit/paraphrase only; verify live post or archive snapshot before printing any verbatim
-    excerpt.
+  note: Proposed L-Ch1-3 (Ch 1.3.4). [VERIFY] Credit owed to avoid implying Kim and Yegge (M-04, October 2025) coined
+    'vibe coding'. Descriptive title; permalink corroborated via secondary web-search summaries on 2026-12-11, not
+    directly fetched from x.com. Credit/paraphrase only; verify live post or archive snapshot before clearing [VERIFY]
+    or printing any verbatim excerpt.
   x-wave45-chapter: 1
 - id: cunningham1992
   type: article-journal
@@ -2078,10 +2086,10 @@ references:
   title: The [WyCash]{.nocase} Portfolio Management System
   container-title: '[ACM SIGPLAN OOPS]{.nocase} Messenger'
   publisher: Association for Computing Machinery
-  publisher-place: New York, NY
   volume: '4'
   issue: '2'
   page: 29-30
+  ISSN: 1055-6400
   DOI: 10.1145/157710.157715
   issued:
     date-parts:
@@ -2098,9 +2106,10 @@ references:
       - 12
       - 11
   note: 'Proposed L-Ch1-4 (Ch 1.5.3; handed off from Ch 11 Wave 3 research). OOPSLA ''92 experience report (Addendum
-    to the Proceedings of OOPSLA ''92; author copy at https://c2.com/doc/oopsla92.html). Note: introduces the ''debt''
-    metaphor, not the exact compound phrase ''technical debt''. Credit/paraphrase only until ACM DL p. 30 or c2.com
-    HTML is opened directly before quoting.'
+    to the Proceedings of OOPSLA ''92); ISSN 1055-6400 and DOI 10.1145/157710.157715 confirmed via Crossref, and live
+    author copy at https://c2.com/doc/oopsla92.html (HTTP 200, dated March 26, 1992; spells ''WyCASH+'') verified by
+    Wave 5 checker (records/wave5-research-agy.md). Note: introduces the ''debt'' metaphor, not the exact compound
+    phrase ''technical debt''. Re-check ACM DL p. 30 if citing page number instead of c2.com.'
   x-wave45-chapter: 1
 - id: becker2025-metr-rct
   type: article
@@ -2110,7 +2119,7 @@ references:
   - family: Rush
     given: Nate
   - family: Barnes
-    given: Elizabeth
+    given: Beth
   - family: Rein
     given: David
   title: Measuring the Impact of Early-2025 [AI]{.nocase} on Experienced Open-Source Developer Productivity
@@ -2128,9 +2137,11 @@ references:
     - - 2026
       - 12
       - 11
-  note: Proposed L-Ch1-8 (optional empirical counterweight / Failure File candidate for Ch 1.8.1; requires planner
-    approval because s08 teaching draft is currently marked teaching-only). v1 submitted 2025-07-12, v2 submitted
-    2025-07-25. Preprint RCT by METR (16 experienced OSS developers, 246 tasks, Feb-Jun 2025, early-2025 tools).
-    Open primary arXiv v2 PDF to verify exact confidence interval, p-value, repository count, and any wording before
-    printing numbers or quoting.
+  note: 'Proposed L-Ch1-8 (optional empirical counterweight / Failure File candidate for Ch 1.8.1; companion ID to Ch
+    21 becker2025). v1 submitted 2025-07-12, v2 submitted 2025-07-25. Third author printed as ''Beth Barnes'' on v2 PDF
+    p. 1 (harmonized with metr2026-q4; arXiv landing page and DataCite metadata list ''Elizabeth Barnes''). Full 51-page
+    v2 PDF verified by Wave 5 checker (records/wave5-research-agy.md): 16 experienced OSS developers, 246 tasks across
+    14 unique repositories (11 named + 3 anonymized, Table 8), 136 AI-allowed vs. 110 AI-disallowed (55.3% vs. 44.7%,
+    SE 3.2%, p = 0.10), 34% unadjusted mean difference vs. 19% regression-adjusted slowdown (-24% pre, -20% post),
+    3 dropped developers (App. G.6); numeric HC3 95% CIs for +19% are plotted graphically (Figs. 1, 13, 15).'
   x-wave45-chapter: 1
