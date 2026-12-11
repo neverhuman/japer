@@ -32,12 +32,14 @@ references:
 - id: osmani-agentic-eng
   type: book
   author: [{family: Osmani, given: Addy}]
-  title: Agentic Engineering
+  title: "Agentic Engineering: Loops, Harnesses, and the Software Factory"
   publisher: O'Reilly Media
+  publisher-place: Santa Rosa, CA
+  ISBN: "9798295900860"
   issued: {date-parts: [[2027]]}
-  URL: https://www.oreilly.com/library/view/~/0642572392291/
-  accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-01. Early release (product ID 0642572392291); confirm final page count (listed 350 pp.) and publication month (early vs. September 2027) at Wave 6."
+  URL: https://www.oreilly.com/library/view/agentic-engineering/0642572392291/
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-01 / M-07 (owner ask #114). Subtitle, ISBN, publisher-place (copyright page), and release details per Wave 2 public O'Reilly epub API record (records/wave2-research.md:339-351, Dec 11, 2026; www.oreilly.com HTML returned HTTP 403 and was not retried). Early Release (2nd release Dec 2, 2026; 18 chapters listed; catalog lists 350 pp.). Two dates reported by publisher: catalog publication_date 2027-04-25 vs. copyright page 'September 2027: First Edition' — write 'forthcoming in 2027' or name the field; drop unconfirmed 'early 2027 / progressive chapters' announcement or keep [VERIFY]."
 
 - id: techcrunch2026-flint
   type: article-newspaper
