@@ -2,6 +2,6 @@
   {
     "order": 90,
     "old": "In 1976, John Rice formalized *algorithm selection* across four spaces `(P, F, A, Y)`, mapping instances `x` in `P` through features `F` and performance map `p: A x P -> Y` onto an existing algorithm set `A` [@rice1976]. <!-- L-63c -->",
-    "new": "In his 1976 model, John Rice separates two steps. The selector uses problem features to choose an algorithm from a set `A`. The performance map takes the algorithm and the problem instance to a vector of performance measures (Figure 3, p. 71) [@rice1976] [VERIFY]. <!-- L-63c -->"
+    "new": "John Rice’s selector uses problem features to choose an algorithm from a set `A`. In his 1976 model, the performance map takes the algorithm and the problem instance to a vector of performance measures (Figure 3, p. 71) [@rice1976] [VERIFY]. <!-- L-63c -->"
   }
 ]

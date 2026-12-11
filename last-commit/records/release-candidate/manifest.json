@@ -147,8 +147,8 @@
     "records/release-candidate/editorial/chapters/ch06/edits.json": "4c24672dbbb699ba5323ac309dc4f22cb996b83a6035c95c222d74915881743c",
     "records/release-candidate/editorial/chapters/ch06/proposals.json": "78a40853cfc7835f132aaf5d972b417b5a5e925ad06e063bcdb0170f75964e99",
     "records/release-candidate/editorial/chapters/ch05/edits.json": "b254a41371ba7b570885d26704695ad1c4410795976a4a8df9bcb4fdcc486987",
-    "records/release-candidate/editorial/chapters/ch17/edits-open.json": "8c06685d7dddf44da451e6c5fffad72a562b5756b3a6c595446f60705284cf0b",
-    "records/release-candidate/editorial/chapters/ch17/edits-05.json": "13eb9e18cb95428f8d96df546ccdc208b4ffb2daefb60e2fda93853ef7c72cf1",
+    "records/release-candidate/editorial/chapters/ch17/edits-open.json": "d1535481c730ad7bdf19bb09d7756b68c6f90a2c57f59b5e5d9e7450b4721666",
+    "records/release-candidate/editorial/chapters/ch17/edits-05.json": "f06f98cadc1e03801d94adcd7dec2c399ac50b3506d131b5bda015acf3073625",
     "records/release-candidate/editorial/chapters/ch17/edits-06.json": "4862ec3e30ce1e4b8ebd8732ea275382979f0536eb5eecb6ae528f320e43b94b",
     "records/release-candidate/editorial/chapters/ch17/edits-07.json": "aca5139c264d4ae0fc8beb1324ec35071afc9f9fadacc7914ebaad3ebd7adb5a",
     "records/release-candidate/editorial/chapters/ch17/edits-08.json": "5f6285070e76af0c9b76ff2a3b5730c3417568c64ce063b25f272b358cb40b40",
@@ -249,6 +249,6 @@
     "E-7": "ea5f0867a3de2c4edbf1b1d4c190c534bd5bdb0b",
     "E-2 owner report": "252de9ee086d855ff3bce97177b3f46f375f6011"
   },
-  "joined_sha256": "9c3612e3ea89e59aceec296d181f162615a3c287147aacdec6e4aea2243ae717",
+  "joined_sha256": "5e2e049c02680ced2f686ded57a14463f68ecc64614499d4bdf9f28ac765847e",
   "bibliography_sha256": "03a2460a3ba9fede9361222cf78045936263247445fdb4847dc6e09d158cb241"
 }
