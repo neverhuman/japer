@@ -15,6 +15,25 @@ RECORD = Path(__file__).resolve().parent
 OUT = ROOT / "build/author-review"
 
 
+def evidence_handoff():
+    source = RECORD / "editorial"
+    guide = source / "ledger-handoff/README.md"
+    paths = [guide, *sorted(guide.parent.glob("ch??.tsv")),
+             *sorted((source / "chapters").glob("ch??/source-audit.tsv"))]
+    targets = []
+    for path in paths:
+        target = OUT / path.relative_to(RECORD)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if path == guide:
+            text = guide.read_text().replace("../../../../build/author-review/editorial/quotation-checks.tsv",
+                                             "../quotation-checks.tsv")
+            target.write_text(text)
+        else:
+            shutil.copyfile(path, target)
+        targets.append(target)
+    return targets
+
+
 def main():
     proof = json.loads((OUT / "proof-receipt.json").read_text())
     sha = proof["files"]["author-review-kdp/paperback-interior-proof.pdf"]
@@ -46,7 +65,7 @@ The [page comparison](page-review/candidate-to-historical.tsv) maps each page ag
 
 The [four independent reading reports](editorial/reader-review.md) and [source dispositions](editorial/source-review.md) give the evidence behind the handoffs.
 
-The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnings and {counts['fail']} failed checks. The [chapter handoffs](editorial/chapter-handoffs.tsv) identify the required readers. The [finding list](editorial/finding-owners.tsv) assigns follow-up actions. Human and statistical review, rights decisions, publisher authorization, KDP Print Previewer and a physical proof remain open.
+The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnings and {counts['fail']} failed checks. The [evidence-owner handoff](editorial/ledger-handoff/README.md) covers 69 proposed labels. The [chapter handoffs](editorial/chapter-handoffs.tsv) identify the required readers. The [finding list](editorial/finding-owners.tsv) assigns follow-up actions. Human and statistical review, rights decisions, publisher authorization, KDP Print Previewer and a physical proof remain open.
 """
     (OUT / "author-review.md.txt").write_text(text)
     with TemporaryDirectory(dir=OUT) as scratch:
@@ -72,6 +91,8 @@ The editorial verifier recorded {counts['pass']} passes, {counts['warn']} warnin
             for name in ("reader-review.md", "reader-group-1.md", "reader-group-2.md", "reader-group-3.md",
                          "reader-group-4.md", "source-review.md", "closing-review.md"):
                 package.write(RECORD / "editorial" / name, f"editorial/{name}")
+            for path in evidence_handoff():
+                package.write(path, path.relative_to(OUT))
             for directory in [comparison, OUT / "editorial"]:
                 for path in sorted(directory.iterdir()):
                     if path.is_file():

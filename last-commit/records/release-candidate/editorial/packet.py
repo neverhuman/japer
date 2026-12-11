@@ -63,6 +63,6 @@ def write(edition, out, paperback, pages, boxes, groups, book):
         "",
         "The [marker index](decision-pages.tsv) lists every exact printed marker and all of its pages. The same generic counsel or author marker may cover several decisions. Read the passage at the listed page before applying a ruling. The [box index](author-box-pages.tsv) also includes boxes that carry no author marker.",
         "",
-        "The editor owns the source and repetition checks in the [finding ledger](finding-owners.tsv). The [source-use table](source-uses.tsv) and [dagger list](dagger-uses.tsv) give section locators. Obtain the named human reviews and a rubric score of at least 85 for each chapter with all hard failures resolved before approving publication.",
+        "The [evidence-owner handoff](ledger-handoff/README.md) organizes the 69 proposed ledger labels by chapter and section. The editor owns the source and repetition checks in the [finding ledger](finding-owners.tsv). The [source-use table](source-uses.tsv) and [dagger list](dagger-uses.tsv) give section locators. Obtain the named human reviews and a rubric score of at least 85 for each chapter with all hard failures resolved before approving publication.",
     ]
     (out / "author-decisions.md").write_text("\n".join(lines) + "\n")
