@@ -1,0 +1,13 @@
+## Research Taste and the Judgment Gap {#sec-15-8}
+
+Even an airtight mechanical evaluator leaves your hardest upstream research judgment standing outside the loop.
+
+### Choosing the Question {#sec-15-8-1}
+
+People keep ownership of three choices, namely the objective, the evaluator, and *research taste*. Framed operationally, taste decides which question earns a fixed compute budget and which high-scoring output still warrants rejection because the scorer stays blind to an important operational side effect. An optimizer can only rank points inside the frame handed to it beforehand. Before provisioning overnight compute, an engineering lead decides whether to optimize tail latency, peak memory, or deployment simplicity, much like a clinical team choosing which disease target enters wet-lab screening. Language models brainstorm dozens of plausible hypotheses at minimal cost, yet generating text differs sharply from staking finite capital, uptime, and safety risk on an answerable bet. I leave the choice of objective, evaluator, and taste with a person [AUTHOR: approve]. <!-- spine -->
+
+### What Cannot Be Scored {#sec-15-8-2}
+
+Work with no oracle stays outside honest search, especially on judgment-heavy tasks (GAP-03), because increasing proposal volume produces candidate noise alongside zero verification signal. <!-- GAP-03 spine --> Long-term API ergonomics for external developers and fairness trade-offs inside a policy memo resist compression into a single frozen numeric score. In its November 20, 2026 evaluation report, METR examined tasks of its own with weak empirical feedback or generalization demands, reporting a gap in performance level instead of claiming a settled slower growth rate, alongside an underelicitation caveat [@metr2026-q4]. <!-- X-06 GAP-03 --> On one evaluated task compared against an expert human scorer, METR's overview also warned that automated model judges overestimated output quality whenever responses came from similarly strong or stronger models [@metr2026-q4]. <!-- X-06 --> Principle 7 draws the clean boundary here, keeping doer strictly separate from judge. <!-- spine --> <!-- index: research taste; oracle; GAP-03 -->
+
+> **My Advice.** Dated December 2026. <!-- spine --> Picking a first invention problem awaits the author's final wording and endorsement [AUTHOR]. Drawing strictly on this chapter's four screening tests, pick one hand-tuned decision rule that runs offline, scores cheaply, and resets safely. Lock a sealed holdout split, run equal-budget random search first, and archive every discard before trusting a winner. <!-- spine --> <!-- index: My Advice -->

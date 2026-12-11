@@ -1,0 +1,7 @@
+<!-- Provisional Wave 4 draft (agy / Gemini, based on ch15.plan-agy.md); awaiting opposite-family blind cross-family review. -->
+
+An automated evolution pipeline ran a full evaluation wave for a knife design and returned zero qualifying entries out of four, leaving every release gate locked [DECISION: D-30]. <!-- R-OT-02 --> The Admiralty snapshot, committed December 1, 2026 and inspected December 10, 2026, defines the goal as the strongest evolved hand-tool design clearing 16 engineering gates plus 10 hard gates through a reproducible evolution pipeline [DECISION: D-24] [DECISION: D-06] [A-18]. <!-- R-OT-02 --> That historical record logs 0 of 4 without stating what kind of artifact those four entries were, holds zero certified designs yet, and cautions that the snapshot is "not a live merge-readiness assertion" [A-09]. <!-- R-OT-02 -->
+
+Most launch announcements bury a zero wave in an archive directory or quietly relax two hard gates until one entry squeezes across the line. Keeping the tally at zero shows the machinery working as intended. An honest search discards weak waves outright instead of bending its scoring ruler to salvage a presentable headline. <!-- R-OT-02 spine -->
+
+By finishing this chapter, you'll recognize problems a machine can legitimately search, wire up the smallest honest loop around one, and interrogate any automated discovery claim with confidence. Any result carrying that badge owes readers four items side by side on one page, naming the evaluator, the budget, the control, and the discarded tries. <!-- spine -->

@@ -1,0 +1,13 @@
+## Self-Improvement, Bounded {#sec-15-9}
+
+Once a loop tunes target code well, you'll feel tempted to aim it inward at its own harness.
+
+### A Loop That Improves Its Own Parts {#sec-15-9-1}
+
+Pointing an invention loop at its generator prompts, instruction file, or archive policy creates bounded self-improvement as an engineering proposal. Those artifacts act as ordinary editable inputs scored against a fixed outer check, much like tuning a SAT solver's restart heuristic offline. I. J. Good sketched the speculative ideas of an *ultraintelligent machine* and an *intelligence explosion* in *Advances in Computers* (1965, indexed as 1966 in publisher DOI metadata), picturing machines designing better machines while attaching a control proviso and never coining the later phrase recursive self-improvement [@good1965]. <!-- spine --> Mutating instructions under a frozen verifier hits that verifier's ceiling quickly. This chapter claims zero instances of any model retiring or deleting harness code, because conditional deletion on Part I's ladder remains projected and untested. <!-- spine T-10 -->
+
+### The Bounds That Keep It Honest {#sec-15-9-2}
+
+Five immutable elements stay permanently outside the loop's write path, covering the human-chosen objective, the protected evaluator, the pre-declared budget, the equal-budget random control (unless a stronger baseline is declared beforehand), and the persistent discard pile. Enforce every lock mechanically through container permissions instead of relying on polite prompt instructions. Verify a cryptographic checksum pinning evaluator scripts and frozen compliance test suites ahead of admitting any mutated generator file into the branch. When a loop boosts measured scores by altering its own scorer, that's evaluator gaming (GAP-13), a disqualifying defect. <!-- GAP-13 spine --> Recall Socher's July 2026 talk listing separating full self-improving research systems from brief optimization sweeps [@socher2026-autoresearch]. <!-- X-05 --> Two open gates close this architecture, because the paired comparison E-7 still awaits execution [EXPERIMENT NOT RUN]. <!-- E-7 --> Alongside that open test, zero certified evolved hand-tool designs stand on record today [A-09]. <!-- R-OT-02 --> <!-- index: bounded self-improvement -->
+
+> **Asset Note.** A tuned search loop paired with its protected evaluator, budget protocol, and full archive acts as a generator of generators. When requirements shift, you rerun that bounded loop against fresh specifications instead of patching one frozen output. That marks an engineering capability near T-09 in Part IV, separate from any legal IP claim. <!-- T-09 spine --> <!-- index: Asset Note; T-09 -->
