@@ -63,11 +63,11 @@ def publish():
 
 Dear Jepson,
 
-Extract the ZIP into a folder for your own revision. Open **Questions for Jepson.docx** first. It has seven prompts and room for your words. Read **Paperback.pdf** to see the figures and facing pages at the book’s intended size. Edit **The Last Commit.docx** with Track Changes on. The folder **Chapter files** gives you the same starting text in smaller documents if you prefer to work one chapter at a time. Pick one Word route as your working master so your changes stay together.
+Extract the ZIP into a folder for your own revision. Open **Questions for Jepson.docx** first. It has seven prompts and room for your words. Open **Reading.pdf** for clickable result and template links, or **Paperback.pdf** to see the figures and facing pages at the book’s intended size. Edit **The Last Commit.docx** with Track Changes on. The folder **Chapter files** gives you the same starting text in smaller documents if you prefer to work one chapter at a time. Pick one Word route as your working master so your changes stay together.
 
 The paperback is {page_map["pdf_pages"]} physical PDF pages. It opens on the customer’s missed export deadline. The Word and paperback editions use the same chapter text, figures and notes. Page numbers and layout differ in Word. Refer to a chapter, section, figure or table number when commenting. The Word edition uses its heading navigation and contents. The typeset paperback also has a subject index.
 
-**Cover direction.pdf** is the proposed wrap for this pagination. Please mark up the title, subtitle, byline, back copy and design. The first page of the book and the cover both use the constructed export case. The final paper, barcode, publisher template and physical print decisions are still open.
+**Cover direction.pdf** is the proposed wrap, calculated for {page_map['pdf_pages'] + page_map['pdf_pages'] % 2} bound pages on white paper after rounding to a complete leaf. Please mark up the title, subtitle, byline, back copy and design. The first page of the book and the cover both use the constructed export case. The final paper, barcode, publisher template and physical print decisions are still open.
 
 The **Editorial** folder is for follow-up. The decision-page table uses physical page numbers from Paperback.pdf. Chapter handoffs name the required human readers. Evidence worksheets separate proposed source adoptions by chapter. Bracketed author, verification and counsel notes invite a decision. A first-person account, named attribution or permission can only come from the person who can stand behind it.
 
@@ -79,6 +79,7 @@ The book’s {sum(report["checks"].values())} chapter checks recorded {report["c
         "Start here.md": start,
         "Questions for Jepson.docx": letter,
         "Paperback.pdf": interior,
+        "Reading.pdf": OUT / "author-edition.pdf",
         "The Last Commit.docx": master,
         "Cover direction.pdf": OUT / "cover-direction.pdf",
     }
@@ -91,17 +92,18 @@ The book’s {sum(report["checks"].values())} chapter checks recorded {report["c
     for path in files.values():
         if path.suffix == ".pdf":
             privacy(subprocess.check_output(["pdftotext", "-layout", path, "-"]))
+            privacy(subprocess.check_output(["mutool", "show", path, "grep"]))
         elif path.suffix == ".docx":
             from xml.etree import ElementTree
 
             with ZipFile(path) as doc:
                 parts = []
-                for name in ["word/document.xml", "word/footnotes.xml"]:
-                    if name in doc.namelist():
+                for name in doc.namelist():
+                    if name.endswith((".xml", ".rels", ".svg")):
                         root = ElementTree.fromstring(doc.read(name))
-                        parts.extend((node.text or "") for node in root.iter() if node.tag.endswith("}t"))
-                        parts.extend(node.attrib["descr"] for node in root.iter() if "descr" in node.attrib)
-                privacy(" ".join(parts).encode())
+                        parts.extend(root.itertext())
+                        parts.extend(value for node in root.iter() for value in node.attrib.values())
+                privacy("\n".join(parts).encode())
         else:
             privacy(path.read_bytes())
     receipt["files"] = {name: digest(path) for name, path in files.items()}

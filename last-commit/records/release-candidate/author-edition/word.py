@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 
 from word_fields import definition_fields, index_field, nodes
 from word_media import embed_fallbacks, render_fallbacks
+from word_portability import portable_properties
 from word_verify import verify, write_report
 
 
@@ -101,6 +102,7 @@ def build(out: Path, base: Path, book: Path):
             document = dict(ast, blocks=blocks)
             invoke(args + ["--output", str(staging / filename)], json.dumps(document).encode())
             embed_fallbacks(staging / filename, pngs)
+            portable_properties(staging / filename)
             refs = verify(staging / filename, blocks)
             return filename, refs
         master_name = "The Last Commit"

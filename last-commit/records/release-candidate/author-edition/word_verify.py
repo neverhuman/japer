@@ -8,6 +8,7 @@ from zipfile import ZipFile
 
 from word_fields import nodes
 from word_links import W, check_links
+from word_portability import check_portability
 
 WP = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}"
 
@@ -53,6 +54,8 @@ def write_report(out, source_digest, footnotes, section_files):
     if sha256((out / "author-edition.md").read_bytes()).hexdigest() != source_digest:
         raise ValueError("the manuscript changed during the Word export")
     internal, cross = check_links(master, out / "chapter-files")
+    docs = [master, *sorted((out / "chapter-files").glob("*.docx"))]
+    xml_parts = check_portability(docs)
     with ZipFile(master) as archive:
         body = ET.fromstring(archive.read("word/document.xml"))
         pictures = list(body.iter(WP + "docPr"))
@@ -69,6 +72,8 @@ def write_report(out, source_digest, footnotes, section_files):
             "source_sha256": source_digest,
             "master_sha256": sha256(master.read_bytes()).hexdigest(),
             "master_footnotes": footnotes,
+            "portable_word_files": len(docs),
+            "xml_parts_checked": xml_parts,
             "verified_local_links": internal,
             "verified_sibling_links": cross,
             "section_files": section_files,
