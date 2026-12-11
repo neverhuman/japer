@@ -5,7 +5,7 @@ slug: one-lifecycle-three-vocabularies
 words: 400
 status: enriched
 home_concepts: []
-evidence: []
+evidence: [R-JK-13, R-AD-03, R-JY-02]
 source: "10-part-1-foundation-and-building-blocks.md"
 ---
 
@@ -50,7 +50,7 @@ An invented person, dialogue, or company.
 
 ## Evidence to load
 
-NONE. This section teaches its job. It does not add a measured claim.
+R-JK-13, R-AD-03, and R-JY-02. The chapter assigns these three rows to this section. Allowed claims stay `teaching, not a measured claim`. Do not claim the three were designed together.
 
 ## Lab
 

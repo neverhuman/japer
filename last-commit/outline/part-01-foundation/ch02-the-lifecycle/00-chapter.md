@@ -59,7 +59,7 @@ The lifecycle figure with its six undercurrents and return paths. It heads every
 
 ## Exhibits
 
-The lifecycle with its substrate, undercurrents and return paths (the master figure) · stage table: question, product, failure · six places to keep a lesson · two timelines joined by a digest · one lifecycle in three vocabularies.
+The lifecycle with its substrate, undercurrents and return paths (the master figure) · one lifecycle at every scale: a tool call, a work order, a project, a company · stage table: question, product, failure · six places to keep a lesson · two timelines joined by a digest · one lifecycle in three vocabularies.
 
 ## The Lab
 
