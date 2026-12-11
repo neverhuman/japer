@@ -1,0 +1,1180 @@
+# Candidate external & intellectual-lineage CSL-YAML entries for Wave 3 (Ch 8, 9, 11, 12, 13, 14)
+# plus 3 Wave 2 carryover keys cited in Wave 5 / Ch 19 (greshake2023, saltzer1975, willison2022).
+# Prepared December 11, 2026 by agy / Gemini from 40a534e:last-commit/records/wave3-research.md,
+# 40a534e:last-commit/records/wave2-research.md, and records/ch{08,09,11,12,13,14,19}.plan-agy.md
+# (checker verdicts ALWAYS govern over researcher wording).
+# NOT yet active in the book build. Deduplicated against 40a534e:last-commit/evidence/references.yaml
+# and existing evidence/references*.yaml supplements (0 ID overlaps; 0 duplicate aliases; brooks1975,
+# kwa2025, peters2004, and sutton2019 already exist in 40a534e references.yaml and are excluded here).
+# IMPORTANT: Populate optional fields omitted pending primary/raw-record confirmation (flagged in each
+# entry's note: unprinted web post URLs, journal volume/issue/closing pages, dates, and editor given
+# names) before adopting entries into evidence/references.yaml via tools/rows_upsert.py.
+references:
+- id: parnas1972
+  type: article-journal
+  author:
+  - family: Parnas
+    given: D. L.
+  title: On the Criteria To Be Used in Decomposing Systems into Modules
+  container-title: Communications of the ACM
+  volume: '15'
+  issue: '12'
+  page: 1053-1058
+  ISSN: 0001-0782
+  DOI: 10.1145/361598.361623
+  issued:
+    date-parts:
+    - - 1972
+      - 12
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-56 (sections 8.3.3, 8.5.4; checker confirmed, records/wave3-research.md). Title as printed
+    on p. 1053 (received August 1971; revised November 1971). KWIC human-module example, unmeasured; mapping a leaf to
+    a module is the book's extension. Do not credit Parnas with inventing modular programming (cites Gauthier and Pont
+    1970); credit him if 'information hiding' prints.
+  x-wave3-chapter: 8
+- id: johnson1978
+  type: report
+  author:
+  - family: Johnson
+    given: S. C.
+  title: Lint, a C Program Checker
+  publisher: Bell Laboratories
+  publisher-place: Murray Hill, NJ
+  issued:
+    date-parts:
+    - - 1978
+      - 7
+      - 26
+  URL: https://9p.io/7thEdMan/v7vol2a.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-57 (sections 8.7, 8.7.2; checker confirmed, records/wave3-research.md). Seventh Edition
+    manual, Volume 2A (URL points to rendered PDF per checker optional refinement; raw troff source mirrored at 9p.io/7thEdMan/vol2/lint).
+    Manual citations record Bell Laboratories Comp. Sci. Tech. Rep. No. 65 (December 1977; one V7 paper dates CSTR 65
+    to 1978) and updated version TM 78-1273-3 (1978, not confirmed directly on the July 26, 1978 title page, so report
+    number is omitted). Do not claim Johnson coined 'linter'.
+  x-wave3-chapter: 8
+- id: fagan1976
+  type: article-journal
+  author:
+  - family: Fagan
+    given: M. E.
+  title: Design and Code Inspections to Reduce Errors in Program Development
+  container-title: IBM Systems Journal
+  volume: '15'
+  issue: '3'
+  page: 182-211
+  ISSN: 0018-8670
+  DOI: 10.1147/sj.153.0182
+  issued:
+    date-parts:
+    - - 1976
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed lineage L-58 (sections 8.8.1-8.8.3; bibliographic fields confirmed, supports corrected by checker, records/wave3-research.md).
+    Reprinted in IBM Systems Journal 38(2.3), pp. 258-287 (1999), DOI 10.1147/sj.382.0258. Checker corrections: four roles
+    (p. 190) are moderator, designer, coder/implementor, and tester (reader is a meeting duty, usually the coder, p. 193);
+    five operations (Table 3, p. 190; Table 4, p. 200) begin with 1. Overview (group; marked not necessary only for code
+    inspections I2), 2. Preparation, 3. Inspection, 4. Rework, 5. Follow-up. Do not print mid-1970s IBM sample metrics
+    as general rates or credit ''Fagan inspection'' as his own term.'
+  x-wave3-chapter: 8
+- id: smith1982
+  type: article-magazine
+  author:
+  - family: Smith
+    given: David Canfield
+  - family: Irby
+    given: Charles
+  - family: Kimball
+    given: Ralph
+  - family: Verplank
+    given: Bill
+  - family: Harslem
+    given: Eric
+  title: Designing the Star User Interface
+  container-title: '[BYTE]{.nocase}'
+  volume: '7'
+  issue: '4'
+  page: 242-282
+  issued:
+    date-parts:
+    - - 1982
+      - 4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-63 (section 9.3.4; checker corrected wording and confirmed p. 262 on scan leaf 0263, records/wave3-research.md).
+    No DOI (BYTE). Checked via Internet Archive scan byte-magazine-1982-04 (quotation prints curly quotes around “progressive
+    disclosure”). Say ''used and defined the term'' and ''goes back at least to 1982'' (not ''named'' or ''coined'').
+    Optional DOI alternative noted by researcher: Johnson et al., IEEE Computer 22, no. 9 (September 1989): 11-26, DOI
+    10.1109/2.35211.'
+  x-wave3-chapter: 9
+- id: anthropic2024
+  type: webpage
+  author:
+  - literal: Anthropic
+  title: Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku
+  container-title: Anthropic
+  issued:
+    date-parts:
+    - - 2024
+      - 10
+      - 22
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-64 (section 9.5.3; checker corrected paragraph location, records/wave3-research.md). Exact
+    canonical URL omitted because not printed verbatim in records/wave3-research.md or ch09.plan-agy.md; restore URL and
+    October 22, 2024 Wayback capture before adoption. Date per ch09.plan-agy.md and checker note (October 22, 2024 capture;
+    italic 2024-12-03 pricing update added six weeks after publication). Per checker, quotation is in the second paragraph
+    of the article body. Verbatim title contains model names; keep strictly in bibliographic notes and queue under A-18.
+    Say 'goes back at least to October 2024'.
+  x-wave3-chapter: 9
+- id: anthropic2025
+  type: webpage
+  author:
+  - literal: Anthropic
+  title: Hooks
+  container-title: Anthropic
+  issued:
+    date-parts:
+    - - 2025
+      - 6
+      - 30
+  URL: https://docs.anthropic.com/en/docs/claude-code/hooks
+  archive: Internet Archive Wayback Machine
+  archive_location: capture of July 1, 2025, 00:22 UTC
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-65 (sections 9.7, 9.7.2; judgment call; checker confirmed with redirect precision, records/wave3-research.md).
+    Release date June 30, 2025 from package changelog 1.0.38 / npm publish timestamp (2025-06-30T20:29Z); earliest HTTP
+    200 Wayback capture is 2025-07-01 00:22 UTC (restore full 14-digit Wayback URL from raw Wave 3 record before adoption).
+    Per checker, the cited URL now 301-redirects to code.claude.com/docs/en/hooks ('Hooks reference - Claude Code Docs'),
+    which no longer contains 'deterministic' (now at code.claude.com/docs/en/hooks-guide); verify quotation strictly via
+    the archived July 1, 2025 capture. Credit only the deterministic-control framing of hooks; keep product name out of
+    prose (D-24; A-18).
+  x-wave3-chapter: 9
+- id: abbas2015
+  type: patent
+  author:
+  - family: Abbas
+    given: Samar
+  - family: Krishnaprasad
+    given: Muralidhar
+  - family: Dar
+    given: Affan Arshad
+  title: Durable execution of long running applications
+  number: US 9,098,359 B2
+  submitted:
+    date-parts:
+    - - 2013
+      - 10
+      - 10
+  issued:
+    date-parts:
+    - - 2015
+      - 8
+      - 4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-66 (section 9.8.2; bibliographic fields confirmed, three checker precisions applied, records/wave3-research.md).
+    Assignee Microsoft (exact Google Patents URL omitted because not printed verbatim in records/wave3-research.md). Appl.
+    No. 14/051,265, filed October 10, 2013; prior publication US 2015/0106825 A1 (published April 16, 2015). Per checker:
+    state is rebuilt by replaying a history kept in a durable store whenever execution resumes on a new event (not solely
+    after a failure); describe as ''a Microsoft patent application filed in October 2013 (published April 2015)'' with
+    ''goes back at least to''; if citing the related March 2013 filing, cite parent US 9,846,597 B2 (''Durable program
+    execution'', Appl. US 13/798,152, filed 2013-03-13, issued 2017-12-19; Abbas, Shyamsundar, Hewawasam, Welicki), not
+    continuation US 10,303,513 B2. Optional peer-reviewed alternative: Burckhardt et al., Proc. ACM Program. Lang. 5,
+    OOPSLA, Article 133 (October 2021), DOI 10.1145/3485510.'
+  x-wave3-chapter: 9
+- id: hashimoto2026
+  type: post-weblog
+  author:
+  - family: Hashimoto
+    given: Mitchell
+  title: My AI Adoption Journey
+  container-title: '[mitchellh.com]{.nocase}'
+  issued:
+    date-parts:
+    - - 2026
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-67 (section 9.11.1; bibliographic fields confirmed, supports narrowed by checker, records/wave3-research.md).
+    Exact publication month/day and post URL on mitchellh.com omitted because not printed verbatim in records/wave3-research.md
+    or ch09.plan-agy.md (researcher notes OpenAI''s ''Harness engineering'' post appeared six days later, on 2026-02-11);
+    restore verified date and URL before adoption. Section ''Step 5: Engineer the Harness''. Per checker, omit ''rather
+    than correcting its output'' (absent from the post). Credit stated practice, not invention.'
+  x-wave3-chapter: 9
+- id: schmid2026
+  type: post-weblog
+  author:
+  - family: Schmid
+    given: Philipp
+  title: The importance of Agent Harness in 2026
+  container-title: '[philschmid.de]{.nocase}'
+  issued:
+    date-parts:
+    - - 2026
+      - 1
+      - 5
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-68 (section 9.11.2) and L-100 (sections 14.12, 14.12.2; Ch 14 home); checker confirmed
+    in both chapters (records/wave3-research.md). Publication date January 5, 2026 verified in L-100; exact post URL on
+    philschmid.de (site also written ''Philschmid'' in L-100) omitted because not printed verbatim in records/wave3-research.md;
+    restore before adoption. Section ''What Comes Next?'', list item ''Build to Delete''. Word as ''as Schmid put it'',
+    never ''coined by''. Earlier related post on removing harness structure: Lance Martin, ''Learning the Bitter Lesson''
+    (July 30, 2025). Do not print second-hand harness-rewrite figures.'
+  x-wave3-chapter: 9, 14
+- id: yao2023
+  type: paper-conference
+  author:
+  - family: Yao
+    given: Shunyu
+  - family: Zhao
+    given: Jeffrey
+  - family: Yu
+    given: Dian
+  - family: Du
+    given: Nan
+  - family: Shafran
+    given: Izhak
+  - family: Narasimhan
+    given: Karthik
+  - family: Cao
+    given: Yuan
+  title: '[ReAct]{.nocase}: Synergizing Reasoning and Acting in Language Models'
+  container-title: The Eleventh International Conference on Learning Representations (ICLR 2023)
+  number: arXiv:2210.03629v3
+  issued:
+    date-parts:
+    - - 2023
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-69 (section 9.1.1; CSL confirmed, supports corrected by checker, records/wave3-research.md).
+    ICLR 2023 in-person poster (top 5% paper); arXiv:2210.03629v3 is the ICLR camera-ready PDF (DOI and OpenReview forum
+    URL omitted because not printed verbatim in records/wave3-research.md; OpenReview returned a bot challenge). Per checker,
+    do not call ReAct the origin of the closed-loop LM agent (related work, arXiv v3 p. 9, credits Inner Monologue, Huang
+    et al. 2022, and cites WebGPT). Quote the camera-ready PDF, not the arXiv listing abstract.
+  x-wave3-chapter: 9
+- id: saltzer1984
+  type: article-journal
+  author:
+  - family: Saltzer
+    given: J. H.
+  - family: Reed
+    given: D. P.
+  - family: Clark
+    given: D. D.
+  title: End-to-End Arguments in System Design
+  container-title: ACM Transactions on Computer Systems
+  page: 278-288
+  DOI: 10.1145/357401.357402
+  issued:
+    date-parts:
+    - - 1984
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed lineage L-70 (section 9.9.3; fields confirmed, supports and copy page span clarified by checker, records/wave3-research.md).
+    Volume, issue, and month omitted because not printed verbatim in records/wave3-research.md or ch09.plan-agy.md; running
+    heads span pp. 278-288 per checker (confirm opening title page, volume, issue, and month against Crossref DOI 10.1145/357401.357402
+    before adoption). Revises a paper from the 2nd International Conference on Distributed Systems (TOCS footnote; authors''
+    version reads ''Distributed Computing Systems''), Paris, France, April 8-10, 1981, pp. 509-512. Per checker: write
+    ''cannot be reliably told apart'' (not ''cannot be told apart''); ''silent'' is the book''s word; TOCS spells ''acknowledgment''.'
+  x-wave3-chapter: 9
+- id: gorman2025
+  type: post-weblog
+  author:
+  - family: Gorman
+    given: Jason
+  title: 'Comprehension Debt: The Ticking Time Bomb of LLM-Generated Code'
+  container-title: Codemanship's Blog
+  issued:
+    date-parts:
+    - - 2025
+      - 9
+      - 30
+  archive: Internet Archive Wayback Machine
+  archive_location: snapshot 20260825171256
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-71 (section 11.11.1; checker confirmed, records/wave3-research.md). Exact post URL on Codemanship's
+    Blog (tagline 'Musings And Mutterings By Jason Gorman', byline 'codemanship') and full Wayback URL for snapshot 20260825171256
+    omitted because not printed verbatim in records/wave3-research.md or ch11.plan-agy.md; restore before adoption. Published
+    2025-09-30T07:49:19Z; ignore the unlabeled WordPress updated date of April 14, 2026. Write 'goes back at least to',
+    never 'coined'.
+  x-wave3-chapter: 11
+- id: demillo1978
+  type: article-journal
+  author:
+  - family: DeMillo
+    given: Richard A.
+  - family: Lipton
+    given: Richard J.
+  - family: Sayward
+    given: Frederick G.
+  title: 'Hints on Test Data Selection: Help for the Practicing Programmer'
+  container-title: Computer
+  volume: '11'
+  issue: '4'
+  page: 34-41
+  DOI: 10.1109/C-M.1978.218136
+  issued:
+    date-parts:
+    - - 1978
+      - 4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-72 (section 11.7.2; volume/issue 11(4) confirmed via Ch 13 Crossref spot-check; location
+    and supports corrected by checker, records/wave3-research.md). Write 'described' or 'set out', never 'invented' (preceded
+    by Lipton 1971 and Hamlet 1977). Quoted sentence sits mid-paragraph in left column of p. 36. Per checker, do not credit
+    seeded faults to this paper (held L-78, Mills). Account for equivalent mutants alongside test inadequacy; print no
+    table numbers.
+  x-wave3-chapter: 11
+- id: glaessgen2012
+  type: paper-conference
+  author:
+  - family: Glaessgen
+    given: Edward
+  - family: Stargel
+    given: David
+  title: The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles
+  container-title: 53rd AIAA/ASME/ASCE/AHS/ASC Structures, Structural Dynamics and Materials Conference
+  event-place: Honolulu, Hawaii
+  publisher: AIAA
+  publisher-place: Reston, Virginia
+  number: AIAA 2012-1818
+  DOI: 10.2514/6.2012-1818
+  issued:
+    date-parts:
+    - - 2012
+      - 4
+      - 23
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-73 (section 11.8; checker confirmed, adding optional publisher-place and paper number AIAA
+    2012-1818, records/wave3-research.md). Held jointly with the 20th Adaptive Structures Conference, Honolulu, Hawaii;
+    published online 2012-06-14. Authors' paper read via NASA NTRS ID 20120008178 (definition on p. 7; verify page against
+    AIAA printing if pinned in print). Coinage of 'digital twin' is disputed; credit aerospace usage only. Vision paper
+    for physical vehicles, not software stand-ins.
+  x-wave3-chapter: 11
+- id: ctfphe1979
+  type: article-journal
+  author:
+  - literal: Canadian Task Force on the Periodic Health Examination
+  title: The Periodic Health Examination
+  container-title: Canadian Medical Association Journal
+  volume: '121'
+  issue: '9'
+  page: 1193-1254
+  ISSN: 0008-4409
+  PMID: '115569'
+  PMCID: PMC1704686
+  issued:
+    date-parts:
+    - - 1979
+      - 11
+      - 3
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-74 (section 11.3; checker confirmed corporate literal author and metadata, records/wave3-research.md).
+    No DOI exists. PubMed PMID 115569 (page range abbreviated 1193-254), PMCID PMC1704686; p. 1195 verified from PMC page
+    image. The word 'hierarchy' does not appear on p. 1195; credit evidence-quality grading only (grades I, II-1, II-2,
+    III; no II-3; recommendations A-E).
+  x-wave3-chapter: 11
+- id: bacchelli2013
+  type: paper-conference
+  author:
+  - family: Bacchelli
+    given: Alberto
+  - family: Bird
+    given: Christian
+  title: Expectations, Outcomes, and Challenges of Modern Code Review
+  container-title: 2013 35th International Conference on Software Engineering (ICSE)
+  DOI: 10.1109/ICSE.2013.6606617
+  issued:
+    date-parts:
+    - - 2013
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-75 (section 11.1.2; bibliographic fields confirmed, section title corrected by checker, records/wave3-research.md).
+    Starts on p. 712 per Crossref; closing page, publisher, and month omitted because not printed verbatim in records/wave3-research.md
+    or ch11.plan-agy.md; restore from Crossref DOI 10.1109/ICSE.2013.6606617 before adoption. Authors' unpaginated copy
+    deposited on Zenodo (record 1401198, DOI 10.5281/zenodo.1401198). Per checker, the 'not “hard evidence.”' caveat is
+    in Section VIII, 'Limitations'. Print no counts or percentages.
+  x-wave3-chapter: 11
+- id: knight1986
+  type: article-journal
+  author:
+  - family: Knight
+    given: John C.
+  - family: Leveson
+    given: Nancy G.
+  title: An Experimental Evaluation of the Assumption of Independence in Multiversion Programming
+  container-title: IEEE Transactions on Software Engineering
+  DOI: 10.1109/TSE.1986.6312924
+  issued:
+    date-parts:
+    - - 1986
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-76 (sections 11.7.3, 11.7.4; bibliographic fields confirmed, supports narrowed by checker,
+    records/wave3-research.md). Volume, issue, month, and full page range omitted because not printed verbatim in records/wave3-research.md
+    or ch11.plan-agy.md (starts on p. 96 per Crossref); restore from Crossref DOI 10.1109/TSE.1986.6312924 before adoption.
+    Abstract quotation read in MIT DSpace authors' copy (whose title hyphenates 'Multi-Version'); verify against IEEE
+    printing before final. Per checker, versions were written independently from one shared specification with no shared
+    working context (extending to AI verifiers is the book's own step); quote only as the rejected independence assumption.
+  x-wave3-chapter: 11
+- id: naur1985
+  type: article-journal
+  author:
+  - family: Naur
+    given: Peter
+  title: Programming as Theory Building
+  container-title: Microprocessing and Microprogramming
+  volume: '15'
+  issue: '5'
+  page: 253-261
+  ISSN: 0165-6074
+  DOI: 10.1016/0165-6074(85)90032-8
+  issued:
+    date-parts:
+    - - 1985
+      - 5
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-77 (section 11.11.2; checker confirmed, records/wave3-research.md). Invited keynote address
+    at Euromicro 84, August 28, 1984, Copenhagen, Denmark (p. 253 footnote). Cite 1985 journal pages, not later reprints.
+    Do not claim documentation alone restores a program's theory, and do not quote 'mental model' (Naur's word is 'theory').
+  x-wave3-chapter: 11
+- id: hoare2014
+  type: post-weblog
+  author:
+  - family: Hoare
+    given: Graydon
+  title: 'technicalities: "not rocket science" (the story of monotone and bors)'
+  container-title: '[graydon2]{.nocase}'
+  issued:
+    date-parts:
+    - - 2014
+      - 2
+  URL: https://graydon2.dreamwidth.org/1597.html
+  archive: Internet Archive Wayback Machine
+  archive_location: snapshot 20260727233623 (https://web.archive.org/web/20260727233623/https://graydon2.dreamwidth.org/1597.html)
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-79 (sections 12.5.1, 12.5.2; checker corrected availability note, records/wave3-research.md).
+    Text was read from the Internet Archive Wayback Machine snapshot of July 27, 2026 (https://web.archive.org/web/20260727233623/https://graydon2.dreamwidth.org/1597.html),
+    not the live page; the original Dreamwidth URL no longer appears public (HTTP 403 JavaScript bot check on 2026-12-11;
+    Wayback captures 2026-10-08 through 2026-11-22 show ''Page not found''). Second archived witness: crosspost graydon.livejournal.com/186550.html
+    (dated February 2, 2014, 22:25; Wayback capture 20251220014900); exact Dreamwidth day omitted pending snapshot check.
+    Signed by journal name ''graydon2''; author identified from public code-hosting profile ''graydon''. Credit rule statement
+    (2014), bors (2013), and monotone lineage — not coinage or sole invention (preceded by Cygnus/Red Hat and Peter Miller''s
+    Aegis).'
+  x-wave3-chapter: 12
+- id: zuul-gating
+  type: webpage
+  author:
+  - literal: Zuul project contributors
+  title: Project Gating
+  container-title: Zuul documentation
+  URL: https://zuul-ci.org/docs/zuul/15.0.0/gating.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-80 (sections 12.6.2, 12.6.3; checker confirmed, records/wave3-research.md). Undated project
+    design documentation (no issued date); URL pins checker-verified versioned 15.0.0 copy carrying identical quotation,
+    window text, and footer to the 'latest' page. Per checker, if gating aim is quoted, exact wording is 'exactly as it
+    is going to be merged' (not 'will be'). Do not call Zuul the inventor of speculative gating.
+  x-wave3-chapter: 12
+- id: ananthanarayanan2019
+  type: paper-conference
+  author:
+  - family: Ananthanarayanan
+    given: Sundaram
+  - family: Saeida Ardekani
+    given: Masoud
+  - family: Haenikel
+    given: Denis
+  - family: Varadarajan
+    given: Balaji
+  - family: Soriano
+    given: Simon
+  - family: Patel
+    given: Dhaval
+  - family: Adl-Tabatabai
+    given: Ali-Reza
+  title: Keeping Master Green at Scale
+  container-title: Proceedings of the Fourteenth EuroSys Conference 2019
+  event-place: Dresden
+  publisher: ACM
+  publisher-place: New York, NY, USA
+  page: 1-15
+  ISBN: 978-1-4503-6281-8
+  DOI: 10.1145/3302424.3303970
+  issued:
+    date-parts:
+    - - 2019
+      - 3
+      - 25
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed lineage L-81 (sections 12.6.1-12.6.3; checker confirmed, records/wave3-research.md). Publisher''s PDF
+    read via Internet Archive copy (snapshot June 17, 2025). Checker nuance: Crossref lists CC BY 4.0 license; the PDF
+    prints ''© 2019 Copyright held by the owner/author(s).'' with ACM''s standard permission notice, and supplies the
+    ISBN (absent in Crossref). Uber Android/iOS monorepos; do not print empirical percentages as general rates (p. 3 single-queue
+    arithmetic is illustrative).'
+  x-wave3-chapter: 12
+- id: humble2010
+  type: book
+  author:
+  - family: Humble
+    given: Jez
+  - family: Farley
+    given: David
+  title: 'Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation'
+  publisher: Addison-Wesley Professional
+  publisher-place: Upper Saddle River, NJ
+  ISBN: 978-0-321-60191-9
+  issued:
+    date-parts:
+    - - 2010
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed lineage L-82 (sections 12.8.3, 12.15.3) and shared Ch 14 credit owed L-99 (section 14.11.1); checker
+    confirmed in both chapters (records/wave3-research.md). ISBN-10 0321601912; LCCN 2010022186; OCLC 620303071. First
+    printing August 2010 (InformIT lists published July 27, 2010, 512 pp., copyright 2011; Ch 14 checker confirmed via
+    Library of Congress MODS record ''Upper Saddle River, NJ : Addison-Wesley, 2010'', extent ''xxxiii, 463 p.'', resolving
+    Ch 12 checker''s temporary LoC outage; omit publisher-place if a title-page scan is required). If copyright year governs
+    (cf. feathers2005), update issued to 2011 and key to humble2011. Ch 5 p. 114 quote verified in Pearson sample PDF;
+    Ch 10 ''Canary Releasing'' begins p. 263 (TOC; Open Library snippet page unpinned — do not quote Ch 10 until pinned).'
+  x-wave3-chapter: 12, 14
+- id: governor2018
+  type: post-weblog
+  author:
+  - family: Governor
+    given: James
+  title: Towards Progressive Delivery
+  container-title: James Governor's Monkchips
+  issued:
+    date-parts:
+    - - 2018
+      - 8
+      - 6
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-83 (section 12.9; checker confirmed, records/wave3-research.md). Exact canonical URL on
+    redmonk.com omitted because not printed verbatim in records/wave3-research.md or ch12.plan-agy.md; restore before
+    adoption. Credit the term ''progressive delivery'' only (August 6, 2018; conflicts with ''In 2017'' in the 2025 book
+    introduction — print only the post''s date). Optional durable book alternative (do not double-row): Governor, Kimberly
+    Harrison, Waterhouse, and Zimman, Progressive Delivery: Build the Right Thing for the Right People at the Right Time
+    (IT Revolution, Portland, OR, November 4, 2025, paperback ISBN 9781950508976, ebook ISBN 9781950508983, pp. 6-7 per
+    checker, https://itrevolution.com/product/progressive-delivery/).'
+  x-wave3-chapter: 12
+- id: winters2020
+  type: book
+  author:
+  - family: Winters
+    given: Titus
+  - family: Manshreck
+    given: Tom
+  - family: Wright
+    given: Hyrum
+  title: 'Software Engineering at Google: Lessons Learned from Programming Over Time'
+  publisher: O'Reilly Media, Inc.
+  number-of-pages: '602'
+  ISBN: '9781492082798'
+  issued:
+    date-parts:
+    - - 2020
+      - 3
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-84 (section 12.12.1; checker confirmed, records/wave3-research.md). Per checker, O'Reilly catalog
+    Wayback capture (2026-07-02) gives 'O'Reilly Media, Inc.', 'March 2020', 602 pp., structured-data datePublished 2020-03-03,
+    and print ISBN 9781492082798 (do not rely on Open Library's March 17 date). Publisher place omitted (unverified; no
+    title page seen). Hyrum's Law read in Ch 1 of authors' online edition at abseil.io (exact URL and print page not yet
+    verified — pin print page before final). Keep condition 'with a sufficient number of users of an API' in paraphrase;
+    print neither alternative name.
+  x-wave3-chapter: 12
+- id: grace2026
+  type: post-weblog
+  author:
+  - family: Grace
+    given: Mikaela
+  - family: Hadfield
+    given: Jeremy
+  - family: Olivares
+    given: Rodrigo
+  - family: De Jonghe
+    given: Jiri
+  title: Demystifying evals for AI agents
+  container-title: Anthropic
+  issued:
+    date-parts:
+    - - 2026
+      - 1
+      - 9
+  URL: https://www.anthropic.com/research/demystifying-evals-for-ai-agents
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-87 (section 13.4.1; checker corrected canonical URL and calibration clause, records/wave3-research.md).
+    Page shows ''Published Jan 9, 2026'' and ''Team: Engineering''; JSON-LD dateModified is 2026-10-18T21:26:21Z (text
+    unchanged vs. Wayback capture 20260109193447 of former /engineering/demystifying-evals-for-ai-agents URL, which now
+    returns HTTP 308). Alternate organizational key if preferred by lead: anthropic2026-evals. Vendor engineering blog
+    post, not peer reviewed; never write ''coined'' or ''introduced''; tables are judgments, not empirical findings (checker
+    wording: tables list ''Used to calibrate model-based graders'' as a human-grader strength and ''Requires calibration
+    with human graders for accuracy'' as a model-based-grader weakness).'
+  x-wave3-chapter: 13
+- id: zheng2023
+  type: paper-conference
+  author:
+  - family: Zheng
+    given: Lianmin
+  - family: Chiang
+    given: Wei-Lin
+  - family: Sheng
+    given: Ying
+  - family: Zhuang
+    given: Siyuan
+  - family: Wu
+    given: Zhanghao
+  - family: Zhuang
+    given: Yonghao
+  - family: Lin
+    given: Zi
+  - family: Li
+    given: Zhuohan
+  - family: Li
+    given: Dacheng
+  - family: Xing
+    given: Eric
+  - family: Zhang
+    given: Hao
+  - family: Gonzalez
+    given: Joseph
+  - family: Stoica
+    given: Ion
+  title: Judging [LLM-as-a-Judge]{.nocase} with [MT-Bench]{.nocase} and Chatbot Arena
+  container-title: Advances in Neural Information Processing Systems
+  volume: '36'
+  page: 46595-46623
+  DOI: 10.52202/075280-2020
+  issued:
+    date-parts:
+    - - 2023
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-88 (section 13.4.2; checker confirmed, records/wave3-research.md). NeurIPS 2023 Datasets and
+    Benchmarks Track; editors omitted because not listed verbatim in records/wave3-research.md. Preprint arXiv:2306.05685.
+    Quotation on p. 2 of unpaginated proceedings PDF (volume pp. 46595-46623). Open-ended chat assistants, not coding
+    agents; not inventors of the approach. Do not print 'over 80% agreement' without underlying counts; withhold commercial
+    model names in prose (D-24).
+  x-wave3-chapter: 13
+- id: mcnemar1947
+  type: article-journal
+  author:
+  - family: McNemar
+    given: Quinn
+  title: Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages
+  container-title: Psychometrika
+  volume: '12'
+  issue: '2'
+  page: 153-157
+  DOI: 10.1007/BF02295996
+  issued:
+    date-parts:
+    - - 1947
+      - 6
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-89 (section 13.5.2; checker confirmed, records/wave3-research.md). Verified via Crossref and
+    Cambridge Core abstract/metadata only; full text is gated and was not opened. Print NO verbatim quotation and attribute
+    NO formula or page number to McNemar until the article body is opened. Credit by name for paired pass/fail outcomes
+    only.
+  x-wave3-chapter: 13
+- id: cawley2010
+  type: article-journal
+  author:
+  - family: Cawley
+    given: Gavin C.
+  - family: Talbot
+    given: Nicola L. C.
+  title: On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation
+  container-title: Journal of Machine Learning Research
+  volume: '11'
+  issued:
+    date-parts:
+    - - 2010
+  URL: https://jmlr.org/papers/volume11/cawley10a/cawley10a.pdf
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed lineage L-90 (section 13.5.3; checker confirmed, records/wave3-research.md). JMLR assigns no DOI. Issue
+    number, month, and full page range omitted because only starting p. 2079 (plus internal pp. 2080, 2102, 2103 checked)
+    appears in records/wave3-research.md and ch13.plan-agy.md; restore issue, month, and closing page from JMLR metadata
+    before adoption. Do not call authors the discoverers of selection bias (p. 2080: ''None of the methods or algorithms
+    discussed in this paper are new''); print no effect size.'
+  x-wave3-chapter: 13
+- id: esteban2017
+  type: article
+  author:
+  - family: Esteban
+    given: Cristóbal
+  - family: Hyland
+    given: Stephanie L.
+  - family: Rätsch
+    given: Gunnar
+  title: Real-valued (Medical) Time Series Generation with Recurrent Conditional [GANs]{.nocase}
+  publisher: arXiv
+  number: arXiv:1706.02633
+  DOI: 10.48550/arXiv.1706.02633
+  issued:
+    date-parts:
+    - - 2017
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-92 (section 13.10.3; checker corrected Algorithm 1 locator, records/wave3-research.md).
+    Unrefereed arXiv preprint (no journal reference); v1 and v2 PDFs read (cite §3.1.2, p. 4 for 'Train on Synthetic,
+    Test on Real' / TSTR naming). Submission month/day omitted because not printed verbatim in records/wave3-research.md.
+    Per checker, v1 Algorithm 1 is on p. 4 with a reversed caption ('Train on Real, Test on Synthetic'); v2 corrects it
+    on p. 5. Do not point to v1 Algorithm 1 by caption, and quote neither 'the gold standard' (v1) nor 'ideal' (v2).
+  x-wave3-chapter: 13
+- id: dwork2006a
+  type: paper-conference
+  author:
+  - family: Dwork
+    given: Cynthia
+  - family: McSherry
+    given: Frank
+  - family: Nissim
+    given: Kobbi
+  - family: Smith
+    given: Adam
+  editor:
+  - family: Halevi
+  - family: Rabin
+  title: Calibrating Noise to Sensitivity in Private Data Analysis
+  container-title: 'Theory of Cryptography: Third Theory of Cryptography Conference, TCC 2006, New York, NY, USA, March
+    4-7, 2006, Proceedings'
+  collection-title: Lecture Notes in Computer Science
+  collection-number: '3876'
+  event-place: New York, NY, USA
+  publisher: Springer
+  publisher-place: Berlin; New York
+  page: 265-284
+  ISBN: '9783540327318'
+  DOI: 10.1007/11681878_14
+  issued:
+    date-parts:
+    - - 2006
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-93 (section 13.10.4; paired with journal version dwork2017 for verbatim quotation; checker
+    confirmed LNCS 3876 via Library of Congress LCCN 2006921180 and corrected naming and adjacency details, records/wave3-research.md).
+    Key disambiguated as dwork2006a (from researcher draft label dwork2006) to avoid colliding with Dwork''s ICALP 2006
+    Part II paper ''Differential Privacy'' (LNCS, Venice, July 10-14, 2006, pp. 1-12, DOI 10.1007/11787006_1). Editor
+    given names omitted because only ''Halevi and Rabin'' appear in records/wave3-research.md; restore from Crossref 10.1007/11681878
+    before adoption. Conference text was not opened. Per checker, TCC 2006 called the notion ''indistinguishability''
+    (dwork2017 fn. 1: ''ε-indistinguishability''); the name ''differential privacy'' was suggested by Michael Schroeder
+    and first used in Dwork (ICALP 2006). Pure-ε definition only.'
+  x-wave3-chapter: 13
+- id: dwork2017
+  type: article-journal
+  author:
+  - family: Dwork
+    given: Cynthia
+  - family: McSherry
+    given: Frank
+  - family: Nissim
+    given: Kobbi
+  - family: Smith
+    given: Adam
+  title: Calibrating Noise to Sensitivity in Private Data Analysis
+  container-title: J. Privacy and Confidentiality
+  volume: '7'
+  issue: '3'
+  page: 17-51
+  DOI: 10.29012/jpc.v7i3.405
+  issued:
+    date-parts:
+    - - 2017
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-93 companion journal version (section 13.10.4; paired with dwork2006a; carries verified
+    quotation on p. 23, §2 'Definitions'; checker corrected naming and adjacency details, records/wave3-research.md).
+    Container title kept verbatim from records/ch13.plan-agy.md:854 ('J. Privacy and Confidentiality'); expand abbreviation
+    and verify issue month/day against Crossref DOI 10.29012/jpc.v7i3.405 before adoption. Per checker (§2, p. 19), adjacency
+    uses set difference ('one additional individual', i.e., differ by one person's data — not Hamming-distance row replacement
+    as in TCC 2006). §2.2 (p. 29) credits Michael Schroeder with suggesting the name 'differential privacy', first used
+    in Dwork (ICALP 2006, DOI 10.1007/11787006_1). Pure-ε definition only.
+  x-wave3-chapter: 13
+- id: shazeer2017
+  type: paper-conference
+  author:
+  - family: Shazeer
+    given: Noam
+  - family: Mirhoseini
+    given: Azalia
+  - family: Maziarz
+    given: Krzysztof
+  - family: Davis
+    given: Andy
+  - family: Le
+    given: Quoc
+  - family: Hinton
+    given: Geoffrey
+  - family: Dean
+    given: Jeff
+  title: 'Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer'
+  container-title: 5th International Conference on Learning Representations (ICLR 2017)
+  event-place: Toulon
+  number: arXiv:1701.06538v1
+  DOI: 10.48550/arXiv.1701.06538
+  issued:
+    date-parts:
+    - - 2017
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed credit owed L-96 (section 14.5.2; bibliographic fields confirmed, supports narrowed by checker, records/wave3-research.md).
+    ICLR 2017 poster C13 (Toulon, April 25, 2017); OpenReview camera-ready blocked by browser challenge, so text and quotation
+    checked in arXiv:1701.06538v1 (arXiv DataCite DOI resolves). Per checker, credit the sparsely gated MoE layer only
+    (capacity / #Parameters vs. ops/timestep per example); the paper never uses ''active parameters'', cites earlier conditional-computation
+    work (Davis and Arel 2013; Bengio et al. 2013), and attributes MoE''s origin to Jacobs, Jordan, Nowlan, and Hinton
+    (1991, DOI 10.1162/neco.1991.3.1.79).'
+  x-wave3-chapter: 14
+- id: lambert2025tulu
+  type: paper-conference
+  author:
+  - family: Lambert
+    given: Nathan
+  - family: Morrison
+    given: Jacob
+  - family: Pyatkin
+    given: Valentina
+  - family: Huang
+    given: Shengyi
+  - family: Ivison
+    given: Hamish
+  - family: Brahman
+    given: Faeze
+  - family: Miranda
+    given: Lester James Validad
+  - family: Liu
+    given: Alisa
+  - family: Dziri
+    given: Nouha
+  - family: Lyu
+    given: Xinxi
+  - family: Gu
+    given: Yuling
+  - family: Malik
+    given: Saumya
+  - family: Graf
+    given: Victoria
+  - family: Hwang
+    given: Jena D.
+  - family: Yang
+    given: Jiangjiang
+  - family: Le Bras
+    given: Ronan
+  - family: Tafjord
+    given: Oyvind
+  - family: Wilhelm
+    given: Christopher
+  - family: Soldaini
+    given: Luca
+  - family: Smith
+    given: Noah A.
+  - family: Wang
+    given: Yizhong
+  - family: Dasigi
+    given: Pradeep
+  - family: Hajishirzi
+    given: Hannaneh
+  title: 'Tulu 3: Pushing Frontiers in Open Language Model Post-Training'
+  container-title: Second Conference on Language Modeling (COLM 2025)
+  issued:
+    date-parts:
+    - - 2025
+  URL: https://openreview.net/forum?id=i1uGbfHHpH
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-97 (sections 14.8, 14.8.1; checker corrected from arXiv-only lambert2024 to COLM 2025 paper-conference
+    lambert2025tulu, records/wave3-research.md). OpenReview venueid colmweb.org/COLM/2025/Conference; 23-author spellings
+    and ASCII title 'Tulu 3' follow the OpenReview record cited by the checker (arXiv v5 prints 'Lester James V. Miranda',
+    'Chris Wilhelm', and 'Tülu 3'). COLM camera-ready PDF could not be opened (OpenReview challenge), so the quotation
+    and p. 30 locator are pinned strictly to arXiv:2411.15124v5 (DOI 10.48550/arXiv.2411.15124, first posted 2024). Credit
+    RLVR naming and formulation (math and instruction following), not the general idea of rewarding verified outcomes.
+  x-wave3-chapter: 14
+- id: amodei2016
+  type: article
+  author:
+  - family: Amodei
+    given: Dario
+  - family: Olah
+    given: Chris
+  - family: Steinhardt
+    given: Jacob
+  - family: Christiano
+    given: Paul
+  - family: Schulman
+    given: John
+  - family: Mané
+    given: Dan
+  title: Concrete Problems in AI Safety
+  publisher: arXiv
+  number: arXiv:1606.06565v2
+  DOI: 10.48550/arXiv.1606.06565
+  issued:
+    date-parts:
+    - - 2016
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-98 (section 14.8.2; bibliographic fields confirmed, location corrected by checker, records/wave3-research.md).
+    Unrefereed arXiv preprint (v2 PDF read; submission month/day omitted because not printed verbatim in records/wave3-research.md).
+    Per checker, quotation is in Section 2, 'Overview of Research Problems', p. 2 (not Section 1); Section 4, 'Avoiding
+    Reward Hacking', begins on p. 7. Write 'named' or 'described', never 'coined' (distinct from 'specification gaming',
+    krakovna2020).
+  x-wave3-chapter: 14
+- id: mitchell2019
+  type: paper-conference
+  author:
+  - family: Mitchell
+    given: Margaret
+  - family: Wu
+    given: Simone
+  - family: Zaldivar
+    given: Andrew
+  - family: Barnes
+    given: Parker
+  - family: Vasserman
+    given: Lucy
+  - family: Hutchinson
+    given: Ben
+  - family: Spitzer
+    given: Elena
+  - family: Raji
+    given: Inioluwa Deborah
+  - family: Gebru
+    given: Timnit
+  title: Model Cards for Model Reporting
+  container-title: Proceedings of the Conference on Fairness, Accountability, and Transparency
+  event-place: Atlanta
+  publisher: ACM
+  page: 220-229
+  DOI: 10.1145/3287560.3287596
+  issued:
+    date-parts:
+    - - 2019
+      - 1
+      - 29
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-102 (The Lab model card, section 14.14.3; checker confirmed, records/wave3-research.md).
+    FAT* '19, Atlanta, January 29-31, 2019; publisher-place omitted because not printed verbatim in records/wave3-research.md.
+    Abstract quotation read in arXiv:1810.03993v2 (the FAT* '19 version); ACM printing p. 220 was not opened. Proposes
+    a framework (do not call it a standard); base-model lineage, training-data rights, canon version, and promotion-decision
+    fields are the book's additions.
+  x-wave3-chapter: 14
+- id: willison2022
+  type: post-weblog
+  author:
+  - family: Willison
+    given: Simon
+  title: Prompt injection attacks against GPT-3
+  container-title: Simon Willison’s Weblog
+  issued:
+    date-parts:
+    - - 2022
+      - 9
+      - 12
+  URL: https://simonwillison.net/2022/Sep/12/prompt-injection/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-27 (originally Ch 4 section 4.2.4; designated home Ch 19, section 19.2; checker confirmed,
+    records/wave2-research.md). Say Willison named or popularized 'prompt injection', not that he discovered the attack
+    (he credits Riley Goodside's examples; see also @himbodhisattva tweet of May 13, 2022, id 1525182881726730240, acknowledged
+    in Willison's August 4, 2025 post https://simonwillison.net/2025/Aug/4/himbodhisattva/). Per checker, Preamble's May
+    3, 2022 private disclosure of 'the injection vulnerability' to OpenAI (declassified September 22, 2022) was not a
+    prior public use of the term.
+  x-wave3-chapter: 19 (wave2 L-27)
+- id: greshake2023
+  type: paper-conference
+  author:
+  - family: Greshake
+    given: Kai
+  - family: Abdelnabi
+    given: Sahar
+  - family: Mishra
+    given: Shailesh
+  - family: Endres
+    given: Christoph
+  - family: Holz
+    given: Thorsten
+  - family: Fritz
+    given: Mario
+  editor:
+  - family: Pintor
+    given: Maura
+  - family: Chen
+    given: Xinyun
+  - family: Tramèr
+    given: Florian
+  title: 'Not What You''ve Signed Up For: Compromising Real-World [LLM]{.nocase}-Integrated Applications with Indirect
+    Prompt Injection'
+  container-title: Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security
+  publisher: ACM
+  publisher-place: New York
+  page: 79-90
+  DOI: 10.1145/3605764.3623985
+  issued:
+    date-parts:
+    - - 2023
+      - 11
+      - 26
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-28 (originally Ch 4 section 4.2.4; designated home Ch 19, section 19.2; checker confirmed,
+    records/wave2-research.md). Author order follows Crossref, arXiv (equal first contributors Greshake and Abdelnabi),
+    and ACM DL Wayback capture (2024-05-08), resolving AISec 2023 program/DBLP listing Abdelnabi first (printed PDF byline
+    not yet opened). Crossref lists online November 26 and print November 30, 2023; optional editors from CISPA repository
+    record noted by checker. Quotation checked in arXiv:2302.12173v2, section 3, p. 3 (v1 p. 4); verify against ACM printing
+    if pinned. Reports no effective mitigation.
+  x-wave3-chapter: 19 (wave2 L-28)
+- id: saltzer1975
+  type: article-journal
+  author:
+  - family: Saltzer
+    given: Jerome H.
+  - family: Schroeder
+    given: Michael D.
+  title: The Protection of Information in Computer Systems
+  container-title: Proceedings of the IEEE
+  DOI: 10.1109/PROC.1975.9939
+  issued:
+    date-parts:
+    - - 1975
+      - 9
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed credit owed L-52 (originally Ch 7 section 7.7.1; designated home Ch 19, section 19.3.1; checker confirmed,
+    records/wave2-research.md). Volume, issue, and full article page range omitted because not printed verbatim in records/wave2-research.md
+    or ch19.plan-agy.md; restore from Crossref DOI 10.1109/PROC.1975.9939 before adoption. Checker confirmed printed page
+    1282 (running head '1282 SEPTEMBER PROCEEDINGS OF THE IEEE, 1975') for Section I-A-3, principle f) 'Least privilege',
+    'eight examples of design principles', and 'limits the damage'. Author HTML transcription at https://web.mit.edu/Saltzer/www/publications/protection/.
+    Least privilege first appeared in Saltzer's Multics paper (SOSP-4, October 15-17, 1973; CACM 17(7), July 1974; earliest
+    copy opened dated August 10, 1973; do not present 1975 as first statement). Call these 'examples of design principles',
+    not eight laws.
+  x-wave3-chapter: 19 (wave2 L-52)
