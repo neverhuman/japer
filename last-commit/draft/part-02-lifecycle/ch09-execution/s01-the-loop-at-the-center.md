@@ -1,0 +1,19 @@
+## The Loop at the Center {#sec-9-1}
+
+Stepping away from a live terminal ends your role as the model's eyes and brakes. For this stage, an *agent*{.def} pairs two parts: a model plus a harness. <!-- spine --> Its *harness*{.def} holds everything around the model that decides what it sees, what it may do, when it stops, and what counts as done. <!-- spine --> Those four choices live outside the weights. <!-- index: agent; harness -->
+
+### Observe, Decide, Act, Check {#sec-9-1-1}
+
+One worker cycles through four steps: observe state, decide the next move, invoke a tool, and face a check. ReAct is the standard published source for prompting a language model to interleave reasoning traces with task actions, feeding each observation into the next step, building on earlier closed-loop work like Inner Monologue [@yao2023]. <!-- L-69 --> Its authors prompted models to "generate both reasoning traces and task-specific actions in an interleaved manner" [@yao2023]. <!-- L-69 --> <!-- index: execution loop; ReAct; Yao, Shunyu -->
+
+Owning the check step belongs to the harness. Picture a nightly cron script calling a coding CLI on schema-linter fixes while reading only status 0. <!-- illustrative --> When the CLI prints a retry notice and exits with status 0 on an empty diff, the ticket closes untouched because nothing checked the repository afterward. <!-- illustrative --> Section 9.4 audits that split.
+
+### What the Harness Is Responsible For {#sec-9-1-2}
+
+Harness machinery acts before, during, and after each model call. A stateless forward pass reads supplied tokens and emits proposed action or stop tokens. External code therefore must enforce file visibility, revoke tokens, and inspect modified files. Each phase links to one pinned input inventory beside the responsibility map (Figure 9-2). <!-- index: work order; Figure 9-2 -->
+
+![Figure 9-2. Harness responsibilities before, during, and after execution beside an illustrative context manifest for one order.](../figures/ch09/fig-09-2-harness-map-manifest.svg){#fig-9-2 alt="Two-panel diagram titled Harness responsibility map beside a context manifest for one work order. The left panel stacks three horizontal boxes labeled Before the model acts, During execution, and After the worker stops, connected downward by solid arrows, with a dashed side loop on During for repeated turns. Before lists pinning the checkout and baseline commit, loading the contract excerpt, owner map, and test map, binding narrow tools and an authority grant, and recording the turn cap and manifest digest. During, outlined more heavily in the accent color and badged hooks, lists gating tool calls with deterministic hooks, enforcing the sandbox boundary, tracking turns, token budgets, and window cuts, and persisting failing commands and uncertain effects. After, outlined with a dashed line, lists recording the worker exit status verbatim, running an independent check, emitting the trace with observed provider identity, and writing a handoff note. Three thin arrows bridge the center gutter to a card on the right titled Context manifest illustrative, containing seven rows for order, baseline commit, pinned contract excerpt, owner and test maps, read-only visible tests, tool grant, and turn cap with zero cuts, ending in an illustrative SHA-256 digest."}
+
+### The Harness You Are Given and the Harness You Build {#sec-9-1-3}
+
+Audit any hosted runner or thin CLI wrapper against Figure 9-2, because skipped phases stay yours once you've closed the laptop. Minimal wrappers work cleanly for reversible, low-blast-radius one-offs when you're logging which guards remain manual. The Engine Room box after Section 9.6 and Open Problems review where one reference harness matches that map and where its native execution gap sits. <!-- spine --> <!-- index: GAP-05 -->
