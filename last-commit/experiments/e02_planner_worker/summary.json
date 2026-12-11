@@ -1,0 +1,191 @@
+{
+  "experiment": "E-2",
+  "title": "Planner by Worker (2x2) and Single-Agent Pilot on 12 Multi-File Parent Orders",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "suite_commit": "b9fb88e",
+  "n_orders": 12,
+  "total_runs": 60,
+  "by_arm": {
+    "frontier_plan__small_work": {
+      "n": 12,
+      "passed_k": 4,
+      "pass_rate": 0.3333,
+      "pass_ci95": [
+        0.1381,
+        0.6094
+      ],
+      "plan_lint_pass_k": 12,
+      "total_plan_lint_violations": 0,
+      "total_blocking_questions": 0,
+      "median_total_wall_s": 95.58,
+      "total_output_chars": 134275
+    },
+    "frontier_plan__mid_work": {
+      "n": 12,
+      "passed_k": 10,
+      "pass_rate": 0.8333,
+      "pass_ci95": [
+        0.552,
+        0.953
+      ],
+      "plan_lint_pass_k": 12,
+      "total_plan_lint_violations": 0,
+      "total_blocking_questions": 0,
+      "median_total_wall_s": 103.52,
+      "total_output_chars": 124147
+    },
+    "small_plan__small_work": {
+      "n": 12,
+      "passed_k": 2,
+      "pass_rate": 0.1667,
+      "pass_ci95": [
+        0.047,
+        0.448
+      ],
+      "plan_lint_pass_k": 12,
+      "total_plan_lint_violations": 0,
+      "total_blocking_questions": 0,
+      "median_total_wall_s": 21.4,
+      "total_output_chars": 132080
+    },
+    "small_plan__mid_work": {
+      "n": 12,
+      "passed_k": 7,
+      "pass_rate": 0.5833,
+      "pass_ci95": [
+        0.3195,
+        0.8067
+      ],
+      "plan_lint_pass_k": 12,
+      "total_plan_lint_violations": 0,
+      "total_blocking_questions": 0,
+      "median_total_wall_s": 43.12,
+      "total_output_chars": 100177
+    },
+    "single_agent_mid": {
+      "n": 12,
+      "passed_k": 9,
+      "pass_rate": 0.75,
+      "pass_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "plan_lint_pass_k": null,
+      "total_plan_lint_violations": null,
+      "total_blocking_questions": 0,
+      "median_total_wall_s": 39.54,
+      "total_output_chars": 124862
+    }
+  },
+  "paired_contrasts": {
+    "frontier_plan__small_work__minus__small_plan__small_work": {
+      "table_abcd": [
+        2,
+        2,
+        0,
+        8
+      ],
+      "diff": 0.1667,
+      "newcombe_ci95": [
+        -0.1051,
+        0.4205
+      ],
+      "mcnemar_p": 0.5
+    },
+    "frontier_plan__mid_work__minus__small_plan__mid_work": {
+      "table_abcd": [
+        7,
+        3,
+        0,
+        2
+      ],
+      "diff": 0.25,
+      "newcombe_ci95": [
+        -0.0518,
+        0.5046
+      ],
+      "mcnemar_p": 0.25
+    },
+    "frontier_plan__small_work__minus__single_agent_mid": {
+      "table_abcd": [
+        4,
+        0,
+        5,
+        3
+      ],
+      "diff": -0.4167,
+      "newcombe_ci95": [
+        -0.643,
+        -0.0644
+      ],
+      "mcnemar_p": 0.0625
+    },
+    "frontier_plan__mid_work__minus__single_agent_mid": {
+      "table_abcd": [
+        9,
+        1,
+        0,
+        2
+      ],
+      "diff": 0.0833,
+      "newcombe_ci95": [
+        -0.1581,
+        0.3265
+      ],
+      "mcnemar_p": 1.0
+    },
+    "small_plan__small_work__minus__single_agent_mid": {
+      "table_abcd": [
+        2,
+        0,
+        7,
+        3
+      ],
+      "diff": -0.5833,
+      "newcombe_ci95": [
+        -0.784,
+        -0.1848
+      ],
+      "mcnemar_p": 0.0156
+    }
+  },
+  "scope_note": "Controlled public multi-file benchmark pilot (12 orders x 5 arms = 60 runs, scored natively by sealed parent integration pytest). Production Admiralty matched-spend fleet evaluation remains open [A-12] [A-17] [B-04].",
+  "post_hoc_forensic_diagnostic": {
+    "label": "POST-HOC DIAGNOSTIC ONLY (does NOT replace strict pre-registered primary scores above)",
+    "finding": "Small-tier workers frequently omitted the '.py' extension on JSON output keys (e.g. 'cache' instead of 'cache.py'), causing strict contract evaluation to fail before running tests. Post-hoc filename normalization (mapping bare module stems to expected starter .py filenames) separates schema-formatting failures from code-logic failures.",
+    "by_arm": {
+      "frontier_plan__small_work": {
+        "strict_passed_k": 4,
+        "missing_py_key_runs": 8,
+        "suffix_normalized_passed_k": 10,
+        "n": 12
+      },
+      "frontier_plan__mid_work": {
+        "strict_passed_k": 10,
+        "missing_py_key_runs": 0,
+        "suffix_normalized_passed_k": 10,
+        "n": 12
+      },
+      "small_plan__small_work": {
+        "strict_passed_k": 2,
+        "missing_py_key_runs": 10,
+        "suffix_normalized_passed_k": 7,
+        "n": 12
+      },
+      "small_plan__mid_work": {
+        "strict_passed_k": 7,
+        "missing_py_key_runs": 2,
+        "suffix_normalized_passed_k": 7,
+        "n": 12
+      },
+      "single_agent_mid": {
+        "strict_passed_k": 9,
+        "missing_py_key_runs": 0,
+        "suffix_normalized_passed_k": 9,
+        "n": 12
+      }
+    },
+    "implication": "Under strict un-normalized JSON contracts, small workers drop sharply due to output-schema formatting (4/12 and 2/12). Separating schema normalization diagnostically reveals identical planner-tier lift across both worker tiers (frontier planner 10/12 vs small planner 7/12, +25.0 pp) while frontier-plan + mid-worker vs single-agent mid remains +8.3 pp (10/12 vs 9/12, CI [-15.8, +32.7 pp], crossing zero at n=12)."
+  }
+}
