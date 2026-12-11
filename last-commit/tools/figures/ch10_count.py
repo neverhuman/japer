@@ -344,7 +344,15 @@ def draw() -> str:
         col_g = INK if tick == 0 else GRAY_LIGHT
         body.append(line(gx, row_y0 - 2.0, gx, ax2_y, stroke=col_g, sw=sw_g))
 
-    def draw_proj_bar(y: float, label: str, passed: int, tot: int, note: str, italic_lbl: bool = False) -> None:
+    def draw_proj_bar(
+        y: float,
+        label: str,
+        passed: int,
+        tot: int,
+        note: str,
+        halo_w: float = 0.0,
+        italic_lbl: bool = False,
+    ) -> None:
         w_p = px(passed) - bx0
         w_np = px(tot) - px(passed)
         body.append(
@@ -361,6 +369,8 @@ def draw() -> str:
         body.append(rect(bx0, y, w_p, row_h, fill=ACCENT, stroke=INK, sw=0.55))
         if tot > passed:
             body.append(rect(bx0 + w_p, y, w_np, row_h, fill=PAPER, stroke=INK, sw=0.95))
+        if halo_w > 0:
+            body.append(rect(px(tot) + 3.5, y + 0.6, halo_w, row_h - 1.2, fill=PAPER, stroke="none", sw=0))
         body.append(
             text(
                 px(tot) + 6.0,
@@ -372,11 +382,18 @@ def draw() -> str:
             )
         )
 
+    halo_widths = {
+        "P1": 0.0,
+        "P2": 53.0,
+        "P3": 76.0,
+        "P4": 76.0,
+        "P5": 76.0,
+    }
     for i, (name, passed, tot) in enumerate(projects):
         ry = row_y0 + i * (row_h + row_gap)
         diff = tot - passed
         suffix = "" if diff == 0 else f"  ({diff} not)"
-        draw_proj_bar(ry, name, passed, tot, f"{passed}/{tot} passed{suffix}")
+        draw_proj_bar(ry, name, passed, tot, f"{passed}/{tot} passed{suffix}", halo_w=halo_widths[name])
 
     # Dashed separation between the five projects and the fleet lead's own label
     body.append(line(mx + 4.0, sep_y, right - 4.0, sep_y, stroke=GRAY_DARK, sw=0.6, dash="3,2.5"))
@@ -386,6 +403,7 @@ def draw() -> str:
         1,
         2,
         "1/2 passed  (drawn apart; not a sixth project)",
+        halo_w=154.0,
         italic_lbl=True,
     )
 
