@@ -25,7 +25,7 @@ Adding faster workers to an unthrottled fleet run by one controller can raise de
 > - *m* = 10: 45 re-gates, 55 total runs (9.2 runner-hours). <!-- illustrative -->
 > - *m* = 40: 780 re-gates, 820 total runs (136.7 runner-hours). <!-- illustrative -->
 >
-> Going from 4 to 40 multiplies re-gates by 130, from 6 to 780. <!-- illustrative --> Separately, Ananthanarayanan et al. calculate that 1,000 daily 30-minute serial gates wait over 20 days [@ananthanarayanan2019, 3]. <!-- L-81 illustrative -->
+> Going from 4 to 40 multiplies re-gates by 130, from 6 to 780. <!-- illustrative --> Separately, Ananthanarayanan et al. show that the last of 1,000 queued changes takes over 20 days (500 hours) to finish when each serial gate runs for 30 minutes [@ananthanarayanan2019, 3]. <!-- L-81 illustrative -->
 
 ### Shared Identities {#sec-12-3-4}
 

@@ -15,4 +15,4 @@ Embed bookkeeping into routine releases like continuous accounting keeps quarter
 > - High drift (-30% yearly, 30 of 100 lost Year 1, factor 0.70): 100.0, 70.0, 49.0, 34.3 (Years 1 to 3 sum 153.3). <!-- illustrative -->
 > - Low drift (-5% yearly, 5 of 100 lost Year 1, factor 0.95): 100.0, 95.0, 90.3, 85.7 (sum 271.0, rounded). <!-- illustrative -->
 > - Maintained generator (-20.0 setup to 80.0, +10% gross yearly or 10 of 100 from 100.0, minus 15.0 upkeep): 80.0, 95.0, 106.0, 118.1 (sum 319.1). <!-- illustrative -->
-> - Crossovers hit 0.44 years (high drift) and 1.00 year (low drift). With 0% drift and gain (0 of 100), upkeep holds it at 85.0, below 100.0. <!-- illustrative --> <!-- index: Run the Numbers -->
+> - Linear interpolation between the plotted annual values places the crossovers at 0.44 years (high drift) and 1.00 year (low drift). With 0% drift and gain (0 of 100), upkeep holds it at 85.0, below 100.0. <!-- illustrative --> <!-- index: Run the Numbers -->

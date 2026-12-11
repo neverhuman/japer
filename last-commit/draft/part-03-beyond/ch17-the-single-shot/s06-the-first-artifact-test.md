@@ -4,7 +4,7 @@ The *first-artifact test*{.def} hash-commits a solver's initial emission before 
 
 ### Unseen Task Families {#sec-17-6-1}
 
-Splits isolate whole task families rather than rescaling familiar inputs. Resizing 2D boxes tests interpolation, whereas true holdout hands a packing solver irregular 3D containers absent from training. Freeze your manifest beforehand so hard instances stay in scope, watching for subtle generator correlations that can cross split boundaries. <!-- E-7 spine -->
+Splits isolate whole task families rather than rescaling familiar inputs. Resizing 2D boxes tests interpolation, whereas true holdout hands a packing solver irregular 3D containers absent from training. <!-- illustrative --> Freeze your manifest beforehand so hard instances stay in scope, watching for subtle generator correlations that can cross split boundaries. <!-- E-7 spine -->
 
 ### A Forbidden-Feedback Boundary {#sec-17-6-2}
 
