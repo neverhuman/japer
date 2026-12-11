@@ -4,7 +4,7 @@ Staffing shifts when you group duties by operating cadence instead of older job 
 
 ### Operators and Toolmakers {#sec-21-2-1}
 
-Two complementary functions take shape as a team scales automated loops. An *operator*{.def} directs machine agents inside a declared class of work and answers for what ships. <!-- spine --> A *toolmaker*{.def} builds and maintains the harness governing what the model sees, what it may do, when it stops, and what counts as done. <!-- spine --> Splitting those duties separates daily shipping cadence from harness upkeep while prescribing zero headcount ratios or hiring plans. Toolmakers should also rotate through operating the loop, because permanent silos blind harness builders to everyday friction. <!-- index: operator, toolmaker -->
+Two complementary functions take shape as a team scales automated loops. An *operator*{.def} directs machine agents inside a declared class of work and answers for what ships. <!-- spine --> A *toolmaker*{.def} builds and maintains the harness governing what the model sees, what it may do, when it stops, and what counts as done. <!-- spine --> Splitting those duties separates daily shipping cadence from harness upkeep while prescribing zero headcount ratios or hiring plans. Toolmakers should also rotate through operating the loop, because permanent silos blind harness builders to everyday friction. Without that rotation, harness maintainers polish neat abstractions while operators fight quiet prompt regressions and noisy escalations every morning. <!-- index: operator, toolmaker -->
 
 ### Planner, Verifier, Fleet Owner, Canon Steward {#sec-21-2-2}
 

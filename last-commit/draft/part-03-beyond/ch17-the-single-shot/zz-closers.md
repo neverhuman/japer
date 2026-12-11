@@ -4,7 +4,7 @@ People stay in charge of defining the task families, guarding the forbidden-feed
 
 ## Open Problems {#sec-17-open}
 
-**GAP-19.** Independent measurement of a single-shot solver's first commitment, novelty, and held-out utility on one artifact. Recorded rows cover the author's manuscripts only. Closing this gap requires running experiment E-7 (the first-artifact test resolving blocker B-10) and receiving gate A-07, an immutable manuscript copy, task manifest, and independent replay [A-07] [E-7] [EXPERIMENT NOT RUN]. <!-- GAP-19 B-10 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
+**GAP-19.** Unverified joint evaluation of first-pass synthesis beyond our team's automated benchmark (`experiments/e07_first_artifact/`). <!-- GAP-19 --> Across twelve unseen algorithmic families, our four-arm Python pilot scored delivery, novelty, and held-out margin on identical committed bytes, leaving three gates open. <!-- GAP-19 E-7 B-10 --> Closing GAP-19 requires adding the fifth human-expert baseline under Experiment E-7, independent third-party replay, and immutable author manuscripts with production evidence (`B-10`, `B-13`) [A-07] [A-08] [E-7] [EXPERIMENT NOT RUN]. <!-- GAP-19 B-10 B-13 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
 
 ## Half-Life {#sec-17-halflife}
 
@@ -12,7 +12,7 @@ People stay in charge of defining the task families, guarding the forbidden-feed
 
 ## Conclusion {#sec-17-conclusion}
 
-You can now inspect any one-pass synthesis claim past headline latency numbers. You know how to draw the single-shot contract cleanly around the first committed bytes, excluding answer lookup, hidden reranking, and verifier retries while keeping deterministic compilation. You can pull delivery, constructive novelty, and held-out utility apart so separate pilots stay completely distinct instead of merging into one verdict. With the first-artifact test, you have a concrete protocol featuring a forbidden-feedback boundary, four escalating baselines, and declared budgets, ready whenever a candidate claims all three. Finally, you can weigh amortized training against the loop's enduring advantage whenever live feedback carries information and tasks drift. A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention. <!-- spine -->
+You can now inspect any one-pass synthesis claim past headline latency numbers. Draw the single-shot contract around the first committed bytes, excluding answer lookup, hidden reranking, and verifier retries while keeping deterministic compilation. Pull delivery, constructive novelty, and held-out utility apart so separate pilots stay distinct instead of merging into one verdict. Use the first-artifact test with its forbidden-feedback boundary, escalating baselines, and declared budgets. Our December 11, 2026 pilot cleared twelve unseen families in one pass while a four-turn loop overfit one watermark family, yet human-expert baselines and independent replays remain open [E-7] [A-07] [EXPERIMENT NOT RUN]. <!-- E-7 B-10 --> Even when weights compress search, faster generation shifts your tightest bottleneck upstream toward specifying intent. A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention. <!-- spine -->
 
 ## Additional Resources {#sec-17-resources}
 

@@ -4,15 +4,15 @@ Putting stronger reasoning ahead of cheaper execution frames the core claim here
 
 > **Thesis.** I believe the strongest model belongs in the plan. Small models belong in the patch. <!-- T-03 -->
 >
-> **Evidence today.** A routing rule, a plan linter, and a benchmark design. No live comparison. <!-- T-03 B-04 -->
+> **Evidence today.** A routing rule, a plan linter, a benchmark design, and a controlled 12-order E-2 pilot (60 sealed runs) showing +25.0 pp frontier-planner lift with mid workers while frontier planning plus mid execution adds +8.3 pp over single-agent mid (spanning zero). <!-- T-03 B-04 E-2 -->
 >
-> **Test.** E-2, crossing two planner tiers against two worker tiers at matched spend beside a single-agent arm. <!-- T-03 E-2 -->
+> **Test.** E-2, pitting planner tiers against worker tiers beside a single-agent arm, while production matched-spend cohorts stay open under B-04. <!-- T-03 E-2 B-04 -->
 
 <!-- index: Thesis -->
 
 ### Plan with the Frontier, Build with the Small {#sec-8-1-1}
 
-A *tier*{.def} means a class of model by capability and cost: frontier, mid, small, or your own. <!-- spine --> Under Principle 3, your team points the frontier tier at cross-repository invariants and seam cuts, freeing small models to finish bounded patches behind automated checks. <!-- spine --> Frederick Brooks argued that conceptual integrity governs system quality, urging that architecture flow from one coherent mind and stay separated from implementation work [@brooks1975, ch. 4, 42, 44]. <!-- L-55a --> Mapping Brooks's architect onto a frontier-tier planner extends his human-team idea to agent fleets. A weaker planner could suffice whenever strict repository canon under Principle 9 already pins down every module boundary in advance. <!-- spine --> I treat T-03 as a testable thesis, never settled dogma [AUTHOR: approve]. <!-- T-03 -->
+Each *tier*{.def} spans a capability and cost band across frontier, mid, small, or your own models. <!-- spine --> Under Principle 3, your team points the frontier tier at cross-repository invariants and seam cuts, freeing small models to finish bounded patches behind automated checks. <!-- spine --> Frederick Brooks argued that conceptual integrity governs system quality, urging that architecture flow from one coherent mind and stay separated from implementation work [@brooks1975, ch. 4, 42, 44]. <!-- L-55a --> Mapping Brooks's architect onto a frontier-tier planner extends his human-team idea to agent fleets. A weaker planner could suffice whenever strict repository canon under Principle 9 already pins down every module boundary in advance. <!-- spine --> I treat T-03 as a testable thesis, never settled dogma [AUTHOR: approve]. <!-- T-03 -->
 
 ### Why a Plan Error Multiplies {#sec-8-1-2}
 
@@ -28,4 +28,4 @@ Suppose you rename a REST pagination cursor across twelve endpoint handlers, or 
 
 ### What the Thesis Predicts, and What Would Refute It {#sec-8-1-3}
 
-Thesis T-03 predicts that pairing a stronger planner with a weaker worker matches or outperforms spend-matched alternatives on integrated parent orders. <!-- T-03 --> That claim rests strictly on fan-out mechanism while B-04 and E-2 stay open. <!-- B-04 E-2 --> Two outcomes would refute it cleanly. Strong leaf pass rates beside failing integrated parent orders would expose flawed boundaries, while winning parent outcomes from a weaker planner or a single-agent arm at equal spend would overturn T-03. <!-- T-03 E-2 -->
+Thesis T-03 predicts that pairing a stronger planner with a weaker worker matches or outperforms spend-matched alternatives on integrated parent orders. <!-- T-03 --> That claim rests on fan-out mechanism alongside the controlled 12-order pilot later in this chapter, while production matched-spend cohorts remain open under B-04. <!-- B-04 E-2 --> Two outcomes would refute it cleanly. Strong leaf pass rates beside failing integrated parent orders would expose flawed boundaries, while winning parent outcomes from a weaker planner or a single-agent arm at equal spend would overturn T-03. <!-- T-03 E-2 -->

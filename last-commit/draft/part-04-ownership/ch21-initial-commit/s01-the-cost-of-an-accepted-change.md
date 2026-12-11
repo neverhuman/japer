@@ -8,7 +8,7 @@ Dropping the price of drafting code shifts value toward accepted changes because
 
 ### An Intelligence Profit-and-Loss Statement {#sec-21-1-2}
 
-An *intelligence profit-and-loss statement*{.def} pairs validated outcomes with attention, cycle time, tokens, compute, and energy, marking missing inputs unknown and holding savings claims pending a fixed cohort [DECISION: D-06] [DECISION: D-24] [A-18]. <!-- R-AD-12 R-JY-07 --> Admiralty's component-candidate guide enforces fixed cohorts and warns, "Even a comparable pair is not a causal experiment" [@admiralty-economics]. <!-- R-AD-12 --> Jeryu holds outcomes pending until 14 days pass and incident attribution finishes, leaves 12 tiles unknown, prints nearest-rank median and p85, and states missing data "yields unknown with a reason, not zero" [@jeryu-scorecard]. <!-- R-JY-07 --> Public logs hold tokens for 8 of 1,126 event rows [A-10] [@admiralty-usage-csv]. <!-- R-AD-18 --> Chapter 10 carries that record's quarantined routing count. <!-- R-AD-18 -->
+An *intelligence profit-and-loss statement*{.def} pairs validated outcomes with attention, cycle time, tokens, compute, and energy, marking missing inputs unknown and holding savings claims pending a fixed cohort [DECISION: D-06] [DECISION: D-24]. <!-- R-AD-12 R-JY-07 --> Admiralty's component-candidate guide enforces fixed cohorts and warns, "Even a comparable pair is not a causal experiment" [@admiralty-economics]. <!-- R-AD-12 --> Jeryu holds outcomes pending until 14 days pass and incident attribution finishes, leaves 12 tiles unknown, prints nearest-rank median and p85, and states missing data "yields unknown with a reason, not zero" [A-18] [@jeryu-scorecard]. <!-- R-JY-07 --> Public logs hold tokens for 8 of 1,126 event rows [A-10] [@admiralty-usage-csv]. <!-- R-AD-18 --> Chapter 10 carries that record's quarantined routing count. <!-- R-AD-18 -->
 
 External frameworks track delivery slices while omitting token spend. Updated January 5, 2026, DORA defines five metrics, with rework rate as a ratio [VERIFY] [@dora2026]. <!-- X-21 --> Approved November 24, 2025, SLSA Specification v1.2 introduces the Source Track with v1 predicates recommended [VERIFY] [@slsa-v1-2]. <!-- X-21 --> METR's November 20, 2026 update tracks benchmark horizons instead of team output [@metr2026-q4]. <!-- X-06 --> Workplace trials point both ways. A randomized preprint saw experienced maintainers slow down with interactive tools [@becker2025-metr-rct]. Pooled field trials with vendor-affiliated co-authors saw higher weekly pull-request volume from inline completion tools [@cui2026]. <!-- index: intelligence profit-and-loss statement -->
 
@@ -31,7 +31,7 @@ Table: Table 21-1. Line items and rules for an intelligence profit-and-loss stat
 > - Tokens, compute, and energy (public log populates 8 of 1,126 rows): `unknown` <!-- R-AD-18 -->
 > - `savings_claim`: `false` (requires a preregistered paired cohort) <!-- R-AD-12 -->
 >
-> Missing cells remain blank of zeros, and this sheet populates once measured tier costs and E-1 results arrive [EXPERIMENT NOT RUN]. <!-- E-1 R-JY-07 --> <!-- index: Run the Numbers -->
+> Missing cells remain blank of zeros, and this sheet populates once measured tier costs and live E-1 cohort results arrive [EXPERIMENT NOT RUN]. <!-- E-1 R-JY-07 --> <!-- index: Run the Numbers -->
 
 ### What Stays Scarce: Intent, Taste, Accountability, Attention {#sec-21-1-3}
 

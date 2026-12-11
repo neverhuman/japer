@@ -6,7 +6,7 @@ Loose slogans blur one-pass generation with fast hidden loops, so the label requ
 >
 > **Evidence today.** Unpublished author manuscripts (†) report fitted source in a median of about 13 ms on ten synthetic tasks, with ten of ten built, alongside a separately designed utility pilot, and 353 wins on 1,649 matched tasks in a related manuscript, with no joint measurement on one artifact and no independent replay [DECISION: D-34] [DECISION: D-22] [A-07] [VERIFY]. <!-- T-07 R-EZ-01 R-EZ-02 R-EZ-03 B-10 -->
 >
-> **Test.** Experiment E-7, the first-artifact test on fresh task families separated by a strict isolation boundary with independent replay [E-7] [EXPERIMENT NOT RUN]. <!-- E-7 -->
+> **Test.** Full five-arm Experiment E-7, the first-artifact test on fresh task families behind a forbidden-feedback boundary, adding a human-expert arm and independent replay beyond the four-arm automated Python pilot [E-7] [EXPERIMENT NOT RUN]. <!-- E-7 -->
 
 ### One Inference, an Executable Result {#sec-17-4-1}
 
@@ -18,4 +18,4 @@ First-emission commitment excludes three disguised searches, because each shifts
 
 ### What Still Counts as Single Shot {#sec-17-4-3}
 
-Tight definitions still permit ordinary deterministic plumbing. Fixed input normalization stays allowed because it applies uniform formatting ahead of inference, and deterministic compilation or lowering with fixed flags counts when build errors record as failures instead of triggering retries. Offline pretraining counts too, because its compute finishes before your task arrives. <!-- spine -->
+Tight definitions still permit ordinary deterministic plumbing. Fixed input normalization stays allowed because it applies uniform formatting ahead of inference, and deterministic compilation or lowering with fixed flags counts when build errors record as failures instead of triggering retries. Offline pretraining counts too, because its compute finishes before your task arrives, though declared budgets still track that full upfront bill. <!-- spine -->

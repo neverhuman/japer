@@ -8,7 +8,7 @@ Each leaf needs an isolated test verifying its result alone, without waiting on 
 
 ### Does Any Path Have Two Writers? {#sec-8-2-2}
 
-Assign each mutable file or path to one active leaf at a time. When parallel tasks edit the shared invoice layout template, conflicts and silent overwrites erase gains, whereas disjoint ownership keeps concurrent work predictable. <!-- spine -->
+Assign each mutable file or path to one active leaf at a time. When parallel tasks edit the shared invoice layout template, merge conflicts and silent overwrites erase concurrency gains, whereas disjoint ownership or an explicit dependency edge keeps parallel branches predictable. <!-- spine -->
 
 ### Which Leaves Need a Stronger Tier, and Why, in Writing? {#sec-8-2-3}
 
@@ -20,4 +20,4 @@ Multiply every shared schema, field name, or assumption by the downstream fan-ou
 
 ### What Should Not Be Decomposed at All? {#sec-8-2-5}
 
-Keep single-thought logic, unprobed interfaces, and tightly coupled edits whole, because slicing them multiplies integration glue and review drag while dropping leverage below one focused worker. <!-- spine -->
+Keep single-thought logic, unprobed interfaces, and tightly coupled edits whole. Splitting them multiplies integration glue and review drag while dropping net leverage below one focused worker, so reserve those seams for a single coherent leaf. <!-- spine -->

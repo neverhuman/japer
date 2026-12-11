@@ -4,7 +4,7 @@ Software engineering rarely pits two identical players across a symmetric game b
 
 ### Incumbent and Producer {#sec-17-3-1}
 
-Executable self-play pairs an *incumbent* with a *producer*. Your incumbent holds the strongest admitted algorithm, such as a strict-priority packet scheduler currently cleared for staging traffic. The producer inspects a task description and emits a challenger implementation aimed at beating that baseline on a frozen objective, while a separate harness executes and scores both complete rules on matching workloads. <!-- spine -->
+Executable self-play pairs an *incumbent* with a *producer*. Your incumbent holds the strongest admitted algorithm, such as a strict-priority packet scheduler currently cleared for staging traffic. The producer inspects a task description and emits a challenger implementation aimed at beating that baseline on a frozen objective, while a separate harness executes and scores both complete rules on matching workloads under identical resource caps. <!-- spine -->
 
 ### Information Regimes: What Each Side May See {#sec-17-3-2}
 
@@ -12,4 +12,4 @@ Visibility rules establish the *information regime* inside training, because sco
 
 ### Promotion {#sec-17-3-3}
 
-Fixed promotion gates decide when a challenger replaces the incumbent. Candidates clear correctness checks and a pre-registered performance margin on sealed workloads before swapping in, keeping measurement noise from crowning weaker rules. Still, when adversarial generators stop supplying fresh edge cases, a producer can saturate stale suites while clearing every formal promotion gate. <!-- spine -->
+Fixed promotion gates decide when a challenger replaces the incumbent. Candidates clear correctness checks and a pre-registered performance margin on sealed workloads before swapping in, keeping measurement noise from crowning weaker rules. Still, when adversarial generators stop supplying fresh edge cases, a producer can saturate stale test suites while clearing every formal promotion gate and regressing on live traffic. <!-- spine -->
