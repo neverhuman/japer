@@ -29,6 +29,12 @@ The checker also rejects these returns from older files:
 - "Copy the tuple from the bible." The tuple is in `docs/02-spine.md`.
 - "wider than the sentence above" as a section's own ceiling. The ceiling is the ledger row. A stale sentence above it is how a contract becomes narrower than the fact.
 
+## What a teaching draft is
+
+The blocks under `## Teaching draft` are boundary notes. A drafter copies the fact and stays inside the section ceiling. A drafter does not copy the cadence. The notes are short. They deny. They use a ledger ID as a sentence. They close by saying the question is open. A chapter that sounds like them has not been written yet.
+
+The style file is the voice target for the chapter. An example is one the section already names. A missing example stays a token. It does not become an illustrative vignette. "I believe" belongs in a Thesis box. A draft that is outside a style range says why. It does not bolt on a word to hit the count.
+
 ## Tests that stay with a person
 
 The checker cannot see these. The chapter review can.
@@ -40,5 +46,9 @@ The checker cannot see these. The chapter review can.
 - The paragraph says which decision it teaches, which observation would support it, and which case would change it. A paragraph that could be pasted into another chapter is cut, or it is rewritten around this section's mechanism.
 - Two ledger rows are not smoothed into one story.
 - The ending does not congratulate the reader.
+- The section contains a mechanism or an edge case the heading did not already say.
+- A paragraph that repeats an adjacent table or figure is cut.
+- Replacing "agent" with "junior contractor" or "microservice" has to break the paragraph. If it does not, the paragraph is not about this system.
+- A citation from an earlier practice says what changes when an agent does the work.
 
 When the source runs out, narrow the statement, attribute the interpretation, or keep the existing gap token.

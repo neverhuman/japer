@@ -47,7 +47,7 @@ Three human holds are advised.
 2. After Wave 3. A person reads Part II for repetition and for whether the Lab reads as one story.
 3. Before Wave 6 ends. The author writes or approves Chapters 1 and 21, every Thesis box, and every My Advice.
 
-If no person is available, the lead records that the hold was skipped and continues.
+If no person is available, the lead records the hold, the time from `date -u`, and that no person read the chapter, then continues drafting. A skipped hold is not a passed hold. The book is not done.
 
 ## The loop for one chapter
 

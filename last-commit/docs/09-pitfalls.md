@@ -86,6 +86,8 @@ Caught-by codes such as L09 point at `docs/08-production.md` and at the source r
 | P-56 | A contract narrower than the ledger | Allowed claims that point at themselves and block a boundary the ledger already prints | `tools/check_conduct.py` compares section 10.6 with the enrich template |
 | P-57 | A reading printed as the source | A cause, a tautology, or a wider time than the row | The phrase list in `tools/check_conduct.py` |
 | P-58 | A home dropped, or a one-home sentence reprinted | A closer missing a gap whose home list includes that chapter, or the cohort sentence outside its one section | `tools/check_conduct.py` |
+| P-59 | A teaching draft is copied as the voice | Short denials and ledger IDs become the chapter | `docs/16-vibe-writing.md`. The teaching draft is a boundary note. |
+| P-60 | A skipped hold is treated as a pass | The lead continues, and the record says a person read the chapter | `docs/08-production.md`. A skipped hold names the clock time and is not a passed hold. |
 
 ## Early warnings
 

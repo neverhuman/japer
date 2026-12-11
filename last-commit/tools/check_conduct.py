@@ -30,6 +30,7 @@ PHRASES: list[tuple[str, bool]] = [
     ("every later chapter", False),
     ("reopens an earlier decision", False),
     ("copy the tuple from the bible", False),
+    ("unchanged below the rule", False),
 ]
 
 ARCHIVE = ("397 valid groups", "46 unjudged groups", "449-row proposal")
@@ -214,6 +215,8 @@ def self_test() -> list[str]:
         problems.append("a nearby 'does not' licensed the phrase")
     if phrase_hit("Every later chapter is located on the figure.") != "every later chapter":
         problems.append("the figure slogan was accepted")
+    if phrase_hit("This file is that source, unchanged below the rule.") != "unchanged below the rule":
+        problems.append("the stale ledger header was accepted")
     if closer_problems(8, "No ids here.", {"GAP-01"}) == []:
         problems.append("a missing gap home was accepted")
     if closer_problems(3, "The whole Gap Ledger.", {"GAP-03", "GAP-17"}) != []:

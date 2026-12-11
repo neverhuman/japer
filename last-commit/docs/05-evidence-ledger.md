@@ -1,6 +1,6 @@
 # Evidence ledger (copy)
 
-Source: `tips/07-evidence-ledger.md`, final edition, 10 December 2026. This file is that source, unchanged below the rule. It does not renumber an entry, strengthen a claim, or drop a conflict. The repositories named in it were not re-checked for this copy. A dagger mark still means the entry was carried and not re-read.
+Source: `tips/07-evidence-ledger.md`, final edition, 10 December 2026. This file started as that source. A row that differs is named in the changelog, and this copy wins. It does not renumber an entry, strengthen a claim, or drop a conflict. A dagger mark still means the entry was carried and not re-read, unless the changelog says that row was re-read.
 
 When this file and a later sentence disagree, this file wins on the fact. A missing experiment is not a result.
 
