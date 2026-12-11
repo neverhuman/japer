@@ -4,7 +4,7 @@ All five tests below belong together because failing even one exposes a distinct
 
 ### Regenerable {#sec-20-7-1}
 
-Regenerability asks whether you can rebuild your capability from saved generator inputs when a requirement, model, or dependency shifts. A service passing health checks today still stalls under vendor churn when its recipe is incomplete. An untested database backup passes storage checks while hiding whether a restore works under deadline pressure. You don't need full five-test rigor on throwaway migration scripts, because the paperwork costs more than rewriting a disposable utility. Reserve this gate for revenue-bearing, regulated, or customer-facing capabilities that your business expects to maintain across model cycles. <!-- index: regenerable -->
+Regenerability asks whether you can rebuild your capability from saved generator inputs when a requirement, model, or dependency shifts. I separate working today from regenerable tomorrow because passing health checks hide whether a recipe survives vendor churn. An untested database backup passes storage checks while hiding whether a restore works under deadline pressure. You don't need full five-test rigor on throwaway migration scripts, because the paperwork costs more than rewriting a disposable utility. Reserve this gate for revenue-bearing, regulated, or customer-facing capabilities that your business expects to maintain across model cycles. <!-- index: regenerable -->
 
 ### Provable {#sec-20-7-2}
 

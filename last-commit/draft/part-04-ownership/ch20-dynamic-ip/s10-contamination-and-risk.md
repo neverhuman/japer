@@ -4,11 +4,11 @@ Blocking tainted inputs at intake costs far less than unwinding tuned weights la
 
 ### Inputs You Had No Right to Use {#sec-20-10-1}
 
-Unlicensed scraped records, restricted customer logs, incompatible copyleft snippets, and prior-job contractor files poison descendant edges across your lineage graph [COUNSEL]. Gate ingestion with datasheets [@gebru2021-datasheets] and written permissions before data touches training storage [COUNSEL]. <!-- B-07 --> Filtering a reservoir intake avoids draining the whole tank afterward. Quarantining an illustrative support-only bug bundle stops nightly exporters from merging restricted customer logs into fine-tuning storage. Run early experiments inside a disposable sandbox strictly blocked from exporting into production generators.
+Unlicensed scraped records, restricted customer logs, incompatible copyleft snippets, and prior-job contractor files poison descendant edges across your lineage graph [COUNSEL]. Gate ingestion with datasheets [@gebru2021-datasheets] and written permissions before data enters training storage [COUNSEL]. <!-- B-07 --> Filtering reservoir intake avoids draining the whole tank afterward. Quarantining an illustrative support-only bug bundle stops nightly exporters from merging restricted customer logs into tuning storage. Run early experiments inside a sandbox blocked from exporting into production generators.
 
 ### Outputs That Resemble Someone Else's {#sec-20-10-2}
 
-Generated artifacts resembling third-party code or designs create infringement and provenance risk even when nobody copied intentionally [COUNSEL]. Run automated similarity screening prior to integration alongside dependency license checks [COUNSEL]. Retain derivation prompts, candidate diffs, and review logs so your team can reconstruct how an output arose. Escalate close matches to counsel for review before shipping or licensing the release externally [COUNSEL].
+Generated artifacts resembling third-party code or designs create infringement and provenance risk even without intentional copying [COUNSEL]. Run automated similarity screening prior to integration alongside dependency license checks [COUNSEL]. I require similarity logs and derivation diffs before merge because reconstructing origin after shipping costs far more. Retain candidate diffs and review logs, and escalate close matches to counsel before external release [COUNSEL].
 
 ### Vendor Terms {#sec-20-10-3}
 

@@ -4,23 +4,23 @@ Every layer of the *asset stack*{.def}, the ordered inventory of generator layer
 
 ### Contracts and Oracles {#sec-20-4-1}
 
-Intent supplies the first component of the generator, turning fuzzy expectations into explicit obligations and boundaries. Verification supplies the protected oracle, the independent gate authorized to say no to a flawed candidate release. <!-- spine --> Together they pin what a regenerated solution must satisfy before it reaches a single user. Keeping both under version control ensures your future workers target the agreed promise instead of imitating incidental quirks inside yesterday's binary. <!-- index: contract; oracle -->
+Intent supplies the first component, turning fuzzy expectations into explicit obligations and boundaries. Verification supplies the protected oracle, the independent gate authorized to reject a flawed candidate release. <!-- spine --> Together they pin what a regenerated solution must satisfy before reaching a user. Versioning both ensures future rebuilds target the agreed promise instead of imitating incidental quirks inside yesterday's binary. <!-- index: contract; oracle -->
 
 ### Canon and Workplans {#sec-20-4-2}
 
-Substrate canon from Part II anchors this layer with repository conventions and structural constraints agents can navigate cleanly, even though that chapter carries no separate Asset Note. <!-- spine --> Planning adds versioned workplans, reusable decompositions that slice complex obligations into bounded tasks with clear acceptance checks. Shipping only a compiled binary resembles leaving out the factory bill of materials, tooling jigs, and inspection gauges needed to stamp a revised metal part. <!-- index: canon; workplan -->
+Substrate canon from Part II anchors this layer with repository rules agents navigate reliably, even without a separate Asset Note. <!-- spine --> Planning adds versioned workplans that slice complex obligations into bounded tasks with clear acceptance checks. Shipping only a compiled binary resembles leaving out the factory bill of materials, tooling jigs, and inspection gauges needed to stamp a revised metal part. <!-- index: canon; workplan -->
 
 ### Harness Rules and Eval Suites {#sec-20-4-3}
 
-Execution leaves stored corrections encoded as harness rules, preventing recurring agent mistakes without repeating manual reviews. Chapter 13 contributes the evaluation suite that defines better alongside curated failure traces. Store counterexamples, rejected approaches, and explicitly accepted exceptions beside passing fixtures. In an illustrative payroll importer, keeping rejected schema-migration cases inside the regression suite keeps a regenerated version from reintroducing four historical filing defects. <!-- illustrative --> <!-- index: harness; eval suite -->
+Execution encodes prior fixes as harness rules, preventing recurring mistakes without repeating manual review. Chapter 13 supplies the evaluation suite that defines better alongside failure traces. Store counterexamples, rejected approaches, and accepted exceptions beside passing fixtures. In an illustrative payroll importer, keeping rejected schema-migration cases in the suite stops a rebuilt release from reintroducing four filing defects. <!-- illustrative --> <!-- index: harness; eval suite -->
 
 ### Traces, Tuned Weights, Solvers {#sec-20-4-4}
 
-Orchestration contributes fixed-cohort routing records showing how tasks distribute across tiers. Specialization adds tuned weights anchored to canon and paired with the Model Cards discipline noted in Chapter 14. Invention yields search setups coupled to evaluators, and Single-Shot adds compressed solvers built for fast passes. Document curated trace corpora with standardized sheets following Timnit Gebru and her coauthors [@gebru2021-datasheets]. <!-- spine --> Reserved slot for author worked example two [A-06]. <!-- A-06 --> <!-- index: tuned weights; solver -->
+Orchestration contributes fixed-cohort routing records across tiers. Specialization adds canon-anchored weights paired with the Model Cards discipline from Chapter 14. Invention yields search setups coupled to evaluators, and Single-Shot adds compressed solvers. Document trace corpora with standardized sheets following Timnit Gebru and her coauthors [@gebru2021-datasheets]. <!-- spine --> Reserved slot for author worked example two [A-06]. <!-- A-06 --> <!-- index: tuned weights; solver -->
 
 ### Provenance Records {#sec-20-4-5}
 
-Integration retains release records, Campaigns keep bounded experiment cards, and Voice logs what was heard and done, handing off to Chapter 19 for provenance capture and the OpenSSF SLSA v1.2 specification released November 24, 2025 [@slsa-v1-2] [VERIFY]. <!-- X-21 --> Discard ephemeral scratch prompts so noise stays low, retaining versioned artifacts that constrain, test, build, or evidence releases. Table 20-1 maps each layer to its earlier source, and Figure 20-2 places the stack beside a per-component rights ledger template showing mixed origins and cadences. <!-- index: provenance record -->
+Integration retains release records, Campaigns keep experiment cards, and Voice logs what was heard and done, handing off to Chapter 19 for provenance capture and the OpenSSF SLSA v1.2 specification released November 24, 2025 [@slsa-v1-2] [VERIFY]. <!-- X-21 --> Discard ephemeral scratch prompts while retaining versioned artifacts that constrain, test, build, or evidence releases. Table 20-1 maps each layer to its source, and Figure 20-2 aligns the stack with a per-component rights ledger template. <!-- index: provenance record -->
 
 Table: Table 20-1. The five generator stack layers mapped to earlier Asset Notes, action rights, and update signals.
 

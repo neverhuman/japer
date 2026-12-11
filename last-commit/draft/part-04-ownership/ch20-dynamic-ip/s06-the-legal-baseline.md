@@ -4,7 +4,7 @@ As of December 2026, statutory protection differs by jurisdiction, legal categor
 
 ### Protection of Machine-Written Code {#sec-20-6-1}
 
-Copyright sits in its own category. On January 29, 2025, the U.S. Copyright Office released *Part 2: Copyrightability* (41 pages plus front matter), a non-binding policy report distinct from Parts 1 and 3 addressing case-by-case control under current generally available technology [@usco2025-copyrightability] [COUNSEL] [VERIFY]. <!-- X-22 --> For autonomous output, *Thaler v. Perlmutter* saw certiorari denied March 2, 2026 (Docket No. 25-449), issuing no merits ruling and leaving standing the March 18, 2025 District of Columbia Circuit judgment on the Creativity Machine artwork, which rejected work-made-for-hire on the merits and deemed only direct authorship from making and using waived [@thaler2026-cert-denied] [COUNSEL] [VERIFY]. <!-- X-22 --> In the European Union, consult counsel on transposed Directive 2009/24/EC of April 23, 2009 [@eu2009-dir24] [COUNSEL] [VERIFY]. <!-- X-22 --> <!-- index: copyrightability -->
+Copyright sits in its own category. On January 29, 2025, the U.S. Copyright Office released *Part 2: Copyrightability* (41 pages plus front matter), a non-binding report distinct from Parts 1 and 3 addressing case-by-case control under current generally available technology [@usco2025-copyrightability] [COUNSEL] [VERIFY]. <!-- X-22 --> For autonomous output, *Thaler v. Perlmutter* saw certiorari denied March 2, 2026 (Docket No. 25-449), issuing no merits ruling and leaving standing the March 18, 2025 District of Columbia Circuit judgment on the Creativity Machine artwork, which rejected work-made-for-hire on the merits and deemed direct authorship from making and using waived [@thaler2026-cert-denied] [COUNSEL] [VERIFY]. <!-- X-22 --> In the European Union, consult counsel on transposed Directive 2009/24/EC of April 23, 2009 [@eu2009-dir24] [COUNSEL] [VERIFY]. <!-- X-22 --> <!-- index: copyrightability -->
 
 ### Inventorship {#sec-20-6-2}
 
@@ -12,7 +12,7 @@ Patent inventorship sits separately. The USPTO published *Revised Inventorship G
 
 ### Trade Secrets and Contracts {#sec-20-6-3}
 
-Undisclosed information and contracts stay separate from licenses and data rights. WTO TRIPS Article 39.2(b) (April 15, 1994) sets a member-state floor enforced via domestic statutes for undisclosed information that "has commercial value because it is secret" [@wto1994-trips-art39] [COUNSEL] [VERIFY]. <!-- X-22 --> Domestic regimes exclude independent creation and lawful reverse engineering, and WIPO's 2024 guide (Publication No. 2008, direct page access-blocked) adds orientation [@wipo-trade-secrets] [COUNSEL] [VERIFY]. <!-- X-22 --> <!-- index: trade secrets; undisclosed information -->
+Undisclosed information and contracts stay separate from licenses and data rights. WTO TRIPS Article 39.2(b) (April 15, 1994) sets a member-state floor enforced via domestic statutes for undisclosed information that "has commercial value because it is secret" [@wto1994-trips-art39] [COUNSEL] [VERIFY]. <!-- X-22 --> Domestic statutes exclude independent creation and lawful reverse engineering, and WIPO's 2024 guide (Publication No. 2008, direct page access-blocked) adds orientation [@wipo-trade-secrets] [COUNSEL] [VERIFY]. <!-- X-22 --> <!-- index: trade secrets; undisclosed information -->
 
 ### Three Jurisdictions, Briefly {#sec-20-6-4}
 

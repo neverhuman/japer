@@ -8,11 +8,11 @@ The owner map answers for paths, while exceptions supply the sharper edge case. 
 
 ### Security: Generated Zones and Secrets Kept Out of an Agent's Reach {#sec-6-13-2}
 
-Workers may read generated zones without hand-editing them, while secret files stay unreadable. Governance maps form a security boundary too. Grant a worker write access to the owner map and it can claim ownership, or let it patch the test map and it routes edits past verification. Keep maps and exceptions outside every worker's write path. <!-- index: Security -->
+Workers may read generated zones without hand-editing them, while secret files stay unreadable across sessions. Governance maps form a security boundary too. Grant a worker write access to the owner map and it can claim ownership, or let it patch the test map and it can route edits past verification. Keep maps and exceptions outside every worker's write path. <!-- index: Security -->
 
 ### Provenance: Versioned Rules and Exceptions That Carry a Date {#sec-6-13-3}
 
-Rule IDs, canon versions, and exception dates tie each decision to its policy. Log the auditor's version beside them, because upgrading the auditor moves scores with zero edits to source code. <!-- index: Provenance -->
+Rule IDs, canon versions, and exception dates tie each decision to its policy. Log the auditor's version beside them, because upgrading the auditor moves scores with zero source edits and otherwise mimics code regression. <!-- index: Provenance -->
 
 ### Observability: Findings That Name a Location and a Fix {#sec-6-13-4}
 
@@ -20,7 +20,7 @@ Findings carrying a location and fix help the active worker. To serve the engine
 
 ### Economics: The Cost of Proof for Each Change {#sec-6-13-5}
 
-Every patch pays for its validation lane, sized to risk by the test map. Maps cost upkeep too, so B-05 counts net gain strictly after subtracting map maintenance. <!-- B-05 --> <!-- index: Economics -->
+Every patch pays for its validation lane, sized to risk by the test map, while keeping a second language or stale map silently taxes every run. B-05 counts net gain strictly after subtracting map maintenance. <!-- B-05 --> <!-- index: Economics -->
 
 ### Entropy: This Chapter's Subject, Measured {#sec-6-13-6}
 

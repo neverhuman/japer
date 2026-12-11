@@ -4,11 +4,11 @@ Boilerplate software contracts leave the generator's reusable core ambiguous bec
 
 ### With Customers: What They Can Take Home {#sec-20-11-1}
 
-Work with counsel to split customer agreements into three distinct parts covering the generated production artifact, the customer's data and configuration, and your reusable generator stack [COUNSEL]. Commercial photography contracts draw that line between finished prints, raw negatives, and lighting presets. Set data-use rights, exit export formats, and escrow triggers explicitly [COUNSEL]. <!-- index: escrow --> Standardize two or three counsel-approved tiers so small deals don't stall on bespoke schedules.
+Work with counsel to split customer agreements into three parts covering the generated production artifact, customer data and configuration, and your reusable generator stack [COUNSEL]. Commercial photography draws that line between prints, raw negatives, and lighting presets. Set data-use rights, exit export formats, and bounded escrow triggers like insolvency or uncured shutdown explicitly [COUNSEL]. <!-- index: escrow --> Standardize two or three counsel-approved tiers so small deals close without bespoke schedules while keeping shared evaluators outside per-customer transfer.
 
 ### With Vendors and Model Providers {#sec-20-11-2}
 
-Review upstream agreements for operational continuity alongside pricing [COUNSEL]. Raise output retention, distillation rights, portable evaluation logs, zero-retention options, and advance deprecation or term-change notice with counsel so vendor changes stay manageable [COUNSEL]. <!-- B-07 GAP-16 --> Missing any one clause turns a replaceable supplier into a single point of legal failure. <!-- index: model provider -->
+Review upstream agreements for operational continuity alongside pricing [COUNSEL]. Raise output retention, distillation rights, portable evaluation logs, zero-retention options, and advance deprecation notice with counsel so vendor shifts stay manageable [COUNSEL]. <!-- B-07 GAP-16 --> Missing one clause traps your switching budget inside a single supplier and creates a single point of legal failure. <!-- index: model provider -->
 
 ### With Employees and Contractors {#sec-20-11-3}
 
