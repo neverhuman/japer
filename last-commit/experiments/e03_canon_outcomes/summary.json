@@ -1,0 +1,110 @@
+{
+  "experiment": "E-3",
+  "title": "Canon Conformance vs. Competent Non-Canon vs. 3-Language Polyglot (12 Matched Tasks x 3 Arms)",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "suite_commit": "f744cda",
+  "worker_tier": "mid (flash)",
+  "scoring_note": "Exact frozen candidate submissions from the single pre-registered pass scored under /usr/bin/python3 pytest (initial workflow subprocess had no pytest in embedded interpreter).",
+  "by_arm": {
+    "canon_single_lang": {
+      "n": 12,
+      "passed_k": 12,
+      "pass_rate": 1.0,
+      "pass_ci95": [
+        0.7575,
+        1.0
+      ],
+      "localized_k": 12,
+      "localized_rate": 1.0,
+      "localized_ci95": [
+        0.7575,
+        1.0
+      ],
+      "baseline_intact_k": 12,
+      "median_wall_s": 28.2,
+      "total_output_chars": 63290
+    },
+    "noncanon_competent": {
+      "n": 12,
+      "passed_k": 9,
+      "pass_rate": 0.75,
+      "pass_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "localized_k": 9,
+      "localized_rate": 0.75,
+      "localized_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "baseline_intact_k": 12,
+      "median_wall_s": 29.44,
+      "total_output_chars": 66552
+    },
+    "polyglot_3lang": {
+      "n": 12,
+      "passed_k": 9,
+      "pass_rate": 0.75,
+      "pass_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "localized_k": 9,
+      "localized_rate": 0.75,
+      "localized_ci95": [
+        0.4677,
+        0.9111
+      ],
+      "baseline_intact_k": 12,
+      "median_wall_s": 29.39,
+      "total_output_chars": 39382
+    }
+  },
+  "paired_contrasts_pass_rate": {
+    "canon_single_lang__minus__noncanon_competent": {
+      "table_abcd": [
+        9,
+        3,
+        0,
+        0
+      ],
+      "diff": 0.25,
+      "newcombe_ci95": [
+        -0.0411,
+        0.5323
+      ],
+      "mcnemar_p": 0.25
+    },
+    "canon_single_lang__minus__polyglot_3lang": {
+      "table_abcd": [
+        9,
+        3,
+        0,
+        0
+      ],
+      "diff": 0.25,
+      "newcombe_ci95": [
+        -0.0411,
+        0.5323
+      ],
+      "mcnemar_p": 0.25
+    },
+    "noncanon_competent__minus__polyglot_3lang": {
+      "table_abcd": [
+        7,
+        2,
+        2,
+        1
+      ],
+      "diff": 0.0,
+      "newcombe_ci95": [
+        -0.325,
+        0.325
+      ],
+      "mcnemar_p": 1.0
+    }
+  },
+  "scope_note": "Controlled matched-task public pilot (n=12 tasks x 3 competent repos, incl. Python+C11+Node polyglot arm). Distinct from live production repository migration cohorts [A-11] [B-05]."
+}
