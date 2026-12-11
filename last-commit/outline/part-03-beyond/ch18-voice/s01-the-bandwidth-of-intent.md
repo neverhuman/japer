@@ -55,6 +55,7 @@ teaching, not a measured claim
 A measured rate, a benchmark, a scene, or a system status that the Allowed claims do not contain.
 An invented person, dialogue, or company.
 The phrases "half the power" and "50% power".
+A ratio of speaking to typing. The subsection title is not a measurement, and no ledger row states one.
 
 ## Evidence to load
 

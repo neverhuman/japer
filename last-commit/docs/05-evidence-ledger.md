@@ -264,7 +264,7 @@ Sourced openings and Failure Files. Sanitize host names, paths, account names an
 | S-12 | **The evaluator that got gamed.** A research lab's founder is reported to have said the hardest problem was an evaluator that could not be gamed. Secondary source; verify against the talk. | X-03, X-05 | Ch 15 Failure File |
 | S-13 | **The top-tier justification.** Before the most expensive model may be launched, a line must be written: why the tier below is insufficient, the attempts so far, the evidence path. | R-AD-06 † | Ch 10; Ch 8 |
 | S-14 | **The author's last commit.** | A-14 | Ch 1 opening |
-| **S-15** | **The hour the number jumped.** Around 05:00Z on 18 October 2026 the ledger format is unified and the collector stops counting `started` as a judged event. The first-pass rate on the dashboard goes from about 11% to above 90%. The fleet did not change. The definition did. | R-AD-17 | Ch 10, "The 97% Question" |
+| **S-15** | **The hour the number jumped.** Around 05:00Z on 18 October 2026 the dashboard's first-pass readings before that hour were artificially low, around 11% instead of about 90% or higher, because the collector then counted a task's first event, including started. The file does not say the fleet was unchanged, and it does not say when that counting stopped. | R-AD-17 | Ch 10, "The 97% Question" |
 | **S-16** | **216 of 223.** The count behind the headline, by project, with the 128 tasks that were first judged on another tier or provider and the four rows that carry tokens. | R-AD-18 | Ch 10 signature exhibit; Ch 3 |
 | **S-17** | **501 Not Implemented.** A forge that speaks an incumbent's dialect answers a release request honestly: not yet. | R-JY-13 | Ch 12 Failure File |
 | **S-18** | **"Inconclusive."** A recognizer's README prints its accuracy difference against the nearest baseline with an interval that spans zero and the word inconclusive. | R-VX-02 | Ch 18 Failure File |
@@ -303,7 +303,7 @@ Chapters draw their Engine Room boxes from here. The owner of each "how it close
 
 | Wins | Gaps | Blocker | How it closes |
 |---|---|---|---|
-| Work orders as typed contracts; deterministic plan lint before any token is spent | General native coding execution is unqualified | Admission, settlement and restart recovery are components, not a composed, qualified path | Compose and qualify the native task loop end to end; publish the receipt (B-03) |
+| Work orders as typed contracts; deterministic plan lint before execution | General native coding execution is unqualified | Admission, settlement and restart recovery are components, not a composed, qualified path | Compose and qualify the native task loop end to end; publish the receipt (B-03) |
 | One worktree per task, clean detached verification, serialized merge train | The fleet behind the 2026 data ran on terminal-multiplexer lanes and legacy lead scripts | Migration to the native harness | Run one project on the native harness; retire the legacy path with evidence |
 | Seeded-fault suite against named invariants, offline, with real Git and SQLite paths | The comparative benchmark has never run with live providers; the planner's marginal value is unmeasured | Cost and qualification | **E-2** (B-04) |
 | Routing ladder with objective escalation, handoff notes, commit trailers, a published first-pass count (R-AD-18) | The first-pass rate is self-reported, from one day, for work routed to the cheap tier; tokens are almost unrecorded | No fixed cohort, no independent verification, no token attribution | **E-1** (B-01, B-02) |

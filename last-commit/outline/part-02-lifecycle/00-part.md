@@ -25,8 +25,8 @@ make a repository agent-ready, write an executable contract, break it into a wor
 - Every chapter opens the way the model book's lifecycle chapters do: one paragraph on why the stage matters, a sentence that lists what the chapter covers, and the lifecycle figure with this chapter's stage highlighted.
 - The second section of every chapter is *Key Engineering Considerations*: the questions an engineer asks at this stage, as a list, each answered in a short paragraph.
 - Every chapter ends with the same closers in the same order: *Whom You'll Work With*, *Undercurrents and Their Impact on [stage]* (one short subsection per undercurrent), *Where the Human Stays*, *Open Problems*, *Half-Life*, *Conclusion*, *Additional Resources*.
-- Chapters 7 to 14 each carry one **Asset Note**: two or three sentences on what this stage adds to the firm's generator. Chapter 20 collects them.
-- The Lab moves forward exactly one station per chapter. Its fixed facts are in the bible, section 4.6.
+- Chapters 7 to 14 each carry one **Asset Note**: three sentences, within 60 words, on what this stage adds to what the firm owns. Chapter 20 collects them.
+- The Lab moves forward exactly one station per chapter. Its fixed facts are in `docs/02-spine.md`.
 - A concept taught in Part I is pointed to, never re-taught.
 
 ## Chapters

@@ -28,7 +28,7 @@ Blocker B-05: no experiment shows that a higher score, or fewer languages, predi
 
 ## Admiralty (G-AD)
 
-Wins: work orders as typed contracts and deterministic plan lint before any token is spent; one worktree per task, clean detached verification, and a serialized merge train; a seeded-fault suite against named invariants, offline, with real Git and SQLite paths; a routing ladder with objective escalation and a published first-pass count (R-AD-18); economics that refuse to treat unknown as zero; no Python in the harness, one binary, a console that shows requested and observed separately.
+Wins: work orders as typed contracts and deterministic plan lint before execution; one worktree per task, clean detached verification, and a serialized merge train; a seeded-fault suite against named invariants, offline, with real Git and SQLite paths; a routing ladder with objective escalation and a published first-pass count (R-AD-18); economics that refuse to treat unknown as zero; no Python in the harness, one binary, a console that shows requested and observed separately.
 
 Gaps: general native coding execution is unqualified; the fleet behind the 2026 data ran on terminal-multiplexer lanes and lead scripts; the comparative benchmark has never run with live providers; the first-pass rate is self-reported, from one day, for work routed to the cheap tier, and tokens are almost unrecorded; isolation is `trusted_local` only; there is no published qualified binary release.
 

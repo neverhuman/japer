@@ -48,7 +48,7 @@ T-04 (bible, section 5).
 ## Agent instructions
 
 - Thesis T-04 appears in a Thesis box at the head of "The 97% Question". The count has a 95% Wilson interval of 93.7% to 98.5%; print the interval with the count.
-- The figure is printed only as the scoped sentence in the ledger, section 9: 216 of 223 tasks first judged on the cheapest hosted tier passed, on one day, as judged by the fleet's own leads.
+- The figure is printed only as this scoped sentence: 216 of 223 tasks first judged on the cheapest hosted tier passed, on one day, as judged by the fleet's own leads. The label and routing boundaries in ledger section 9, including 31, 192, 247, and 24, stay in the prose of section 10.6 and are not added to the figure.
 - Print what it leaves out in the same exhibit: 128 of 351 judged tasks were first judged on another tier or provider; five of the seven non-passes later passed on the same tier; the pass labels are self-reported; the metric's own dictionary entry warns against presenting it as independently verified (R-AD-07); the dashboard prints 96.8 (R-AD-17).
 - Tokens were recorded on 4 of 683 rows for that tier. "Low token budget" has no support yet and appears only inside the Thesis box (A-10).
 - The claim that 97% of coding tasks *can* be completed on that tier is the author's thesis T-04 until experiment E-1 reports. It is printed only in the Thesis box.

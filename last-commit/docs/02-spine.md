@@ -172,7 +172,7 @@ Each is printed in a Thesis box in its home chapter: the thesis in the author's 
 | **T-09** | When code can be regenerated on demand, the durable asset is the generator: Dynamic IP. | An operating concept with a working definition. No published regeneration drill. The legal position is unsettled. | E-9, counsel | 20 |
 | **T-10** | A million-fold peak in leverage is reachable on searchable, machine-checkable work. | The bound is arithmetic. Rungs two to four have partial evidence. Rungs five and six are projections. One computational search ran 296,400 evaluations. | Leverage measured per rung under the multiplier rule; E-1, E-7 | 3 |
 
-T-04 is the only place a rate near 97% may appear, and only with the count, the day, the judge, the other 128 of 351, and the token gap. The phrases "100% parity", "drop-in replacement", "100% Rust", and "half the power" appear only inside a Thesis box or with their receipts. "Half the power" is T-08's claim. The number the evidence currently supports is the 57% row above.
+The manuscript prints "216 of 223 is 96.9%" only in section 10.6, directly under the T-04 box, and only with the count, the day, the judge, the other 128 of 351, and the token gap. No other chapter prints that sentence. The phrases "100% parity", "drop-in replacement", "100% Rust", and "half the power" appear only inside a Thesis box or with their receipts. "Half the power" is T-08's claim. The number the evidence currently supports is the 57% row above.
 
 ## Reference stack
 
