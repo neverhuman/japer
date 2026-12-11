@@ -53,6 +53,12 @@ def assemble():
         text = text.replace(original, updated)
         changes[path.stem] = len(edits)
 
+    for section in ("preface", "appendices"):
+        for edit in json.loads((HERE / "edits" / f"{section}.json").read_text()):
+            if text.count(edit["old"]) != 1:
+                raise ValueError(f"Ambiguous edit in {section}")
+            text = text.replace(edit["old"], edit["new"])
+
     seen = set()
 
     def exhibit(match):

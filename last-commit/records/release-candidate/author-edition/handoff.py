@@ -47,7 +47,7 @@ def publish():
     cover = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(cover)
     cover.render(OUT, page_map["pdf_pages"])
-    letter = OUT / "Questions for Jepson.docx"
+    letter = OUT / "Jepson - Editorial follow-up.docx"
     subprocess.run(["pandoc", HERE / "AUTHOR-LETTER.md", "-o", letter], check=True)
     receipt = {
         "source_sha256": digest(source),
@@ -63,7 +63,7 @@ def publish():
 
 Dear Jepson,
 
-Extract the ZIP into a folder for your own revision. Open **Questions for Jepson.docx** first. It has seven prompts and room for your words. Open **Reading.pdf** for clickable result and template links, or **Paperback.pdf** to see the figures and facing pages at the book’s intended size. Edit **The Last Commit.docx** with Track Changes on. The folder **Chapter files** gives you the same starting text in smaller documents if you prefer to work one chapter at a time. Pick one Word route as your working master so your changes stay together.
+Extract the ZIP into a folder for your own revision. Open **Jepson - Editorial follow-up.docx** first. It records where your seven answers shaped the manuscript and which factual or permission decisions still need attention. Open **Reading.pdf** for clickable result and template links, or **Paperback.pdf** to see the figures and facing pages at the book’s intended size. Edit **The Last Commit.docx** with Track Changes on. The folder **Chapter files** gives you the same starting text in smaller documents if you prefer to work one chapter at a time. Pick one Word route as your working master so your changes stay together.
 
 The paperback is {page_map["pdf_pages"]} physical PDF pages. It opens on the customer’s missed export deadline. The Word and paperback editions use the same chapter text, figures and notes. Page numbers and layout differ in Word. Refer to a chapter, section, figure or table number when commenting. The Word edition uses its heading navigation and contents. The typeset paperback also has a subject index.
 
@@ -77,7 +77,7 @@ The book’s {sum(report["checks"].values())} chapter checks recorded {report["c
     start.write_text(intro)
     files = {
         "Start here.md": start,
-        "Questions for Jepson.docx": letter,
+        "Jepson - Editorial follow-up.docx": letter,
         "Paperback.pdf": interior,
         "Reading.pdf": OUT / "author-edition.pdf",
         "The Last Commit.docx": master,
