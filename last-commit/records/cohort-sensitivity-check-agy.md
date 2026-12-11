@@ -1,7 +1,7 @@
 # Cohort tie, unit-of-count, and sensitivity audit (R-AD-18, R-AD-24, S-15, and ledger arithmetic)
 
 - **Reviewer:** `agy` (Gemini model family), December 10, 2026
-- **Source:** repository `neverhuman/admiralty`, pinned revision `56e97250b487`, read directly via `git show` with zero modification to the clone
+- **Source:** the Admiralty repository, pinned revision `56e97250b487`, read directly via `git show` with zero modification to the clone
 - **Scope:** independent cross-model reproduction of `R-AD-18`, `R-AD-24`, `R-AD-20`, and `S-15`, plus sensitivity analyses on (1) unit of count and compound labels, (2) first-routed versus first-judged denominators, (3) simultaneous-timestamp tie ordering, (4) `05:00Z` cutoff variants, (5) nonzero token coverage, (6) between-project clustering, and (7) non-cohort arithmetic checks (`R-OT-05`, `R-DP-02/03`, `R-VX-01/03`)
 - **Comparison baseline:** `evidence/cohort-tally.json` and `evidence/cohort-tally.md` on `book/last-commit-manuscript` (`24a924a`)
 - **Sanitization:** model identifiers are replaced by tier labels (`tier-1` = cheapest hosted tier; `tier-2` = mid tier; `other` = all remaining models), and project identifiers follow `evidence/cohort-tally.md` (`P1`–`P5` for the five projects; `P6` for the fleet lead's own bucket), pending author permission `A-18`.
