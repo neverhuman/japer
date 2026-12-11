@@ -6,5 +6,9 @@
   {
     "old": "You can say who answered for each change. Chapter 20 asks what the firm owns.",
     "new": "Keep the signed entry with the service record and reconcile the unconfirmed delivery before retrying. The next owner will need that provenance when a grant is withdrawn."
+  },
+  {
+    "old": "The next owner will need that provenance when a grant is withdrawn.",
+    "new": "The owner in Chapter 20 will need that provenance when a grant is withdrawn."
   }
 ]

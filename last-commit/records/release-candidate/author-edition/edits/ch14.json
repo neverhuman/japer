@@ -10,5 +10,9 @@
   {
     "old": "The system improves on work it was given. Part III turns to work nobody specified.",
     "new": "The evaluator has judged whether a worker met a specification. In Chapter 15 it also helps choose which candidate idea deserves another trial."
+  },
+  {
+    "old": "At 10,000 eligible accepted leaves, the twelve-cent saving recovers $1,200 of the $1,800 monthly fixed cost.",
+    "new": "At 10,000 eligible accepted leaves, the twelve-cent saving recovers $1,200 of the $1,800 monthly fixed cost. <!-- illustrative -->"
   }
 ]

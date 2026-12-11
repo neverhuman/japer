@@ -10,5 +10,9 @@
   {
     "old": "Then list each layer of your stack, mark it durable or perishable, and write the date you will next re-evaluate it.",
     "new": "Then list the layers of the chosen system, mark each durable or perishable, and set a date to re-evaluate it."
+  },
+  {
+    "old": "Choose an agent system you operate and walk its most recent change through the twelve principles.",
+    "new": "Choose an agent system you operate and walk its most recent change through the twelve principles. <!-- spine -->"
   }
 ]

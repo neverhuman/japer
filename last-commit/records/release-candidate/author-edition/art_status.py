@@ -61,11 +61,11 @@ CAPTIONS = {
     "8-6": ("Appendix C records what could be scored.",
             "Appendix C reports sixty scored submissions across twelve parent orders. Matched monetary spending remains unverified."),
     "16-4": ("Evidence boundaries of two carried author manuscripts contrasted with the original single-artifact protocol E-7, December 11, 2026",
-             "Two historical manuscript studies and the E-7 design of December 11, 2026. The later four-arm pilot scored forty-eight artifacts on twelve families"),
+             "Two historical manuscript studies and the E-7 design of December 11, 2026, followed by a four-arm pilot on forty-eight artifacts from twelve families"),
     "17-3": ("showing separate unpublished tracks (†) and an unrun joint test.",
-             "showing separate unpublished tracks (†). A subsequent four-arm pilot scored all three measures on the same committed files."),
+             "showing separate unpublished tracks (†) before a four-arm pilot scored all three measures on the same committed files."),
     "17-4": ("joint scoring, and independent replay.",
-             "joint scoring, and independent replay. Four software arms supplied artifacts. Human comparison and enforced feedback isolation remain open."),
+             "joint scoring, and independent replay for four software arms, with human comparison and enforced feedback isolation still open."),
 }
 
 

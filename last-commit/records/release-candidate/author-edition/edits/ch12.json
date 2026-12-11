@@ -6,5 +6,9 @@
   {
     "old": "The change is in production and observed. Chapter 13 turns what happened into something the system can learn from.",
     "new": "Pass the deployed artifact and configuration digest to the person building the evaluation set. Until the observation window closes and incidents are attributed, the release outcome stays pending."
+  },
+  {
+    "old": "Until the observation window closes and incidents are attributed, the release outcome stays pending.",
+    "new": "Chapter 13 can use the episode for evaluation, with the release outcome pending until the observation window closes and incidents are attributed."
   }
 ]

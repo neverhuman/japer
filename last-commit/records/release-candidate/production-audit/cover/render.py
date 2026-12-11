@@ -9,10 +9,7 @@ from reportlab.pdfgen.canvas import Canvas
 BOOK = Path(__file__).resolve().parents[4]
 OUT = BOOK / "build/production-audit"
 PAGES = 538
-SPINE = PAGES * 0.002252 * 72
 BACK = 7.125 * 72
-FRONT = BACK + SPINE
-WIDTH = FRONT + BACK
 HEIGHT = 738
 INK = CMYKColor(.87, .63, .48, .55)
 PAPER = CMYKColor(.025, .025, .055, 0)
@@ -36,15 +33,18 @@ def line(doc, coords, color, weight):
     doc.drawPath(path)
 
 
-def render():
-    OUT.mkdir(parents=True, exist_ok=True)
+def render(out=OUT, pages=PAGES):
+    out.mkdir(parents=True, exist_ok=True)
+    spine = (pages + pages % 2) * 0.002252 * 72
+    front = BACK + spine
+    width = front + BACK
     for face in ("Lato-Regular", "Lato-Bold", "Lato-Heavy"):
         pdfmetrics.registerFont(TTFont(face, f"/usr/share/fonts/truetype/lato/{face}.ttf"))
-    doc = Canvas(str(OUT / "cover-direction.pdf"), pagesize=(WIDTH, HEIGHT), invariant=1, initialFontName="Lato-Regular")
+    doc = Canvas(str(out / "cover-direction.pdf"), pagesize=(width, HEIGHT), invariant=1, initialFontName="Lato-Regular")
     doc.setTitle("The Last Commit | proposed cover")
     doc.setFillColor(INK)
-    doc.rect(0, 0, WIDTH, HEIGHT, fill=1, stroke=0)
-    x = FRONT + 43
+    doc.rect(0, 0, width, HEIGHT, fill=1, stroke=0)
+    x = front + 43
     label(doc, x, 626, "The Last", 85, "Lato-Heavy")
     label(doc, x-2, 535, "Commit", 116, "Lato-Heavy")
     label(doc, x+3, 464, "Agentic Engineering from the First Agent", 20)
@@ -53,12 +53,12 @@ def render():
     doc.setLineJoin(1)
     doc.setLineCap(1)
     for index, offset in enumerate((92, 61, 31, -31, -61, -92)):
-        a = FRONT + 70 + (index % 3)*14
-        b = FRONT + 320 - (index % 3)*8
+        a = front + 70 + (index % 3)*14
+        b = front + 320 - (index % 3)*8
         line(doc, [(a-24,252), (a+abs(offset),252+offset),
                    (b,252+offset), (b+abs(offset),252)], SLATE, 1.65)
-    line(doc, [(FRONT+43,252),(FRONT+425,252)], AMBER, 4)
-    for xx in (FRONT+43, FRONT+425):
+    line(doc, [(front+43,252),(front+425,252)], AMBER, 4)
+    for xx in (front+43, front+425):
         doc.setFillColor(INK)
         doc.setStrokeColor(AMBER)
         doc.setLineWidth(4)
@@ -80,7 +80,7 @@ def render():
     )):
         label(doc, 53, 399-i*23, part, 16)
     doc.saveState()
-    doc.translate(BACK+SPINE/2, HEIGHT-53)
+    doc.translate(BACK+spine/2, HEIGHT-53)
     doc.rotate(-90)
     label(doc, 0,-8,"The Last Commit",27,"Lato-Heavy")
     label(doc, 486,-6,"Jepson Taylor",19)

@@ -26,6 +26,11 @@ def build():
     text=tex.read_text()
     if text.count(r"\printindex") != 1:
         raise ValueError("Missing index")
+    before, chapter = text.split(r"\label{ch-15}", 1)
+    chapter, after = chapter.split(r"\label{ch-16}", 1)
+    marker = r"\lctoken{EXPERIMENT NOT RUN}"
+    chapter = chapter.replace(marker, r"\mbox{" + marker + "}")
+    text = before + r"\label{ch-15}" + chapter + r"\label{ch-16}" + after
     tex.write_text(text.replace(r"\printindex",r"\cleardoublepage\markboth{Index}{Index}\printindex"))
     run(["latexmk","-lualatex","-interaction=nonstopmode","-halt-on-error","author-edition.tex"],"typesetting.log")
     run(["make","-C",BOOK,"--old-file=pdf","NAME=author-edition/author-edition",

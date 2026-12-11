@@ -6,5 +6,9 @@
   {
     "old": "## The Gap Ledger, Read Back {#sec-21-5}",
     "new": "## The Gap Ledger, Read Back {#sec-21-5}\n\nAppendix D lists the twenty open questions, their home chapters and the evidence needed to close the ranked blockers. <!-- spine -->"
+  },
+  {
+    "old": "Before anyone writes the alerting code,",
+    "new": "The engineer who will review the change can now prepare a replay while the repository is still empty. An extra alert would be enough to send the candidate back. Before anyone writes the alerting code,"
   }
 ]

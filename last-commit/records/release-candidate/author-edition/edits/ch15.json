@@ -2,5 +2,9 @@
   {
     "old": "Storage stays cheap when you save hashes, diffs, and error codes for 98 dropped query plans beside 2 survivors, or for culled antenna meshes.",
     "new": "Suppose a search keeps two query plans and drops 98. Store the rejected plans’ hashes, diffs and errors alongside the survivors. If the faster survivor returns different rows from the incumbent on a held-out query, keep the incumbent. Its rival bought speed by changing the answer."
+  },
+  {
+    "old": "Suppose a search keeps two query plans and drops 98.",
+    "new": "Suppose a search keeps two query plans and drops 98. <!-- illustrative -->"
   }
 ]

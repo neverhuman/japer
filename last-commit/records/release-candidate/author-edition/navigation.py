@@ -21,9 +21,10 @@ def revise(text):
         text, count = re.subn(pattern, line, text)
         if count != 1:
             raise ValueError(title)
-        # Keep this trace inside a paragraph so the print exporter indexes it.
+        # A raw block works even when the first content is a table.
         start = text.index(line) + len(line)
-        text = text[:start] + f"<!-- index: {index_terms} --> " + text[start:]
+        commands = "".join(r"\index{" + term + "}" for term in index_terms.split("; "))
+        text = text[:start] + f"```{{=latex}}\n{commands}\n```\n\n" + text[start:]
     for card, (title, anchor) in CARDS.items():
         target = f"### {title} {{.unnumbered}}"
         if text.count(target) != 1:

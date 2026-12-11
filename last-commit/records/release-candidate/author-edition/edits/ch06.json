@@ -18,5 +18,13 @@
   {
     "old": "You can now open an unfamiliar repository, count the branches a worker would face inside it, and shrink them using maps, checks a tool runs, and exceptions that expire. Before admitting another language, you can price it in tokens, CI minutes, and an owner's hours, separating which currency draws on human attention. You can tell a repository's score from the decision one change must pass. On legacy code, the opening hour goes to observing, advising, mapping, and recording a baseline, while characterization tests fence logic nobody can explain. Each remaining source of variety receives one of three answers: standardize, wrap, or retain, each paired with a stop signal. The repository can now reject wrong code quickly. Chapter 7 defines what right means for one request.",
     "new": "Choose one changed path. Can the worker identify its owner, find the smallest check that covers the risk, and tell whether the file was generated? Resolve any gaps before handing it over. Even a repository with complete answers can accept an export that misses the customer's deadline. Chapter 7 turns that obligation into a signed contract and an independent check."
+  },
+  {
+    "old": "In the matched Appendix C pilot, twelve of twelve first submissions passed in the canonical layout and nine of twelve in each alternative.",
+    "new": "In the matched Appendix C pilot, twelve of twelve first submissions passed in the canonical layout and nine of twelve in each alternative. <!-- E-3 -->"
+  },
+  {
+    "old": "Even a repository with complete answers",
+    "new": "Ask another engineer to use the same starting revision and follow the path without a private explanation. If they find a different owner or run a different check, revise the instruction where they had to guess. A fix in the repository can help the next worker as well as this one. Record which check established the expected behavior so a later change to the map can be tested against the same example. Even a repository with complete answers"
   }
 ]

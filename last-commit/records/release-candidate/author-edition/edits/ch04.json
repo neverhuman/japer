@@ -14,5 +14,9 @@
   {
     "old": "You can predict how each tier should fail on your work, seal the forecast, and score it later.",
     "new": "Seal your forecast before the run. Mark the cells where you lack grounds to distinguish the tiers and compare each prediction with the observed failure."
+  },
+  {
+    "old": "Seal your forecast before the run. Mark the cells where you lack grounds to distinguish the tiers and compare each prediction with the observed failure.",
+    "new": "Before you run the task, seal your forecast and mark the cells where available evidence gives you no reason to distinguish the tiers, so you can compare each prediction with the observed failure afterward."
   }
 ]
