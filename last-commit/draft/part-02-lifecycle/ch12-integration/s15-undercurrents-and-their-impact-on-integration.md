@@ -26,7 +26,7 @@ Cheap diff generation shifts delivery cost straight onto exact-head runners, abo
 
 One ad-hoc SSH config edit breaks all six undercurrents together, bypassing the sole path, breaking the deployed digest, skipping signing, hiding approver identity, blinding observation, and tangling rollback. Keep one gated route everywhere [@humble2010, 115]. <!-- L-82 --> Reserve true break-glass recovery for dual-party human sign-off with short expiry, session recording, and mandatory reconciliation back to mainline. <!-- index: Entropy -->
 
-> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what artifact ran, under which configuration, on whose approval, and how to withdraw it. Paired with a rehearsed rollback and observation status, it preserves control after agent sessions end. Chapter 20 gathers this record into the asset inventory. <!-- index: Asset Note -->
+> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what artifact ran, under which configuration, on whose approval, and how to withdraw it. Paired with a rehearsed rollback and observation status, it preserves control after agent sessions end. The dynamic-IP chapter gathers this record into the asset inventory. <!-- index: Asset Note -->
 
 > **Questions to Ask.**
 > - Does the forge gate the exact merge target revision, or a stale branch tip?
