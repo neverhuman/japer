@@ -1,0 +1,2136 @@
+# Candidate external & intellectual-lineage CSL-YAML entries for Waves 4 and 5 (Ch 15-21, Ch 1).
+# Prepared December 11, 2026 by agy / Gemini (wf_wave45_research.py).
+# NOT yet active in the book build. Deduplicated against 6a868c4 references.yaml and agy supplements.
+# IMPORTANT: Check records/wave4-research-agy.md and records/wave5-research-agy.md checker verdicts
+# and apply any listed correction before adopting an entry via tools/rows_upsert.py.
+references:
+- id: bergstra2012
+  type: article-journal
+  author:
+  - family: Bergstra
+    given: James
+  - family: Bengio
+    given: Yoshua
+  title: Random Search for Hyper-Parameter Optimization
+  container-title: Journal of Machine Learning Research
+  volume: '13'
+  issue: '10'
+  page: 281-305
+  issued:
+    date-parts:
+    - - 2012
+      - 2
+  URL: https://jmlr.org/papers/v13/bergstra12a.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-1 (section 15.4.1). Credit/paraphrase only; reopen primary PDF before printing any
+    verbatim quotation.
+  x-wave45-chapter: 15
+- id: holland1992
+  type: book
+  author:
+  - family: Holland
+    given: John H.
+  title: 'Adaptation in Natural and Artificial Systems: An Introductory Analysis with Applications to Biology, Control,
+    and Artificial Intelligence'
+  publisher: MIT Press
+  publisher-place: Cambridge, MA
+  edition: 1st MIT Press ed.
+  ISBN: 978-0-262-58111-0
+  DOI: 10.7551/mitpress/1090.001.0001
+  original-date:
+    date-parts:
+    - - 1975
+  original-publisher: University of Michigan Press
+  original-publisher-place: Ann Arbor, MI
+  issued:
+    date-parts:
+    - - 1992
+  URL: https://doi.org/10.7551/mitpress/1090.001.0001
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-2 (section 15.4.2). Originally published 1975 (University of Michigan Press, Ann
+    Arbor, MI; ISBN 0472084607). Credit/paraphrase only for population-based genetic algorithms; do not credit Holland
+    with inventing the island model (see Wright 1932; Tanese 1989; Whitley, Rana, and Heckendorn 1999) or genetic
+    programming (Koza 1992).
+  x-wave45-chapter: 15
+- id: romeraparedes2024
+  type: article-journal
+  author:
+  - family: Romera-Paredes
+    given: Bernardino
+  - family: Barekatain
+    given: Mohammadamin
+  - family: Novikov
+    given: Alexander
+  - family: Balog
+    given: Matej
+  - family: Kumar
+    given: M. Pawan
+  - family: Dupont
+    given: Emilien
+  - family: Ruiz
+    given: Francisco J. R.
+  - family: Ellenberg
+    given: Jordan S.
+  - family: Wang
+    given: Pengming
+  - family: Fawzi
+    given: Omar
+  - family: Kohli
+    given: Pushmeet
+  - family: Fawzi
+    given: Alhussein
+  title: Mathematical discoveries from program search with large language models
+  container-title: Nature
+  volume: '625'
+  issue: '7995'
+  page: 468-475
+  DOI: 10.1038/s41586-023-06924-6
+  issued:
+    date-parts:
+    - - 2024
+      - 1
+  URL: https://doi.org/10.1038/s41586-023-06924-6
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-3 (sections 15.4.2, 15.4.3). FunSearch; published online December 14, 2023. Credit/paraphrase
+    only; reopen primary paper before printing any verbatim quotation or quantitative cap-set/bin-packing figures.
+  x-wave45-chapter: 15
+- id: samuel1959
+  type: article-journal
+  author:
+  - family: Samuel
+    given: Arthur L.
+  title: Some Studies in Machine Learning Using the Game of Checkers
+  container-title: IBM Journal of Research and Development
+  volume: '3'
+  issue: '3'
+  page: 210-229
+  DOI: 10.1147/rd.33.0210
+  issued:
+    date-parts:
+    - - 1959
+      - 7
+  URL: https://doi.org/10.1147/rd.33.0210
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-4 (section 15.4.4). Credit/paraphrase only for foundational self-play in checkers;
+    reopen primary PDF before printing any verbatim quotation.
+  x-wave45-chapter: 15
+- id: wolpert1997
+  type: article-journal
+  author:
+  - family: Wolpert
+    given: David H.
+  - family: Macready
+    given: William G.
+  title: No Free Lunch Theorems for Optimization
+  container-title: IEEE Transactions on Evolutionary Computation
+  volume: '1'
+  issue: '1'
+  page: 67-82
+  DOI: 10.1109/4235.585893
+  issued:
+    date-parts:
+    - - 1997
+      - 4
+  URL: https://doi.org/10.1109/4235.585893
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-5 (sections 15.4.1, 15.4.5). Credit/paraphrase only; state domain scope (uniformly
+    averaged over all finite cost functions / closed under permutation for non-revisiting black-box search; does
+    not forbid superiority on structured problem classes or co-evolution).
+  x-wave45-chapter: 15
+- id: kaufman2012
+  type: article-journal
+  author:
+  - family: Kaufman
+    given: Shachar
+  - family: Rosset
+    given: Saharon
+  - family: Perlich
+    given: Claudia
+  - family: Stitelman
+    given: Ori
+  title: 'Leakage in Data Mining: Formulation, Detection, and Avoidance'
+  container-title: ACM Transactions on Knowledge Discovery from Data
+  volume: '6'
+  issue: '4'
+  number: '15'
+  page: 1-21
+  DOI: 10.1145/2382577.2382579
+  issued:
+    date-parts:
+    - - 2012
+      - 12
+  URL: https://doi.org/10.1145/2382577.2382579
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-6 (sections 15.5.2, 15.5.3, and The Lab). Article 15 (extended from KDD 2011). Credit/paraphrase
+    only; reopen primary PDF before printing any verbatim quotation.
+  x-wave45-chapter: 15
+- id: king2009
+  type: article-journal
+  author:
+  - family: King
+    given: Ross D.
+  - family: Rowland
+    given: Jem
+  - family: Oliver
+    given: Stephen G.
+  - family: Young
+    given: Michael
+  - family: Aubrey
+    given: Wayne
+  - family: Byrne
+    given: Emma
+  - family: Liakata
+    given: Maria
+  - family: Markham
+    given: Magdalena
+  - family: Pir
+    given: Pinar
+  - family: Soldatova
+    given: Larisa N.
+  - family: Sparkes
+    given: Andrew
+  - family: Whelan
+    given: Kenneth E.
+  - family: Clare
+    given: Amanda
+  title: The Automation of Science
+  container-title: Science
+  volume: '324'
+  issue: '5923'
+  page: 85-89
+  DOI: 10.1126/science.1165620
+  issued:
+    date-parts:
+    - - 2009
+      - 4
+      - 3
+  URL: https://doi.org/10.1126/science.1165620
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-7 (sections 15.5.1, 15.6.2). Robot Scientist Adam (Saccharomyces cerevisiae functional
+    genomics; closed-loop physical experimentation with subsequent manual confirmation). Credit/paraphrase only;
+    reopen primary paper before quoting verbatim.
+  x-wave45-chapter: 15
+- id: good1965
+  type: chapter
+  author:
+  - family: Good
+    given: Irving John
+  editor:
+  - family: Alt
+    given: Franz L.
+  - family: Rubinoff
+    given: Morris
+  title: Speculations Concerning the First Ultraintelligent Machine
+  container-title: Advances in Computers
+  volume: '6'
+  page: 31-88
+  publisher: Academic Press
+  publisher-place: New York
+  DOI: 10.1016/S0065-2458(08)60418-0
+  issued:
+    date-parts:
+    - - 1965
+  URL: https://doi.org/10.1016/S0065-2458(08)60418-0
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch15-8 (section 15.9). Frequently cited as 1965 and cataloged as 1966 copyright in some
+    repositories; verify title/copyright page against primary print scan before Wave 6 lock. Credit/paraphrase only;
+    do not print a verbatim quote without reopening the published chapter (secondary transcripts vary on opening
+    wording).
+  x-wave45-chapter: 15
+- id: novikov2025-alphaevolve
+  type: article
+  author:
+  - family: Novikov
+    given: Alexander
+  - family: Vũ
+    given: Ngân
+  - family: Eisenberger
+    given: Marvin
+  - family: Dupont
+    given: Emilien
+  - family: Huang
+    given: Po-Sen
+  - family: Wagner
+    given: Adam Zsolt
+  - family: Shirobokov
+    given: Sergey
+  - family: Kozlovskii
+    given: Borislav
+  - family: Ruiz
+    given: Francisco J. R.
+  - family: Mehrabian
+    given: Abbas
+  - family: Kumar
+    given: M. Pawan
+  - family: See
+    given: Abigail
+  - family: Chaudhuri
+    given: Swarat
+  - family: Holland
+    given: George
+  - family: Davies
+    given: Alex
+  - family: Nowozin
+    given: Sebastian
+  - family: Kohli
+    given: Pushmeet
+  - family: Balog
+    given: Matej
+  title: '[AlphaEvolve]{.nocase}: A coding agent for scientific and algorithmic discovery'
+  publisher: arXiv
+  number: arXiv:2506.13131v1
+  issued:
+    date-parts:
+    - - 2025
+      - 6
+      - 16
+  URL: https://arxiv.org/abs/2506.13131v1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'New companion technical white paper for ledger X-17 (not a peer-reviewed Nature journal article as of December
+    11, 2026; do not conflate with FunSearch, romeraparedes2024). Evidence class: Project-reported preprint. Open
+    primary PDF before quoting or printing quantitative claims.'
+  x-wave45-chapter: 15
+- id: assumpcao2026-codeevolve
+  type: paper-conference
+  author:
+  - family: Assumpção
+    given: Henrique
+  - family: Ferreira
+    given: Diego Leonardo Braga
+  - family: Lacerda Campos
+    given: Leandro Augusto
+  - family: Murai
+    given: Fabricio
+  editor:
+  - family: Lee
+    given: Hung-Yi
+  - family: Dev
+    given: Sunipa
+  - family: Li
+    given: Jessy
+  - family: Elliott
+    given: Desmond
+  title: '[CodeEvolve]{.nocase}: an open-source evolutionary framework for algorithmic discovery and optimization'
+  container-title: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
+  publisher: Association for Computational Linguistics
+  publisher-place: Budapest, Hungary
+  page: 28559-28581
+  DOI: 10.18653/2026.findings-emnlp.1345
+  issued:
+    date-parts:
+    - - 2026
+      - 10
+  URL: https://aclanthology.org/2026.findings-emnlp.1345/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Ledger section 4 line 243 carryover (supersedes preprint key assumpcao2025-codeevolve, arXiv:2510.14150v1
+    Oct 2025 / v6 Aug 2026). Title updated from 'coding agent' to 'framework'; cite as Findings of EMNLP 2026, not
+    main conference. Open PDF before quoting cost-efficiency or head-to-head numbers.
+  x-wave45-chapter: 15
+- id: gebru2021
+  type: article-journal
+  author:
+  - family: Gebru
+    given: Timnit
+  - family: Morgenstern
+    given: Jamie
+  - family: Vecchione
+    given: Briana
+  - family: Vaughan
+    given: Jennifer Wortman
+  - family: Wallach
+    given: Hanna
+  - family: Daumé
+    given: Hal
+    suffix: III
+  - family: Crawford
+    given: Kate
+  title: Datasheets for Datasets
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  publisher-place: New York
+  volume: '64'
+  issue: '12'
+  page: 86-92
+  DOI: 10.1145/3458723
+  issued:
+    date-parts:
+    - - 2021
+      - 12
+  URL: https://doi.org/10.1145/3458723
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-1 (Ch 16.2.1, 16.8.2; credit/paraphrase only). Earlier preprint arXiv:1803.09010 (first
+    posted March 2018; v8 December 1, 2021). Confirm author middle initials against the printed ACM PDF before Wave
+    4 adoption.
+  x-wave45-chapter: 16
+- id: pineau2021
+  type: article-journal
+  author:
+  - family: Pineau
+    given: Joelle
+  - family: Vincent-Lamarre
+    given: Philippe
+  - family: Sinha
+    given: Koustuv
+  - family: Larivière
+    given: Vincent
+  - family: Beygelzimer
+    given: Alina
+  - family: d'Alché-Buc
+    given: Florence
+  - family: Fox
+    given: Emily
+  - family: Larochelle
+    given: Hugo
+  title: Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility
+    Program)
+  container-title: Journal of Machine Learning Research
+  volume: '22'
+  issue: '164'
+  page: 1-20
+  issued:
+    date-parts:
+    - - 2021
+      - 5
+  URL: https://jmlr.org/papers/v22/20-303.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-2 (Ch 16.1, 16.2.1, 16.6; credit/paraphrase only). JMLR assigns no DOI. Earlier preprint
+    arXiv:2003.12206 (March 2020). Open the JMLR PDF before Wave 4 adoption if quoting.
+  x-wave45-chapter: 16
+- id: dixon1946
+  type: article-journal
+  author:
+  - family: Dixon
+    given: W. J.
+  - family: Mood
+    given: A. M.
+  title: The Statistical Sign Test
+  container-title: Journal of the American Statistical Association
+  volume: '41'
+  issue: '236'
+  page: 557-566
+  DOI: 10.1080/01621459.1946.10501898
+  issued:
+    date-parts:
+    - - 1946
+      - 12
+  URL: https://doi.org/10.1080/01621459.1946.10501898
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-4 (Ch 16.3.2 and Run the Numbers box; credit/paraphrase only). Modern codification of the
+    paired sign test by Wilfrid Joseph Dixon and Alexander McFarlane Mood; do not credit as the test's origin (see
+    John Arbuthnott, Philosophical Transactions 27, 1710, pp. 186-190, DOI 10.1098/rstl.1710.0011). Confirm printed
+    given-name form against the JASA PDF.
+  x-wave45-chapter: 16
+- id: jakobi1995
+  type: paper-conference
+  author:
+  - family: Jakobi
+    given: Nick
+  - family: Husbands
+    given: Phil
+  - family: Harvey
+    given: Inman
+  editor:
+  - family: Morán
+    given: F.
+  - family: Moreno
+    given: A.
+  - family: Merelo
+    given: J. J.
+  - family: Chacón
+    given: P.
+  title: 'Noise and the Reality Gap: The Use of Simulation in Evolutionary Robotics'
+  container-title: 'Advances in Artificial Life: Third European Conference on Artificial Life, Granada, Spain, June
+    4-6, 1995, Proceedings'
+  collection-title: Lecture Notes in Computer Science
+  collection-number: '929'
+  publisher: Springer-Verlag
+  publisher-place: Berlin, Heidelberg
+  page: 704-720
+  ISBN: 3-540-59496-5
+  DOI: 10.1007/3-540-59496-5_337
+  issued:
+    date-parts:
+    - - 1995
+  URL: https://doi.org/10.1007/3-540-59496-5_337
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-5 (Ch 16.3.1-16.3.3, 16.7.2; credit/paraphrase only). LNCS subseries Lecture Notes in Artificial
+    Intelligence (LNAI). Confirm full editor given names and diacritics (secondary indexes disagree on Federico
+    vs. Francisco) against the Springer LNCS 929 title page during Wave 4 check.
+  x-wave45-chapter: 16
+- id: rosenthal1979
+  type: article-journal
+  author:
+  - family: Rosenthal
+    given: Robert
+  title: The "File Drawer Problem" and Tolerance for Null Results
+  container-title: Psychological Bulletin
+  publisher: American Psychological Association
+  volume: '86'
+  issue: '3'
+  page: 638-641
+  DOI: 10.1037/0033-2909.86.3.638
+  issued:
+    date-parts:
+    - - 1979
+      - 5
+  URL: https://doi.org/10.1037/0033-2909.86.3.638
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-6 (Ch 16.1.4, 16.5.2, 16.7.4; credit/paraphrase only). Credits the 'file drawer problem'
+    label; do not credit as the discovery of publication bias (see Theodore D. Sterling, JASA 54(285), March 1959,
+    pp. 30-34, DOI 10.1080/01621459.1959.10501497) and do not endorse Rosenthal's fail-safe N uncritically.
+  x-wave45-chapter: 16
+- id: nosek2018
+  type: article-journal
+  author:
+  - family: Nosek
+    given: Brian A.
+  - family: Ebersole
+    given: Charles R.
+  - family: DeHaven
+    given: Alexander C.
+  - family: Mellor
+    given: David T.
+  title: The preregistration revolution
+  container-title: Proceedings of the National Academy of Sciences
+  volume: '115'
+  issue: '11'
+  page: 2600-2606
+  DOI: 10.1073/pnas.1708274114
+  issued:
+    date-parts:
+    - - 2018
+      - 3
+      - 13
+  URL: https://doi.org/10.1073/pnas.1708274114
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch16-7 (Ch 16.4.2, 16.4.3; credit/paraphrase only). PMID 29531091, PMCID PMC5856500. Do not credit
+    as the origin of preregistration (preceded by A. D. de Groot 1956, trans. 2014; R. J. Simes 1986; and clinical-trial
+    registry mandates).
+  x-wave45-chapter: 16
+- id: silver2018
+  type: article-journal
+  author:
+  - family: Silver
+    given: David
+  - family: Hubert
+    given: Thomas
+  - family: Schrittwieser
+    given: Julian
+  - family: Antonoglou
+    given: Ioannis
+  - family: Lai
+    given: Matthew
+  - family: Guez
+    given: Arthur
+  - family: Lanctot
+    given: Marc
+  - family: Sifre
+    given: Laurent
+  - family: Kumaran
+    given: Dharshan
+  - family: Graepel
+    given: Thore
+  - family: Lillicrap
+    given: Timothy
+  - family: Simonyan
+    given: Karen
+  - family: Hassabis
+    given: Demis
+  title: A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play
+  container-title: Science
+  publisher: American Association for the Advancement of Science
+  volume: '362'
+  issue: '6419'
+  page: 1140-1144
+  DOI: 10.1126/science.aar6404
+  issued:
+    date-parts:
+    - - 2018
+      - 12
+      - 7
+  URL: https://doi.org/10.1126/science.aar6404
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-1 (Section 17.2). Preprint arXiv:1712.01815 (2017). Credit/paraphrase only; reopen primary
+    article before quoting.
+  x-wave45-chapter: 17
+- id: mankowitz2023
+  type: article-journal
+  author:
+  - family: Mankowitz
+    given: Daniel J.
+  - family: Michi
+    given: Andrea
+  - family: Zhernov
+    given: Anton
+  - family: Gelmi
+    given: Marco
+  - family: Selvi
+    given: Marco
+  - family: Paduraru
+    given: Cosmin
+  - family: Leurent
+    given: Edouard
+  - family: Iqbal
+    given: Shariq
+  - family: Lespiau
+    given: Jean-Baptiste
+  - family: Ahern
+    given: Alex
+  - family: Köppe
+    given: Thomas
+  - family: Millikin
+    given: Kevin
+  - family: Gaffney
+    given: Stephen
+  - family: Elster
+    given: Sophie
+  - family: Broshear
+    given: Jackson
+  - family: Gamble
+    given: Chris
+  - family: Milan
+    given: Kieran
+  - family: Tung
+    given: Robert
+  - family: Hwang
+    given: Minjae
+  - family: Cemgil
+    given: Taylan
+  - family: Barekatain
+    given: Mohammadamin
+  - family: Li
+    given: Yujia
+  - family: Mandhane
+    given: Amol
+  - family: Hubert
+    given: Thomas
+  - family: Schrittwieser
+    given: Julian
+  - family: Hassabis
+    given: Demis
+  - family: Kohli
+    given: Pushmeet
+  - family: Riedmiller
+    given: Martin
+  - family: Vinyals
+    given: Oriol
+  - family: Silver
+    given: David
+  title: Faster sorting algorithms discovered using deep reinforcement learning
+  container-title: Nature
+  publisher: Springer Nature
+  volume: '618'
+  issue: '7964'
+  page: 257-263
+  DOI: 10.1038/s41586-023-06004-9
+  issued:
+    date-parts:
+    - - 2023
+      - 6
+      - 7
+  URL: https://doi.org/10.1038/s41586-023-06004-9
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-2 (Section 17.3, reserve). Online publication date 2023-06-07; verify print issue cover
+    date and full 30-author order against Nature DOI metadata before Wave 6 lock. Credit/paraphrase only.
+  x-wave45-chapter: 17
+- id: gershman2014
+  type: paper-conference
+  author:
+  - family: Gershman
+    given: Samuel J.
+  - family: Goodman
+    given: Noah D.
+  editor:
+  - family: Bello
+    given: P.
+  - family: Guarini
+    given: M.
+  - family: McShane
+    given: M.
+  - family: Scassellati
+    given: B.
+  title: Amortized Inference in Probabilistic Reasoning
+  container-title: Proceedings of the 36th Annual Conference of the Cognitive Science Society
+  publisher: Cognitive Science Society
+  publisher-place: Austin, TX
+  event-place: Quebec City, Canada
+  page: 517-522
+  issued:
+    date-parts:
+    - - 2014
+  URL: https://escholarship.org/uc/item/34j1h7k5
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-3 (Sections 17.1.3, 17.12.4; credit owed if 'amortized inference' is named). Confirm full
+    editor given names and exact proceedings title ('Conference' vs. 'Meeting') on the PDF before Wave 6 lock. Credit/paraphrase
+    only.
+  x-wave45-chapter: 17
+- id: ha2017
+  type: paper-conference
+  author:
+  - family: Ha
+    given: David
+  - family: Dai
+    given: Andrew
+  - family: Le
+    given: Quoc V.
+  title: '[HyperNetworks]{.nocase}'
+  container-title: Proceedings of the 5th International Conference on Learning Representations (ICLR)
+  publisher: OpenReview
+  number: arXiv:1609.09106v4
+  issued:
+    date-parts:
+    - - 2017
+  URL: https://arxiv.org/abs/1609.09106v4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-4 (Section 17.7.1; credit owed for the term 'hypernetwork' supporting X-19). Preprint v4
+    submitted 2016-12-01. Confirm whether the ICLR 2017 camera-ready prints 'Andrew M. Dai' and add OpenReview forum
+    URL if preferred. Credit/paraphrase only.
+  x-wave45-chapter: 17
+- id: hollmann2023
+  type: paper-conference
+  author:
+  - family: Hollmann
+    given: Noah
+  - family: Müller
+    given: Samuel
+  - family: Eggensperger
+    given: Katharina
+  - family: Hutter
+    given: Frank
+  title: '[TabPFN]{.nocase}: A Transformer That Solves Small Tabular Classification Problems in a Second'
+  container-title: Proceedings of the Eleventh International Conference on Learning Representations (ICLR)
+  publisher: OpenReview
+  number: arXiv:2207.01848v6
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://arxiv.org/abs/2207.01848v6
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-5 (Section 17.7.1). Preprint v6 revised September 2023. Distinct from successor TabPFNv2
+    (Nature 637:319-326, January 2025, DOI 10.1038/s41586-024-08328-6). Credit/paraphrase only; reopen primary PDF
+    before citing secondary figures.
+  x-wave45-chapter: 17
+- id: rice1976
+  type: chapter
+  author:
+  - family: Rice
+    given: John R.
+  editor:
+  - family: Rubinoff
+    given: Morris
+  - family: Yovits
+    given: Marshall C.
+  title: The Algorithm Selection Problem
+  container-title: Advances in Computers
+  publisher: Academic Press
+  volume: '15'
+  page: 65-118
+  DOI: 10.1016/S0065-2458(08)60520-3
+  issued:
+    date-parts:
+    - - 1976
+  URL: https://doi.org/10.1016/S0065-2458(08)60520-3
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-6 (Sections 17.5.2, 17.6.3). Developed from 1975 Purdue University technical reports; confirm
+    publisher-place on the 1976 printed volume before adding. Credit/paraphrase only; reopen printed chapter before
+    quoting.
+  x-wave45-chapter: 17
+- id: dwork2015
+  type: article-journal
+  author:
+  - family: Dwork
+    given: Cynthia
+  - family: Feldman
+    given: Vitaly
+  - family: Hardt
+    given: Moritz
+  - family: Pitassi
+    given: Toniann
+  - family: Reingold
+    given: Omer
+  - family: Roth
+    given: Aaron
+  title: 'The reusable holdout: Preserving validity in adaptive data analysis'
+  container-title: Science
+  publisher: American Association for the Advancement of Science
+  volume: '349'
+  issue: '6248'
+  page: 636-638
+  DOI: 10.1126/science.aaa9375
+  issued:
+    date-parts:
+    - - 2015
+      - 8
+      - 7
+  URL: https://doi.org/10.1126/science.aaa9375
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch17-7 (Sections 17.6.2, 17.9.1; reserve). Distinct from L-93 (differential privacy). Declined
+    in Wave 3 for Ch 13.5.3 in favor of L-90. Credit/paraphrase only; reopen primary article before quoting.
+  x-wave45-chapter: 17
+- id: sacks1974
+  type: article-journal
+  author:
+  - family: Sacks
+    given: Harvey
+  - family: Schegloff
+    given: Emanuel A.
+  - family: Jefferson
+    given: Gail
+  title: A Simplest Systematics for the Organization of Turn-Taking for Conversation
+  container-title: Language
+  publisher: Linguistic Society of America
+  volume: '50'
+  issue: '4'
+  page: 696-735
+  issued:
+    date-parts:
+    - - 1974
+      - 12
+  DOI: 10.2307/412243
+  URL: https://doi.org/10.2307/412243
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch18-1 (Ch 18.2.2, 18.7.1). Vol. 50, No. 4, Part 1. Alternate Project MUSE DOI: 10.1353/lan.1974.0010.
+    Credit/paraphrase only; verified via indexed bibliographic records (no PDF opened).'
+  x-wave45-chapter: 18
+- id: itu2003-g114
+  type: standard
+  author:
+  - literal: International Telecommunication Union
+  title: '[Recommendation ITU-T G.114 (05/2003): One-way transmission time]{.nocase}'
+  number: ITU-T G.114
+  publisher: International Telecommunication Union
+  publisher-place: Geneva
+  issued:
+    date-parts:
+    - - 2003
+      - 5
+      - 7
+  URL: https://handle.itu.int/11.1002/1000/6254
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch18-2 (Ch 18.4.1-18.4.3). ITU-T Study Group 12; status In force (with Amendment 1, 09/2003,
+    and Amendment 2, 11/2009). Covers one-way mouth-to-ear transmission time, not round-trip voice-agent latency.
+    Credit/paraphrase only; verified via indexed ITU records.
+  x-wave45-chapter: 18
+- id: dean2013
+  type: article-journal
+  author:
+  - family: Dean
+    given: Jeffrey
+  - family: Barroso
+    given: Luiz André
+  title: The Tail at Scale
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  publisher-place: New York, NY
+  volume: '56'
+  issue: '2'
+  page: 74-80
+  issued:
+    date-parts:
+    - - 2013
+      - 2
+  DOI: 10.1145/2408776.2408794
+  URL: https://doi.org/10.1145/2408776.2408794
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch18-3 (Ch 18.4.1). Primarily analyzes parallel fan-out latency in distributed services; note
+    distinction from serial stage composition in a cascaded voice loop. Credit/paraphrase only; verified via indexed
+    bibliographic records.
+  x-wave45-chapter: 18
+- id: williams2009
+  type: article-journal
+  author:
+  - family: Williams
+    given: Samuel
+  - family: Waterman
+    given: Andrew
+  - family: Patterson
+    given: David
+  title: 'Roofline: An Insightful Visual Performance Model for Multicore Architectures'
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  publisher-place: New York, NY
+  volume: '52'
+  issue: '4'
+  page: 65-76
+  issued:
+    date-parts:
+    - - 2009
+      - 4
+  DOI: 10.1145/1498765.1498785
+  URL: https://doi.org/10.1145/1498765.1498785
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch18-4 (Ch 18.5.3, two-walls exhibit, R-VX-12 Engine Room mechanism). Originally UC Berkeley
+    EECS Technical Report UCB/EECS-2008-134 (October 17, 2008). Throughput model for floating-point kernels, not
+    a direct power model. Credit/paraphrase only; verified via indexed bibliographic records.
+  x-wave45-chapter: 18
+- id: clark1991
+  type: chapter
+  author:
+  - family: Clark
+    given: Herbert H.
+  - family: Brennan
+    given: Susan E.
+  editor:
+  - family: Resnick
+    given: Lauren B.
+  - family: Levine
+    given: John M.
+  - family: Teasley
+    given: Stephanie D.
+  title: Grounding in Communication
+  container-title: Perspectives on Socially Shared Cognition
+  publisher: American Psychological Association
+  publisher-place: Washington, DC
+  page: 127-149
+  ISBN: 1-55798-121-3
+  issued:
+    date-parts:
+    - - 1991
+  DOI: 10.1037/10096-006
+  URL: https://doi.org/10.1037/10096-006
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch18-5 (Ch 18.8.2, credit owed for ''grounding''). Alternate printing ISBN: 1-55798-376-3. Conversational
+    grounding (common ground), distinct from LLM retrieval grounding. Credit/paraphrase only; verified via indexed
+    bibliographic records.'
+  x-wave45-chapter: 18
+- id: haber1991
+  type: article-journal
+  author:
+  - family: Haber
+    given: Stuart
+  - family: Stornetta
+    given: W. Scott
+  title: How to Time-Stamp a Digital Document
+  container-title: Journal of Cryptology
+  publisher: Springer
+  volume: '3'
+  issue: '2'
+  page: 99-111
+  issued:
+    date-parts:
+    - - 1991
+      - 1
+  DOI: 10.1007/BF00196791
+  URL: https://doi.org/10.1007/BF00196791
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch18-6 (Ch 18.9.1, 18.9.3; coordinate single home with Ch 11/12/19). Preliminary version presented
+    at CRYPTO '90. Credit/paraphrase only; verified via indexed bibliographic records.
+  x-wave45-chapter: 18
+- id: horvitz1999
+  type: paper-conference
+  author:
+  - family: Horvitz
+    given: Eric
+  title: Principles of Mixed-Initiative User Interfaces
+  container-title: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '99)
+  event-place: Pittsburgh, PA
+  publisher: Association for Computing Machinery
+  publisher-place: New York, NY
+  page: 159-166
+  issued:
+    date-parts:
+    - - 1999
+      - 5
+  DOI: 10.1145/302979.303030
+  URL: https://doi.org/10.1145/302979.303030
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch18-7 (Ch 18.10.2-18.10.3). Twelve design principles balancing expected utility against interruption
+    cost under uncertainty; do not credit Horvitz with coining 'mixed-initiative' (earlier Carbonell 1970). Credit/paraphrase
+    only; verified via indexed bibliographic records.
+  x-wave45-chapter: 18
+- id: carlini2016
+  type: paper-conference
+  author:
+  - family: Carlini
+    given: Nicholas
+  - family: Mishra
+    given: Pratyush
+  - family: Vaidya
+    given: Tavish
+  - family: Zhang
+    given: Yuankai
+  - family: Sherr
+    given: Micah
+  - family: Shields
+    given: Clay
+  - family: Wagner
+    given: David
+  - family: Zhou
+    given: Wenchao
+  title: Hidden Voice Commands
+  container-title: Proceedings of the 25th USENIX Security Symposium (USENIX Security '16)
+  event-place: Austin, TX
+  publisher: USENIX Association
+  page: 513-530
+  ISBN: 978-1-931971-32-4
+  issued:
+    date-parts:
+    - - 2016
+      - 8
+  URL: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/carlini
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch18-8 (Ch 18.13.3, injected audio; coordinate boundary with Ch 4 L-27/L-28 and Ch 19). Proceedings
+    PDF: https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_carlini.pdf. Builds on Vaidya
+    et al. (WOOT ''15). Credit/paraphrase only; verified via indexed USENIX records.'
+  x-wave45-chapter: 18
+- id: yao2024-zipformer
+  type: paper-conference
+  author:
+  - family: Yao
+    given: Zengwei
+  - family: Guo
+    given: Liyong
+  - family: Yang
+    given: Xiaoyu
+  - family: Kang
+    given: Wei
+  - family: Kuang
+    given: Fangjun
+  - family: Yang
+    given: Yifan
+  - family: Jin
+    given: Zengrui
+  - family: Lin
+    given: Long
+  - family: Povey
+    given: Daniel
+  title: '[Zipformer]{.nocase}: A faster and better encoder for automatic speech recognition'
+  container-title: Twelfth International Conference on Learning Representations (ICLR 2024)
+  publisher: ICLR
+  number: arXiv:2310.11230v4
+  issued:
+    date-parts:
+    - - 2024
+  URL: https://arxiv.org/abs/2310.11230v4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Supplementary background citation only (not a numbered X-nn row); identifies Zipformer baseline referenced
+    in repository-pinned R-VX-01 to R-VX-03. arXiv v1 submitted October 17, 2023; v4 posted April 10, 2024.
+  x-wave45-chapter: 18
+- id: jeffries2024-moonshine
+  type: article
+  author:
+  - family: Jeffries
+    given: Nat
+  - family: King
+    given: Evan
+  - family: Kudlur
+    given: Manjunath
+  - family: Nicholson
+    given: Guy
+  - family: Wang
+    given: James
+  - family: Warden
+    given: Pete
+  title: '[Moonshine]{.nocase}: Speech Recognition for Live Transcription and Voice Commands'
+  publisher: arXiv
+  number: arXiv:2410.15608v2
+  issued:
+    date-parts:
+    - - 2024
+      - 10
+      - 22
+  URL: https://arxiv.org/abs/2410.15608v2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Supplementary background citation only (not a numbered X-nn row); original non-streaming Moonshine architecture
+    (v1 submitted October 21, 2024; v2 October 22, 2024). For the streaming encoder variant listed in R-VX-03 ('Moonshine
+    Tiny Streaming'), pair with kudlur2026-moonshine-v2.
+  x-wave45-chapter: 18
+- id: kudlur2026-moonshine-v2
+  type: article
+  author:
+  - family: Kudlur
+    given: Manjunath
+  - family: King
+    given: Evan
+  - family: Wang
+    given: James
+  - family: Warden
+    given: Pete
+  title: '[Moonshine v2]{.nocase}: Ergodic Streaming Encoder ASR for Latency-Critical Speech Applications'
+  publisher: arXiv
+  number: arXiv:2602.12241v1
+  issued:
+    date-parts:
+    - - 2026
+      - 2
+      - 12
+  URL: https://arxiv.org/abs/2602.12241v1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Supplementary background citation only (not a numbered X-nn row); streaming-encoder family matching R-VX-03's
+    'Moonshine Tiny Streaming' comparator (verify exact checkpoint pin inside JSR README before equating). arXiv
+    v1 submitted February 12, 2026.
+  x-wave45-chapter: 18
+- id: radford2023-whisper
+  type: paper-conference
+  author:
+  - family: Radford
+    given: Alec
+  - family: Kim
+    given: Jong Wook
+  - family: Xu
+    given: Tao
+  - family: Brockman
+    given: Greg
+  - family: McLeavey
+    given: Christine
+  - family: Sutskever
+    given: Ilya
+  title: Robust Speech Recognition via Large-Scale Weak Supervision
+  container-title: Proceedings of Machine Learning Research
+  publisher: PMLR
+  volume: '202'
+  page: 28492-28518
+  number: arXiv:2212.04356v1
+  issued:
+    date-parts:
+    - - 2023
+  URL: https://arxiv.org/abs/2212.04356v1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Supplementary background citation only (not a numbered X-nn row); identifies Whisper architecture behind
+    R-VX-03's 'Whisper.cpp Tiny' comparator (C/C++ port at https://github.com/ggml-org/whisper.cpp) and R-VX-06's
+    neutral recognizer whisper-large-v3-turbo (per evidence/reverification.md). Presented at ICML 2023; arXiv v1
+    submitted December 6, 2022.
+  x-wave45-chapter: 18
+- id: hardy1988
+  type: article-journal
+  author:
+  - family: Hardy
+    given: Norman
+  title: 'The Confused Deputy: (or why capabilities might have been invented)'
+  container-title: ACM SIGOPS Operating Systems Review
+  publisher: Association for Computing Machinery
+  publisher-place: New York
+  volume: '22'
+  issue: '4'
+  page: 36-38
+  DOI: 10.1145/54289.871709
+  issued:
+    date-parts:
+    - - 1988
+      - 10
+  URL: https://doi.org/10.1145/54289.871709
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-1 (credit owed, section 19.1.2). Deferred from Chapter 12 (wave3-research.md). Verified
+    via search_web indexing; dl.acm.org previously returned HTTP 403 and was not fetched directly — reopen primary
+    copy before quoting.
+  x-wave45-chapter: 19
+- id: lampson1973
+  type: article-journal
+  author:
+  - family: Lampson
+    given: Butler W.
+  title: A Note on the Confinement Problem
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  publisher-place: New York
+  volume: '16'
+  issue: '10'
+  page: 613-615
+  DOI: 10.1145/362375.362389
+  issued:
+    date-parts:
+    - - 1973
+      - 10
+  URL: https://doi.org/10.1145/362375.362389
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-2 (lineage, sections 19.3.2-19.3.3). Verified via search_web indexing; dl.acm.org previously
+    returned HTTP 403 and was not fetched directly — reopen primary copy before quoting.
+  x-wave45-chapter: 19
+- id: anderson1972
+  type: report
+  author:
+  - family: Anderson
+    given: James P.
+  title: Computer Security Technology Planning Study
+  number: ESD-TR-73-51
+  publisher: Electronic Systems Division, Air Force Systems Command
+  publisher-place: L.G. Hanscom Field, Bedford, MA
+  issued:
+    date-parts:
+    - - 1972
+      - 10
+  URL: https://csrc.nist.gov/publications/history
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-3 (lineage, section 19.3.3). Two volumes (DTIC AD-758206 Vol. I, AD-772806 Vol. II); prepared
+    by James P. Anderson & Co. under Contract F19628-72-C-0198; dated October 1972 (carries FY73 report tracking
+    code ESD-TR-73-51). Pin direct archive PDF URL (e.g., ande72.pdf) and volume/page locator during clean-context
+    reopen.
+  x-wave45-chapter: 19
+- id: thompson1984
+  type: article-journal
+  author:
+  - family: Thompson
+    given: Ken
+  title: Reflections on Trusting Trust
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  publisher-place: New York
+  volume: '27'
+  issue: '8'
+  page: 761-763
+  DOI: 10.1145/358198.358210
+  issued:
+    date-parts:
+    - - 1984
+      - 8
+  URL: https://doi.org/10.1145/358198.358210
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-4 (lineage, sections 19.4.2 and 19.9.1). 1983 ACM Turing Award lecture. Verified via search_web
+    indexing; dl.acm.org previously returned HTTP 403 and was not fetched directly — reopen primary copy before
+    quoting.
+  x-wave45-chapter: 19
+- id: torresarias2019
+  type: paper-conference
+  author:
+  - family: Torres-Arias
+    given: Santiago
+  - family: Afzali
+    given: Hammad
+  - family: Kuppusamy
+    given: Trishank Karthik
+  - family: Curtmola
+    given: Reza
+  - family: Cappos
+    given: Justin
+  title: '[in-toto]{.nocase}: Providing farm-to-table guarantees for bits and bytes'
+  container-title: 28th USENIX Security Symposium (USENIX Security 19)
+  publisher: USENIX Association
+  event-place: Santa Clara, CA
+  page: 1393-1410
+  ISBN: 978-1-939133-06-9
+  issued:
+    date-parts:
+    - - 2019
+      - 8
+  URL: https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-5 (lineage, sections 19.4.2 and 19.8.2). Deferred from Chapter 11 (wave3-research.md). Verified
+    via search_web on usenix.org; open full PDF before quoting.
+  x-wave45-chapter: 19
+- id: clark1987
+  type: paper-conference
+  author:
+  - family: Clark
+    given: David D.
+  - family: Wilson
+    given: David R.
+  title: A Comparison of Commercial and Military Computer Security Policies
+  container-title: Proceedings of the 1987 IEEE Symposium on Security and Privacy
+  publisher: IEEE Computer Society
+  event-place: Oakland, CA
+  page: 184-194
+  DOI: 10.1109/SP.1987.10001
+  issued:
+    date-parts:
+    - - 1987
+      - 4
+  URL: https://doi.org/10.1109/SP.1987.10001
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-6 (lineage, section 19.6.3; cross-relevant to 19.9.1). Deferred from Chapter 11 (wave3-research.md).
+    Verified via search_web indexing; open primary PDF and confirm publisher-place before printing a verbatim quotation.
+  x-wave45-chapter: 19
+- id: nissenbaum1996
+  type: article-journal
+  author:
+  - family: Nissenbaum
+    given: Helen
+  title: Accountability in a Computerized Society
+  container-title: Science and Engineering Ethics
+  publisher: Opragen Publications
+  volume: '2'
+  issue: '1'
+  page: 25-42
+  DOI: 10.1007/BF02639315
+  issued:
+    date-parts:
+    - - 1996
+      - 3
+  URL: https://doi.org/10.1007/BF02639315
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-7 (lineage, sections 19.7.1-19.7.3). Journal originally published by Opragen Publications
+    (later Springer). Adapts 'the problem of many hands' from Dennis F. Thompson (1980). Verified via search_web
+    indexing; open primary PDF before quoting.
+  x-wave45-chapter: 19
+- id: bloomfield2010
+  type: chapter
+  author:
+  - family: Bloomfield
+    given: Robin
+  - family: Bishop
+    given: Peter
+  editor:
+  - family: Dale
+    given: Chris
+  - family: Anderson
+    given: Tom
+  title: 'Safety and Assurance Cases: Past, Present and Possible Future – an Adelard Perspective'
+  container-title: 'Making Systems Safer: Proceedings of the Eighteenth Safety-Critical Systems Symposium'
+  publisher: Springer
+  publisher-place: London
+  event-place: Bristol, UK
+  page: 51-67
+  ISBN: 978-1-84996-085-4
+  DOI: 10.1007/978-1-84996-086-1_4
+  issued:
+    date-parts:
+    - - 2010
+      - 2
+  URL: https://doi.org/10.1007/978-1-84996-086-1_4
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch19-8 (lineage, section 19.10.3). e-ISBN 978-1-84996-086-1; symposium held February 9-11, 2010
+    (confirm print vs. online month and en-dash/author middle initial 'Robin E.' on Springer chapter PDF before
+    quoting).
+  x-wave45-chapter: 19
+- id: teece1997
+  type: article-journal
+  author:
+  - family: Teece
+    given: David J.
+  - family: Pisano
+    given: Gary
+  - family: Shuen
+    given: Amy
+  title: Dynamic Capabilities and Strategic Management
+  container-title: Strategic Management Journal
+  publisher: John Wiley & Sons, Ltd.
+  volume: '18'
+  issue: '7'
+  page: 509-533
+  DOI: 10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z
+  issued:
+    date-parts:
+    - - 1997
+      - 8
+  URL: https://doi.org/10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-1 (Ch 20.3.2, 20.12.1, 20.13.1). Predecessor working papers circulated in the early
+    1990s. Credit/paraphrase only; no verbatim quote verified from primary text.
+  x-wave45-chapter: 20
+- id: teece1986
+  type: article-journal
+  author:
+  - family: Teece
+    given: David J.
+  title: 'Profiting from Technological Innovation: Implications for Integration, Collaboration, Licensing and Public
+    Policy'
+  container-title: Research Policy
+  publisher: North-Holland / Elsevier
+  volume: '15'
+  issue: '6'
+  page: 285-305
+  DOI: 10.1016/0048-7333(86)90027-2
+  issued:
+    date-parts:
+    - - 1986
+      - 12
+  URL: https://doi.org/10.1016/0048-7333(86)90027-2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-2 (Ch 20.1.2, 20.9.1, 20.9.2). Appropriability regimes and complementary assets.
+    Credit/paraphrase only; no verbatim quote verified from primary text.
+  x-wave45-chapter: 20
+- id: moreau2013-prov-dm
+  type: standard
+  author:
+  - literal: World Wide Web Consortium (W3C)
+  editor:
+  - family: Moreau
+    given: Luc
+  - family: Missier
+    given: Paolo
+  title: 'PROV-DM: The PROV Data Model'
+  publisher: World Wide Web Consortium (W3C)
+  number: REC-prov-dm-20130430
+  genre: W3C Recommendation
+  issued:
+    date-parts:
+    - - 2013
+      - 4
+      - 30
+  URL: http://www.w3.org/TR/2013/REC-prov-dm-20130430/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-3 (Ch 20.5.2). Luc Moreau and Paolo Missier are editors (with W3C PROV Working Group
+    contributors). Credit/paraphrase only; verify HTTPS redirect on direct reopen.
+  x-wave45-chapter: 20
+- id: gebru2021-datasheets
+  type: article-journal
+  author:
+  - family: Gebru
+    given: Timnit
+  - family: Morgenstern
+    given: Jamie
+  - family: Vecchione
+    given: Briana
+  - family: Vaughan
+    given: Jennifer Wortman
+  - family: Wallach
+    given: Hanna
+  - family: Daumé
+    given: Hal
+    suffix: III
+  - family: Crawford
+    given: Kate
+  title: Datasheets for Datasets
+  container-title: Communications of the ACM
+  publisher: Association for Computing Machinery
+  volume: '64'
+  issue: '12'
+  page: 86-92
+  DOI: 10.1145/3458723
+  issued:
+    date-parts:
+    - - 2021
+      - 12
+  URL: https://doi.org/10.1145/3458723
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-4 (Ch 20.4.4, 20.5.1, 20.5.3, 20.10.1). Earlier preprint arXiv:1803.09010 (2018).
+    Pairs with Model Cards (L-102, Ch 14). Credit/paraphrase only; no verbatim quote verified from primary text.
+  x-wave45-chapter: 20
+- id: wto1994-trips-art39
+  type: treaty
+  author:
+  - literal: World Trade Organization
+  title: Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS), Article 39
+  container-title: Marrakesh Agreement Establishing the World Trade Organization, Annex 1C
+  publisher: World Trade Organization
+  publisher-place: Marrakesh
+  issued:
+    date-parts:
+    - - 1994
+      - 4
+      - 15
+  URL: https://www.wto.org/english/docs_e/legal_e/27-trips_04d_e.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-5 (Ch 20.6.3, 20.9.1, 20.13.1). Signed 1994-04-15; entered into force 1995-01-01.
+    Part II, Section 7 (Protection of Undisclosed Information). Reopen official WTO text before printing any verbatim
+    phrase. [COUNSEL]
+  x-wave45-chapter: 20
+- id: thaler2023-uksc49
+  type: legal_case
+  author:
+  - literal: Supreme Court of the United Kingdom
+  authority: Supreme Court of the United Kingdom
+  title: Thaler v Comptroller-General of Patents, Designs and Trade Marks
+  container-title: UKSC
+  publisher: Supreme Court of the United Kingdom
+  number: '[2023] UKSC 49'
+  issued:
+    date-parts:
+    - - 2023
+      - 12
+      - 20
+  URL: https://www.supremecourt.uk/cases/uksc-2021-0201
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-6 (Ch 20.6.2, 20.6.4). Case ID UKSC 2021/0201; unanimous judgment by Lord Kitchin.
+    UK Patents Act 1977 ss. 7 and 13 only (distinct from copyright CDPA 1988 s. 9(3)). Verify exact UKSC path (with
+    or without .html) on direct reopen. Drop duplicate author field if target CSL renders authority alone. [COUNSEL]
+  x-wave45-chapter: 20
+- id: epo2021-j8-20
+  type: legal_case
+  author:
+  - literal: Legal Board of Appeal of the European Patent Office
+  authority: Legal Board of Appeal of the European Patent Office
+  title: Decision J 8/20 (Designation of inventor / DABUS)
+  container-title: Boards of Appeal of the European Patent Office
+  publisher: European Patent Office
+  number: J 8/20
+  issued:
+    date-parts:
+    - - 2021
+      - 12
+      - 21
+  URL: https://www.epo.org/en/boards-of-appeal/decisions/j200008eu1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-7 (Ch 20.6.2, 20.6.4). ECLI:EP:BA:2021:J000820.20211221; Board 3.1.01; App. No.
+    EP 18 275 163.6 (Food Container); written reasons published 2022-07-06. EPC Art. 81 and Art. 60(1); the EPO
+    is an EPC treaty body, not an EU institution. Drop duplicate author field if target CSL renders authority alone.
+    [COUNSEL]
+  x-wave45-chapter: 20
+- id: eu2009-dir24
+  type: legislation
+  author:
+  - literal: European Parliament
+  - literal: Council of the European Union
+  title: Directive 2009/24/EC of the European Parliament and of the Council of 23 April 2009 on the legal protection
+    of computer programs (Codified version)
+  container-title: Official Journal of the European Union
+  publisher: Publications Office of the European Union
+  volume: L 111
+  page: 16-22
+  issued:
+    date-parts:
+    - - 2009
+      - 4
+      - 23
+  URL: http://data.europa.eu/eli/dir/2009/24/oj
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed lineage L-Ch20-8 (Ch 20.6.1, 20.6.4). Published OJ L 111, 2009-05-05, pp. 16-22; codifies and repeals
+    Council Directive 91/250/EEC. Reopen official OJ text before printing any verbatim phrase. [COUNSEL]
+  x-wave45-chapter: 20
+- id: coase1937
+  type: article-journal
+  author:
+  - family: Coase
+    given: R. H.
+  title: The Nature of the Firm
+  container-title: Economica
+  volume: '4'
+  issue: '16'
+  page: 386-405
+  DOI: 10.1111/j.1468-0335.1937.tb00002.x
+  issued:
+    date-parts:
+    - - 1937
+      - 11
+  URL: https://doi.org/10.1111/j.1468-0335.1937.tb00002.x
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-1 (section 21.1.1). New Series, vol. 4, no. 16; also indexed on JSTOR (10.2307/2626876).
+    Verify historical 1937 London School of Economics imprint on printed scan; do not quote without opening primary
+    scan. Coase uses 'marketing costs' and 'cost of using the price mechanism', not the phrase 'transaction costs'.
+  x-wave45-chapter: 21
+- id: becker2025
+  type: article
+  author:
+  - family: Becker
+    given: Joel
+  - family: Rush
+    given: Nate
+  - family: Barnes
+    given: Elizabeth
+  - family: Rein
+    given: David
+  title: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity
+  publisher: arXiv
+  number: arXiv:2507.09089v2
+  DOI: 10.48550/arXiv.2507.09089
+  issued:
+    date-parts:
+    - - 2025
+      - 7
+      - 25
+  URL: https://arxiv.org/abs/2507.09089v2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-2 (section 21.1 / 21.1.2, slowdown arm for 'studies that cut both ways'). Preprint (v1 2025-07-12,
+    v2 2025-07-25), not peer-reviewed; distinct from METR time-horizon paper kwa2025 (arXiv:2503.14499) and X-06.
+    Verify exact third-author form ('Elizabeth Barnes' on arXiv vs 'Beth Barnes' on METR blog) and open v2 PDF before
+    quoting or printing statistics.
+  x-wave45-chapter: 21
+- id: cui2026
+  type: article-journal
+  author:
+  - family: Cui
+    given: Kevin Zheyuan
+  - family: Demirer
+    given: Mert
+  - family: Jaffe
+    given: Sonia
+  - family: Musolff
+    given: Leon
+  - family: Peng
+    given: Sida
+  - family: Salz
+    given: Tobias
+  title: 'The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software
+    Developers'
+  container-title: Management Science
+  volume: '72'
+  issue: '11'
+  page: 9408-9420
+  publisher: INFORMS
+  DOI: 10.1287/mnsc.2025.00535
+  issued:
+    date-parts:
+    - - 2026
+      - 11
+  URL: https://doi.org/10.1287/mnsc.2025.00535
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-3 (section 21.1 / 21.1.2, speedup arm for 'studies that cut both ways'). Published online
+    ahead of print 2026-02-27; earlier SSRN Working Paper No. 4945566 (September 2024). Confirm exact published
+    first-author display ('Kevin Zheyuan Cui' vs 'Zheyuan Cui') and final table estimates in vol. 72(11) before
+    printing figures; disclose two co-authors' vendor affiliation (Microsoft).
+  x-wave45-chapter: 21
+- id: skelton2019
+  type: book
+  author:
+  - family: Skelton
+    given: Matthew
+  - family: Pais
+    given: Manuel
+  title: 'Team Topologies: Organizing Business and Technology Teams for Fast Flow'
+  publisher: IT Revolution Press
+  publisher-place: Portland, OR
+  ISBN: '9781942788812'
+  issued:
+    date-parts:
+    - - 2019
+      - 9
+  URL: https://itrevolution.com/product/team-topologies
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch21-4 (section 21.2.1). First edition (September 2019, ~240 pp.); Second Edition released 2025-09-23
+    (ISBN 9781966280002). Companion site: https://teamtopologies.com/book. Open copyright page and text before pinning
+    exact day or quoting.'
+  x-wave45-chapter: 21
+- id: bainbridge1983
+  type: article-journal
+  author:
+  - family: Bainbridge
+    given: Lisanne
+  title: Ironies of Automation
+  container-title: Automatica
+  volume: '19'
+  issue: '6'
+  page: 775-779
+  DOI: 10.1016/0005-1098(83)90046-8
+  issued:
+    date-parts:
+    - - 1983
+      - 11
+  URL: https://doi.org/10.1016/0005-1098(83)90046-8
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-5 (sections 21.2.3 and 21.4.1). Originally presented at the IFAC/IFIP/IFORS/IEA Conference
+    on Analysis, Design, and Evaluation of Man-Machine Systems, Baden-Baden, September 1982. Verify historical 1983
+    Pergamon Press imprint and open primary PDF before quoting.
+  x-wave45-chapter: 21
+- id: lave1991
+  type: book
+  author:
+  - family: Lave
+    given: Jean
+  - family: Wenger
+    given: Etienne
+  title: 'Situated Learning: Legitimate Peripheral Participation'
+  collection-title: 'Learning in Doing: Social, Cognitive and Computational Perspectives'
+  publisher: Cambridge University Press
+  publisher-place: Cambridge
+  ISBN: '9780521423748'
+  DOI: 10.1017/CBO9780511815355
+  issued:
+    date-parts:
+    - - 1991
+  URL: https://doi.org/10.1017/CBO9780511815355
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-6 (section 21.2.3). Paperback ISBN 9780521423748; hardback ISBN 9780521413084; ebook ISBN
+    9780511815355. Open primary text before citing page locators, listing specific ethnographic cases, or quoting.
+  x-wave45-chapter: 21
+- id: nist2023-ai-rmf
+  type: report
+  author:
+  - literal: National Institute of Standards and Technology
+  title: Artificial Intelligence Risk Management Framework (AI RMF 1.0)
+  number: NIST AI 100-1
+  publisher: U.S. Department of Commerce, National Institute of Standards and Technology
+  publisher-place: Gaithersburg, MD
+  number-of-pages: '48'
+  DOI: 10.6028/NIST.AI.100-1
+  issued:
+    date-parts:
+    - - 2023
+      - 1
+      - 26
+  URL: https://doi.org/10.6028/NIST.AI.100-1
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-7 (section 21.3 / 21.3.2-21.3.3). Open-access PDF at https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf.
+    Voluntary, non-binding U.S. framework (not a regulation or certifiable standard). Coordinate home chapter with
+    Chapter 19; open PDF before quoting.
+  x-wave45-chapter: 21
+- id: elish2019
+  type: article-journal
+  author:
+  - family: Elish
+    given: Madeleine Clare
+  title: 'Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction'
+  container-title: Engaging Science, Technology, and Society
+  volume: '5'
+  page: 40-60
+  publisher: Society for Social Studies of Science
+  DOI: 10.17351/ests2019.260
+  issued:
+    date-parts:
+    - - 2019
+      - 3
+  URL: https://doi.org/10.17351/ests2019.260
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch21-8 (section 21.4.2). Originally presented at the We Robot conference, 2016. Open primary
+    PDF before quoting. Socio-technical scholarship, not legal advice (retain [COUNSEL] in 21.4.2). Coordinate home
+    chapter with Chapter 19.
+  x-wave45-chapter: 21
+- id: karpathy2026-agentic-eng
+  type: post-weblog
+  author:
+  - family: Karpathy
+    given: Andrej
+  title: Post introducing 'agentic engineering' (one-year retrospective on 'vibe coding')
+  container-title: X
+  issued:
+    date-parts:
+    - - 2026
+      - 2
+      - 4
+  URL: https://x.com/karpathy/status/2019137879310836075
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Ledger X-26 (Ch 1). [VERIFY] Descriptive title; status permalink cross-corroborated via secondary web-search
+    summaries on 2026-12-11, not directly fetched from x.com. Confirm live post or web archive, UTC date, and exact
+    wording before clearing [VERIFY] or printing any quote. Credit for popularizing/proposing the term, not guaranteed
+    sole first use.
+  x-wave45-chapter: 1
+- id: kim2025-vibecoding
+  type: book
+  author:
+  - family: Kim
+    given: Gene
+  - family: Yegge
+    given: Steve
+  title: 'Vibe Coding: Building Production-Grade Software With GenAI, Chat, Agents, and Beyond'
+  publisher: IT Revolution
+  publisher-place: Portland, OR
+  ISBN: '9781966280026'
+  issued:
+    date-parts:
+    - - 2025
+      - 10
+      - 21
+  URL: https://itrevolution.com/product/vibe-coding-book/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Ledger M-04 (Ch 1). Foreword by Dario Amodei; eBook ISBN 9781966280033; audiobook ISBN 9781966280040; 2026
+    Axiom Book Awards Gold Medal Winner. Verify exact publisher slug resolution, subtitle capitalization, and page
+    count (384 pp. vs. ~320 pp. across listings) directly on itrevolution.com before print. Do not credit with coining
+    'vibe coding' (see karpathy2025-vibecoding).
+  x-wave45-chapter: 1
+- id: huyen2025-ai-engineering
+  type: book
+  author:
+  - family: Huyen
+    given: Chip
+  title: 'AI Engineering: Building Applications with Foundation Models'
+  publisher: O'Reilly Media
+  publisher-place: Sebastopol, CA
+  ISBN: '9781098166304'
+  issued:
+    date-parts:
+    - - 2025
+      - 1
+  URL: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Ledger M-05 (Ch 1). Print ISBN 9781098166304 (ebook/platform ID 9781098166298); digital release late December
+    2024, print January 2025; 10 chapters, ~532 pp. O'Reilly HTML pages block automated fetches (HTTP 403); verify
+    exact copyright date/page count via O'Reilly public epub API or physical copy if needed. 'Most-read' ranking
+    is author-reported at https://huyenchip.com/. Do not credit with coining 'AI engineer' (cf. Shawn 'swyx' Wang,
+    June 30, 2023).
+  x-wave45-chapter: 1
+- id: brooks1987
+  type: article-journal
+  author:
+  - family: Brooks
+    given: Frederick P.
+    suffix: Jr.
+  title: No Silver Bullet — Essence and Accident in Software Engineering
+  container-title: Computer
+  publisher: IEEE Computer Society
+  publisher-place: Los Alamitos, CA
+  volume: '20'
+  issue: '4'
+  page: 10-19
+  ISSN: 0018-9162
+  DOI: 10.1109/MC.1987.1663532
+  issued:
+    date-parts:
+    - - 1987
+      - 4
+  original-date:
+    date-parts:
+    - - 1986
+      - 9
+  URL: https://doi.org/10.1109/MC.1987.1663532
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch1-1 (Ch 1.4.1 / 1.5). Distinct from L-06 and L-55 (which cite brooks1975). Originally published
+    as ''No Silver Bullet — Essence and Accidents of Software Engineering'' in H.-J. Kugler, ed., Information Processing
+    86 (Amsterdam: Elsevier Science Publishers / North-Holland, 1986), pp. 1069-1076; reprinted in The Mythical
+    Man-Month, Anniversary Ed. (1995). Credit/paraphrase only; reopen primary PDF before quoting.'
+  x-wave45-chapter: 1
+- id: backus1957
+  type: paper-conference
+  author:
+  - family: Backus
+    given: J. W.
+  - family: Beeber
+    given: R. J.
+  - family: Best
+    given: S.
+  - family: Goldberg
+    given: R.
+  - family: Haibt
+    given: L. M.
+  - family: Herrick
+    given: H. L.
+  - family: Nelson
+    given: R. A.
+  - family: Sayre
+    given: D.
+  - family: Sheridan
+    given: P. B.
+  - family: Stern
+    given: H.
+  - family: Ziller
+    given: I.
+  - family: Hughes
+    given: R. A.
+  - family: Nutt
+    given: R.
+  title: The [FORTRAN]{.nocase} Automatic Coding System
+  container-title: 'Papers Presented at the February 26-28, 1957, Western Joint Computer Conference: Techniques
+    for Reliability'
+  publisher: Association for Computing Machinery
+  publisher-place: New York, NY
+  page: 188-198
+  DOI: 10.1145/1455567.1455599
+  issued:
+    date-parts:
+    - - 1957
+      - 2
+  URL: https://doi.org/10.1145/1455567.1455599
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch1-2 (Ch 1.4.1). Presented in Los Angeles (IRE-AIEE-ACM '57 Western). Credit/paraphrase only;
+    verify exact author-name styling and primary PDF before quoting.
+  x-wave45-chapter: 1
+- id: karpathy2025-vibecoding
+  type: post-weblog
+  author:
+  - family: Karpathy
+    given: Andrej
+  title: Post introducing 'vibe coding'
+  container-title: X
+  issued:
+    date-parts:
+    - - 2025
+      - 2
+      - 2
+  URL: https://x.com/karpathy/status/1886192184808149383
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch1-3 (Ch 1.3.4). Credit owed to avoid implying Kim and Yegge (M-04, October 2025) coined 'vibe
+    coding'. Descriptive title; permalink corroborated via secondary web-search summaries on 2026-12-11, not directly
+    fetched from x.com. Credit/paraphrase only; verify live post or archive snapshot before printing any verbatim
+    excerpt.
+  x-wave45-chapter: 1
+- id: cunningham1992
+  type: article-journal
+  author:
+  - family: Cunningham
+    given: Ward
+  title: The [WyCash]{.nocase} Portfolio Management System
+  container-title: '[ACM SIGPLAN OOPS]{.nocase} Messenger'
+  publisher: Association for Computing Machinery
+  publisher-place: New York, NY
+  volume: '4'
+  issue: '2'
+  page: 29-30
+  DOI: 10.1145/157710.157715
+  issued:
+    date-parts:
+    - - 1993
+      - 4
+  original-date:
+    date-parts:
+    - - 1992
+      - 10
+  URL: https://doi.org/10.1145/157710.157715
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Proposed L-Ch1-4 (Ch 1.5.3; handed off from Ch 11 Wave 3 research). OOPSLA ''92 experience report (Addendum
+    to the Proceedings of OOPSLA ''92; author copy at https://c2.com/doc/oopsla92.html). Note: introduces the ''debt''
+    metaphor, not the exact compound phrase ''technical debt''. Credit/paraphrase only until ACM DL p. 30 or c2.com
+    HTML is opened directly before quoting.'
+  x-wave45-chapter: 1
+- id: becker2025-metr-rct
+  type: article
+  author:
+  - family: Becker
+    given: Joel
+  - family: Rush
+    given: Nate
+  - family: Barnes
+    given: Elizabeth
+  - family: Rein
+    given: David
+  title: Measuring the Impact of Early-2025 [AI]{.nocase} on Experienced Open-Source Developer Productivity
+  publisher: arXiv
+  number: arXiv:2507.09089v2
+  DOI: 10.48550/arXiv.2507.09089
+  issued:
+    date-parts:
+    - - 2025
+      - 7
+      - 25
+  URL: https://arxiv.org/abs/2507.09089v2
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Proposed L-Ch1-8 (optional empirical counterweight / Failure File candidate for Ch 1.8.1; requires planner
+    approval because s08 teaching draft is currently marked teaching-only). v1 submitted 2025-07-12, v2 submitted
+    2025-07-25. Preprint RCT by METR (16 experienced OSS developers, 246 tasks, Feb-Jun 2025, early-2025 tools).
+    Open primary arXiv v2 PDF to verify exact confidence interval, p-value, repository count, and any wording before
+    printing numbers or quoting.
+  x-wave45-chapter: 1
