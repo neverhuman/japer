@@ -113,15 +113,15 @@ def test_status_manifest_and_readme_honestly_mark_gpu_blocked():
     payload = unrun_status_payload()
     assert payload["experiment_id"] == "E-4"
     assert payload["status"] == "not_run_gpu_blocked"
-    assert "no GPU" in payload["result"]
+    assert "30-100B" in payload["result"]
 
     status_doc = json.loads((_HERE / "status.json").read_text(encoding="utf-8"))
     assert status_doc["status"] == "not_run_gpu_blocked"
-    assert status_doc["result"] == "Not run (no GPU on authoring host)"
+    assert status_doc["result"] == "Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)"
 
     readme = (_HERE / "README.md").read_text(encoding="utf-8")
     assert "status: not_run_gpu_blocked" in readme
-    assert "Result: Not run (no GPU on authoring host)" in readme
+    assert "Result: Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)" in readme
 
 
 # ---------------------------------------------------------------------------

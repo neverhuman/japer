@@ -8,7 +8,7 @@ from __future__ import annotations
 
 EXPERIMENT_ID = "E-4"
 EXPERIMENT_STATUS = "not_run_gpu_blocked"
-EXPERIMENT_RESULT = "Not run (no GPU on authoring host)"
+EXPERIMENT_RESULT = "Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)"
 
 __all__ = [
     "EXPERIMENT_ID",

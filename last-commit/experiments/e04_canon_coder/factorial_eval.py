@@ -490,7 +490,7 @@ def unrun_status_payload() -> dict[str, Any]:
     return {
         "experiment_id": "E-4",
         "status": EXPERIMENT_STATUS,
-        "result": "Not run (no GPU on authoring host)",
+        "result": "Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)",
         "cells": {cell: {"label": label, "status": "not_run"} for cell, label in CELL_LABELS.items()},
         "unlocks": ["A-05", "B-09", "GAP-11", "T-01", "T-06"],
     }

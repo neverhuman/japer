@@ -166,10 +166,17 @@ def test_byte_budget_matching_exactness(
             assert bm["next_row_csv_zlib_bytes"] > art_meta["compiled_zlib_bytes"]
             assert 0.95 <= bm["byte_match_ratio"] <= 1.0
 
-        # Verify every selected row actually exists verbatim in X_train (never from X_test)
-        train_row_set = {row.tobytes() for row in split.X_train}
+        # Verify every returned row is the exact decoded sigfigs-rounded form of a
+        # real training row (never unrounded and never from X_test).
+        rounded_train_X, _ = run_e8.deserialize_real_rows_csv_zlib(
+            run_e8.serialize_real_rows_csv_zlib(
+                split.X_train, split.y_train, sigfigs=art_meta["sigfigs"]
+            )
+        )
+        train_row_set = {row.tobytes() for row in rounded_train_X}
         for row in X_sub:
             assert row.tobytes() in train_row_set
+        assert bm["matched_bytes_decoded_from_payload"] is True
 
 
 def test_deterministic_reproducibility(
@@ -263,3 +270,8 @@ def test_saved_artifacts_schema_dcr_and_bootstrap_consistency() -> None:
             assert math.isclose(reported["mean_diff"], obs, abs_tol=1e-6)
             assert math.isclose(reported["mean_ci_95"][0], lo, abs_tol=1e-6)
             assert math.isclose(reported["mean_ci_95"][1], hi, abs_tol=1e-6)
+            # Also verify 6-regime clustered bootstrap 95% CI is present and valid
+            clust = reported["regime_clustered_mean_ci_95"]
+            assert len(clust) == 2 and clust[0] <= reported["mean_diff"] <= clust[1]
+            if comp_name.endswith("real_matched_bytes"):
+                assert clust[0] > 0.0, f"Expected regime-clustered CI > 0 for {comp_name}/{metric}"

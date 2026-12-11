@@ -2,9 +2,9 @@
   "experiment_id": "E-4",
   "name": "A canon-tuned coder (30-100B open-weight drop-in harness)",
   "status": "not_run_gpu_blocked",
-  "result": "Not run (no GPU on authoring host)",
+  "result": "Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)",
   "claim_class": "not-run",
-  "host_blocker": "NO_GPU; approximately 19 GiB free disk on authoring host (insufficient for 30-100B weights, checkpoints, and KV-cache serving)",
+  "host_blocker": "SINGLE_24GB_RTX3090; authoring host has one GeForce RTX 3090 (24,576 MiB VRAM) and ~27 GiB free disk (insufficient for 30-100B weights, checkpoints, licensed canonical corpus, and multi-GPU training allocation)",
   "protocol_references": [
     "draft/appendices/appendix-c-experiment-protocols.md#c4-e-4-a-canon-tuned-coder",
     "experiments/PREREGISTRATION.md#9-hardware--production-gated-drop-in-harnesses-e-4-e-5-e-6",

@@ -2,9 +2,9 @@
 
 - **Experiment ID:** `E-4` (Appendix C.4; Chapters 4 and 14; Figures 14-3, 14-4, 14-6)
 - **Status:** `status: not_run_gpu_blocked`
-- **Result:** `Result: Not run (no GPU on authoring host)` `[EXPERIMENT NOT RUN]`
+- **Result:** `Result: Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)` `[EXPERIMENT NOT RUN]`
 - **Unlocks:** Theses `T-01`, `T-06`; Inputs `A-05`; Blocker `B-09`; Gap `GAP-11`
-- **Authoring-host blocker:** No usable GPU (`NO_GPU`) and ~19 GiB free disk — insufficient to store, post-train, checkpoint, or serve a 30–100B open-weight coder.
+- **Authoring-host blocker:** Authoring host carries a single GeForce RTX 3090 (24,576 MiB VRAM) and ~27 GiB free disk — insufficient to store, post-train, checkpoint, or serve a 30–100B open-weight coder; a licensed canonical corpus, chosen base checkpoint, and multi-GPU cluster allocation remain open.
 
 This directory ships the reproducible, unit-tested drop-in harness required to run E-4 once GPU capacity is attached, without fabricating any training run, checkpoint, or empirical result:
 
@@ -143,4 +143,4 @@ Even if `factorial_eval.py` returns `QUALIFY_FOR_SHADOW` and amortized unit cost
 
 ## Current Result
 
-**Result: Not run (no GPU on authoring host)** (`status: not_run_gpu_blocked`). No checkpoint has been trained, no empirical E-4 outcome exists, and blockers `A-05` / `B-09` / `GAP-11` remain open until a GPU-backed run completes and is archived.
+**Result: Not run (single 24 GB RTX 3090 insufficient for 30-100B training; corpus & allocation open)** (`status: not_run_gpu_blocked`). No checkpoint has been trained, no empirical E-4 outcome exists, and blockers `A-05` / `B-09` / `GAP-11` remain open until a multi-GPU cluster run with a licensed corpus completes and is archived.

@@ -33,14 +33,14 @@
     },
     "real_matched_bytes": {
       "n_cells": 12,
-      "roc_auc_mean": 0.898118,
-      "roc_auc_median": 0.947637,
+      "roc_auc_mean": 0.898574,
+      "roc_auc_median": 0.947639,
       "roc_auc_iqr": [
         0.85276,
         0.99241
       ],
-      "macro_f1_mean": 0.815449,
-      "macro_f1_median": 0.8698,
+      "macro_f1_mean": 0.816266,
+      "macro_f1_median": 0.86982,
       "macro_f1_iqr": [
         0.661022,
         0.943577
@@ -82,19 +82,23 @@
       "n_paired_cells": 12,
       "metrics": {
         "roc_auc": {
-          "mean_diff": 0.024331,
+          "mean_diff": 0.023876,
           "mean_ci_95": [
-            0.00993,
-            0.039949
+            0.009649,
+            0.039534
           ],
-          "median_diff": 0.006926,
+          "regime_clustered_mean_ci_95": [
+            0.009371,
+            0.040666
+          ],
+          "median_diff": 0.00693,
           "median_ci_95": [
-            0.002691,
-            0.04708
+            0.002688,
+            0.047067
           ],
           "iqr_diff": [
             0.002752,
-            0.043876
+            0.04387
           ],
           "min_diff": 0.000292,
           "max_diff": 0.07469,
@@ -105,10 +109,10 @@
           "by_evaluator": {
             "HistGradientBoostingClassifier": {
               "n_cells": 6,
-              "mean_diff": 0.031778,
+              "mean_diff": 0.030872,
               "mean_ci_95": [
-                0.00967,
-                0.054658
+                0.008765,
+                0.053751
               ],
               "wins": 6,
               "ties": 0,
@@ -116,10 +120,10 @@
             },
             "LogisticRegression": {
               "n_cells": 6,
-              "mean_diff": 0.016885,
+              "mean_diff": 0.01688,
               "mean_ci_95": [
-                0.001527,
-                0.034419
+                0.001528,
+                0.034405
               ],
               "wins": 6,
               "ties": 0,
@@ -159,15 +163,15 @@
               "regime": "digits_pca20",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.995218,
-              "arm_b": 0.988229,
-              "diff": 0.006989
+              "arm_b": 0.988222,
+              "diff": 0.006996
             },
             {
               "regime": "digits_pca20",
               "evaluator": "LogisticRegression",
               "arm_a": 0.997278,
-              "arm_b": 0.994465,
-              "diff": 0.002813
+              "arm_b": 0.994461,
+              "diff": 0.002817
             },
             {
               "regime": "friedman_nonlinear",
@@ -180,8 +184,8 @@
               "regime": "friedman_nonlinear",
               "evaluator": "LogisticRegression",
               "arm_a": 0.909614,
-              "arm_b": 0.907045,
-              "diff": 0.002569
+              "arm_b": 0.907056,
+              "diff": 0.002558
             },
             {
               "regime": "imbalanced_fraud_sim",
@@ -201,32 +205,36 @@
               "regime": "mixed_skewed_ops",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.686332,
-              "arm_b": 0.657617,
-              "diff": 0.028715
+              "arm_b": 0.66306,
+              "diff": 0.023272
             },
             {
               "regime": "mixed_skewed_ops",
               "evaluator": "LogisticRegression",
               "arm_a": 0.736356,
-              "arm_b": 0.68287,
-              "diff": 0.053486
+              "arm_b": 0.682895,
+              "diff": 0.053461
             }
           ]
         },
         "macro_f1": {
-          "mean_diff": 0.050784,
+          "mean_diff": 0.049968,
           "mean_ci_95": [
-            0.012121,
-            0.099865
+            0.011249,
+            0.099447
           ],
-          "median_diff": 0.018845,
+          "regime_clustered_mean_ci_95": [
+            0.008623,
+            0.12149
+          ],
+          "median_diff": 0.016792,
           "median_ci_95": [
             0.000772,
-            0.044641
+            0.043394
           ],
           "iqr_diff": [
             0.001159,
-            0.037404
+            0.035533
           ],
           "min_diff": -0.005386,
           "max_diff": 0.248692,
@@ -237,10 +245,10 @@
           "by_evaluator": {
             "HistGradientBoostingClassifier": {
               "n_cells": 6,
-              "mean_diff": 0.063401,
+              "mean_diff": 0.061768,
               "mean_ci_95": [
-                0.014962,
-                0.139484
+                0.01292,
+                0.139068
               ],
               "wins": 6,
               "ties": 0,
@@ -291,8 +299,8 @@
               "regime": "digits_pca20",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.936415,
-              "arm_b": 0.908702,
-              "diff": 0.027713
+              "arm_b": 0.908743,
+              "diff": 0.027672
             },
             {
               "regime": "digits_pca20",
@@ -333,8 +341,8 @@
               "regime": "mixed_skewed_ops",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.626364,
-              "arm_b": 0.596197,
-              "diff": 0.030167
+              "arm_b": 0.605953,
+              "diff": 0.020411
             },
             {
               "regime": "mixed_skewed_ops",
@@ -355,6 +363,10 @@
           "mean_ci_95": [
             -0.003237,
             0.002218
+          ],
+          "regime_clustered_mean_ci_95": [
+            -0.002992,
+            0.001242
           ],
           "median_diff": -0.001276,
           "median_ci_95": [
@@ -488,6 +500,10 @@
             -0.015478,
             0.001586
           ],
+          "regime_clustered_mean_ci_95": [
+            -0.015248,
+            0.002183
+          ],
           "median_diff": -0.005922,
           "median_ci_95": [
             -0.017528,
@@ -620,12 +636,16 @@
       "n_paired_cells": 12,
       "metrics": {
         "roc_auc": {
-          "mean_diff": 0.022847,
+          "mean_diff": 0.022391,
           "mean_ci_95": [
-            0.009472,
-            0.037972
+            0.009149,
+            0.037333
           ],
-          "median_diff": 0.005265,
+          "regime_clustered_mean_ci_95": [
+            0.00612,
+            0.04118
+          ],
+          "median_diff": 0.00526,
           "median_ci_95": [
             0.003314,
             0.042104
@@ -643,10 +663,10 @@
           "by_evaluator": {
             "HistGradientBoostingClassifier": {
               "n_cells": 6,
-              "mean_diff": 0.029712,
+              "mean_diff": 0.028806,
               "mean_ci_95": [
-                0.010269,
-                0.054631
+                0.009363,
+                0.052817
               ],
               "wins": 6,
               "ties": 0,
@@ -654,10 +674,10 @@
             },
             "LogisticRegression": {
               "n_cells": 6,
-              "mean_diff": 0.015982,
+              "mean_diff": 0.015977,
               "mean_ci_95": [
-                0.001394,
-                0.031447
+                0.001393,
+                0.03143
               ],
               "wins": 5,
               "ties": 1,
@@ -697,15 +717,15 @@
               "regime": "digits_pca20",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.992464,
-              "arm_b": 0.988229,
-              "diff": 0.004235
+              "arm_b": 0.988222,
+              "diff": 0.004242
             },
             {
               "regime": "digits_pca20",
               "evaluator": "LogisticRegression",
               "arm_a": 0.995218,
-              "arm_b": 0.994465,
-              "diff": 0.000753
+              "arm_b": 0.994461,
+              "diff": 0.000757
             },
             {
               "regime": "friedman_nonlinear",
@@ -718,8 +738,8 @@
               "regime": "friedman_nonlinear",
               "evaluator": "LogisticRegression",
               "arm_a": 0.912172,
-              "arm_b": 0.907045,
-              "diff": 0.005127
+              "arm_b": 0.907056,
+              "diff": 0.005116
             },
             {
               "regime": "imbalanced_fraud_sim",
@@ -739,32 +759,36 @@
               "regime": "mixed_skewed_ops",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.697151,
-              "arm_b": 0.657617,
-              "diff": 0.039534
+              "arm_b": 0.66306,
+              "diff": 0.034091
             },
             {
               "regime": "mixed_skewed_ops",
               "evaluator": "LogisticRegression",
               "arm_a": 0.73004,
-              "arm_b": 0.68287,
-              "diff": 0.04717
+              "arm_b": 0.682895,
+              "diff": 0.047145
             }
           ]
         },
         "macro_f1": {
-          "mean_diff": 0.0454,
+          "mean_diff": 0.044583,
           "mean_ci_95": [
-            0.010637,
-            0.090947
+            0.010124,
+            0.090807
+          ],
+          "regime_clustered_mean_ci_95": [
+            0.007117,
+            0.109058
           ],
           "median_diff": 0.013137,
           "median_ci_95": [
             0.00388,
-            0.037664
+            0.032786
           ],
           "iqr_diff": [
             0.005296,
-            0.035117
+            0.032678
           ],
           "min_diff": -0.000138,
           "max_diff": 0.213099,
@@ -775,10 +799,10 @@
           "by_evaluator": {
             "HistGradientBoostingClassifier": {
               "n_cells": 6,
-              "mean_diff": 0.051715,
+              "mean_diff": 0.050082,
               "mean_ci_95": [
-                0.009933,
-                0.117976
+                0.009091,
+                0.117383
               ],
               "wins": 5,
               "ties": 0,
@@ -829,8 +853,8 @@
               "regime": "digits_pca20",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.917803,
-              "arm_b": 0.908702,
-              "diff": 0.009101
+              "arm_b": 0.908743,
+              "diff": 0.00906
             },
             {
               "regime": "digits_pca20",
@@ -871,8 +895,8 @@
               "regime": "mixed_skewed_ops",
               "evaluator": "HistGradientBoostingClassifier",
               "arm_a": 0.638956,
-              "arm_b": 0.596197,
-              "diff": 0.042759
+              "arm_b": 0.605953,
+              "diff": 0.033003
             },
             {
               "regime": "mixed_skewed_ops",
@@ -893,6 +917,10 @@
           "mean_ci_95": [
             -0.009851,
             0.003323
+          ],
+          "regime_clustered_mean_ci_95": [
+            -0.009376,
+            0.003681
           ],
           "median_diff": -0.000218,
           "median_ci_95": [
@@ -1025,6 +1053,10 @@
           "mean_ci_95": [
             -0.021096,
             -0.004217
+          ],
+          "regime_clustered_mean_ci_95": [
+            -0.020646,
+            -0.006781
           ],
           "median_diff": -0.012078,
           "median_ci_95": [
@@ -1163,6 +1195,10 @@
             -0.003679,
             0.008146
           ],
+          "regime_clustered_mean_ci_95": [
+            -0.002894,
+            0.007036
+          ],
           "median_diff": 0.001211,
           "median_ci_95": [
             -0.002374,
@@ -1294,6 +1330,10 @@
           "mean_ci_95": [
             -0.004452,
             0.015035
+          ],
+          "regime_clustered_mean_ci_95": [
+            -0.00409,
+            0.015139
           ],
           "median_diff": 0.003247,
           "median_ci_95": [
@@ -1472,6 +1512,7 @@
         "row_retention_ratio": 0.1759,
         "byte_match_ratio": 0.992,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "d9c2dd94c18819253ae94ffcdbeac18db6dcfc6ed422e98b18ae3f04e081a3b6"
       },
       "compression_ratio_real_over_compiled": 5.3557,
@@ -1596,6 +1637,7 @@
         "row_retention_ratio": 0.75,
         "byte_match_ratio": 0.9937,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "e2204efa8ba35abeebd3c746602f1548126696503b65c042314c821f905aaf3f"
       },
       "compression_ratio_real_over_compiled": 1.3034,
@@ -1744,6 +1786,7 @@
         "row_retention_ratio": 0.2363,
         "byte_match_ratio": 0.9988,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "1a00a068277f6b2e366d5f90af6778373027ed9908f67474c8bdfd480a01353e"
       },
       "compression_ratio_real_over_compiled": 4.0289,
@@ -1788,11 +1831,11 @@
         },
         "real_matched_bytes": {
           "HistGradientBoostingClassifier": {
-            "roc_auc": 0.988229,
-            "macro_f1": 0.908702
+            "roc_auc": 0.988222,
+            "macro_f1": 0.908743
           },
           "LogisticRegression": {
-            "roc_auc": 0.994465,
+            "roc_auc": 0.994461,
             "macro_f1": 0.921821
           }
         },
@@ -1865,6 +1908,7 @@
         "row_retention_ratio": 0.0386,
         "byte_match_ratio": 0.9825,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "9441d61929897a5024841ee0fb55b13f55653dd9240fa82f62eac19551efc9fb"
       },
       "compression_ratio_real_over_compiled": 22.852,
@@ -1913,7 +1957,7 @@
             "macro_f1": 0.81853
           },
           "LogisticRegression": {
-            "roc_auc": 0.907045,
+            "roc_auc": 0.907056,
             "macro_f1": 0.830898
           }
         },
@@ -1986,6 +2030,7 @@
         "row_retention_ratio": 0.0324,
         "byte_match_ratio": 0.9926,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "d300b39f30f3b4df86fd2d2619249517f72b379fa0f0412f8dc63b5673fdcd8c"
       },
       "compression_ratio_real_over_compiled": 27.5552,
@@ -2107,6 +2152,7 @@
         "row_retention_ratio": 0.0366,
         "byte_match_ratio": 0.9864,
         "capped_at_full_train": false,
+        "matched_bytes_decoded_from_payload": true,
         "selected_train_indices_sha256": "a8504a53e3b2a623098b9960b2e1f171c41a571ee95782cf342f9de2bff6827d"
       },
       "compression_ratio_real_over_compiled": 24.1135,
@@ -2151,11 +2197,11 @@
         },
         "real_matched_bytes": {
           "HistGradientBoostingClassifier": {
-            "roc_auc": 0.657617,
-            "macro_f1": 0.596197
+            "roc_auc": 0.66306,
+            "macro_f1": 0.605953
           },
           "LogisticRegression": {
-            "roc_auc": 0.68287,
+            "roc_auc": 0.682895,
             "macro_f1": 0.596977
           }
         },

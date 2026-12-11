@@ -699,6 +699,15 @@ def serialize_real_rows_csv_zlib(X: np.ndarray, y: np.ndarray, sigfigs: int = 4)
     return zlib.compress(raw_csv, level=9)
 
 
+def deserialize_real_rows_csv_zlib(blob: bytes) -> tuple[np.ndarray, np.ndarray]:
+    """Decode the exact charged CSV+zlib matched-byte payload back into float features and int labels."""
+    text = zlib.decompress(blob).decode("utf-8").strip()
+    rows = [line.split(",") for line in text.splitlines() if line.strip()]
+    arr = np.asarray([[float(tok) for tok in r[:-1]] for r in rows], dtype=np.float64)
+    labels = np.asarray([int(r[-1]) for r in rows], dtype=int)
+    return arr, labels
+
+
 def build_real_matched_bytes_subsample(
     X_train: np.ndarray,
     y_train: np.ndarray,
@@ -727,11 +736,13 @@ def build_real_matched_bytes_subsample(
         chosen = np.sort(chosen)
         return X_train[chosen], y_train[chosen], chosen
 
-    full_bytes = len(serialize_real_rows_csv_zlib(X_train, y_train, sigfigs=sigfigs))
+    full_blob = serialize_real_rows_csv_zlib(X_train, y_train, sigfigs=sigfigs)
+    full_bytes = len(full_blob)
     if full_bytes <= target_bytes:
+        X_dec, y_dec = deserialize_real_rows_csv_zlib(full_blob)
         return (
-            X_train.copy(),
-            y_train.copy(),
+            X_dec,
+            y_dec,
             {
                 "real_full_csv_zlib_bytes": full_bytes,
                 "real_matched_csv_zlib_bytes": full_bytes,
@@ -741,6 +752,7 @@ def build_real_matched_bytes_subsample(
                 "row_retention_ratio": 1.0,
                 "byte_match_ratio": round(full_bytes / float(target_bytes), 4),
                 "capped_at_full_train": True,
+                "matched_bytes_decoded_from_payload": True,
                 "selected_train_indices_sha256": _array_sha256(np.arange(n_train)),
             },
         )
@@ -768,9 +780,12 @@ def build_real_matched_bytes_subsample(
         next_size = len(serialize_real_rows_csv_zlib(X_next, y_next, sigfigs=sigfigs))
 
     X_sub, y_sub, chosen_idx = subsample_of_size(best_m)
+    best_blob = serialize_real_rows_csv_zlib(X_sub, y_sub, sigfigs=sigfigs)
+    assert len(best_blob) == best_size
+    X_dec, y_dec = deserialize_real_rows_csv_zlib(best_blob)
     return (
-        X_sub,
-        y_sub,
+        X_dec,
+        y_dec,
         {
             "real_full_csv_zlib_bytes": full_bytes,
             "real_matched_csv_zlib_bytes": best_size,
@@ -781,6 +796,7 @@ def build_real_matched_bytes_subsample(
             "row_retention_ratio": round(best_m / float(n_train), 4),
             "byte_match_ratio": round(best_size / float(target_bytes), 4),
             "capped_at_full_train": False,
+            "matched_bytes_decoded_from_payload": True,
             "selected_train_indices_sha256": _array_sha256(chosen_idx),
         },
     )
@@ -946,6 +962,18 @@ def summarize_paired_comparisons(records: list[dict[str, Any]], seed: int = SEED
             mean_obs, mean_lo, mean_hi = paired_bootstrap_ci(
                 xs, ys, n_resamples=N_BOOTSTRAP, seed=seed, stat="mean"
             )
+            # Regime-clustered bootstrap (6 regimes resampled with replacement, keeping both evaluators paired)
+            reg_xs = [
+                float(np.mean([float(lookup[(r, ev, arm_a)][metric]) for ev in EVALUATOR_ORDER]))
+                for r in REGIME_ORDER
+            ]
+            reg_ys = [
+                float(np.mean([float(lookup[(r, ev, arm_b)][metric]) for ev in EVALUATOR_ORDER]))
+                for r in REGIME_ORDER
+            ]
+            _, clust_lo, clust_hi = paired_bootstrap_ci(
+                reg_xs, reg_ys, n_resamples=N_BOOTSTRAP, seed=seed, stat="mean"
+            )
             med_obs, med_lo, med_hi = paired_bootstrap_ci(
                 xs, ys, n_resamples=N_BOOTSTRAP, seed=seed, stat="median"
             )
@@ -970,6 +998,7 @@ def summarize_paired_comparisons(records: list[dict[str, Any]], seed: int = SEED
             comp_entry["metrics"][metric] = {
                 "mean_diff": round(mean_obs, 6),
                 "mean_ci_95": [round(mean_lo, 6), round(mean_hi, 6)],
+                "regime_clustered_mean_ci_95": [round(clust_lo, 6), round(clust_hi, 6)],
                 "median_diff": round(med_obs, 6),
                 "median_ci_95": [round(med_lo, 6), round(med_hi, 6)],
                 "iqr_diff": [round(quantile(diffs, 0.25), 6), round(quantile(diffs, 0.75), 6)],
