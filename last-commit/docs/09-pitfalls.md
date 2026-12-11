@@ -82,6 +82,10 @@ Caught-by codes such as L09 point at `docs/08-production.md` and at the source r
 | P-52 | The archive is loaded as instructions | A tips file's chapter number is copied into a section | `tips/` is cited. `docs/` wins. |
 | P-53 | A headline leaks into running text | A bare rate, an unqualified power claim, an unqualified parity claim, or a superlative in Job, Allowed, goals, or handoff | `tools/style_scan.py`. Ledger section 9. |
 | P-54 | An invented scene stands in for the Lab or an opening | A company, a person, or a dialogue the scene bank does not contain | `[SCENE NEEDED]`. Lab facts stay the fixed list. |
+| P-55 | A guessed clock or a stale head | A heading time that did not come from `date -u`, or a status cell whose commit was not read from that lane | `docs/15-agent-conduct.md` |
+| P-56 | A contract narrower than the ledger | Allowed claims that point at themselves and block a boundary the ledger already prints | `tools/check_conduct.py` compares section 10.6 with the enrich template |
+| P-57 | A reading printed as the source | A cause, a tautology, or a wider time than the row | The phrase list in `tools/check_conduct.py` |
+| P-58 | A home dropped, or a one-home sentence reprinted | A closer missing a gap whose home list includes that chapter, or the cohort sentence outside its one section | `tools/check_conduct.py` |
 
 ## Early warnings
 
@@ -101,3 +105,8 @@ Stop when a verifier reports no failures on a first draft. Stop when a chapter l
 | `docs/10-decisions.md` | An agent answering a question only the author can answer |
 | `outline/` | A missing section, or a claim worded past its ceiling |
 | `docs/12-front-back.md` | A preface that promises what the chapters do not deliver |
+| `AGENTS.md` | Starting in a file that is not the authority |
+| `docs/14-red-team-review.md` | A review that names a failure and does not say how to reproduce it |
+| `docs/15-agent-conduct.md` | A guessed status, a second copy of the rubric, an unsigned clustering correction |
+| `docs/16-vibe-writing.md` | A sentence with the rhythm of a finding and not the finding |
+| `tools/check_conduct.py` | Those sentences and omissions returning in a later commit |

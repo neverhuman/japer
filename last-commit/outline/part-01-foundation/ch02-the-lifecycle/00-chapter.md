@@ -39,15 +39,15 @@ The big idea of the book, drawn once. By the end the Lab's contract is frozen.
 2. Each stage gets a question, a product a person can inspect, and a failure signature.
 3. Each undercurrent gets one standing question.
 4. The reader sees the same stages inside three independently built systems.
-5. Every later chapter is located on the figure.
+5. Every chapter from 6 to 18 is located on the figure.
 
 ## Agent instructions
 
 - This chapter fixes vocabulary. Write it first.
 - For each stage use the same four subsections in the same order.
-- The figure must show failure and repetition: a failed check returns to execution; an impossible objective returns to intent; an escaped defect reopens an earlier decision.
+- The figure must show failure and repetition: a failed check returns to execution; an impossible objective returns to intent; an escaped defect reopens the stage that let it through.
 - Section 2.10 presents three systems' own words exactly (R-JK-13; R-AD-03; R-JY-02). Do not claim they were designed together.
-- The Lab box ends with the product owner's decision on "once". Copy the tuple from the bible. No later chapter reopens it.
+- The Lab box ends with the product owner's decision on "once". Copy the tuple from `docs/02-spine.md`. No later chapter reopens it.
 
 ## Opening
 
@@ -55,7 +55,7 @@ One failed task read three ways: blamed on the model, then the prompt, then loca
 
 ## Signature exhibit
 
-The lifecycle figure with its six undercurrents and return paths. It heads every later chapter with one stage highlighted.
+The lifecycle figure with its six undercurrents and return paths. It heads every chapter from 6 to 18 with that chapter's stage highlighted.
 
 ## Exhibits
 

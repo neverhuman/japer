@@ -35,7 +35,7 @@ One agent holds one role at a time.
 | Verifier | The same governing docs, `docs/09-pitfalls.md`, the chapter file, the ledger, the draft, the record |
 | Continuity editor | `docs/02-spine.md`, `docs/11-continuity.md`, `outline/00-book-map.md`, drafts so far, handoff files |
 
-Nobody loads the whole package to be safe. Nobody loads another chapter's draft except to check a pointer or to avoid repeating a home concept.
+Nobody loads the whole package to be safe. Every role does load `docs/15-agent-conduct.md` and `docs/16-vibe-writing.md` before editing or drafting. Nobody loads another chapter's draft except to check a pointer or to avoid repeating a home concept.
 
 ## Waves and holds
 
@@ -71,7 +71,7 @@ Allowed claims are either ledger sentences, with IDs, or the single line `teachi
 
 ## Checks a script can run
 
-The source IDs stay in force for the manuscript: length, structure, section budgets, style measures, banned words, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, and repetition. `tools/check_outline.py` checks the tree. `tools/style_scan.py` checks the phrases that leak. `tools/audit_gaps.py` checks that enrichment did not leave a section ungrounded. The checks L01 through L20, the seven judgment checks, and the twelve hard failures stay in `tips/05-production-runbook.md`, sections 8 and 9, with the point rubric. The chapter record is section 7 of that file. The whole-book pass is section 13. This file does not keep a second copy. On the manuscript branch, `tools/verify_manuscript.py` runs L01 through L20.
+The source IDs stay in force for the manuscript: length, structure, section budgets, style measures, banned words, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, and repetition. `tools/check_outline.py` checks the tree. `tools/style_scan.py` checks the phrases that leak. `tools/audit_gaps.py` checks that enrichment did not leave a section ungrounded. `tools/check_conduct.py` checks retired sentences, the print-once cohort sentence, gap homes, teaching-draft length, and that section 10.6 still matches the enrich template. Do not re-run `tools/enrich_sections.py`. The checks L01 through L20, the seven judgment checks, and the twelve hard failures stay in `tips/05-production-runbook.md`, sections 8 and 9, with the point rubric. The chapter record is section 7 of that file. The whole-book pass is section 13. This file does not keep a second copy. On the manuscript branch, `tools/verify_manuscript.py` runs L01 through L20.
 
 ## Checks that need a person
 

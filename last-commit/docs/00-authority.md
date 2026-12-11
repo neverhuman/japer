@@ -17,6 +17,8 @@ The working files are:
 | Where each chapter lives, and in what order to draft | `outline/00-book-map.md` |
 | One chapter's contract | `outline/<part>/<chapter>/00-chapter.md` |
 | One section's assignment | the section file linked from that chapter |
+| The door | `AGENTS.md` |
+| Conduct, and the sentences that have gone wider than their source | `docs/15-agent-conduct.md`, `docs/16-vibe-writing.md` |
 
 `tips/` is an archive. Cite it. Do not edit it. Do not treat a file there as a current instruction unless this file says that file is the spine.
 
@@ -32,6 +34,8 @@ Highest first:
 6. `docs/03-style.md`, then `docs/04-format.md`. They were extracted from `tips/02-style-guide.md` and `tips/03-format-spec.md`.
 
 A gap's home chapters are the ones in the spine's gap table. A chapter closer names every gap whose home list includes that chapter. The chapter file may word the line. It may not omit a home the table lists.
+
+`docs/15-agent-conduct.md` and `docs/16-vibe-writing.md` bind an agent at work. They do not outrank a fact in the ledger, a rule in the spine, or a contract in the chapter file. They do outrank a draft sentence that only sounds finished. `AGENTS.md` is the door into the package. It is not a row in the list above.
 
 A headline in an old outline is not a fact. The ledger's claim class wins. A missing result narrows the sentence and names the experiment. It does not stop the chapter, and it does not get written as if the experiment had already been run.
 
