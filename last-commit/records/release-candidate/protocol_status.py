@@ -19,7 +19,7 @@ EXPECTED = {
 def verify(appendix):
     index, cards = appendix.split("## Protocol Cards", 1)
     rows = re.findall(r"^\| E-(\d+) \|.*?\| ([^|]+) \|$", index, re.M)
-    sections = re.split(r"^### C\.(\d+) E-\d+:[^\n]*\n", cards, flags=re.M)
+    sections = re.split(r"^### C\.(\d+) E-\1:[^\n]*\n", cards, flags=re.M)
     numbers = list(EXPECTED)
     if [int(n) for n, _ in rows] != numbers or list(map(int, sections[1::2])) != numbers:
         raise ValueError("Appendix C needs ten ordered index entries and protocol cards")
