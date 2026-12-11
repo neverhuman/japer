@@ -1,0 +1,67 @@
+[
+  {
+    "chapter": 3,
+    "old": "Consider measuring leverage and cost per validated outcome, GAP-17.",
+    "new": "For GAP-17, can a reader reconstruct the cost of the order that actually produced the validated outcome?"
+  },
+  {
+    "chapter": 9,
+    "old": "Admiralty, 0.1.0 source preview, revision 56e97250b487, read December 10 and 11, 2026",
+    "new": "The December 10 and 11, 2026 inspection covered revision 56e97250b487 of Admiralty’s 0.1.0 source preview"
+  },
+  {
+    "chapter": 9,
+    "old": "The reference harness's components exist, but a composed, qualified production path for native coding execution does not.",
+    "new": "The native coding loop still needs a production qualification that exercises the reference harness’s components together."
+  },
+  {
+    "chapter": 11,
+    "old": "Self-reported success: passing checks do not always establish the changed behavior.",
+    "new": "Self-reported success in the constructed W-17 case still left the verifier to check that a genuine deadline revision would trigger the required warning."
+  },
+  {
+    "chapter": 13,
+    "old": "DOPE (reference data compiler), README release label signed v3.0.0 (engine manifest 4.0.1), revision 3808969b45fa, read December 10, 2026",
+    "new": "At the December 10, 2026 inspection of DOPE revision 3808969b45fa, the reference data compiler’s README named signed release v3.0.0 and its engine manifest named version 4.0.1"
+  },
+  {
+    "chapter": 16,
+    "old": "Second is GAP-19, independent measurement of a single-shot solver's first commitment, novelty, and held-out utility on one artifact, closed by the full E-7 comparison, replay B-10, and author input A-07.",
+    "new": "For GAP-19, an independent evaluator must measure both novelty and held-out utility on the first artifact the solver commits. <!-- GAP-19 --> The full E-7 comparison, replay B-10 and author input A-07 remain the closure conditions."
+  },
+  {
+    "chapter": 19,
+    "old": "**GAP-06.** Agent identity: shared or borrowed credentials. Closure requires moving the reference forge off its single phase 0 account and logging revocation (B-03).",
+    "new": "**GAP-06.** Which agent acted under the reference forge’s shared phase 0 account? <!-- GAP-06 R-JY-09 --> Retire that credential, identify each actor separately and log revocation to close B-03."
+  },
+  {
+    "chapter": 19,
+    "old": "**GAP-16.** Protectability of machine-written code, inventorship, and liability",
+    "new": "**GAP-16.** Counsel must address who may claim protection for machine-written code, who qualifies as inventor, and who might be liable"
+  },
+  {
+    "chapter": 20,
+    "old": "**GAP-12** tracks rights and privacy in traces, and the half-life of a tune.",
+    "new": "**GAP-12** asks what rights and privacy limits attach to the training traces and how long a tune made from them stays useful."
+  },
+  {
+    "chapter": 20,
+    "old": "**GAP-16** covers protectability of machine-written code, inventorship, and liability",
+    "new": "For **GAP-16**, the rights packet leaves counsel to assess protection of the generated code, attribution of inventorship, and potential liability"
+  },
+  {
+    "chapter": 21,
+    "old": "Span of supervision and comprehension debt (GAP-14, team attention count).",
+    "new": "For GAP-14, use the team’s measured attention per validated outcome to examine its span of supervision and comprehension debt."
+  },
+  {
+    "chapter": 21,
+    "old": "In the reference forge, release approval and deployment activation stay human by design (GAP-15, design fact).",
+    "new": "For GAP-15, the reference forge reserves both approval of a release and activation of a deployment to a person by design."
+  },
+  {
+    "chapter": 21,
+    "old": "Measuring leverage and cost per validated outcome (GAP-17, closes via B-02 and E-1).",
+    "new": "For GAP-17, B-02 and E-1 must connect each validated outcome with its cost and the human attention spent producing it so that the team can calculate leverage."
+  }
+]

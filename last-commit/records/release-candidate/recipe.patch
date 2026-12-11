@@ -1,0 +1,267 @@
+--- a/build.sh
++++ b/build.sh
+@@ -2,7 +2,7 @@
+ set -eu
+ out="$(cd "$(dirname "$0")" && pwd)"
+ book="$(cd "$out/../.." && pwd)"
+-name=full-experiment-edition
++name=author-review
+ cd "$out"
+ python3 prepare.py "${1:?Pass the locked book commit}"
+ python3 rendered.py --html-only >html.log 2>&1 &
+@@ -10,9 +10,10 @@
+ latexmk -lualatex -interaction=nonstopmode -halt-on-error -file-line-error "$name.tex" >ordinary-typesetting.log 2>&1 &
+ ordinary_pid=$!
+ # The frozen cross-branch ordinary PDF just built supplies the paperback's TeX.
+-make -C "$book" --old-file=pdf NAME="$name/$name" CHAPTERS=$(seq -s, 1 21) paperback >paperback.log 2>&1
++make -C "$book" --old-file=pdf NAME="$(basename "$out")/$name" CHAPTERS=$(seq -s, 1 21) paperback >paperback.log 2>&1
+ wait "$ordinary_pid"
+ wait "$html_pid"
++python3 "$book/records/release-candidate/pdf_id.py" "$out/$name.pdf"
+ python3 verify.py >verification.log
+ python3 rendered.py --check-only >rendered.log
+ python3 verify_matter.py
+--- a/prepare.py
++++ b/prepare.py
+@@ -35,6 +35,8 @@
+     path.write_bytes(content)
+ 
+ review = commit(sys.argv[1])
++sys.path.insert(0, str(root / 'records/release-candidate'))
++import matter
+ import overlay
+ edits = overlay.run(review)
+ def artifact(name, original):
+@@ -73,6 +75,11 @@
+         atoms.append(artifact(name,data).decode().strip('\n'))
+     chapters[n] = f'# {load_chapter(n).title} {{#ch-{n}}}\n\n'+'\n\n'.join(atoms)
+ 
++import reader_edits
++reader_edits.apply(chapters)
++import study_figure
++study_figure.add_caption(chapters)
++
+ # Keep the generator imports independent from mutable sources during the build.
+ for script in ('lifecycle.py','theme.py'):
+     name='tools/figures/'+script
+@@ -81,6 +88,7 @@
+     manifest['generated_variant_inputs'][name]={'origin':shared,'sha256':sha(data)}
+ sys.path.insert(0,str(out/'generator'))
+ import lifecycle
++study_figure.prepare_assets(out, root)
+ for n in (6,7,8,9,*range(11,19)):
+     highlight = lifecycle.HIGHLIGHT[n]
+     order = lifecycle.STAGES+['substrate']
+@@ -94,7 +102,7 @@
+ for family in ('front-matter','appendices','back-matter'):
+     for name in files(review,'draft/'+family):
+         if not name.endswith('.md'): continue
+-        content=blob(review,name)
++        content=matter.update(name,blob(review,name))
+         place(material_root/name,content)
+         digests[name]=sha(content)
+ assert (root/'tools/reader_matter.py').read_bytes()==blob(review,'tools/reader_matter.py')
+@@ -112,7 +120,7 @@
+     if n in (1,6,15,19):
+         part={1:1,6:2,15:3,19:4}[n]
+         name=f'draft/part-titles/part-{part:02}-title.md'
+-        content=blob(review,name).decode()
++        content=matter.update(name,blob(review,name)).decode()
+         content=re.sub(r'<!--.*?-->', '',content,flags=re.S).strip()
+         parts.append(re.sub(r'(?m)^# .+$', lambda m:m[0]+' {.unnumbered}',content))
+         manifest.setdefault('part_openings',{})[name]=sha(blob(review,name))
+@@ -123,7 +131,10 @@
+             path=Path(ref).with_suffix(suffix)
+             dest=out/path
+             if n in (1,6,7,8,9,*range(11,22)):
+-                if '-1-lifecycle' in ref:
++                if study_figure.STEM in ref:
++                    data=dest.read_bytes()
++                    revision='E-8 corrected comparison from pinned receipt'
++                elif '-1-lifecycle' in ref:
+                     data=dest.read_bytes()
+                     revision=shared+' generated chapter variant'
+                 else:
+@@ -149,7 +160,7 @@
+             manifest['asset_sources'][str(path)]=revision
+     parts.append(chapter)
+ parts.extend(after)
+-md=out/'full-experiment-edition.md'
++md=out/'author-review.md'
+ md.write_text('\n\n'.join(parts)+'\n')
+ manifest['joined_md_sha256']=sha(md.read_bytes())
+ for placement, source in (('figures/ch03/fig-03-3-ladder','figures/shared/ladder'),
+@@ -173,6 +184,18 @@
+                     manifest.setdefault('superseded_cited_fields',{})[key]=diff
+                 continue
+             records[key]=row
++# Adopt only the corrected bibliography fields. Keep earlier editorial fixes
++# to independent fields (including the nonprinting repository locators).
++for name in ('evidence/references-external-wave3-agy.yaml', 'evidence/references-external-wave45-agy.yaml'):
++    bib_revision = commit('f0fc5b7')
++    original = {row['id']:row for row in yaml.safe_load(blob(artrev,name))['references']}
++    corrected = blob(bib_revision,name)
++    manifest['bibliography_inputs'][bib_revision+':'+name] = sha(corrected)
++    for row in yaml.safe_load(corrected)['references']:
++        key = row['id']
++        for field, value in row.items():
++            if original[key].get(field) != value:
++                records[key][field] = value
+ assert used<=records.keys(),used-records.keys()
+ bib=out/'union-bibliography.yaml'
+ bib.write_text(yaml.safe_dump({'references':list(records.values())},allow_unicode=True,sort_keys=False))
+@@ -188,9 +211,9 @@
+ manifest['overlay_patch_sha256']=sha((out/'edition-source.patch').read_bytes())
+ (out/'sources.json').write_text(json.dumps(manifest,indent=2)+'\n')
+ (out/'manuscript').mkdir(exist_ok=True)
+-args=['pandoc','--from=markdown+smart','--citeproc','--csl',str(root/'build-src/csl/chicago-notes-bibliography-access-dates.csl'),'--metadata',f'lc-root={out}','--metadata','suppress-bibliography=true','--lua-filter',str(edits/'build-src/filters/book.lua'),'--resource-path',f'{out}/manuscript:{out}','--metadata-file',str(out/'metadata.yaml'),'--bibliography',str(bib),'--top-level-division=chapter','--template',str(edits/'build-src/book.latex'),'-o',str(out/'full-experiment-edition.tex'),str(md)]
++args=['pandoc','--from=markdown+smart','--citeproc','--csl',str(root/'build-src/csl/chicago-notes-bibliography-access-dates.csl'),'--metadata',f'lc-root={out}','--metadata','suppress-bibliography=true','--lua-filter',str(edits/'build-src/filters/book.lua'),'--resource-path',f'{out}/manuscript:{out}','--metadata-file',str(out/'metadata.yaml'),'--bibliography',str(bib),'--top-level-division=chapter','--template',str(edits/'build-src/book.latex'),'-o',str(out/'author-review.tex'),str(md)]
+ result=subprocess.run(args,capture_output=True,text=True)
+ (out/'pandoc.log').write_text(result.stderr)
+ assert result.returncode==0 and not result.stderr.strip(),result.stderr
+-assert (out/'full-experiment-edition.tex').read_text().count(r'\printindex')==1
++assert (out/'author-review.tex').read_text().count(r'\printindex')==1
+ print('Manuscript',manifest['joined_md_sha256'],'chapters',list(chapters),'figure families',len(manifest['assets'])//3)
+--- a/overlay.py
++++ b/overlay.py
+@@ -125,7 +125,7 @@
+  for name in reviewed:
+   if name.startswith('tools/figures/'):
+    subprocess.run([sys.executable,overlay/name],check=True,stdout=subprocess.DEVNULL)
+- stage('build-src/filters/book.lua',review,change_filter)
+- stage('build-src/book.latex',review,lambda s:s.replace(r'\color{accent}[#1]',r'\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}').replace(r'\makeindex'+'\n',r'\makeindex[intoc]'+'\n').replace(r'\settocdepth{section}',r'\settocdepth{section}'+'\n'+r'\setpnumwidth{2em}').replace(r'\begin{document}',r'\setlength{\emergencystretch}{3em}'+'\n'+r'\begin{document}'))
++ stage('build-src/filters/book.lua','a5b68b7',change_filter)
++ stage('build-src/book.latex','a5b68b7',lambda s:s.replace(r'\color{accent}[#1]',r'\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}').replace(r'\makeindex'+'\n',r'\makeindex[intoc]'+'\n').replace(r'\settocdepth{section}',r'\settocdepth{section}'+'\n'+r'\setpnumwidth{2em}').replace(r'\begin{document}',r'\setlength{\emergencystretch}{3em}'+'\n'+r'\begin{document}'))
+  (here/'edition-source.patch').write_text(''.join(patches.values()))
+  return overlay
+--- a/rendered.py
++++ b/rendered.py
+@@ -21,9 +21,9 @@
+     args[args.index('--lua-filter')+1]=str(out/'edition-overlays/build-src/filters/book.lua')
+     return args+['--metadata-file',str(out/'metadata.yaml')]
+ b.pandoc_common=edition_args
+-md=out/'full-experiment-edition.md'
++md=out/'author-review.md'
+ if '--check-only' not in sys.argv:
+-    result=b.build_html('full-experiment-edition',md)
++    result=b.build_html('author-review',md)
+     print(result)
+     assert not result['pandoc_warnings']
+ if '--html-only' in sys.argv:
+@@ -32,13 +32,13 @@
+ report=r.Report()
+ cap=0
+ for suffix in ['.html','.artifact.html']:
+-    p=out/('full-experiment-edition'+suffix)
++    p=out/('author-review'+suffix)
+     r.check_html(report,p,expected)
+     cap=max(cap,max((row['count'] for row in report.rows if row['target']==p.name and row['check']=='ledger IDs in figure captions'),default=0))
+-r.check_pdf(report,out/'full-experiment-edition.pdf',expected,cap)
++r.check_pdf(report,out/'author-review.pdf',expected,cap)
+ if '--ordinary-only' not in sys.argv:
+-    r.check_pdf(report,out/'full-experiment-edition-kdp/paperback-interior-proof.pdf',expected,cap)
+-(out/('three-editions.rendered.json' if '--ordinary-only' in sys.argv else 'full-experiment-edition.rendered.json')).write_text(json.dumps({'failed':report.failed,'rows':report.rows},indent=2)+'\n')
++    r.check_pdf(report,out/'author-review-kdp/paperback-interior-proof.pdf',expected,cap)
++(out/('three-editions.rendered.json' if '--ordinary-only' in sys.argv else 'author-review.rendered.json')).write_text(json.dumps({'failed':report.failed,'rows':report.rows},indent=2)+'\n')
+ print('gate failures',[(row['target'],row['check'],row['count']) for row in report.rows if row['level']=='fail'])
+ print('gate warnings',[(row['target'],row['check'],row['count']) for row in report.rows if row['level']=='warn'])
+ sys.exit(report.failed)
+--- a/verify.py
++++ b/verify.py
+@@ -20,7 +20,7 @@
+     return subprocess.check_output(args,text=True)
+ 
+ s=json.loads((out/'sources.json').read_text())
+-joined=out/'full-experiment-edition.md'
++joined=out/'author-review.md'
+ source=joined.read_text()
+ assert filehash(joined)==s['joined_md_sha256']
+ for name,h in s['overlays'].items():
+@@ -39,10 +39,10 @@
+ assert cited<=refs,sorted(cited-refs)
+ expected=text_tokens(COMMENT_RE.sub(' ',source))
+ summary={'chapters':list(range(1,22)),'citations':len(cited),'printed_figures':len(s['assets'])//3,
+-         'printed_tables':(out/'full-experiment-edition.tex').read_text().count(r'\begin{longtable}'),
++         'printed_tables':(out/'author-review.tex').read_text().count(r'\begin{longtable}'),
+          'captioned_tables':len(re.findall(r'^Table: ',source,re.M)),
+          'expected_tokens':sum(expected.values()),'sha256':{'md':filehash(joined)},'editions':{}}
+-for name,pdf,log in [('ordinary',out/'full-experiment-edition.pdf',out/'full-experiment-edition.log'),('kdp',out/'full-experiment-edition-kdp/paperback-interior-proof.pdf',out/'full-experiment-edition-kdp/paperback-proof.log')]:
++for name,pdf,log in [('ordinary',out/'author-review.pdf',out/'author-review.log'),('kdp',out/'author-review-kdp/paperback-interior-proof.pdf',out/'author-review-kdp/paperback-proof.log')]:
+     text=run('pdftotext','-layout',str(pdf),'-')
+     pages_as_text=text.split('\f')
+     figure=next(p for p in pages_as_text if 'Figure 10-2.' in p and '17:21:45 UTC' in p)
+--- a/verify_matter.py
++++ b/verify_matter.py
+@@ -18,12 +18,12 @@
+         if self.current is not None: self.current.append(d)
+ markers=['Preface','Appendix A: Counting the Whole Job','Appendix B: Templates','Appendix C: Experiment Protocols','Appendix D: The Gap Ledger and the Ranked Blockers','Appendix E: The Lab Dossier','Glossary','Colophon']
+ proofs={}
+-for stem in ('full-experiment-edition.html','full-experiment-edition.artifact.html'):
++for stem in ('author-review.html','author-review.artifact.html'):
+     headings=Headings();headings.feed((out/stem).read_text()); observed=[x for x in headings.h if x in markers]; assert observed==markers,(stem,observed)
+-    table_count=(out/'full-experiment-edition.tex').read_text().count(r'\begin{longtable}')
++    table_count=(out/'author-review.tex').read_text().count(r'\begin{longtable}')
+     assert headings.tables==table_count
+     proofs[stem]={'headings':observed,'tables':headings.tables,'captioned_tables':headings.captions}
+-source=(out/'full-experiment-edition.md').read_text()
++source=(out/'author-review.md').read_text()
+ appendices=source[source.index('# Appendix A:'):]
+ def section(start,end):return appendices.split(start,1)[1].split(end,1)[0]
+ gaps=section('# Appendix D:','# Appendix E:'); lab=section('# Appendix E:','# Glossary'); glossary=section('# Glossary','# Colophon')
+@@ -36,7 +36,7 @@
+ assert glossary_rows>=67,glossary_rows
+ assert len(re.findall(r'(?m)^## B\.\d+ ',section('# Appendix B:','# Appendix C:')))==9
+ assert len(re.findall(r'(?m)^# .+? \{#ch-\d+\}',source))==21
+-for f in ['full-experiment-edition.pdf','full-experiment-edition-kdp/paperback-interior-proof.pdf']:
++for f in ['author-review.pdf','author-review-kdp/paperback-interior-proof.pdf']:
+     text=subprocess.check_output(['pdftotext','-layout',str(out/f),'-'],text=True); pages=text.split('\f')[:-1]
+     # Only inspect actual heading pages outside the front-matter contents.
+     number={}
+@@ -46,7 +46,7 @@
+             if mark not in number and starts.startswith(mark+' '):
+                 number[mark]=i
+     assert [number[k] for k in markers]==sorted(number.values()),number
+-    stem=out/('full-experiment-edition' if f=='full-experiment-edition.pdf' else 'full-experiment-edition-kdp/paperback-proof')
++    stem=out/('author-review' if f=='author-review.pdf' else 'author-review-kdp/paperback-proof')
+     index=stem.with_suffix('.ind').read_text()
+     chunks=re.split(r'^\s*\\item ',index,flags=re.M)[1:]
+     assert chunks and all(re.search(r'\\hyperpage\{[0-9]',c) for c in chunks),stem
+@@ -59,7 +59,7 @@
+         if term in [e.lower() for e in entries]:assert term in index_text,term
+     proofs[f]={'start_pages':number,'pages':len(pages),'index_physical_start':index_first,'index_entries':len(entries)}
+     assert 'warn me once' in text.lower()
+-pdf=out/'full-experiment-edition-kdp/paperback-interior-proof.pdf'
++pdf=out/'author-review-kdp/paperback-interior-proof.pdf'
+ objects=subprocess.check_output(['mutool','show',pdf,'grep'],text=True)
+ assert '/DeviceRGB' not in objects and '/pgfprgb' not in objects
+ report={'editions':proofs, 'scorecard_and_template_appendices':2,'templates':9,'full_protocols_open':10,'protocols_with_pilots':6,'open_gaps':20,'ranked_blockers':14,'lab_stations':21,'glossary_entries':glossary_rows,'pdf_rgb_declarations':0}
+--- a/visual_check.py
++++ b/visual_check.py
+@@ -3,13 +3,13 @@
+ from io import BytesIO
+ import json, subprocess
+ out=Path(__file__).resolve().parent
+-pdf=out/'full-experiment-edition-kdp/paperback-interior-proof.pdf'
++pdf=out/'author-review-kdp/paperback-interior-proof.pdf'
+ pages=subprocess.check_output(['pdftotext','-layout',str(pdf),'-'],text=True).split('\f')[:-1]
+ def find_figure(n):
+     return next(i for i,p in enumerate(pages,1) if any(line.strip().startswith('Figure '+n+'.') for line in p.splitlines()))
+-body=sorted({1,3,*[find_figure(n) for n in ('1-1','4-3','7-2','8-4','9-2','10-2','12-4','13-5','13-6','14-3','16-2','17-3','17-4','18-2','18-6','19-4','20-5','21-3')]})
++body=sorted({1,3,*[find_figure(n) for n in ('1-1','3-2','4-3','7-2','8-4','9-2','10-2','12-4','13-5','13-6','14-3','16-2','16-6','17-3','17-4','18-2','18-6','19-4','20-5','21-3')]})
+ subprocess.run(['python3','verify_matter.py'],cwd=out,check=True)
+-proof=json.loads((out/'matter-verification.json').read_text())['editions']['full-experiment-edition-kdp/paperback-interior-proof.pdf']
++proof=json.loads((out/'matter-verification.json').read_text())['editions']['author-review-kdp/paperback-interior-proof.pdf']
+ starts=list(proof['start_pages'].values())
+ samples=sorted(set(starts+[i+1 for i in starts if i<len(pages)]+[p-1 for p in starts[2:]]))
+ def contact(selected,file):
+--- a/measure.py
++++ b/measure.py
+@@ -2,7 +2,7 @@
+ import json, re, subprocess
+ from pathlib import Path
+ out=Path(__file__).resolve().parent
+-pdf=out/'full-experiment-edition-kdp/paperback-interior-proof.pdf'
++pdf=out/'author-review-kdp/paperback-interior-proof.pdf'
+ run=subprocess.run(['gs','-q','-dBATCH','-dNOPAUSE','-sDEVICE=bbox',pdf],capture_output=True,text=True,check=True)
+ rows=[]
+ for i,line in enumerate(re.findall(r'^%%HiResBoundingBox: (.*)$',run.stderr,re.M)):

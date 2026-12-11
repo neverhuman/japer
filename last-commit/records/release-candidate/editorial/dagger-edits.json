@@ -1,0 +1,362 @@
+[
+  {
+    "chapter": 8,
+    "old": "also advise splitting hard work [DECISION: D-19]. <!-- X-16 -->",
+    "new": "also advise splitting hard work [DECISION: D-19] [VERIFY]. <!-- X-16 -->"
+  },
+  {
+    "chapter": 9,
+    "old": "SWE-agent interface principles for narrow tool sets. <!-- X-18 -->",
+    "new": "SWE-agent interface principles for narrow tool sets [VERIFY]. <!-- X-18 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "holding open review tokens in field nine. <!-- R-OT-06 -->",
+    "new": "holding open review tokens in field nine [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "only, with zero units built or tested. <!-- R-OT-04 R-OT-05 -->",
+    "new": "only, with zero units built or tested [VERIFY]. <!-- R-OT-04 R-OT-05 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "named chooser awaits card clearance before print. <!-- R-OT-04 -->",
+    "new": "named chooser awaits card clearance before print [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "247 warm-started islands across 20 migration rounds. <!-- R-OT-04 -->",
+    "new": "247 warm-started islands across 20 migration rounds [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "dollar spend unreported in the supplied summary. <!-- R-OT-04 -->",
+    "new": "dollar spend unreported in the supplied summary [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "of serving as an equal-budget random-search control. <!-- R-OT-04 -->",
+    "new": "of serving as an equal-budget random-search control [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "63.4 to 75.5 across the warm-started run. <!-- R-OT-04 -->",
+    "new": "63.4 to 75.5 across the warm-started run [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "one geometric overrun under a continuous penalty. <!-- R-OT-04 -->",
+    "new": "one geometric overrun under a continuous penalty [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "entries, while full discard logs remain uninspected. <!-- R-OT-02 R-OT-04 -->",
+    "new": "entries, while full discard logs remain uninspected [VERIFY]. <!-- R-OT-02 R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "tested, and *of record* confers zero certification. <!-- R-OT-04 -->",
+    "new": "tested, and *of record* confers zero certification [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "stays blank pending A-09, A-18, and A-20.* <!-- R-OT-04 -->",
+    "new": "stays blank pending A-09, A-18, and A-20 [VERIFY].* <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "and penalty-bypassed geometry like the overrun above. <!-- R-OT-04 -->",
+    "new": "and penalty-bypassed geometry like the overrun above [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "adaptive fusion, compiled data, and speech recognition. <!-- R-OT-07 R-DP-09 R-VX-11 -->",
+    "new": "adaptive fusion, compiled data, and speech recognition [VERIFY]. <!-- R-OT-07 R-DP-09 R-VX-11 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "as affiliated vendor material, not independent science. <!-- X-25 -->",
+    "new": "as affiliated vendor material, not independent science [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "of 7 tabular benchmarks inside the report. <!-- R-OT-07 X-25 -->",
+    "new": "of 7 tabular benchmarks inside the report [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "60/20/20 split, placing it at report tier. <!-- X-25 -->",
+    "new": "60/20/20 split, placing it at report tier [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "weights, favoring whichever branch shows lower uncertainty. <!-- R-OT-07 -->",
+    "new": "weights, favoring whichever branch shows lower uncertainty [VERIFY]. <!-- R-OT-07 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "leaves matched compute budgets unpublished across tiers. <!-- X-25 -->",
+    "new": "leaves matched compute budgets unpublished across tiers [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "a generic gradient-boosted baseline at 0.9008 ROC-AUC. <!-- R-OT-07 X-25 -->",
+    "new": "a generic gradient-boosted baseline at 0.9008 ROC-AUC [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "counts, raw post-lift AUCs, and confidence intervals. <!-- R-OT-07 X-25 -->",
+    "new": "counts, raw post-lift AUCs, and confidence intervals [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "the public snippet from the full method. <!-- R-OT-07 X-25 -->",
+    "new": "the public snippet from the full method [VERIFY]. <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "it leaves chronological versus random splitting unstated. <!-- X-25 -->",
+    "new": "it leaves chronological versus random splitting unstated [VERIFY]. <!-- X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "stays blank pending A-08, A-20, and sync.* <!-- R-OT-07 X-25 -->",
+    "new": "stays blank pending A-08, A-20, and sync [VERIFY].* <!-- R-OT-07 X-25 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "synthetic training data to preserve tabular accuracy. <!-- R-DP-09 -->",
+    "new": "synthetic training data to preserve tabular accuracy [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "three introduces learned encoder weights in v4.0.1. <!-- R-DP-09 -->",
+    "new": "three introduces learned encoder weights in v4.0.1 [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "+3.4 transfer-score points over v3.0.0 [@dope-changelog] [@dope-scoreboard-v4]. <!-- R-DP-09 -->",
+    "new": "+3.4 transfer-score points over v3.0.0 [@dope-changelog] [@dope-scoreboard-v4] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "under the frozen v4 pre-registration bar [@dope-changelog]. <!-- R-DP-09 -->",
+    "new": "under the frozen v4 pre-registration bar [@dope-changelog] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "wording isn't a timestamped external receipt [@nosek2018]. <!-- R-DP-09 -->",
+    "new": "wording isn't a timestamped external receipt [@nosek2018] [VERIFY]. <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "slot D stays provisional pending roster closure.* <!-- R-DP-09 -->",
+    "new": "slot D stays provisional pending roster closure [VERIFY].* <!-- R-DP-09 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "decision\" after missing registered edit gates [@jsr-readme]. <!-- R-VX-11 -->",
+    "new": "decision\" after missing registered edit gates [@jsr-readme] [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "seeing that exact exception trail during incidents. <!-- R-VX-11 -->",
+    "new": "seeing that exact exception trail during incidents [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "*Card slot E stays provisional pending A-20.* <!-- R-VX-11 --> <!-- index: adaptive fusion; preregistration; HOLD status; selection-exposed validation; owner decision -->",
+    "new": "*Card slot E stays provisional pending A-20 [VERIFY].* <!-- R-VX-11 --> <!-- index: adaptive fusion; preregistration; HOLD status; selection-exposed validation; owner decision -->"
+  },
+  {
+    "chapter": 16,
+    "old": "full budget and kept the starting baseline. <!-- R-OT-06 -->",
+    "new": "full budget and kept the starting baseline [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "formulas on synthetic data at screen tier. <!-- R-OT-06 -->",
+    "new": "formulas on synthetic data at screen tier [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "raw AUC stays inside zero to one. <!-- R-OT-06 -->",
+    "new": "raw AUC stays inside zero to one [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "so the team kept the original baseline. <!-- R-OT-06 -->",
+    "new": "so the team kept the original baseline [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "pending A-21 permission and an ethics check.* <!-- R-OT-06 -->",
+    "new": "pending A-21 permission and an ethics check [VERIFY].* <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "zero score, and an uncleared blank card. <!-- R-OT-06 -->",
+    "new": "zero score, and an uncleared blank card [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "wins, logging 356 rejections can feel slow. <!-- R-OT-06 -->",
+    "new": "wins, logging 356 rejections can feel slow [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "pricing log after twelve flat checkout tests. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->",
+    "new": "pricing log after twelve flat checkout tests [VERIFY]. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->"
+  },
+  {
+    "chapter": 16,
+    "old": "inside learned model weights instead [DECISION: D-22]. <!-- R-EZ-01 R-EZ-03 -->",
+    "new": "inside learned model weights instead [DECISION: D-22] [VERIFY]. <!-- R-EZ-01 R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "won, or about 21%, against that baseline. <!-- R-EZ-03 -->",
+    "new": "won, or about 21%, against that baseline [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "247 closest losses, forming an *outcome-selected atlas*{.def}. <!-- R-EZ-03 -->",
+    "new": "247 closest losses, forming an *outcome-selected atlas*{.def} [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "tail distribution across the remaining 1,049 tasks. <!-- R-EZ-03 -->",
+    "new": "tail distribution across the remaining 1,049 tasks [VERIFY]. <!-- R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "distinct, because mixing evaluation settings exaggerates agreement. <!-- R-OT-08 R-EZ-03 -->",
+    "new": "distinct, because mixing evaluation settings exaggerates agreement [VERIFY]. <!-- R-OT-08 R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "36 generations, 375,522 rows, and 7 promotions. <!-- R-OT-08 R-EZ-03 -->",
+    "new": "36 generations, 375,522 rows, and 7 promotions [VERIFY]. <!-- R-OT-08 R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "blank pending A-08 and full manuscript access.* <!-- R-EZ-03 -->",
+    "new": "blank pending A-08 and full manuscript access [VERIFY].* <!-- R-EZ-03 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "earlier reviewer found its code link unavailable. <!-- R-EZ-01 -->",
+    "new": "earlier reviewer found its code link unavailable [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "measuring post-load generation instead of cold startup. <!-- R-EZ-01 -->",
+    "new": "measuring post-load generation instead of cold startup [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "median optimized compile time of 0.394 seconds. <!-- R-EZ-02 -->",
+    "new": "median optimized compile time of 0.394 seconds [VERIFY]. <!-- R-EZ-02 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "downstream accuracy on any single emitted file. <!-- R-EZ-01 R-EZ-02 -->",
+    "new": "downstream accuracy on any single emitted file [VERIFY]. <!-- R-EZ-01 R-EZ-02 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "artifact copy, a task manifest, and replay.* <!-- R-EZ-01 -->",
+    "new": "artifact copy, a task manifest, and replay [VERIFY].* <!-- R-EZ-01 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "emission as the end of iterative loops. <!-- R-EZ-01 -->",
+    "new": "emission as the end of iterative loops [VERIFY]. <!-- R-EZ-01 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "two rows against the dashed row below. <!-- R-EZ-01 R-EZ-02 R-EZ-03 R-OT-08 E-7 -->",
+    "new": "two rows against the dashed row below [VERIFY]. <!-- R-EZ-01 R-EZ-02 R-EZ-03 R-OT-08 E-7 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "a missed gate instead of a pass. <!-- R-OT-04 R-OT-05 R-DP-09 R-VX-11 -->",
+    "new": "a missed gate instead of a pass [VERIFY]. <!-- R-OT-04 R-OT-05 R-DP-09 R-VX-11 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "to 75.5 beside a 59.6 fresh start. <!-- R-OT-04 -->",
+    "new": "to 75.5 beside a 59.6 fresh start [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "budgets and counters file-drawer bias [A-21] [@rosenthal1979]. <!-- R-OT-06 -->",
+    "new": "budgets and counters file-drawer bias [A-21] [@rosenthal1979] [VERIFY]. <!-- R-OT-06 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "a missed-gate release, as happened in `JSR`. <!-- R-VX-11 -->",
+    "new": "a missed-gate release, as happened in `JSR` [VERIFY]. <!-- R-VX-11 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "per tested tool unknown and never zero. <!-- R-OT-04 -->",
+    "new": "per tested tool unknown and never zero [VERIFY]. <!-- R-OT-04 -->"
+  },
+  {
+    "chapter": 16,
+    "old": "weight-search manuscripts keep speed apart from utility. <!-- R-OT-04 R-OT-05 R-OT-06 R-OT-07 R-DP-09 R-VX-11 R-EZ-01 R-EZ-03 -->",
+    "new": "weight-search manuscripts keep speed apart from utility [VERIFY]. <!-- R-OT-04 R-OT-05 R-OT-06 R-OT-07 R-DP-09 R-VX-11 R-EZ-01 R-EZ-03 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "incident-driven production rework, separate from security [@dora2026]. <!-- X-21 L-12 -->",
+    "new": "incident-driven production rework, separate from security [@dora2026] [VERIFY]. <!-- X-21 L-12 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "technical controls), and L4 (two-party review) [@slsa-v1-2]. <!-- X-21 -->",
+    "new": "technical controls), and L4 (two-party review) [@slsa-v1-2] [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "here, and explicit signing adds key-rotation work. <!-- X-21 -->",
+    "new": "here, and explicit signing adds key-rotation work [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "v1.2 Source Track L4 two-party review [@slsa-v1-2]. <!-- X-21 -->",
+    "new": "v1.2 Source Track L4 two-party review [@slsa-v1-2] [VERIFY]. <!-- X-21 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "[@slsa-v1-2], and Jeryu's checksum-and-`cosign` release check [@jeryu-readme]. <!-- L-Ch19-5 X-21 R-JY-16 -->",
+    "new": "[@slsa-v1-2], and Jeryu's checksum-and-`cosign` release check [@jeryu-readme] [VERIFY]. <!-- L-Ch19-5 X-21 R-JY-16 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "WIPO's trade secrets guide (`WIPO/PUB/2008`, 2024) [@wipo-trade-secrets]. <!-- X-22 -->",
+    "new": "WIPO's trade secrets guide (`WIPO/PUB/2008`, 2024) [@wipo-trade-secrets] [VERIFY]. <!-- X-22 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "Creativity Machine copyright work) intact [@thaler2026-cert-denied] [COUNSEL]. <!-- X-22 -->",
+    "new": "Creativity Machine copyright work) intact [@thaler2026-cert-denied] [COUNSEL] [VERIFY]. <!-- X-22 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "remain gated on qualified counsel [@usco2025-copyrightability] [COUNSEL]. <!-- X-22 GAP-16 -->",
+    "new": "remain gated on qualified counsel [@usco2025-copyrightability] [COUNSEL] [VERIFY]. <!-- X-22 GAP-16 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "States, United Kingdom, and European Union (B-07). <!-- GAP-16 X-22 B-07 -->",
+    "new": "States, United Kingdom, and European Union (B-07) [VERIFY]. <!-- GAP-16 X-22 B-07 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "[@slsa-v1-2]: Build and Source Track provenance requirements. <!-- X-21 -->",
+    "new": "[@slsa-v1-2]: Build and Source Track provenance requirements [VERIFY]. <!-- X-21 -->"
+  }
+]

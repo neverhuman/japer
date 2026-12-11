@@ -1,0 +1,284 @@
+--- a/last-commit/build-src/book.latex
++++ b/last-commit/build-src/book.latex
+@@ -40,6 +40,7 @@
+ % ---------------------------------------------------------------- headings
+ \setsecnumdepth{chapter}
+ \settocdepth{section}
++\setpnumwidth{2em}
+ \setsecheadstyle{\sffamily\bfseries\Large\raggedright}
+ \setbeforesecskip{-1.7\onelineskip plus -0.5\onelineskip minus -0.2\onelineskip}
+ \setaftersecskip{0.65\onelineskip plus 0.1\onelineskip}
+@@ -94,10 +95,14 @@
+ \renewcommand{\footnoterule}{\kern -3pt{\color{gray2}\hrule width 0.85in height 0.4pt}\kern 2.6pt}
+ 
+ % ---------------------------------------------------------------- figures, tables, captions
+-\usepackage{graphicx}
++\usepackage{graphicx,float}
+ \makeatletter
+ \def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+ \def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
++% A local maximum for unusually tall exhibits. Keep graphicx's width limit and aspect ratio.
++\newcommand{\lcreservefigurecaption}[1]{%
++  \def\maxheight{\ifdim\Gin@nat@height>\dimexpr\textheight-#1\relax
++    \dimexpr\textheight-#1\relax\else\Gin@nat@height\fi}}
+ \def\fps@figure{htbp}
+ \makeatother
+ \setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+@@ -121,6 +126,8 @@
+ 
+ % ---------------------------------------------------------------- boxes
+ \usepackage[most]{tcolorbox}
++% A box starts on the next page unless about seven lines of it fit here, so no box opens at a page foot.
++\usepackage{needspace}
+ \tcbset{
+   lcbase/.style={enhanced, breakable, sharp corners, boxrule=0pt, frame hidden, colback=boxbg,
+     left=10pt, right=10pt, top=7pt, bottom=8pt, before skip=12pt plus 2pt, after skip=12pt plus 2pt,
+@@ -133,13 +140,13 @@
+   before upper={{\spacedsans\scriptsize\bfseries\color{accent}\MakeUppercase{#1}}\par\vspace{0.15em}}}
+ 
+ % ---------------------------------------------------------------- tokens and traces
+-\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}[#1]}}
++\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}}}
+ % A spine term at its first definition in a chapter: italic in the text, and an index entry.
+ \newcommand{\lcdef}[1]{\emph{#1}\index{#1}}
+ 
+ % ---------------------------------------------------------------- links
+ \usepackage{imakeidx}
+-\makeindex
++\makeindex[intoc]
+ \usepackage[hidelinks]{hyperref}
+ \usepackage{bookmark}
+ \hypersetup{pdftitle={$pagetitle$}, pdfauthor={$author$}, pdfsubject={$subtitle$}}
+@@ -160,6 +167,7 @@
+ $header-includes$
+ $endfor$
+ 
++\setlength{\emergencystretch}{3em}
+ \begin{document}
+ \frontmatter
+ \begin{titlingpage}
+--- a/last-commit/build-src/filters/book.lua
++++ b/last-commit/build-src/filters/book.lua
+@@ -36,14 +36,30 @@
+   return (s:gsub("\\", "\\textbackslash{}"):gsub("([#$%%&_{}])", "\\%1"):gsub("~", "\\textasciitilde{}"):gsub("%^", "\\textasciicircum{}"))
+ end
+ 
++-- Index comments contain literal subjects. Quote makeindex's level, sort, page
++-- formatting and escape characters before writing the term to the .idx file.
++local function index_term(s)
++  return latex_escape(s):gsub('(["!@|])', '"%1')
++end
++
+ local function html_escape(s)
+   return (s:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"):gsub('"', "&quot;"))
+ end
+ 
++-- A token prints as it was typed. The reader's smart extension has already curled its quotes and joined its
++-- dots and dashes, so they go back to the source's ASCII here, and LaTeX prints them straight (the token font's
++-- TeX ligatures would curl a plain ' again). The mark on the page is then the mark in the source, which
++-- tools/check_rendered.py compares token for token.
++local function as_typed(s)
++  return (s:gsub("\u{2019}", "'"):gsub("\u{2018}", "'"):gsub("\u{201C}", '"'):gsub("\u{201D}", '"')
++           :gsub("\u{2026}", "..."):gsub("\u{2014}", "---"):gsub("\u{2013}", "--"))
++end
++
+ local function token_inline(tok)
+-  local inner = tok:sub(2, -2)
+-  if FORMAT_LATEX then
+-    return pandoc.RawInline("latex", "\\lctoken{" .. latex_escape(inner) .. "}")
++  local inner = as_typed(tok:sub(2, -2))
++  if FORMAT_LATEX then
++    local tex = latex_escape(inner):gsub("'", "\\textquotesingle{}"):gsub('"', "\\textquotedbl{}"):gsub("%-%-%-", "-{}-{}-"):gsub("%-%-", "-{}-")
++    return pandoc.RawInline("latex", "\\lctoken{" .. tex .. "}")
+   end
+   return pandoc.RawInline("html", '<span class="token" title="Open item for the author or a later wave">[' .. html_escape(inner) .. "]</span>")
+ end
+@@ -79,7 +95,10 @@
+       i = i + 2
+     elseif el.t == "Str" and el.text:sub(1, 1) == "[" then
+       local buf, j, found = "", i, nil
+-      while j <= #inlines and j < i + 12 do
++      -- Up to 40 inlines, about 20 words: an AUTHOR token may carry a short question
++      -- ("[AUTHOR: was it ever presented as acceptance]" is 13). The run still stops at
++      -- the first ']' and at any element that is not a word or a space.
++      while j <= #inlines and j < i + 40 do
+         local e = inlines[j]
+         if e.t == "Str" then buf = buf .. e.text
+         elseif e.t == "Space" then buf = buf .. " "
+@@ -130,7 +149,7 @@
+     if FORMAT_LATEX then
+       local out = {}
+       for term in idx:gmatch("[^;]+") do
+-        out[#out + 1] = "\\index{" .. latex_escape(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
++        out[#out + 1] = "\\index{" .. index_term(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
+       end
+       return pandoc.RawInline("latex", table.concat(out))
+     end
+@@ -170,10 +189,10 @@
+   if FORMAT_LATEX then
+     local open, close
+     if spec.kind == "thesis" then
+-      open = "\\begin{lcthesis}{" .. latex_escape(title) .. "}"
++      open = "\\needspace{7\\baselineskip}\\begin{lcthesis}{" .. latex_escape(title) .. "}"
+       close = "\\end{lcthesis}"
+     else
+-      open = "\\begin{lcbox}{" .. spec.color .. "}{" .. latex_escape(title) .. "}"
++      open = "\\needspace{7\\baselineskip}\\begin{lcbox}{" .. spec.color .. "}{" .. latex_escape(title) .. "}"
+       close = "\\end{lcbox}"
+     end
+     local out = pandoc.List({ pandoc.RawBlock("latex", open) })
+@@ -199,6 +218,19 @@
+   return inlines
+ end
+ 
++-- These portrait exhibits need space for two caption lines at the ordinary trim.
++local tall_two_line_figures = {
++  ["fig-5-4"] = true, ["fig-6-3"] = true, ["fig-6-4"] = true, ["fig-7-2"] = true,
++}
++
++-- Reserve caption space for tall exhibits identified in the full ordinary proof.
++local full_book_portraits = {
++  ["fig-8-4"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
++  ["fig-13-6"] = true, ["fig-14-3"] = true, ["fig-16-2"] = true,
++  ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-18-2"] = true,
++  ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-21-3"] = true,
++}
++
+ local function Figure(fig)
+   local caption_blocks = fig.caption.long
+   if caption_blocks and #caption_blocks > 0 and caption_blocks[1].content then
+@@ -220,6 +252,16 @@
+       return img
+     end,
+   })
++  if FORMAT_LATEX and full_book_portraits[fig.identifier] then
++    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{44pt}"))
++  elseif FORMAT_LATEX and tall_two_line_figures[fig.identifier] then
++    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{31pt}"))
++  end
++  -- This diagnosis grid must follow its callout and avoid stacking above the thesis box.
++  if FORMAT_LATEX and fig.identifier == "fig-4-3" then
++    return {pandoc.RawBlock("latex", "\\begingroup\\floatplacement{figure}{H}"),
++            fig, pandoc.RawBlock("latex", "\\endgroup")}
++  end
+   return fig
+ end
+ 
+@@ -238,7 +280,7 @@
+ local function CodeBlock(cb)
+   if FORMAT_LATEX then
+     return pandoc.RawBlock("latex",
+-      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.6pt,rulecolor=\\color{gray2},framesep=0.8em]\n"
++      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.8bp,rulecolor=\\color{gray2},framesep=0.8em]\n"
+       .. cb.text .. "\n\\end{Verbatim}")
+   end
+   return nil
+@@ -279,8 +321,12 @@
+   return nil
+ end
+ 
++-- Inlines runs in a pass of its own, before RawInline and RawBlock, so it sees every comment still in place:
++-- the token loop stops at any element that is not a word or a space, so a comment of any kind (a trace, an
++-- index tag or an editor's note) ends an author token on screen and in print alike, as words() counts it.
+ return {
+   { Meta = Meta },
+-  { Inlines = Inlines, RawInline = RawInline, RawBlock = RawBlock },
++  { Inlines = Inlines },
++  { RawInline = RawInline, RawBlock = RawBlock },
+   { BlockQuote = BlockQuote, Figure = Figure, Table = Table, CodeBlock = CodeBlock, Header = Header },
+ }
+--- a/last-commit/tools/build_book.py
++++ b/last-commit/tools/build_book.py
+@@ -25,6 +25,8 @@
+ 
+ from manuscript_lib import ROOT, assemble_text, atom_paths, load_chapter, split_front_matter  # noqa: E402
+ 
++from reader_matter import reader_matter  # noqa: E402
++
+ BUILD = ROOT / "build"
+ SRC = ROOT / "build-src"
+ CSL = SRC / "csl" / "chicago-notes-bibliography-access-dates.csl"
+@@ -37,11 +39,13 @@
+     return subprocess.run(cmd, cwd=cwd, text=True, capture_output=True)
+ 
+ 
+-def joined_markdown(name: str, chapters: list[int]) -> Path:
++def joined_markdown(name: str, chapters: list[int], include_matter: bool = False) -> Path:
+     parts = []
+     front = SRC / "front" / f"{name}.md"
+     if front.exists():
+         parts.append(front.read_text().strip())
++    before, after = reader_matter(ROOT) if include_matter else ([], [])
++    parts.extend(before)
+     for n in chapters:
+         ch = load_chapter(n)
+         if not atom_paths(ch):
+@@ -59,6 +63,7 @@
+         _, body = split_front_matter(text)
+         body = re.sub(r"^<!-- Generated by tools/assemble\.py.*?-->\n", "", body.lstrip(), flags=re.M)
+         parts.append(body.strip())
++    parts.extend(after)
+     BUILD.mkdir(exist_ok=True)
+     out = BUILD / f"{name}.md"
+     out.write_text("\n\n".join(parts) + "\n")
+@@ -96,9 +101,12 @@
+         raise SystemExit("latexmk failed")
+     undefined = sorted(set(re.findall(r"(?:Reference|Citation) `([^']+)' on page \d+ undefined", log)))
+     overfull = len(re.findall(r"^Overfull \\hbox", log, re.M))
++    overfull_vboxes = len(re.findall(r"^Overfull \\vbox", log, re.M))
++    oversized_floats = len(re.findall(r"^LaTeX Warning: Float too large for page", log, re.M))
+     pages = re.search(r"Output written on .*?\((\d+) pages", log)
+     return {"pdf": str((BUILD / f"{name}.pdf").relative_to(ROOT)), "pages": int(pages.group(1)) if pages else None,
+-            "undefined_references": undefined, "overfull_hboxes": overfull, "pandoc_warnings": warnings}
++            "undefined_references": undefined, "overfull_hboxes": overfull,
++            "overfull_vboxes": overfull_vboxes, "oversized_floats": oversized_floats, "pandoc_warnings": warnings}
+ 
+ 
+ def build_html(name: str, md: Path) -> dict:
+@@ -129,6 +137,7 @@
+     ap.add_argument("--chapters", default="2,10")
+     ap.add_argument("--formats", default="pdf,html")
+     ap.add_argument("--skip-figures", action="store_true")
++    ap.add_argument("--reader-matter", action="store_true", help="Include the preface, appendices, glossary and colophon")
+     args = ap.parse_args()
+     chapters = [int(x) for x in args.chapters.split(",") if x.strip()]
+     if not args.skip_figures:
+@@ -137,7 +146,7 @@
+         if r.returncode:
+             print(r.stderr)
+             raise SystemExit("figure build failed")
+-    md = joined_markdown(args.name, chapters)
++    md = joined_markdown(args.name, chapters, args.reader_matter)
+     report = {}
+     if "pdf" in args.formats:
+         if not shutil.which("latexmk"):
+@@ -147,7 +156,7 @@
+         report.update(build_html(args.name, md))
+     for k, v in report.items():
+         print(f"{k}: {v}")
+-    return 1 if report.get("undefined_references") else 0
++    return int(bool(report.get("undefined_references") or report.get("overfull_vboxes") or report.get("oversized_floats")))
+ 
+ 
+ if __name__ == "__main__":
+--- a/last-commit/Makefile
++++ b/last-commit/Makefile
+@@ -46,3 +46,8 @@
+ clean:
+ 	cd build && latexmk -C -jobname=$(NAME) $(NAME).tex 2>/dev/null || true
+ 	rm -f build/$(NAME).md build/$(NAME).tex
++
++.PHONY: paperback
++paperback:
++	$(PY) tools/build_book.py --name $(NAME) --chapters $(CHAPTERS) --formats pdf --skip-figures $(if $(filter 1,$(MATTER)),--reader-matter)
++	$(PY) tools/kdp_proof.py build/$(NAME).tex build/$(NAME)-kdp
+--- a/last-commit/AGENTS.md
++++ b/last-commit/AGENTS.md
+@@ -19,3 +19,7 @@
+ Identify the reviewed commit, command or source passage, observed result, remaining issue and next owner. Get the UTC time from the clock. Distinguish counting briefs, drafting prose, assembling a chapter and receiving human approval. When a correction changes what may be printed, follow it from the ledger through the section, generated pack, prose and affected figure or note. Check each existing output at the consuming revision. Name the first unbuilt output explicitly.
+ 
+ Use the existing fault log, author queue and chapter review for their respective decisions. Keep restricted matches out of shared diagnostics. Use a path, location and category so the owner can investigate locally. Before calling a PDF or HTML correction closed, inspect the reader-facing output and its accessible text when relevant.
++
++## Paperback handoff
++
++Before drafting chapters or drawing figures, read [the paperback guide](docs/17-kdp-paperback.md). Build the current chapter selection from committed figure assets. The verified sample for this branch uses `make CHAPTERS=1,21 NAME=author-sample paperback`. At handoff record the revision, chapter selection, proof path, physical page count, print checks and remaining visual issues. Rebuild any changed figure before proofing.

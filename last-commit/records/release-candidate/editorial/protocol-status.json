@@ -1,0 +1,187 @@
+[
+  {
+    "chapter": 6,
+    "old": "and E-3, the experiment that would look for one, has not been run",
+    "new": "and the three-layout pilot leaves production impact and maintenance cost open"
+  },
+  {
+    "chapter": 6,
+    "old": "because the experiment that could overturn it has not run",
+    "new": "because the pilot covers one task set and three layouts"
+  },
+  {
+    "chapter": 6,
+    "old": "It has not been run. <!-- E-3 B-05 -->",
+    "new": "The pilot reported in Appendix C leaves the full comparison open. <!-- E-3 B-05 -->"
+  },
+  {
+    "chapter": 6,
+    "old": "E-3 has not been run, and a null prints when it arrives",
+    "new": "The full conformance and language-count comparison remains open"
+  },
+  {
+    "chapter": 8,
+    "old": "while experiment E-2 stays unrun and matched-spend evidence remains absent",
+    "new": "while the matched-spend comparison remains open"
+  },
+  {
+    "chapter": 8,
+    "old": "This book's planner-by-worker comparison has not run",
+    "new": "Appendix C records the limits of the planner-by-worker comparison"
+  },
+  {
+    "chapter": 8,
+    "old": "remains unmeasured until experiment E-2 runs under blocker B-04",
+    "new": "requires a budget-matched E-2 comparison under blocker B-04"
+  },
+  {
+    "chapter": 15,
+    "old": "because the paired protocol E-7 remains unrun",
+    "new": "because the E-7 field comparison remains open"
+  },
+  {
+    "chapter": 15,
+    "old": "the paired comparison E-7 still awaits execution",
+    "new": "the full E-7 comparison still awaits an independent human benchmark"
+  },
+  {
+    "chapter": 15,
+    "old": "no comparison has been read for this book, and E-7 has not been run",
+    "new": "the fixture comparisons in Appendix C leave that empirical question open"
+  },
+  {
+    "chapter": 16,
+    "old": "E-7 unrun, A-08",
+    "new": "Full E-7 comparison open, A-08"
+  },
+  {
+    "chapter": 16,
+    "old": "closed by unrun Experiment E-7",
+    "new": "closed by the full E-7 comparison"
+  },
+  {
+    "chapter": 20,
+    "old": "Experiment E-9 remains an unrun protocol awaiting execution and three-jurisdiction counsel review",
+    "new": "The W-17 fixture in Appendix C leaves the field drill and three-jurisdiction counsel review open"
+  },
+  {
+    "chapter": 6,
+    "old": "Only the 4 owner hours draw on human attention, the denominator of leverage, making that line the bottleneck to watch.",
+    "new": "Only the 4 owner hours draw on human attention. <!-- illustrative --> Compare them with the time owners have available before calling review the bottleneck."
+  },
+  {
+    "chapter": 6,
+    "old": "Failed attempts in the second language sit outside this sum until E-3 runs.",
+    "new": "This example excludes the cost of failed attempts in the second language."
+  },
+  {
+    "chapter": 8,
+    "old": "Design of experiment E-2: two planner tiers crossed with two worker tiers plus a single-agent baseline arm.",
+    "new": "The E-2 design before data collection, with two planner tiers crossed with two worker tiers and a single-agent baseline. Appendix C records what could be scored."
+  },
+  {
+    "chapter": 8,
+    "old": "Experimental flow diagram stamped protocol only and not run.",
+    "new": "Historical flow diagram stamped protocol only and not run when drawn. Appendix C gives the subsequent pilot status."
+  },
+  {
+    "chapter": 8,
+    "old": "Whether frontier planners earn their price awaits E-2 in Figure 8-6",
+    "new": "Figure 8-6 identifies the matched-spend comparison needed to judge whether frontier planners earn their price"
+  },
+  {
+    "chapter": 12,
+    "old": "Two unrun experiments test T-05 directly.",
+    "new": "The local restore and simulated queue trials leave two production comparisons open."
+  },
+  {
+    "chapter": 12,
+    "old": "runs required checks against the exact current main-branch head",
+    "new": "runs the required checks on the candidate applied to the current main-branch head"
+  },
+  {
+    "chapter": 12,
+    "old": "If 1 of 20 changes fails (`p = 0.05`), an eight-change batch fails 33.7% of the time (about 34 of 100 batches).",
+    "new": "If each change fails independently with probability 0.05, an eight-change batch passes with probability 0.95 raised to the eighth power. <!-- illustrative --> Its chance of failure is about 33.7%, roughly 34 of 100 batches."
+  },
+  {
+    "chapter": 15,
+    "old": "06:00 Eastern time (10:00 UTC)",
+    "new": "06:00 New York time (10:00 UTC during the daylight-time nights in this example)"
+  },
+  {
+    "chapter": 16,
+    "old": "before 10:00 UTC (06:00 America/New_York)",
+    "new": "before the 06:00 America/New_York deadline (10:00 UTC on these daylight-time nights)"
+  },
+  {
+    "chapter": 16,
+    "old": "Screen-qualified candidate awaiting standard release gating, stopping short of production test.",
+    "new": "The candidate passed the integration gate. Its fourteen-night live observation is still pending."
+  },
+  {
+    "chapter": 17,
+    "old": "When distribution shift forces a 400-unit retraining pass at task 1,500, cumulative break-even climbs to 1,400 tasks.",
+    "new": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. A 400-unit retraining pass leaves 100 units of savings. The paths first broke even at task 1,000."
+  },
+  {
+    "chapter": 20,
+    "old": "No drill has executed yet for this book.",
+    "new": "The constructed W-17 lab exercised a withdrawal. A production drill with a field system and a rights review remains open."
+  },
+  {
+    "chapter": 21,
+    "old": "GAP-20 (this book has run zero regeneration drills so far)",
+    "new": "GAP-20 (the W-17 lab exercised withdrawal and regeneration, while the field drill remains open)"
+  },
+  {
+    "chapter": 21,
+    "old": "Missing cells remain blank of zeros, and this sheet populates once measured tier costs and E-1 results arrive",
+    "new": "Leave the cells blank until the same cohort has verified costs and accepted outcomes after incident attribution"
+  },
+  {
+    "chapter": 20,
+    "old": "Maintained generator (-20.0 setup to 80.0, +10% gross yearly or 10 of 100 from 100.0, minus 15.0 upkeep):",
+    "new": "Maintained generator (year zero deducts 20 for setup. In years one through three, grow the original gross 100 by 10% each year and deduct 15 for that year’s upkeep):"
+  },
+  {
+    "chapter": 20,
+    "old": "Crossovers hit 0.44 years (high drift) and 1.00 year (low drift).",
+    "new": "Linear interpolation between the plotted annual values puts the high-drift crossover at 0.44 years. The low-drift paths meet at year one."
+  },
+  {
+    "chapter": 20,
+    "old": "This book reports no completed regeneration drill.",
+    "new": "The W-17 fixture tests engineering behavior. A second-team field drill on a shipped capability and its rights remains open."
+  },
+  {
+    "chapter": 17,
+    "old": "Recorded rows cover the author's manuscripts only.",
+    "new": "The manuscript rows describe the author’s two pilots. Appendix C separately reports tests on committed programs from the constructed benchmark, including a defect in its best-of-four selector."
+  },
+  {
+    "chapter": 16,
+    "old": "contrasted with the unrun single-artifact protocol E-7",
+    "new": "contrasted with the original single-artifact protocol E-7"
+  },
+  {
+    "chapter": 8,
+    "old": "Figure 8-6 identifies the matched-spend comparison needed to judge whether frontier planners earn their price",
+    "new": "The archived pilot contains usable parent answers and a defective test-count field. Appendix C scores the actual submissions. Figure 8-6 shows the matched-spend design needed to judge whether frontier planners earn their price"
+  },
+  {
+    "chapter": 20,
+    "old": "Appendix C records what the exercise established.",
+    "new": "A third builder received only nine permitted inputs and produced a new five-module candidate. It passed the sealed v2 dispatch check. Three of 23 checks failed on the reporting of denied spoken actions or its aggregate result, so the evaluator issued a failing receipt. Keep the candidate on hold. Appendix C gives the separate outcomes."
+  },
+  {
+    "chapter": 17,
+    "old": "Appendix C separately reports tests on committed programs from the constructed benchmark, including a defect in its best-of-four selector.",
+    "new": "On twelve benchmark families per arm, 12 single emissions, 0 catalog retrievals, 12 best-of-four selections and 11 iterative submissions passed delivery, novelty and utility together. <!-- E-7 --> Appendix C describes the selector defect and the outstanding human comparison."
+  },
+  {
+    "chapter": 8,
+    "old": "The archived pilot contains usable parent answers and a defective test-count field. Appendix C scores the actual submissions.",
+    "new": "An early partial run had a defective test-count field. <!-- E-2 --> In a separate complete run, ten of twelve parents passed with a frontier planner and mid-tier worker, against nine with a single mid-tier agent. <!-- E-2 --> The paired interval included zero. Appendix C gives all five arms and the spending limit. <!-- E-2 -->"
+  }
+]

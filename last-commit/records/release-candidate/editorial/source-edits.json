@@ -1,0 +1,87 @@
+[
+  {
+    "chapter": 1,
+    "old": "On February 2, 2025, Andrej Karpathy popularized *vibe coding* for exploratory prompting checked informally [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->",
+    "new": "A post attributed to Andrej Karpathy on February 2, 2025 used *vibe coding* to describe exploratory prompting with informal checks [@karpathy2025-vibecoding] [VERIFY]. <!-- L-68b -->"
+  },
+  {
+    "chapter": 1,
+    "old": "In February 1957, John Backus and twelve coauthors presented FORTRAN, the first widely adopted optimizing compiler, distinct from the first compiler ever built [@backus1957]. <!-- L-68f -->",
+    "new": "In February 1957, John Backus and twelve coauthors presented the FORTRAN automatic coding system and described how its compiler optimized the resulting program [@backus1957]. <!-- L-68f -->"
+  },
+  {
+    "chapter": 9,
+    "old": "Our ledger records zero success counts for it. <!-- L-64 --> <!-- index: computer use -->",
+    "new": "For each screen-driven attempt, log the requested outcome and whether the session reached it. <!-- spine --> <!-- index: computer use -->"
+  },
+  {
+    "chapter": 11,
+    "old": "In Section VIII (Limitations), they caution that several secondary outcomes rest on participant responses instead of hard evidence, studying human authors alone [@bacchelli2013, 712]. <!-- L-75 -->",
+    "new": "In Section VIII (Limitations), they caution that several secondary outcomes of the human reviews at Microsoft rest on participant responses [@bacchelli2013, sec. VIII]. <!-- L-75 -->"
+  },
+  {
+    "chapter": 11,
+    "old": "They rejected that hypothesis, finding that separate versions failed together far more often than an independence model predicts because subtle specification edge cases mislead different builders alike [@knight1986, 96]. <!-- L-76 -->",
+    "new": "They rejected that hypothesis after separate versions failed together far more often than an independence model predicts [@knight1986, 96]. <!-- L-76 -->"
+  },
+  {
+    "chapter": 12,
+    "old": "Conflict-graph speculation, studied at Uber in 2019 for SubmitQueue before coding agents existed, partitions predicted conflicts [@ananthanarayanan2019]. <!-- L-81 -->",
+    "new": "Uber’s 2019 SubmitQueue paper describes conflict-graph speculation that partitions changes by predicted conflicts [@ananthanarayanan2019]. <!-- L-81 -->"
+  },
+  {
+    "chapter": 12,
+    "old": "Stage schema changes across compatible releases by adding the new structure first, migrating and verifying rows, and dropping the old structure only after retiring rollback [@humble2010, 331]. <!-- L-82 -->",
+    "new": "Humble and Farley cover database rollback [@humble2010, 331]. <!-- L-82 --> For this migration, add the new structure first, migrate and verify the rows, then retire the rollback path before dropping the old structure. <!-- illustrative -->"
+  },
+  {
+    "chapter": 12,
+    "old": "The contract links to source revision, merge witness, and pinned auditor, build outputs connect artifact and configuration hashes, and activation emits one deployed release digest tied to individual runs [@humble2010, 114]. <!-- L-82 -->",
+    "new": "Following Humble and Farley’s build-once rule [@humble2010, 114], our release record links the source revision, merge witness and auditor to the artifact and configuration hashes, then records the digest activated for each run. <!-- L-82 -->"
+  },
+  {
+    "chapter": 17,
+    "old": "In 1976, John Rice formalized *algorithm selection* across four spaces `(P, F, A, Y)`, mapping instances `x` in `P` through features `F` and performance map `p: A x P -> Y` onto an existing algorithm set `A` [@rice1976]. <!-- L-63c -->",
+    "new": "In 1976, John Rice formalized *algorithm selection* across problem, feature, algorithm and performance-measure spaces `(P, F, A, Y)`, with the performance map `p` taking an algorithm and a problem instance to a measure in `Y` [@rice1976] [VERIFY]. <!-- L-63c -->"
+  },
+  {
+    "chapter": 17,
+    "old": "Because algorithm selection handles structured families well through catalog choice [@rice1976], a retrieval arm checks for hidden lookup, while three stronger arms reintroduce escalating run-time search feedback as summarized in Table 17-1. <!-- L-63c E-7 B-10 -->",
+    "new": "Algorithm selection chooses among existing algorithms [@rice1976]. <!-- L-63c --> The retrieval arm checks for catalog lookup, while Table 17-1 compares the feedback available to each arm. <!-- E-7 B-10 -->"
+  },
+  {
+    "chapter": 17,
+    "old": "TabPFN uses a 50/50 structural causal (SCM) and Bayesian neural (BNN) prior to emit in-context predictions for up to 1,000 rows, 100 purely numeric complete features, and 10 classes [@hollmann2023]. <!-- L-63b -->",
+    "new": "TabPFN used an equal mixture of structural causal and Bayesian neural priors, and its main evaluation covered up to 1,000 training points, 100 complete numerical features and ten classes [@hollmann2023]. <!-- L-63b -->"
+  },
+  {
+    "chapter": 17,
+    "old": "Ha, Dai, and Le coined *hypernetworks* using a smaller net to emit weights for a larger one, following earlier fast-weight work [@ha2017]. <!-- L-63d -->",
+    "new": "Ha, Dai, and Le called their weight-generating networks *hypernetworks*, using a smaller network to emit weights for a larger one and building on earlier fast-weight work [@ha2017]. <!-- L-63d -->"
+  },
+  {
+    "chapter": 19,
+    "old": "Capability tokens narrow that exposure, yet as Hardy warned, they still allow misuse of any action the deputy holds valid permission to run [@hardy1988]. <!-- L-Ch19-1 -->",
+    "new": "For the agent in this example, a grant limits the actions it can take, but an allowed action can still be the wrong one. <!-- illustrative -->"
+  },
+  {
+    "chapter": 19,
+    "old": "In 1973, Butler Lampson showed confined programs leak confidential data over legitimate, storage, or covert channels [@lampson1973]. <!-- L-Ch19-2 -->",
+    "new": "In 1973, Butler Lampson distinguished legitimate, storage and covert channels through which information can escape confinement [@lampson1973]. <!-- L-Ch19-2 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "Its host runbook marks host releases unsigned, leaving full `in-toto` unclaimed [@jeryu-release-scripts]. <!-- R-JY-16 L-Ch19-5 -->",
+    "new": "The host release runbook calls its own releases unsigned [@jeryu-release-scripts]. <!-- R-JY-15 --> The installer checks a published release signature on a separate path. <!-- R-JY-16 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "Building on accounting controls in 1987, David Clark and David Wilson anchored commercial integrity in well-formed transactions checked by Integrity Verification Procedures (`IVPs`) across distinct roles [@clark1987]. <!-- L-Ch19-6 -->",
+    "new": "Drawing on accounting controls in 1987, David Clark and David Wilson distinguished well-formed transactions, Integrity Verification Procedures (`IVPs`) and separation of duties in commercial systems [@clark1987]. <!-- L-Ch19-6 -->"
+  },
+  {
+    "chapter": 19,
+    "old": "Listing a name stripped of knowledge, power, or time creates *nominal accountability*{.def}, turning a reviewer into a post-incident scapegoat instead of a live control [@nissenbaum1996]. <!-- L-Ch19-7 -->",
+    "new": "Nissenbaum identifies the computer as scapegoat among the barriers to accountability [@nissenbaum1996]. <!-- L-Ch19-7 --> In this chapter, *nominal accountability*{.def} means naming a reviewer who lacks the knowledge, authority or time to intervene. <!-- spine -->"
+  }
+]

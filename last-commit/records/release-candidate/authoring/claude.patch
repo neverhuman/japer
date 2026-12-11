@@ -1,0 +1,324 @@
+--- a/last-commit/build-src/book.latex
++++ b/last-commit/build-src/book.latex
+@@ -40,6 +40,7 @@
+ % ---------------------------------------------------------------- headings
+ \setsecnumdepth{chapter}
+ \settocdepth{section}
++\setpnumwidth{2em}
+ \setsecheadstyle{\sffamily\bfseries\Large\raggedright}
+ \setbeforesecskip{-1.7\onelineskip plus -0.5\onelineskip minus -0.2\onelineskip}
+ \setaftersecskip{0.65\onelineskip plus 0.1\onelineskip}
+@@ -94,10 +95,14 @@
+ \renewcommand{\footnoterule}{\kern -3pt{\color{gray2}\hrule width 0.85in height 0.4pt}\kern 2.6pt}
+ 
+ % ---------------------------------------------------------------- figures, tables, captions
+-\usepackage{graphicx}
++\usepackage{graphicx,float}
+ \makeatletter
+ \def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+ \def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
++% A local maximum for unusually tall exhibits. Keep graphicx's width limit and aspect ratio.
++\newcommand{\lcreservefigurecaption}[1]{%
++  \def\maxheight{\ifdim\Gin@nat@height>\dimexpr\textheight-#1\relax
++    \dimexpr\textheight-#1\relax\else\Gin@nat@height\fi}}
+ \def\fps@figure{htbp}
+ \makeatother
+ \setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+@@ -135,13 +140,13 @@
+   before upper={{\spacedsans\scriptsize\bfseries\color{accent}\MakeUppercase{#1}}\par\vspace{0.15em}}}
+ 
+ % ---------------------------------------------------------------- tokens and traces
+-\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}[#1]}}
++\newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}}}
+ % A spine term at its first definition in a chapter: italic in the text, and an index entry.
+ \newcommand{\lcdef}[1]{\emph{#1}\index{#1}}
+ 
+ % ---------------------------------------------------------------- links
+ \usepackage{imakeidx}
+-\makeindex
++\makeindex[intoc]
+ \usepackage[hidelinks]{hyperref}
+ \usepackage{bookmark}
+ \hypersetup{pdftitle={$pagetitle$}, pdfauthor={$author$}, pdfsubject={$subtitle$}}
+@@ -162,6 +167,7 @@
+ $header-includes$
+ $endfor$
+ 
++\setlength{\emergencystretch}{3em}
+ \begin{document}
+ \frontmatter
+ \begin{titlingpage}
+--- a/last-commit/build-src/filters/book.lua
++++ b/last-commit/build-src/filters/book.lua
+@@ -34,6 +34,12 @@
+ 
+ local function latex_escape(s)
+   return (s:gsub("\\", "\\textbackslash{}"):gsub("([#$%%&_{}])", "\\%1"):gsub("~", "\\textasciitilde{}"):gsub("%^", "\\textasciicircum{}"))
++end
++
++-- Index comments contain literal subjects. Quote makeindex's level, sort, page
++-- formatting and escape characters before writing the term to the .idx file.
++local function index_term(s)
++  return latex_escape(s):gsub('(["!@|])', '"%1')
+ end
+ 
+ local function html_escape(s)
+@@ -143,7 +149,7 @@
+     if FORMAT_LATEX then
+       local out = {}
+       for term in idx:gmatch("[^;]+") do
+-        out[#out + 1] = "\\index{" .. latex_escape(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
++        out[#out + 1] = "\\index{" .. index_term(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
+       end
+       return pandoc.RawInline("latex", table.concat(out))
+     end
+@@ -212,6 +218,19 @@
+   return inlines
+ end
+ 
++-- These portrait exhibits need space for two caption lines at the ordinary trim.
++local tall_two_line_figures = {
++  ["fig-5-4"] = true, ["fig-6-3"] = true, ["fig-6-4"] = true, ["fig-7-2"] = true,
++}
++
++-- Reserve caption space for tall exhibits identified in the full ordinary proof.
++local full_book_portraits = {
++  ["fig-8-4"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
++  ["fig-13-6"] = true, ["fig-14-3"] = true, ["fig-16-2"] = true,
++  ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-18-2"] = true,
++  ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-21-3"] = true,
++}
++
+ local function Figure(fig)
+   local caption_blocks = fig.caption.long
+   if caption_blocks and #caption_blocks > 0 and caption_blocks[1].content then
+@@ -233,6 +252,16 @@
+       return img
+     end,
+   })
++  if FORMAT_LATEX and full_book_portraits[fig.identifier] then
++    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{44pt}"))
++  elseif FORMAT_LATEX and tall_two_line_figures[fig.identifier] then
++    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{31pt}"))
++  end
++  -- This diagnosis grid must follow its callout and avoid stacking above the thesis box.
++  if FORMAT_LATEX and fig.identifier == "fig-4-3" then
++    return {pandoc.RawBlock("latex", "\\begingroup\\floatplacement{figure}{H}"),
++            fig, pandoc.RawBlock("latex", "\\endgroup")}
++  end
+   return fig
+ end
+ 
+@@ -251,7 +280,7 @@
+ local function CodeBlock(cb)
+   if FORMAT_LATEX then
+     return pandoc.RawBlock("latex",
+-      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.6pt,rulecolor=\\color{gray2},framesep=0.8em]\n"
++      "\\begin{Verbatim}[fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.8bp,rulecolor=\\color{gray2},framesep=0.8em]\n"
+       .. cb.text .. "\n\\end{Verbatim}")
+   end
+   return nil
+--- a/last-commit/tools/build_book.py
++++ b/last-commit/tools/build_book.py
+@@ -25,6 +25,8 @@
+ 
+ from manuscript_lib import ROOT, assemble_text, atom_paths, load_chapter, split_front_matter  # noqa: E402
+ 
++from reader_matter import reader_matter  # noqa: E402
++
+ BUILD = ROOT / "build"
+ SRC = ROOT / "build-src"
+ CSL = SRC / "csl" / "chicago-notes-bibliography-access-dates.csl"
+@@ -37,11 +39,13 @@
+     return subprocess.run(cmd, cwd=cwd, text=True, capture_output=True)
+ 
+ 
+-def joined_markdown(name: str, chapters: list[int]) -> Path:
++def joined_markdown(name: str, chapters: list[int], include_matter: bool = False) -> Path:
+     parts = []
+     front = SRC / "front" / f"{name}.md"
+     if front.exists():
+         parts.append(front.read_text().strip())
++    before, after = reader_matter(ROOT) if include_matter else ([], [])
++    parts.extend(before)
+     for n in chapters:
+         ch = load_chapter(n)
+         if not atom_paths(ch):
+@@ -59,6 +63,7 @@
+         _, body = split_front_matter(text)
+         body = re.sub(r"^<!-- Generated by tools/assemble\.py.*?-->\n", "", body.lstrip(), flags=re.M)
+         parts.append(body.strip())
++    parts.extend(after)
+     BUILD.mkdir(exist_ok=True)
+     out = BUILD / f"{name}.md"
+     out.write_text("\n\n".join(parts) + "\n")
+@@ -96,9 +101,12 @@
+         raise SystemExit("latexmk failed")
+     undefined = sorted(set(re.findall(r"(?:Reference|Citation) `([^']+)' on page \d+ undefined", log)))
+     overfull = len(re.findall(r"^Overfull \\hbox", log, re.M))
++    overfull_vboxes = len(re.findall(r"^Overfull \\vbox", log, re.M))
++    oversized_floats = len(re.findall(r"^LaTeX Warning: Float too large for page", log, re.M))
+     pages = re.search(r"Output written on .*?\((\d+) pages", log)
+     return {"pdf": str((BUILD / f"{name}.pdf").relative_to(ROOT)), "pages": int(pages.group(1)) if pages else None,
+-            "undefined_references": undefined, "overfull_hboxes": overfull, "pandoc_warnings": warnings}
++            "undefined_references": undefined, "overfull_hboxes": overfull,
++            "overfull_vboxes": overfull_vboxes, "oversized_floats": oversized_floats, "pandoc_warnings": warnings}
+ 
+ 
+ def build_html(name: str, md: Path) -> dict:
+@@ -129,6 +137,7 @@
+     ap.add_argument("--chapters", default="2,10")
+     ap.add_argument("--formats", default="pdf,html")
+     ap.add_argument("--skip-figures", action="store_true")
++    ap.add_argument("--reader-matter", action="store_true", help="Include the preface, appendices, glossary and colophon")
+     args = ap.parse_args()
+     chapters = [int(x) for x in args.chapters.split(",") if x.strip()]
+     if not args.skip_figures:
+@@ -137,7 +146,7 @@
+         if r.returncode:
+             print(r.stderr)
+             raise SystemExit("figure build failed")
+-    md = joined_markdown(args.name, chapters)
++    md = joined_markdown(args.name, chapters, args.reader_matter)
+     report = {}
+     if "pdf" in args.formats:
+         if not shutil.which("latexmk"):
+@@ -147,7 +156,7 @@
+         report.update(build_html(args.name, md))
+     for k, v in report.items():
+         print(f"{k}: {v}")
+-    return 1 if report.get("undefined_references") else 0
++    return int(bool(report.get("undefined_references") or report.get("overfull_vboxes") or report.get("oversized_floats")))
+ 
+ 
+ if __name__ == "__main__":
+--- a/last-commit/Makefile
++++ b/last-commit/Makefile
+@@ -50,3 +50,8 @@
+ clean:
+ 	cd build && latexmk -C -jobname=$(NAME) $(NAME).tex 2>/dev/null || true
+ 	rm -f build/$(NAME).md build/$(NAME).tex
++
++.PHONY: paperback
++paperback:
++	$(PY) tools/build_book.py --name $(NAME) --chapters $(CHAPTERS) --formats pdf --skip-figures $(if $(filter 1,$(MATTER)),--reader-matter)
++	$(PY) tools/kdp_proof.py build/$(NAME).tex build/$(NAME)-kdp
+--- a/last-commit/AGENTS.md
++++ b/last-commit/AGENTS.md
+@@ -19,3 +19,7 @@
+ Identify the reviewed commit, command or source passage, observed result, remaining issue and next owner. Get the UTC time from the clock. Distinguish counting briefs, drafting prose, assembling a chapter and receiving human approval. When a correction changes what may be printed, follow it from the ledger through the section, generated pack, prose and affected figure or note. Check each existing output at the consuming revision. Name the first unbuilt output explicitly.
+ 
+ Use the existing fault log, author queue and chapter review for their respective decisions. Keep restricted matches out of shared diagnostics. Use a path, location and category so the owner can investigate locally. Before calling a PDF or HTML correction closed, inspect the reader-facing output and its accessible text when relevant.
++
++## Paperback handoff
++
++Before drafting chapters or drawing figures, read [the paperback guide](docs/17-kdp-paperback.md). Build the current chapter selection from committed figure assets. The verified sample for this branch uses `make CHAPTERS=2 NAME=author-sample paperback`. At handoff record the revision, chapter selection, proof path, physical page count, print checks and remaining visual issues. Rebuild any changed figure before proofing.
+--- /dev/null
++++ b/last-commit/build-src/front/author-sample.md
+@@ -0,0 +1,93 @@
++# Preface {.unnumbered}
++
++## How This Book Came to Be {#pref-p1}
++
++[AUTHOR: Write this 300-word opening in your own voice. Trace the personal path and engineering work that led you to write this book. Keep all performance multipliers out of this section (reserve 300 words in the preface budget).]
++
++## What This Book Isn't {#pref-p2}
++
++Start with what you won't find in these pages. This book isn't a tutorial for any coding tool, model tier, or commercial product, because tools turn over faster than print cycles. Specific products appear only inside dated boxes when a concrete detail earns its space. It isn't a prompt collection either, so you won't find reusable wording to coax cleaner diffs from a chat window. Nor is it an introduction to coding with agents, because you have already begun.
++
++This book isn't a forecast of job losses or an industry manifesto. It states ambitious technical positions, then binds each one to current evidence and an explicit test. It isn't a product manual for my reference stack, shown in dated boxes as a worked example with gaps beside wins. You can apply every principle here without adopting any piece of that stack.
++
++Finally, this book isn't legal advice, because Chapters 19 and 20 examine unsettled questions of liability and ownership that await counsel review before publication. It isn't finished at print time either, since its Gap Ledger tracks 20 open problems closed by evidence, with updates planned outside the bound book.
++
++## What This Book Is About {#pref-p3}
++
++Code generation became cheap, so typing stopped being the main bottleneck. Specifying outcomes, verifying behavior without line-by-line reading, and answering for releases took its place. Here, *the last commit* marks a shift in authorship, not the end of human responsibility, because a person still commits the organization to every production change.
++
++The discipline follows a six-stage lifecycle: Intent, Planning, Execution, Verification, Integration, and Learning. Intent turns a request into a bounded contract with acceptance checks, and Planning splits that contract into dependency-ordered work orders. Execution runs one worker, or a fleet, inside a constrained harness to return a change and a trace, while Verification applies an independent check to judge the outcome. Integration ships an accepted change with a rehearsed way back, and Learning retains evals, traces, sharper standards, or updated models for later cycles. When a check fails, work loops back to Execution. Impossible objectives return to Intent, and defects discovered after release reopen whichever stage missed them. All six stages sit on one substrate, the canonical codebase, above six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy.
++
++Two theses anchor the argument, and neither prints as settled fact. As an author hypothesis (T-10, a peak and not a job-wide average), a million-fold peak in *leverage* (validated outcomes per hour of human attention, against a baseline) is reachable on searchable, machine-checkable work. The central diagnosis (T-01, another thesis) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound, treats each tenfold step as a model until measured, and charts the subtitle's arc from first agent to autonomous fleet [DECISION: D-26].
++
++One stance governs the book: verification first, meaning autonomy stops where independent checks stop. Two tests filter every chapter. Would an idea hold if every tool changed tomorrow? Can you count a whole job with it on your own team?
++
++## Who Should Read This Book {#pref-p4}
++
++The primary reader is a senior engineer, staff engineer, or platform lead who runs coding agents daily and must now make them work for a team. You have seen an agent finish small tasks cleanly and stall on vague requests or undocumented repository conventions. Team delivery changes the problem, demanding durable contracts, bounded authority, independent checks, and outcome counts that survive review.
++
++The secondary reader is the engineering leader who answers for the result. You decide budgets, release policy, and risk boundaries, and you sign for what reaches users. You may never wire a harness directly, yet you need a defensible standard for judging claims about throughput, cost, and open risk.
++
++Adjacent specialists are served as well. Machine learning engineers can focus on failure modes, evals, and model tuning in Chapters 4, 13, and 14, while researchers studying bounded search and single-shot solvers will use Chapters 15 through 17. Voice and product engineers should open Chapter 18, and security, legal, and finance partners will find accountability, containment, and asset ownership in Chapters 19 and 20.
++
++## Prerequisites {#pref-p5}
++
++This book assumes two prerequisites. First, you have shipped production software and operated what you shipped, so you understand version control, automated builds, code review, staged releases, rollbacks, and the gap between a green suite and a healthy service. The chapters build on those operational habits instead of teaching them.
++
++Second, you have used a coding agent daily for a month. You already know how agents inspect repositories, call tools, propose edits, and sometimes claim completion before meeting the intended goal. You need no background in model training or compiler design, because each chapter introduces the model mechanics required for its decisions.
++
++## What You'll Learn and Be Able to Do {#pref-p6}
++
++Every chapter targets a capability you can apply at work immediately. After reading this book, you'll be able to:
++
++- Define agentic engineering, state the strongest case against it, and assign any workflow failure to its lifecycle stage (Chapters 1 and 2).
++- Count a whole job without hidden labor, measure leverage against a baseline, and pinpoint the bottleneck blocking your next rung (Chapter 3).
++- Predict how model tiers fail inside real repositories and review an agentic architecture against 12 durable principles (Chapters 4 and 5).
++- Measure accidental variety in a codebase, enforce standards for locating owners and checks, and bring legacy code along safely (Chapter 6).
++- Convert an informal request into an executable contract with bounded authority, a protected oracle, and a linted workplan (Chapters 7 and 8).
++- Leave one worker alone for a truthful stop and route a fleet from the cheapest capable tier with an auditable count (Chapters 9 and 10).
++- Build verification gates that catch behavioral defects behind green visible checks and decide what exits line-by-line human reading (Chapter 11).
++- Evaluate code platforms for agent-paced integration and ship changes with release digests, observation windows, and rehearsed rollbacks (Chapter 12).
++- Turn traces into evals, assess tuning a 30–100B specialist coder, and judge search controls, single-shot claims, and voice loops (Chapters 13 through 18).
++- Write an agent threat model with scoped identities, run a Dynamic IP regeneration drill, and plan a team pilot (Chapters 19 through 21).
++
++## Navigating This Book {#pref-p7}
++
++Twenty-one chapters span four parts, plus five appendices covering scorecards, templates, experiments, the Gap Ledger, and the Lab Dossier. *Fundamentals of Data Engineering* (Reis and Housley, 2022) inspired the lifecycle backbone and undercurrents, while the ideas, evidence, and voice remain this book's own.
++
++Part I (Chapters 1 to 5) sets out definitions, the lifecycle, whole-job counting, the diagnosis, and 12 principles. Part II (Chapters 6 to 14) is the heart of the book. It opens on the canonical codebase substrate (Chapter 6) and walks each stage in order, with two chapters each on Execution and Learning. Part III (Chapters 15 to 18) adds invention loops, single-shot solvers, and voice without adding stages. Part IV (Chapters 19 to 21) closes on security, Dynamic IP, and organizational adoption.
++
++Table P-1 lists four reading paths by role. Security and legal partners can start with Chapters 1, 19, and 20, while Chapter 3 maps a sequence by rung.
++
++Table P-1. Suggested reading paths by role.
++
++| Reader role | Chapters |
++| ------------------------ | --------------------------- |
++| Engineer starting Monday | 2, 3, 6, 7, 8, 9, and 11 |
++| Platform lead | 2, 5, 6, 10, 11, 12, and 19 |
++| Engineering leader | 1, 3, 4, 10, 20, and 21 |
++| ML or research engineer | 2, 4, 13, 14, 15, and 17 |
++
++Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts, never evidence. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
++
++## How This Book Was Made {#pref-p8}
++
++A book on agentic engineering owes readers a candid record of its production (D-16). This manuscript uses a role-separated, multi-agent workflow modeled on the lifecycle it teaches. Separate roles plan budgets, build evidence packs from the ledger, draft one section file against frozen outline contracts, check continuity, and edit mechanics. The drafter of a unit never verifies that unit.
++
++Each draft undergoes cross-family blind verification in a clean context, using a different model family where available. The verifier inspects prose against governing docs, brief, and ledger without rewriting text, logging defects by section and sentence for bounded repair rounds.
++
++Assembled chapters pass a deterministic automated gate (`L01–L22`) testing length, budgets, anchors, style targets, banned terms, mechanics, bare percentages, multipliers, traces, ledger IDs, sanitization, protected phrases, boxes, Lab facts, figures, closers, references, headings, quotations, repetition, trace-to-number agreement, and cadence patterns. Working drafts attach hidden trace IDs to factual sentences, linked to pinned primary sources that researchers re-verify and stripped at build time. Unrun measurements stay behind explicit tokens.
++
++Final ownership stays human, with holds after Waves 1, 3, and 6 (any skipped hold logged as skipped, never passed) plus specialist and counsel reviews before print. Chapter counts drafted by agents and participating model families will come from the frozen chapter records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. Verifier catch totals, re-verified source counts, hold outcomes, and human edits will match the colophon from those records [VERIFY: insert final chapter-record counts after Wave 6 freeze]. I take sole accountability for Chapters 1 and 21, every Thesis box, every My Advice box, and the finished book [AUTHOR: approve].
++
++## Conventions Used in This Book {#pref-p9}
++
++**Claim wording.** Six classes govern every claim. Measured statements carry a count, boundary, date, and judge, while project-reported items use "the project reports" wording and unpublished third-party claims are marked "reported." Projections use conditional if-then statements with stated assumptions, and author theses or constructed cases stay inside labeled boxes.
++
++**Dated exhibits and boxes.** Tools, model snapshots, and reference-stack inspections appear inside dated exhibits and boxes showing the revision or date read. Each `The Lab (constructed).` box uses present tense, unnamed roles, and illustrative numbers, supplying no evidence about a real fleet. Each `Thesis` box states a first-person claim, current evidence, and its settling test, and never reads as fact outside it.
++
++**Gaps, markers, and styling.** Identifiers `GAP-01` to `GAP-20` tie each chapter's Open Problems closer to Appendix D. The marker `[EXPERIMENT NOT RUN]` flags an Appendix C protocol awaiting a run, beside `[AUTHOR]`, `[COUNSEL]`, and `[VERIFY]`. Inline `monospace` denotes commands, paths, identifiers such as `export_attempt_id`, and tokens, while *italics* introduce defined terms and titles.
++
++## Acknowledgments {#pref-p10}
++
++[AUTHOR: Write this 200-word section thanking collaborators, technical reviewers, counsel, editors, and supporters once permissions are confirmed (reserve 200 words in the preface budget).]
+--- /dev/null
++++ b/last-commit/build-src/front/author-sample.yaml
+@@ -0,0 +1,10 @@
++# Metadata for the Chapter 2 review build (make pdf html rendered NAME=ch02-review CHAPTERS=2).
++title: The Last Commit
++pagetitle: The Last Commit
++subtitle: Agentic Engineering from the First Agent to the Autonomous Fleet
++author: Jepson Taylor
++draftline: "Chapter 2 · review draft of December 11, 2026"
++barline: "Review draft · Chapter 2"
++description: "Review draft of Chapter 2 of The Last Commit: the agentic engineering lifecycle."
++toc: true
++lang: en-US

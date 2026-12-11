@@ -1,0 +1,52 @@
+[
+  {
+    "chapter": 6,
+    "old": "On May 6, 2026, a static auditor, version 0.8.8, read 30 public repositories without running any of them and recorded 20,024 findings",
+    "new": "A static auditor recorded 20,024 findings across 30 public repositories on May 6, 2026, using version 0.8.8 to inspect each repository without running it"
+  },
+  {
+    "chapter": 8,
+    "old": "On October 17, 2026, at 21:45 MDT, an operational routing playbook in Admiralty established a blunt discipline for planning work",
+    "new": "Where does a planner stop? Admiralty's routing playbook drew the line at writing application code in its October 17, 2026 order at 21:45 MDT"
+  },
+  {
+    "chapter": 11,
+    "old": "On October 21, 2026, a repository merge policy inside Admiralty, the reference harness and fleet controller, dropped its mandatory second-reviewer approval for one single-owner project",
+    "new": "A second reviewer was mandatory for a single-owner project until October 21, 2026, when Admiralty, the reference harness and fleet controller, removed the requirement from its merge policy"
+  },
+  {
+    "chapter": 12,
+    "old": "On September 18, 2026, a merge-queue document dated that day for Jeryu, the reference forge, recorded named pull requests waiting on the same base branch",
+    "new": "Several pull requests were waiting on the same base branch, according to the September 18, 2026 merge-queue document that named them in Jeryu, the reference forge"
+  },
+  {
+    "chapter": 14,
+    "old": "On October 21, 2026, TechCrunch reported the launch of Flint, a laptop-class open-weight coding model released under Apache 2.0 by Recursive",
+    "new": "Could a coding model fit the team's laptop? Recursive released Flint, a laptop-class open-weight model under Apache 2.0, according to TechCrunch's October 21, 2026 launch report"
+  },
+  {
+    "chapter": 19,
+    "old": "On October 21, 2026, a repository owner issued a standing order confining one project to a single model provider and naming a guard process to terminate and log any other provider's agent entering that checkout",
+    "new": "Who could enter this checkout? An October 21, 2026 standing order limited the owner's project to one model provider and named a guard process to terminate and log agents from other providers entering the checkout"
+  },
+  {
+    "chapter": 12,
+    "old": "1,000 daily 30-minute serial gates wait over 20 days",
+    "new": "the last of 1,000 queued changes takes over 20 days to finish when each serial gate runs for 30 minutes"
+  },
+  {
+    "chapter": 15,
+    "old": "Chapter 16 shows eight real campaigns, with their nulls.",
+    "new": "Chapter 16 opens eight campaign cards, including nulls and cards awaiting evidence or permission."
+  },
+  {
+    "chapter": 16,
+    "old": "Every campaign here ran a loop.",
+    "new": "The documented searches used feedback."
+  },
+  {
+    "chapter": 19,
+    "old": "Model guardrails miss all three criteria.",
+    "new": "A model's refusal alone gives you no evidence that these three conditions hold."
+  }
+]

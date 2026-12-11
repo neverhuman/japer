@@ -1,0 +1,23 @@
+{
+  "historical_sha256": "b0ba570af7009ff4494991333d50cb301c245f5c6d55d3bfa725690f000f3fbf",
+  "historical_pages": 532,
+  "candidate_sha256": "f2ce3b6062a10ee61b1f55365ed7d7c42286fb8762b3fcf8e838cc1c55889a27",
+  "candidate_pages": 533,
+  "counts": {
+    "candidate-to-historical": {
+      "Same rendered page": 433,
+      "Changed text or pagination": 99,
+      "No distinct shared passage": 1
+    },
+    "historical-to-candidate": {
+      "Same rendered page": 433,
+      "Changed text or pagination": 99
+    }
+  },
+  "cover_stock": "white",
+  "cover_bound_pages": 534,
+  "spine_in": "1.202568",
+  "wrap_width_in": "15.452568",
+  "wrap_height_in": "10.25",
+  "cover_bleed_in": "0.1250"
+}

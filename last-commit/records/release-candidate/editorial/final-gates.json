@@ -1,0 +1,27 @@
+[
+  {
+    "chapter": 3,
+    "old": "the cost of the order that actually produced the validated outcome",
+    "new": "the cost of the order that produced the validated outcome"
+  },
+  {
+    "chapter": 17,
+    "old": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. A 400-unit retraining pass leaves 100 units of savings.",
+    "new": "At task 1,500 the loop has cost 1,800 units and the single-shot path 1,300. <!-- illustrative --> A 400-unit retraining pass leaves 100 units of savings. <!-- illustrative -->"
+  },
+  {
+    "chapter": 18,
+    "old": "The M4 Max sleep-gate measurements used five counterbalanced pairs per condition. Multiply 43.20 kJ/day by the median energy ratio for each condition. In silence, a 60.0% reduction gives 17.28 kJ/day (4.80 Wh/day). For sparse speech, a 31.9% reduction gives 29.42 kJ/day (8.17 Wh/day). For dense speech, a 5.85% increase gives 45.73 kJ/day (12.70 Wh/day) [@jsr-v5-release]. <!-- R-VX-04 illustrative -->",
+    "new": "Each M4 Max condition had five counterbalanced pairs [@jsr-v5-release]. <!-- R-VX-04 --> Scale the illustrative baseline by the median ratio of automatic-gate to sleep-off process CPU energy. <!-- R-VX-04 illustrative --> For silence, 0.400 times the baseline gives 17.28 kJ/day (4.80 Wh/day). <!-- R-VX-04 illustrative --> For sparse speech, 0.681 gives 29.42 kJ/day (8.17 Wh/day). <!-- R-VX-04 illustrative --> For dense speech, 1.0585 gives 45.73 kJ/day (12.70 Wh/day). <!-- R-VX-04 illustrative -->"
+  },
+  {
+    "chapter": 18,
+    "old": "The E-6 harness passed 26 synthetic-fixture tests, including checks on units, meter boundaries and interrupted audio.",
+    "new": "The E-6 harness passed 26 synthetic-fixture tests, including checks on units, meter boundaries and interrupted audio. <!-- E-6 -->"
+  },
+  {
+    "chapter": 20,
+    "old": "A third builder received only nine permitted inputs and produced a new five-module candidate. It passed the sealed v2 dispatch check. Three of 23 checks failed on the reporting of denied spoken actions or its aggregate result, so the evaluator issued a failing receipt.",
+    "new": "A third builder received only nine permitted inputs and produced a new five-module candidate. <!-- E-9 --> It passed the sealed v2 dispatch check. <!-- E-9 --> Three of 23 checks failed on the reporting of denied spoken actions or its aggregate result, so the evaluator issued a failing receipt. <!-- E-9 -->"
+  }
+]
