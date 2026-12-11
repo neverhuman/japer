@@ -70,7 +70,7 @@ Table P-1. Suggested reading paths by role.
 | Engineering leader | 1, 3, 4, 10, 20, and 21 |
 | ML or research engineer | 2, 4, 13, 14, 15, and 17 |
 
-Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts, never evidence. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+Each chapter separates teaching prose from boxes, so skipping every box preserves the full argument. Order `W-17`, a constructed nightly export case, spans all 21 chapters in `The Lab (constructed).` boxes to build artifacts, never evidence, and ships as a runnable Python reference lab (`companion/w17-lab/`) documented in Appendix E. Engine Room boxes inspect my reference stack, Thesis boxes isolate bets with their tests, `Empirical Pilot (Pre-Registered, Dec 11, 2026).` boxes report reproducible public pilots archived in Appendix C alongside still-open production gates, and utility boxes cover questions, math, failures, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
 
 ## How This Book Was Made {#pref-p8}
 

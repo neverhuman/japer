@@ -72,6 +72,37 @@ def _clip(text: str, limit: int = 1200) -> str:
     return text[:limit] + "... [truncated]"
 
 
+_PYTEST_PREFIX: list[str] | None = None
+
+
+def _pytest_cmd_prefix() -> list[str]:
+    """Return a working pytest invocation prefix across virtualenv and embedded Python runtimes."""
+    global _PYTEST_PREFIX
+    if _PYTEST_PREFIX is not None:
+        return list(_PYTEST_PREFIX)
+    candidates: list[list[str]] = [[sys.executable, "-m", "pytest"]]
+    pytest_bin = shutil.which("pytest")
+    if pytest_bin:
+        candidates.append([pytest_bin])
+    if Path("/usr/bin/python3").is_file() and sys.executable != "/usr/bin/python3":
+        candidates.append(["/usr/bin/python3", "-m", "pytest"])
+    for cand in candidates:
+        try:
+            chk = subprocess.run(
+                cand + ["--version"],
+                capture_output=True,
+                text=True,
+                timeout=5,
+            )
+            if chk.returncode == 0:
+                _PYTEST_PREFIX = cand
+                return list(cand)
+        except (OSError, subprocess.SubprocessError):
+            continue
+    _PYTEST_PREFIX = [sys.executable, "-m", "pytest"]
+    return list(_PYTEST_PREFIX)
+
+
 def evaluate_arm(
     task_id: str,
     arm: str,
@@ -286,7 +317,7 @@ def evaluate_arm(
         # 1. Run frozen baseline tests
         try:
             base_proc = subprocess.run(
-                [sys.executable, "-m", "pytest", "-q"],
+                _pytest_cmd_prefix() + ["-q"],
                 capture_output=True,
                 text=True,
                 cwd=repo_dir,
@@ -312,7 +343,7 @@ def evaluate_arm(
         env["E3_REPO_DIR"] = str(repo_dir)
         try:
             sealed_proc = subprocess.run(
-                [sys.executable, "-m", "pytest", "-q", str(oracle_file)],
+                _pytest_cmd_prefix() + ["-q", str(oracle_file)],
                 capture_output=True,
                 text=True,
                 cwd=sealed_dir,

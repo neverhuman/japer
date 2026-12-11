@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -13,6 +14,35 @@ from pathlib import Path
 from typing import Any
 
 MUTANT_KILL_THRESHOLD = 2
+_PYTEST_PREFIX: list[str] | None = None
+
+
+def _pytest_cmd_prefix() -> list[str]:
+    """Return a working pytest invocation prefix across virtualenv and embedded Python runtimes."""
+    global _PYTEST_PREFIX
+    if _PYTEST_PREFIX is not None:
+        return list(_PYTEST_PREFIX)
+    candidates: list[list[str]] = [[sys.executable, "-m", "pytest"]]
+    pytest_bin = shutil.which("pytest")
+    if pytest_bin:
+        candidates.append([pytest_bin])
+    if Path("/usr/bin/python3").is_file() and sys.executable != "/usr/bin/python3":
+        candidates.append(["/usr/bin/python3", "-m", "pytest"])
+    for cand in candidates:
+        try:
+            chk = subprocess.run(
+                cand + ["--version"],
+                capture_output=True,
+                text=True,
+                timeout=5,
+            )
+            if chk.returncode == 0:
+                _PYTEST_PREFIX = cand
+                return list(cand)
+        except (OSError, subprocess.SubprocessError):
+            continue
+    _PYTEST_PREFIX = [sys.executable, "-m", "pytest"]
+    return list(_PYTEST_PREFIX)
 
 
 def _load_suite_module():
@@ -114,10 +144,7 @@ def _classify_failure(
 
 def _run_pytest_in_dir(run_dir: Path, test_filename: str, timeout_s: float) -> dict[str, Any]:
     xml_path = run_dir / "junit_report.xml"
-    cmd = [
-        sys.executable,
-        "-m",
-        "pytest",
+    cmd = _pytest_cmd_prefix() + [
         "-q",
         "-p",
         "no:cacheprovider",
