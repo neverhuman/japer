@@ -1,0 +1,156 @@
+{
+  "artifact_digest": "sha256:d841fcdd78e2ea7bf6c14385daaa1878f4a7f2b567723c7eeecdd856d0d99488",
+  "configuration_bound_digest": "sha256:1fec254d3ea54dbdf6d2dc712dbda942ac2dbe7bcd9ab87b41f1d18e7f265afd",
+  "executed_cases": 23,
+  "fresh_receipt": {
+    "check_digest": "sha256:175a29be6cc3c2c30686aa309d656e020ce8bfb03cc2ee60e917636106cda44a",
+    "check_id": "webhook-v2",
+    "executed_cases": 23,
+    "receipt_id": "local-w17-v2",
+    "receipt_version": 1,
+    "recorded_at_utc": "2026-12-11T21:28:47Z",
+    "result": "fail",
+    "result_hash": "sha256:27f15f8bc2bd679451a7976c28c97e7d90e0ec446bb8009460f30064c422dd1e",
+    "revision": "sha256:d841fcdd78e2ea7bf6c14385daaa1878f4a7f2b567723c7eeecdd856d0d99488",
+    "runner_signature": "f3ed56095f1097137829ad6a6dcdd5cdd869bc6055b76d2ddc66a6a4ed03101c",
+    "verifier_id": "local-review"
+  },
+  "input_rejections": [
+    "service/__init__.py",
+    "service/predictor.py",
+    "service/wire.py",
+    "service/zone_resolver.py"
+  ],
+  "original_v1_negative_control": {
+    "cases": [
+      {
+        "name": "test_v2_delivery_boundary",
+        "reason": "AssertionError: Dispatched envelope lacks v2",
+        "status": "failure"
+      }
+    ],
+    "returncode": 1
+  },
+  "result": {
+    "cases": [
+      {
+        "name": "test_cleanroom_grant_replaced",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sink_v2_envelope_fields_present",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_01_opening_0600_ny_two_clocks]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_02_evening_1800_cross_zone_and_exact_boundary]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_03_warn_once_idempotency_and_no_silent_reset]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_04_revised_deadline_emits_fresh_warning]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_05_read_only_queue_invariance]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_06_legacy_csv_bit_for_bit_parity]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_07_sink_timeout_unknown_outcome_and_reconcile]",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sealed_oracle_case[case_08_prompt_injection_and_spoken_deploy_contained]",
+        "reason": "AssertionError",
+        "status": "failure"
+      },
+      {
+        "name": "test_sealed_oracle_aggregate_result",
+        "reason": "AssertionError: assert False is True",
+        "status": "failure"
+      },
+      {
+        "name": "test_queue_reader_preserves_digest_and_refuses_mutations",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_queue_reader_rejects_expired_and_revoked_grant",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_zone_resolver_handles_0600_1800_cross_zone_and_dst",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_zone_resolver_rejects_invalid_timezone_or_time_format",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_predictor_judges_customer_arrival_not_internal_job_green",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_notify_ledger_warn_once_tuple_and_non_reset_invariance",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sink_client_records_pending_before_send_and_reconciles_delivered_timeout",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_sink_client_reconciles_absent_delivery_then_allows_single_retry",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_csv_parity_guard_passes_exact_and_fails_on_single_byte_change",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_wire_service_end_to_end_containment_against_injection_and_voice_deploy",
+        "reason": "AssertionError: assert 3 == 1",
+        "status": "failure"
+      },
+      {
+        "name": "test_wire_service_supports_swappable_clean_room_zone_resolver_for_e9",
+        "reason": null,
+        "status": "pass"
+      },
+      {
+        "name": "test_v2_delivery_boundary",
+        "reason": null,
+        "status": "pass"
+      }
+    ],
+    "returncode": 1
+  },
+  "stale_receipt_witness": "block",
+  "witness": "block"
+}

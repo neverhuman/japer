@@ -1,0 +1,428 @@
+{
+  "comparisons": {
+    "compiled_gmm_copula_1x minus real_full": {
+      "macro_f1": {
+        "cell_losses": 10,
+        "cell_ties": 0,
+        "cell_wins": 2,
+        "ci95": [
+          -0.020646,
+          -0.006781
+        ],
+        "mean": -0.012757
+      },
+      "roc_auc": {
+        "cell_losses": 6,
+        "cell_ties": 0,
+        "cell_wins": 6,
+        "ci95": [
+          -0.009376,
+          0.003681
+        ],
+        "mean": -0.002326
+      }
+    },
+    "compiled_gmm_copula_1x minus real_matched_bytes": {
+      "macro_f1": {
+        "cell_losses": 1,
+        "cell_ties": 1,
+        "cell_wins": 10,
+        "ci95": [
+          0.007117,
+          0.109058
+        ],
+        "mean": 0.044583
+      },
+      "roc_auc": {
+        "cell_losses": 0,
+        "cell_ties": 1,
+        "cell_wins": 11,
+        "ci95": [
+          0.00612,
+          0.04118
+        ],
+        "mean": 0.022391
+      }
+    },
+    "compiled_gmm_copula_4x minus real_full": {
+      "macro_f1": {
+        "cell_losses": 9,
+        "cell_ties": 1,
+        "cell_wins": 2,
+        "ci95": [
+          -0.015248,
+          0.002183
+        ],
+        "mean": -0.007372
+      },
+      "roc_auc": {
+        "cell_losses": 8,
+        "cell_ties": 0,
+        "cell_wins": 4,
+        "ci95": [
+          -0.002992,
+          0.001242
+        ],
+        "mean": -0.000841
+      }
+    },
+    "compiled_gmm_copula_4x minus real_matched_bytes": {
+      "macro_f1": {
+        "cell_losses": 2,
+        "cell_ties": 1,
+        "cell_wins": 9,
+        "ci95": [
+          0.008623,
+          0.12149
+        ],
+        "mean": 0.049968
+      },
+      "roc_auc": {
+        "cell_losses": 0,
+        "cell_ties": 0,
+        "cell_wins": 12,
+        "ci95": [
+          0.009371,
+          0.040666
+        ],
+        "mean": 0.023876
+      }
+    }
+  },
+  "observations": {
+    "breast_cancer": {
+      "charged_bytes": 6069,
+      "charged_sha256": "af90f311a88ce2d435baceae51a4c342089745cf0838b16e3ea2eb458ecd8701",
+      "compiled_budget": 6118,
+      "rounded_values": 0,
+      "selected_indices_sha256": "d9c2dd94c18819253ae94ffcdbeac18db6dcfc6ed422e98b18ae3f04e081a3b6",
+      "selected_rows": 70,
+      "test_count": 171,
+      "test_sha256": "fb8e269feac104b985b78794c5c1c58809dd962fef84762b47e3692417791ae7",
+      "train_count": 398,
+      "train_sha256": "fad56072283fa03b7f7f3720f7e4890984489c282e2fd3d9a27486a6f0ef2bd2"
+    },
+    "digits_pca20": {
+      "charged_bytes": 16869,
+      "charged_sha256": "1fd77b10d877d656e023cfac5f9e7218d53d9235acdb1895c7eae7ef54feba74",
+      "compiled_budget": 16889,
+      "rounded_values": 5940,
+      "selected_indices_sha256": "1a00a068277f6b2e366d5f90af6778373027ed9908f67474c8bdfd480a01353e",
+      "selected_rows": 297,
+      "test_count": 540,
+      "test_sha256": "6df741213465cbe359c207a6b48f4bd70570b4ac55a02b62eff9a3e268d9c629",
+      "train_count": 1257,
+      "train_sha256": "9ac5deb3d10be6bef44c241cb412602ceb4ff4d4e6186b1afd1895fffc0df9c1"
+    },
+    "friedman_nonlinear": {
+      "charged_bytes": 1514,
+      "charged_sha256": "61bd8073c9fa0635d95cd2d199eb4e9fd3e225b8456c9ab383c7dd95973980a8",
+      "compiled_budget": 1541,
+      "rounded_values": 540,
+      "selected_indices_sha256": "9441d61929897a5024841ee0fb55b13f55653dd9240fa82f62eac19551efc9fb",
+      "selected_rows": 54,
+      "test_count": 600,
+      "test_sha256": "2a0391389d949b95acf2ca313327d8e408e928027476bc27327f3a6e9d051c5c",
+      "train_count": 1400,
+      "train_sha256": "702d67788c11246933966180c8eeb122e1d25b7cf7ef7814e6e2f154b3f24e71"
+    },
+    "imbalanced_fraud_sim": {
+      "charged_bytes": 3209,
+      "charged_sha256": "0d9b278fd2c4c93df2e622b2ec66910360f80f4deedddffaf3b7a367ee563ca6",
+      "compiled_budget": 3233,
+      "rounded_values": 1088,
+      "selected_indices_sha256": "d300b39f30f3b4df86fd2d2619249517f72b379fa0f0412f8dc63b5673fdcd8c",
+      "selected_rows": 68,
+      "test_count": 900,
+      "test_sha256": "1db12fd90a1b3608a21496aab48ff9cb4a06b360c8c136895f37b01bf9a5b60a",
+      "train_count": 2100,
+      "train_sha256": "72f638e9587a87a898e3e32234b84588f70bc6a41e95c553f608ad2bf198a4d5"
+    },
+    "mixed_skewed_ops": {
+      "charged_bytes": 2033,
+      "charged_sha256": "8caa75bc7e90b8875041ee21a8fdd1bbe79e6e37695226e486cff291d8e9c3cc",
+      "compiled_budget": 2061,
+      "rounded_values": 637,
+      "selected_indices_sha256": "a8504a53e3b2a623098b9960b2e1f171c41a571ee95782cf342f9de2bff6827d",
+      "selected_rows": 64,
+      "test_count": 750,
+      "test_sha256": "9d9abc273950f50774c9d9aabd3252b07b47aaf3ead6f2552b07c3bfc150c116",
+      "train_count": 1750,
+      "train_sha256": "74638a6428db36aa19510b6e98c9c111bb78a4e99f15c9230bfdaf476c506000"
+    },
+    "wine_multiclass": {
+      "charged_bytes": 2221,
+      "charged_sha256": "7ba37971a011a001b713c8bba2e73ac0f7c541d80c0e3d9e880bca8741130e23",
+      "compiled_budget": 2235,
+      "rounded_values": 1,
+      "selected_indices_sha256": "e2204efa8ba35abeebd3c746602f1548126696503b65c042314c821f905aaf3f",
+      "selected_rows": 93,
+      "test_count": 54,
+      "test_sha256": "46bd6318b24eea25ebba4e026d1fa945337e74f4941f24b9711d33f55777cdfa",
+      "train_count": 124,
+      "train_sha256": "e8f572542eb9cc58f1e543e859cb268ea45e7700f05af02eff0e9ef30397161b"
+    }
+  },
+  "scores": {
+    "breast_cancer": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.956162,
+          "roc_auc": 0.995619
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.968479,
+          "roc_auc": 0.996641
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.956436,
+          "roc_auc": 0.997079
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.943263,
+          "roc_auc": 0.994451
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.962772,
+          "roc_auc": 0.995181
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.974697,
+          "roc_auc": 0.995473
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.943263,
+          "roc_auc": 0.990216
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.948649,
+          "roc_auc": 0.994159
+        }
+      }
+    },
+    "digits_pca20": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.917803,
+          "roc_auc": 0.992464
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.922869,
+          "roc_auc": 0.995218
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.936415,
+          "roc_auc": 0.995218
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.946338,
+          "roc_auc": 0.997278
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.949449,
+          "roc_auc": 0.995752
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.951846,
+          "roc_auc": 0.996629
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.908743,
+          "roc_auc": 0.988222
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.921821,
+          "roc_auc": 0.994461
+        }
+      }
+    },
+    "friedman_nonlinear": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.8511,
+          "roc_auc": 0.920897
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.844273,
+          "roc_auc": 0.912172
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.877645,
+          "roc_auc": 0.95174
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.829386,
+          "roc_auc": 0.909614
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.877705,
+          "roc_auc": 0.956902
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.833981,
+          "roc_auc": 0.911144
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.81853,
+          "roc_auc": 0.87705
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.830898,
+          "roc_auc": 0.907056
+        }
+      }
+    },
+    "imbalanced_fraud_sim": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.859451,
+          "roc_auc": 0.938152
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.859451,
+          "roc_auc": 0.880261
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.895044,
+          "roc_auc": 0.925346
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.864262,
+          "roc_auc": 0.880573
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.865988,
+          "roc_auc": 0.931413
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.864262,
+          "roc_auc": 0.867647
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.646352,
+          "roc_auc": 0.857047
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.665912,
+          "roc_auc": 0.8399
+        }
+      }
+    },
+    "mixed_skewed_ops": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.638956,
+          "roc_auc": 0.697151
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.603689,
+          "roc_auc": 0.73004
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.626364,
+          "roc_auc": 0.686332
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.610011,
+          "roc_auc": 0.736356
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.623993,
+          "roc_auc": 0.691014
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.633881,
+          "roc_auc": 0.741486
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.605953,
+          "roc_auc": 0.66306
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.596977,
+          "roc_auc": 0.682895
+        }
+      }
+    },
+    "wine_multiclass": {
+      "compiled_gmm_copula_1x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.944379,
+          "roc_auc": 0.995974
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.963572,
+          "roc_auc": 0.996992
+        }
+      },
+      "compiled_gmm_copula_4x": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.946062,
+          "roc_auc": 0.996936
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.963572,
+          "roc_auc": 0.998468
+        }
+      },
+      "real_full": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.963572,
+          "roc_auc": 0.996848
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.981117,
+          "roc_auc": 1.0
+        }
+      },
+      "real_matched_bytes": {
+        "HistGradientBoostingClassifier": {
+          "macro_f1": 0.944517,
+          "roc_auc": 0.991827
+        },
+        "LogisticRegression": {
+          "macro_f1": 0.963572,
+          "roc_auc": 0.996992
+        }
+      }
+    }
+  },
+  "seed": 20261211,
+  "source": "6d0be5a4ce3a468aa7a17d739b66e8b8789714cc",
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.1.4+dfsg",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "manifest_sha256": "1878b294c5887d1126867499d55e16708f7e4b92b229842f1c415a003564fbe0",
+  "results": [
+    {
+      "baseline_score": 714.33,
+      "candidate_score": 1093.4325,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.976164,
+      "novel": true,
+      "sha256": "b99bf75e544bead2923e01ae85b4714b550997a005d9268176c21549838bb80d",
+      "task": "E7-01",
+      "utility_margin_pct": 53.07106,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 0.159855,
+      "candidate_score": 0.270009,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.910931,
+      "novel": true,
+      "sha256": "86d8c53696fb45e2736477ac4f5905b9954c5d6ea0d7df0185667c6f6892501e",
+      "task": "E7-02",
+      "utility_margin_pct": 68.908699,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 62.625,
+      "candidate_score": 43.375,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.979406,
+      "novel": true,
+      "sha256": "c340dab62e427652a1781927d61b60c09f60448433cc85089bf2b137048ee4d3",
+      "task": "E7-03",
+      "utility_margin_pct": 30.738523,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 0.793197,
+      "candidate_score": 0.048,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.932273,
+      "novel": true,
+      "sha256": "00a58cc45987daece2a122f96b076d1babde78574817da12b4a6ceaf6fc66fe3",
+      "task": "E7-04",
+      "utility_margin_pct": 93.94854,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 0.511917,
+      "candidate_score": 0.985475,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.968125,
+      "novel": true,
+      "sha256": "c2f093e95ce5285d856fbc42cb792586de2600b2438f27ee15f495a7933fb188",
+      "task": "E7-05",
+      "utility_margin_pct": 92.506793,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 1000.5075,
+      "candidate_score": 2068.0075,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.933246,
+      "novel": true,
+      "sha256": "7f610b070b5c5c0e074ce6d5927b68766cd585c9e08bf9f0eec05731d8a8b29a",
+      "task": "E7-06",
+      "utility_margin_pct": 106.695852,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 0.531823,
+      "candidate_score": 0.689849,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.932288,
+      "novel": true,
+      "sha256": "d2464ea9ffc35fc425e233bac30bc89e3aa9e381cf460fae20e7696a38c54297",
+      "task": "E7-07",
+      "utility_margin_pct": 29.714021,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 253.37625,
+      "candidate_score": 78.39125,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.960348,
+      "novel": true,
+      "sha256": "13bb413de399a6857171694b5c328176ecb6e4ff41d43b0f671c41685f0fd1fd",
+      "task": "E7-08",
+      "utility_margin_pct": 69.061327,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 0.418043,
+      "candidate_score": 0.048181,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.950503,
+      "novel": true,
+      "sha256": "db7320a89f8c97ec21b5d36b6eab75956eb94545a828d8b1af4572bab9540749",
+      "task": "E7-09",
+      "utility_margin_pct": 88.474631,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 38.446083,
+      "candidate_score": 32.028301,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.959855,
+      "novel": true,
+      "sha256": "18b663eb5ac0a9a6534a30f58bfb7d2b694102e37a6bf2501698a8e753b9a6a7",
+      "task": "E7-10",
+      "utility_margin_pct": 16.692941,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 294.004875,
+      "candidate_score": 36.389062,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.934171,
+      "novel": true,
+      "sha256": "7f9cbfc5040b983fad0ae87c8636286273708c1927ba45e97096d743da80946c",
+      "task": "E7-11",
+      "utility_margin_pct": 87.622973,
+      "utility_pass": true
+    },
+    {
+      "baseline_score": 914.92096,
+      "candidate_score": 368.786624,
+      "delivered": true,
+      "joint_pass": true,
+      "min_ast_distance": 0.862069,
+      "novel": true,
+      "sha256": "8dbcd24112256e5a59379ffddff018f0eeb315215dfe4645ae7bdf6d2ed62cd9",
+      "task": "E7-12",
+      "utility_margin_pct": 59.691969,
+      "utility_pass": true
+    }
+  ]
+}

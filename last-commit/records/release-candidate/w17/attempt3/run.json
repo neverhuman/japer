@@ -1,0 +1,68 @@
+{
+  "accounting": "canceled schema-confirmation event included separately; no dollar meter",
+  "builder_filesystem": {
+    "readonly_mounts": [
+      "model client executable",
+      "client authentication",
+      "CA trust bundle",
+      "one input directory containing only prompt.txt"
+    ],
+    "runtime": "empty ephemeral user home and scratch, read-only root"
+  },
+  "builder_image": "sha256:2198e4c65076e9cb0b3d695219df667c0e3b0072da64ca3c2648aca17dcecaf5",
+  "builder_network": "bridge for model provider; repository and host sockets absent",
+  "builder_prompt_contains_registered_input": true,
+  "builder_role": "single independent builder; no separate planner",
+  "builder_tools": [],
+  "capability_drop": "ALL",
+  "cli_duration_seconds": 326.517529011,
+  "cli_exit": 3,
+  "cli_finish": "print_timeout",
+  "cli_response_sha256": "182e9635c35ac12edd24f172589ef1a2f769d84f50f34b3ceba782fedb5155cd",
+  "docker_socket_mounted": false,
+  "ended_at": "2026-12-11T21:28:47Z",
+  "evaluator_image": "sha256:093036bacc0efdddf4965722fdbd96244d127c28a7d23b0ecdc4b60c41a43f27",
+  "provider_events": [
+    {
+      "served_id_digest": null,
+      "status": "DONE",
+      "tools": [],
+      "type": "USER_INPUT"
+    },
+    {
+      "cache_read_tokens": 0,
+      "input_tokens": 25470,
+      "output_tokens": 46789,
+      "served_id_digest": "419b4375bf2b2cd4148e4341d4162fb27469a3f3e5850a472132e96824518b32",
+      "status": "DONE",
+      "tools": [],
+      "type": "PLANNER_RESPONSE"
+    },
+    {
+      "served_id_digest": null,
+      "status": "DONE",
+      "tools": [],
+      "type": "USER_INPUT"
+    },
+    {
+      "cache_read_tokens": 25471,
+      "input_tokens": 46885,
+      "output_tokens": 106,
+      "served_id_digest": "419b4375bf2b2cd4148e4341d4162fb27469a3f3e5850a472132e96824518b32",
+      "status": "CANCELED",
+      "tools": [],
+      "type": "PLANNER_RESPONSE"
+    }
+  ],
+  "provider_response_usage": {
+    "cache_read_tokens": 0,
+    "input_tokens": 25470,
+    "output_tokens": 46789
+  },
+  "repository_mounted": false,
+  "requested_tier": "mid",
+  "rootfs_readonly": true,
+  "source": "completed first builder response, identical to the artifact in CLI output",
+  "started_at": "2026-12-11T21:22:41Z",
+  "worker_tool_calls": 0
+}

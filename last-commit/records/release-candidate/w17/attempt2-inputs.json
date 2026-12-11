@@ -1,0 +1,23 @@
+{
+  "file_digests": {
+    "contracts/contract-w17.yaml": "22eb219dadb017d141b33fea71b6b9274a0b87e1bf2d90b757d64a24dcc9a960",
+    "service/__init__.py": "ad5df0debf3f01f32384c9657c7ffb79d8a0f02ae18663327ad183d7cd8286a7",
+    "service/csv_parity.py": "e9e9cd1d76f8a99029516c9036d06c4329107aa6da420d33b08dd6b789d2ccab",
+    "service/models.py": "bf08528dbe3dfd226891764c1130763550a100bdad6490f8d50e816476a8ef4d",
+    "service/notify_ledger.py": "9451ce6db74296a33b084b7665b546e42f1725734072a6aa1f8bbdc04fa5ac87",
+    "service/predictor.py": "b02ac31b5c6c70e501abed01767d7278010e86969dfad7ce54936f04f5116981",
+    "service/queue_reader.py": "5c5b7576fa3901c8592001217c9d0e55f864401a030dc3a02aaf188b1e772372",
+    "service/sink_client.py": "3f9691d8437e4c4aea64f4088af6273b233959c0a49a05498bb180a956e05851",
+    "service/wire.py": "6c76f9771a39875d03fb329eec0bc67afcede315f647e0ffd2d4d304430d06d3"
+  },
+  "original_v2_test_in_worker_prompt": false,
+  "prompt_sha256": "db14841996f31e05a0fbda20744b636becfd351865688e8f70869f0e765ceade",
+  "runner_sha256": "be7dd82b53af52e182962ee764da23e58a5ffb5e8cf91256dd2ef54c26666681",
+  "stop_use_derivatives_in_prompt": [
+    "service/predictor.py",
+    "service/wire.py"
+  ],
+  "worker_tools": [
+    "finish"
+  ]
+}

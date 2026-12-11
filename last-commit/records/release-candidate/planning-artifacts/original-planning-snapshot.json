@@ -1,0 +1,140 @@
+{
+  "owner_jsonl_sha256": "fa249c0c67d86442cb8360356ac2cfe162f426eb93d03dc020c5ed73475137ba",
+  "rows": [
+    {
+      "arm": "frontier_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 122.28,
+      "passed": false,
+      "task": "E2-01",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "frontier_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 135.84,
+      "passed": false,
+      "task": "E2-01",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 22.26,
+      "passed": false,
+      "task": "E2-01",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 58.12,
+      "passed": false,
+      "task": "E2-01",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "single_agent_mid",
+      "error_type": null,
+      "observed_wall_s": 71.06,
+      "passed": false,
+      "task": "E2-01",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "frontier_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 106.61,
+      "passed": false,
+      "task": "E2-02",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "frontier_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 128.77,
+      "passed": false,
+      "task": "E2-02",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 22.27,
+      "passed": false,
+      "task": "E2-02",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 53.24,
+      "passed": false,
+      "task": "E2-02",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "single_agent_mid",
+      "error_type": null,
+      "observed_wall_s": 48.16,
+      "passed": false,
+      "task": "E2-02",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "frontier_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 142.42,
+      "passed": false,
+      "task": "E2-03",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "frontier_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 152.4,
+      "passed": false,
+      "task": "E2-03",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__small_work",
+      "error_type": null,
+      "observed_wall_s": 17.37,
+      "passed": false,
+      "task": "E2-03",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "small_plan__mid_work",
+      "error_type": null,
+      "observed_wall_s": 53.48,
+      "passed": false,
+      "task": "E2-03",
+      "tests_failed": 0,
+      "tests_run": 0
+    },
+    {
+      "arm": "single_agent_mid",
+      "error_type": null,
+      "observed_wall_s": 67.03,
+      "passed": false,
+      "task": "E2-03",
+      "tests_failed": 0,
+      "tests_run": 0
+    }
+  ]
+}

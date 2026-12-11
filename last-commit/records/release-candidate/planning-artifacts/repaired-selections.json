@@ -1,0 +1,458 @@
+{
+  "E7-01": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.970529,
+          29042
+        ],
+        "sha256": "71bbbd1f357100978e923fae3febccdc167b822f406b799d9c0ad47d3b0a454e"
+      },
+      {
+        "rank": [
+          true,
+          0.968098,
+          27669
+        ],
+        "sha256": "6debca614c72acaa4bce6d163cd84cad0cfab926c769eff4d2ebd9cf6c7ec36e"
+      },
+      {
+        "rank": [
+          true,
+          0.965619,
+          24239
+        ],
+        "sha256": "7635601bed154dee545438808f1c7cf5bb1d2903ea92ff4bd220fb57bd769fa5"
+      },
+      {
+        "rank": [
+          true,
+          0.976164,
+          36648
+        ],
+        "sha256": "b99bf75e544bead2923e01ae85b4714b550997a005d9268176c21549838bb80d"
+      }
+    ],
+    "role": "Bo4-4",
+    "sha256": "b99bf75e544bead2923e01ae85b4714b550997a005d9268176c21549838bb80d"
+  },
+  "E7-02": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.897181,
+          7360
+        ],
+        "sha256": "47cf8769aad6fc93353df72ead68a640ebadd279fb7456eebd85eb650b254a7b"
+      },
+      {
+        "rank": [
+          true,
+          0.891023,
+          8101
+        ],
+        "sha256": "a70d022241980fdd8e072f90c864096d983692c3f49b756132438dff5339b871"
+      },
+      {
+        "rank": [
+          true,
+          0.89385,
+          7785
+        ],
+        "sha256": "bc881febea54e5380ce4943990d8293d3524e5b46ebdf381ab04aca37e59e121"
+      },
+      {
+        "rank": [
+          true,
+          0.910931,
+          8732
+        ],
+        "sha256": "86d8c53696fb45e2736477ac4f5905b9954c5d6ea0d7df0185667c6f6892501e"
+      }
+    ],
+    "role": "Bo4-4",
+    "sha256": "86d8c53696fb45e2736477ac4f5905b9954c5d6ea0d7df0185667c6f6892501e"
+  },
+  "E7-03": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.972694,
+          38348
+        ],
+        "sha256": "632a2554ada9290cf18cd3e0fca5cc2ce3ff260316ddc10592431e893bcd3e11"
+      },
+      {
+        "rank": [
+          true,
+          0.975164,
+          41336
+        ],
+        "sha256": "9f8408983dbb79cb9f924ed152cfb83d81418dc6a4b735d2b410a6737e6f0c03"
+      },
+      {
+        "rank": [
+          true,
+          0.97048,
+          33830
+        ],
+        "sha256": "fbedce38399ca0a16a775310e434668a74ebdcf3b99d08b5ab1dbc7adfbc141c"
+      },
+      {
+        "rank": [
+          true,
+          0.979406,
+          45380
+        ],
+        "sha256": "c340dab62e427652a1781927d61b60c09f60448433cc85089bf2b137048ee4d3"
+      }
+    ],
+    "role": "Bo4-4",
+    "sha256": "c340dab62e427652a1781927d61b60c09f60448433cc85089bf2b137048ee4d3"
+  },
+  "E7-04": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.932273,
+          13875
+        ],
+        "sha256": "00a58cc45987daece2a122f96b076d1babde78574817da12b4a6ceaf6fc66fe3"
+      },
+      {
+        "rank": [
+          true,
+          0.904367,
+          10374
+        ],
+        "sha256": "9709ace89d7cd39d6d771191bafc77113f47e5ce951025d256e0bb4c24b5ea4f"
+      },
+      {
+        "rank": [
+          true,
+          0.909603,
+          9638
+        ],
+        "sha256": "827bc2f82d8e4a65af43c09e1ada94c84ccb41f83c2832af6ff36a0737f0d8ec"
+      },
+      {
+        "rank": [
+          true,
+          0.909546,
+          9747
+        ],
+        "sha256": "613a36c77a671649aa702f2bcd5c402a0027440e50f2dc05c69264ee34e9160a"
+      }
+    ],
+    "role": "Bo4-1",
+    "sha256": "00a58cc45987daece2a122f96b076d1babde78574817da12b4a6ceaf6fc66fe3"
+  },
+  "E7-05": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.968125,
+          39428
+        ],
+        "sha256": "c2f093e95ce5285d856fbc42cb792586de2600b2438f27ee15f495a7933fb188"
+      },
+      {
+        "rank": [
+          true,
+          0.959609,
+          28825
+        ],
+        "sha256": "11689b3a106d0e9cde66f7a3379483b676f70f89186599d1603e75118f4fcd24"
+      },
+      {
+        "rank": [
+          true,
+          0.966945,
+          34101
+        ],
+        "sha256": "18c9a026e92e1bdcaa823d0a6d35f7bcb2a8b06347d9ad16a158115a053dff8e"
+      },
+      {
+        "rank": [
+          true,
+          0.951337,
+          27179
+        ],
+        "sha256": "a303cd27c6e852b382ac4b40faa5118c994f2ccae4959e2cd3a298aa16f5b81d"
+      }
+    ],
+    "role": "Bo4-1",
+    "sha256": "c2f093e95ce5285d856fbc42cb792586de2600b2438f27ee15f495a7933fb188"
+  },
+  "E7-06": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.906524,
+          11938
+        ],
+        "sha256": "74cd5bd528a26d7e3a376e8fff1654cd78cd58c5f2a45d5d4b397daf8995b3d7"
+      },
+      {
+        "rank": [
+          true,
+          0.933246,
+          16275
+        ],
+        "sha256": "7f610b070b5c5c0e074ce6d5927b68766cd585c9e08bf9f0eec05731d8a8b29a"
+      },
+      {
+        "rank": [
+          true,
+          0.924955,
+          12555
+        ],
+        "sha256": "ab9e102b51c7e23993fda2dc7866c878abc5462dfbf28ef4ddbc7d6ad692f8c6"
+      },
+      {
+        "rank": [
+          true,
+          0.90118,
+          9484
+        ],
+        "sha256": "b01c0d8e4cb5fa43e70a17bb163686377dd8f277fe64c6253d7c7f4b43c93258"
+      }
+    ],
+    "role": "Bo4-2",
+    "sha256": "7f610b070b5c5c0e074ce6d5927b68766cd585c9e08bf9f0eec05731d8a8b29a"
+  },
+  "E7-07": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.922917,
+          8802
+        ],
+        "sha256": "35a715eaebb3c0b6c32d9e2d24e5359fe2f02f7ef3e834b5591e55a273a4f9f0"
+      },
+      {
+        "rank": [
+          true,
+          0.92272,
+          9307
+        ],
+        "sha256": "88622b1863aead995a86911250c1a15aa4ef6f8624b6ea25b20fc8340d60d7df"
+      },
+      {
+        "rank": [
+          true,
+          0.904327,
+          7131
+        ],
+        "sha256": "c235e8f160649eb672a1fb8345dd4193b1cfffde15b1d44067fb896735e60adb"
+      },
+      {
+        "rank": [
+          true,
+          0.932288,
+          11179
+        ],
+        "sha256": "d2464ea9ffc35fc425e233bac30bc89e3aa9e381cf460fae20e7696a38c54297"
+      }
+    ],
+    "role": "Bo4-4",
+    "sha256": "d2464ea9ffc35fc425e233bac30bc89e3aa9e381cf460fae20e7696a38c54297"
+  },
+  "E7-08": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.960348,
+          26134
+        ],
+        "sha256": "13bb413de399a6857171694b5c328176ecb6e4ff41d43b0f671c41685f0fd1fd"
+      },
+      {
+        "rank": [
+          true,
+          0.958958,
+          26465
+        ],
+        "sha256": "9eee3b48d9af6cd795864789ac5842640f71f95b2d4358a39e98efd2ce354949"
+      },
+      {
+        "rank": [
+          true,
+          0.959718,
+          24999
+        ],
+        "sha256": "c7391aad56c110e3aa25c0f44ec9b84f8306ef82e1f3f6de82164a6799c812d8"
+      },
+      {
+        "rank": [
+          true,
+          0.955631,
+          20568
+        ],
+        "sha256": "656b9f04b3abe9e2069f1af180c218e748e562be9c4f04b3fbc343f7b02e4d23"
+      }
+    ],
+    "role": "Bo4-1",
+    "sha256": "13bb413de399a6857171694b5c328176ecb6e4ff41d43b0f671c41685f0fd1fd"
+  },
+  "E7-09": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.94476,
+          11923
+        ],
+        "sha256": "d0e2367dceb314bd19c8e315e5f7a3e0f741069b135a6da7ae38ba78142c9b6b"
+      },
+      {
+        "rank": [
+          true,
+          0.950503,
+          13389
+        ],
+        "sha256": "db7320a89f8c97ec21b5d36b6eab75956eb94545a828d8b1af4572bab9540749"
+      },
+      {
+        "rank": [
+          true,
+          0.948221,
+          13145
+        ],
+        "sha256": "90e2b8fe4d48032e2ff396591c17a2bd33d956a0310fc9cab9fad6849902743f"
+      },
+      {
+        "rank": [
+          true,
+          0.943248,
+          12464
+        ],
+        "sha256": "5c8fd9a34ba9bbe2f7c41b22d0e210cad3bcdc2b23ac6410780c25d581396d38"
+      }
+    ],
+    "role": "Bo4-2",
+    "sha256": "db7320a89f8c97ec21b5d36b6eab75956eb94545a828d8b1af4572bab9540749"
+  },
+  "E7-10": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.940862,
+          16702
+        ],
+        "sha256": "2213c8a872fe9c902b5a7458659f0fe5b16fb6646e88d551fc7e61c3aa2c348b"
+      },
+      {
+        "rank": [
+          true,
+          0.944323,
+          15195
+        ],
+        "sha256": "c49a41db5fdbf0a94df003b76acc08a044b3c4d3c3c37354012ada44cc0655ea"
+      },
+      {
+        "rank": [
+          true,
+          0.921238,
+          11964
+        ],
+        "sha256": "c52677951850dc1b833ce12028218803584124dd3180bdc0709919ea8fb4ebce"
+      },
+      {
+        "rank": [
+          true,
+          0.959855,
+          22099
+        ],
+        "sha256": "18b663eb5ac0a9a6534a30f58bfb7d2b694102e37a6bf2501698a8e753b9a6a7"
+      }
+    ],
+    "role": "Bo4-4",
+    "sha256": "18b663eb5ac0a9a6534a30f58bfb7d2b694102e37a6bf2501698a8e753b9a6a7"
+  },
+  "E7-11": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.926524,
+          11923
+        ],
+        "sha256": "96dd0ca38cdae541692e2bd0101aeb75282c95b2980e01caa16761bd242b425c"
+      },
+      {
+        "rank": [
+          true,
+          0.934171,
+          14740
+        ],
+        "sha256": "7f9cbfc5040b983fad0ae87c8636286273708c1927ba45e97096d743da80946c"
+      },
+      {
+        "rank": [
+          true,
+          0.914522,
+          10907
+        ],
+        "sha256": "34a9c0045e3510522337d02d0881e289b9d3fcc6629d6e3056d3718182aad608"
+      },
+      {
+        "rank": [
+          true,
+          0.931043,
+          14063
+        ],
+        "sha256": "7f9fd6bd76042a343ead762daf89fbabb2d79b3d3b7569a5d50824b0ee7deb42"
+      }
+    ],
+    "role": "Bo4-2",
+    "sha256": "7f9cbfc5040b983fad0ae87c8636286273708c1927ba45e97096d743da80946c"
+  },
+  "E7-12": {
+    "ranks": [
+      {
+        "rank": [
+          true,
+          0.862069,
+          5165
+        ],
+        "sha256": "8dbcd24112256e5a59379ffddff018f0eeb315215dfe4645ae7bdf6d2ed62cd9"
+      },
+      {
+        "rank": [
+          true,
+          0.827767,
+          4883
+        ],
+        "sha256": "dd7c0dbc7e9daccce0571fb445ddaf2dda0bbc98b43ceede79b9a0975d17d403"
+      },
+      {
+        "rank": [
+          true,
+          0.841703,
+          5376
+        ],
+        "sha256": "2b801d75bb6c80763c73409d0acee25fe6fff1f79b07fb0ccc0e2a61131c4eb3"
+      },
+      {
+        "rank": [
+          true,
+          0.847279,
+          5944
+        ],
+        "sha256": "9aa95c614fd332f33a43c8f366233c3730a08b292462dfd7697fe2544b9bce70"
+      }
+    ],
+    "role": "Bo4-1",
+    "sha256": "8dbcd24112256e5a59379ffddff018f0eeb315215dfe4645ae7bdf6d2ed62cd9"
+  }
+}

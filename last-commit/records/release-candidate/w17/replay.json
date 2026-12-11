@@ -1,0 +1,97 @@
+{
+  "attempt_1": "import failed at COMPONENT_ID",
+  "attempt_2_modules": {
+    "sink_client.py": "ef250cbe58fa5114900bab19d7c77e997fdb57b689fd713862ff4569b69ff154",
+    "zone_resolver.py": "1ce57c767192cf8d678a94e921f2b5b377c263735dc04a82afca7f5c65c030f7"
+  },
+  "attempt_2_oracle": "11 passed",
+  "attempt_2_original_suite": "2 failed, 64 passed",
+  "attempt_2_service": "11 passed",
+  "attempt_2_v2_dispatch": "1 passed",
+  "drill": {
+    "all_5_rights_layers_covered": true,
+    "clean_room_regeneration_manifest": {
+      "disposition_options": [
+        "revoke_access",
+        "retrain_or_rebuild_clean",
+        "replace_component",
+        "counsel_review"
+      ],
+      "invalidated_receipts": [
+        "w17_oracle_receipt"
+      ],
+      "manifest_digest": "sha256:35fc8c6dff163b323a1187c7f28fa4b990285fc5eab7d63423fd78da8fc803df",
+      "reason": "Third-party time-zone helper grant withdrawn for regeneration drill.",
+      "rebuild_order": [
+        "zone_resolver",
+        "predictor",
+        "service_wire",
+        "w17_release_d1"
+      ],
+      "replacement_required": [
+        "zone_resolver"
+      ],
+      "reusable_clean_nodes": {
+        "contract_w17": "sha256:0101010101010101010101010101010101010101010101010101010101010101",
+        "csv_parity": "sha256:0808080808080808080808080808080808080808080808080808080808080808",
+        "harness_rules": "sha256:0404040404040404040404040404040404040404040404040404040404040404",
+        "notify_ledger": "sha256:0606060606060606060606060606060606060606060606060606060606060606",
+        "protected_oracle_w17": "sha256:0202020202020202020202020202020202020202020202020202020202020202",
+        "queue_reader": "sha256:0505050505050505050505050505050505050505050505050505050505050505",
+        "sink_client": "sha256:0707070707070707070707070707070707070707070707070707070707070707",
+        "workplan_w17": "sha256:0303030303030303030303030303030303030303030303030303030303030303"
+      },
+      "revoked_nodes": [
+        "zone_resolver"
+      ],
+      "tainted_stop_use_nodes": [
+        "predictor",
+        "service_wire",
+        "w17_release_d1"
+      ],
+      "timestamp_utc": "2026-07-20T00:00:00Z",
+      "withdrawn_grant_id": "grant-tz-helper-v1"
+    },
+    "rights_ledger_held_assets": [
+      "zone_resolver"
+    ],
+    "taint_report": {
+      "invalidated_receipts": [
+        "w17_oracle_receipt"
+      ],
+      "revoked_nodes": [
+        "zone_resolver"
+      ],
+      "stop_use_nodes": [
+        "predictor",
+        "service_wire",
+        "w17_release_d1"
+      ],
+      "unaffected_nodes": [
+        "contract_w17",
+        "csv_parity",
+        "harness_rules",
+        "notify_ledger",
+        "protected_oracle_w17",
+        "queue_reader",
+        "sink_client",
+        "workplan_w17"
+      ]
+    },
+    "withdrawn_grant_id": "grant-tz-helper-v1",
+    "zone_resolver_serve_permitted_after_withdrawal": false
+  },
+  "lab_and_negative_control": "65 passed",
+  "plan_lint": "pass",
+  "source": "877f5c9b21a1d5b82417f611a20a4e38e99537d9",
+  "witness": {
+    "accountability_chain_valid": true,
+    "gate_healthy": true,
+    "observation_state_night_1": "pending",
+    "oracle_cases": "8/8",
+    "oracle_passed": true,
+    "release_digest_D1": "sha256:aeebfe007c48c351588f1b531ba1760f370273ee399543dab45e1b82055214bb",
+    "seeded_fault_gate": "5/5 caught",
+    "witness_decision": "pass"
+  }
+}

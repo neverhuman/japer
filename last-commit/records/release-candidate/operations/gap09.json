@@ -1,0 +1,1259 @@
+{
+  "at_least_eight_by_language": {
+    "C++": {
+      "ci95_lower": 0.5958,
+      "ci95_upper": 0.9821,
+      "n": 10,
+      "passed": 9,
+      "rate": 0.9
+    },
+    "Go": {
+      "ci95_lower": 0.3127,
+      "ci95_upper": 0.8318,
+      "n": 10,
+      "passed": 6,
+      "rate": 0.6
+    },
+    "Java": {
+      "ci95_lower": 0.4902,
+      "ci95_upper": 0.9433,
+      "n": 10,
+      "passed": 8,
+      "rate": 0.8
+    },
+    "Python": {
+      "ci95_lower": 0.5958,
+      "ci95_upper": 0.9821,
+      "n": 10,
+      "passed": 9,
+      "rate": 0.9
+    },
+    "Rust": {
+      "ci95_lower": 0.1078,
+      "ci95_upper": 0.6032,
+      "n": 10,
+      "passed": 3,
+      "rate": 0.3
+    },
+    "TypeScript": {
+      "ci95_lower": 0.4902,
+      "ci95_upper": 0.9433,
+      "n": 10,
+      "passed": 8,
+      "rate": 0.8
+    }
+  },
+  "matched_all": true,
+  "overall": {
+    "ci95_lower": 0.5923,
+    "ci95_upper": 0.8149,
+    "n": 60,
+    "passed": 43,
+    "rate": 0.7167
+  },
+  "revision": "877f5c9b21a1d5b82417f611a20a4e38e99537d9",
+  "rows": [
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-01",
+      "language": "Python",
+      "score": 8,
+      "sha": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "slug": "pallets/click"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-02",
+      "language": "Python",
+      "score": 9,
+      "sha": "fbe42e12864312cf95ffb1592f943d1778306e4d",
+      "slug": "pydantic/pydantic"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-03",
+      "language": "Python",
+      "score": 9,
+      "sha": "76dfda3dbbe33933fa68700320ad889a3b97aa6a",
+      "slug": "psf/requests"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-04",
+      "language": "Python",
+      "score": 9,
+      "sha": "29fb1dbcbb1355b15a60022a5670f3c8620789f8",
+      "slug": "pytest-dev/pytest"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-05",
+      "language": "Python",
+      "score": 9,
+      "sha": "db70c3c1a3369c2a0ae26ceb92239abaf305e17b",
+      "slug": "fastapi/fastapi"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-06",
+      "language": "Python",
+      "score": 8,
+      "sha": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+      "slug": "encode/httpx"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-07",
+      "language": "Python",
+      "score": 9,
+      "sha": "3a109ccdffe5b2d0e30684a304fbd388e99ce57b",
+      "slug": "Textualize/rich"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-08",
+      "language": "Python",
+      "score": 8,
+      "sha": "49943b5a94413a530761350f04e896f76e8d620e",
+      "slug": "pallets/flask"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-09",
+      "language": "Python",
+      "score": 9,
+      "sha": "d58e3a2c63cb392ffae9503ba49f547a3033a403",
+      "slug": "python-attrs/attrs"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": false,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "py-10",
+      "language": "Python",
+      "score": 5,
+      "sha": "29d7735966c3dbb9043bb3975a372d12f3e2fe75",
+      "slug": "yaml/pyyaml"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "rs-01",
+      "language": "Rust",
+      "score": 7,
+      "sha": "3e85c6c148fdce38a99ceeb9d2780dc7b03b4a4f",
+      "slug": "BurntSushi/ripgrep"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "rs-02",
+      "language": "Rust",
+      "score": 6,
+      "sha": "0233d417233589e5429d6235cacdb93d738d543a",
+      "slug": "serde-rs/serde"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "rs-03",
+      "language": "Rust",
+      "score": 8,
+      "sha": "8c208b1a2bd9bb811ac89419a44b5aedeb556941",
+      "slug": "tokio-rs/tokio"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "rs-04",
+      "language": "Rust",
+      "score": 8,
+      "sha": "275db34ea9ac56b0f07bba784ab77a535bb492cc",
+      "slug": "clap-rs/clap"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "rs-05",
+      "language": "Rust",
+      "score": 6,
+      "sha": "599425d4a4c64714632817f48496dbc53f656a90",
+      "slug": "rayon-rs/rayon"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "rs-06",
+      "language": "Rust",
+      "score": 5,
+      "sha": "d31ea48146d747359f550c4df79914b9c75aeefe",
+      "slug": "dtolnay/anyhow"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "rs-07",
+      "language": "Rust",
+      "score": 6,
+      "sha": "2d987b7920fd2b1bb8bc2e03888a8d5614e476e8",
+      "slug": "seanmonstar/reqwest"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "rs-08",
+      "language": "Rust",
+      "score": 7,
+      "sha": "9067b9c5b6b2aa4b739a8c812ee3c8d7e3edf6ea",
+      "slug": "hyperium/hyper"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "rs-09",
+      "language": "Rust",
+      "score": 8,
+      "sha": "5c8c8050820e7d52294023dacbf1b93b8be119ca",
+      "slug": "sharkdp/fd"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "rs-10",
+      "language": "Rust",
+      "score": 5,
+      "sha": "fde4946d4a3cb367338a21493ec91ec7106a12b4",
+      "slug": "rust-lang/regex"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-01",
+      "language": "TypeScript",
+      "score": 10,
+      "sha": "9758cb66f47e82328f80ca59974dad0707f9ed48",
+      "slug": "colinhacks/zod"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-02",
+      "language": "TypeScript",
+      "score": 8,
+      "sha": "292f7462a2e2e4469110469f2428227413eaafa5",
+      "slug": "honojs/hono"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-03",
+      "language": "TypeScript",
+      "score": 8,
+      "sha": "36cd20e0f78841e76ad44ab5a8f78c02ad1301d4",
+      "slug": "vitest-dev/vitest"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": false,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-04",
+      "language": "TypeScript",
+      "score": 6,
+      "sha": "25cb4bfae8cee947865f508cf66bc3fd8ab86569",
+      "slug": "sindresorhus/got"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-05",
+      "language": "TypeScript",
+      "score": 10,
+      "sha": "a2f63c833a6a7cd448a795cdf0c159ac99d801db",
+      "slug": "trpc/trpc"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-06",
+      "language": "TypeScript",
+      "score": 9,
+      "sha": "b80ac34777bbab332d0aa3ded8dc81dc246c1eb9",
+      "slug": "immerjs/immer"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-07",
+      "language": "TypeScript",
+      "score": 9,
+      "sha": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+      "slug": "pmndrs/zustand"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": false,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-08",
+      "language": "TypeScript",
+      "score": 8,
+      "sha": "f177fe323420ccb23e1a79445fd470cbf80aee7c",
+      "slug": "ajv-validator/ajv"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": false,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "ts-09",
+      "language": "TypeScript",
+      "score": 8,
+      "sha": "a9739fb3e5384a810e90d7376446f6d84ecc5029",
+      "slug": "date-fns/date-fns"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": false,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "ts-10",
+      "language": "TypeScript",
+      "score": 7,
+      "sha": "5ba85f987c10603632a2d418af450c5011d33ce0",
+      "slug": "dsherret/ts-morph"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-01",
+      "language": "Go",
+      "score": 9,
+      "sha": "eb4d4b52e5a0cf794e915ac2a62f0b0e3c631fa8",
+      "slug": "gin-gonic/gin"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-02",
+      "language": "Go",
+      "score": 9,
+      "sha": "adbc8813901bba65827259daa8e22ff94ec1f30e",
+      "slug": "spf13/cobra"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": false,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-03",
+      "language": "Go",
+      "score": 6,
+      "sha": "87a7b9d57689f6579db2da795ab8deeab29cb724",
+      "slug": "stretchr/testify"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-04",
+      "language": "Go",
+      "score": 9,
+      "sha": "4892335e05f14bce8a98a69a577fcf3844a42623",
+      "slug": "uber-go/zap"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-05",
+      "language": "Go",
+      "score": 9,
+      "sha": "a58497a68dcf83e0f7e50eff6e7eafc7ef757ff0",
+      "slug": "labstack/echo"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-06",
+      "language": "Go",
+      "score": 8,
+      "sha": "7a71d40988a63728d8a700c0667325ed29fd3933",
+      "slug": "go-chi/chi"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": false,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-07",
+      "language": "Go",
+      "score": 7,
+      "sha": "954b418844d9dd2b6321f3fa09f8aad97e3015de",
+      "slug": "sirupsen/logrus"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-08",
+      "language": "Go",
+      "score": 5,
+      "sha": "db9d1d0073d27a0a2d9a8c1bc52aa0af4374d265",
+      "slug": "gorilla/mux"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "go-09",
+      "language": "Go",
+      "score": 8,
+      "sha": "528f7416c4b56a4948673984b190bf8713f0c3c4",
+      "slug": "spf13/viper"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": false
+      },
+      "checks_match": true,
+      "id": "go-10",
+      "language": "Go",
+      "score": 7,
+      "sha": "919993bda91e21f29e28b646d98bfac722ff72c4",
+      "slug": "charmbracelet/bubbletea"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-01",
+      "language": "Java",
+      "score": 7,
+      "sha": "b222bd63834fe33649c621ecf25b8b1d1f9b0640",
+      "slug": "google/gson"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-02",
+      "language": "Java",
+      "score": 9,
+      "sha": "cc374cc9a840801607f1a90566e0073d53ce3336",
+      "slug": "junit-team/junit5"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-03",
+      "language": "Java",
+      "score": 8,
+      "sha": "fd7982bda2e84e28eac11caa5dbf36245cddb199",
+      "slug": "FasterXML/jackson-core"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-04",
+      "language": "Java",
+      "score": 9,
+      "sha": "30975d5750c33b38b6bf19d7c2d129360416fff5",
+      "slug": "apache/commons-lang"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-05",
+      "language": "Java",
+      "score": 9,
+      "sha": "c70a6d1dd04f73de5663039ffcc7c04b70c11f80",
+      "slug": "apache/commons-io"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-06",
+      "language": "Java",
+      "score": 9,
+      "sha": "e40f5d457090fd551fda7c2f4126174dff0c6cb0",
+      "slug": "ben-manes/caffeine"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": false,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-07",
+      "language": "Java",
+      "score": 9,
+      "sha": "6cdb55625f65834c8a46d32099f5555235de3277",
+      "slug": "mockito/mockito"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-08",
+      "language": "Java",
+      "score": 9,
+      "sha": "2705a9a340aa34ea0f7351aca69ff1642be4ce42",
+      "slug": "assertj/assertj"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": false,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-09",
+      "language": "Java",
+      "score": 7,
+      "sha": "87b88b1bcc26f3b89b9804fdf838c0eb42c2158d",
+      "slug": "resilience4j/resilience4j"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": false,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "java-10",
+      "language": "Java",
+      "score": 9,
+      "sha": "69d28be9fba7a9c0072dfbac8cbee8e40bb965d5",
+      "slug": "qos-ch/slf4j"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-01",
+      "language": "C++",
+      "score": 9,
+      "sha": "f34c246038fae9e95b944246c01d9e7c0444cfe3",
+      "slug": "nlohmann/json"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-02",
+      "language": "C++",
+      "score": 9,
+      "sha": "146888b730afcff6b6f8411e8e0e0d65917b7a81",
+      "slug": "fmtlib/fmt"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-03",
+      "language": "C++",
+      "score": 10,
+      "sha": "35d98071b9871d8be82c136e7e4f223be5261ffc",
+      "slug": "catchorg/Catch2"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": false,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-04",
+      "language": "C++",
+      "score": 7,
+      "sha": "e6a32f33494ee84b6e4357c4a2a29e84337c1555",
+      "slug": "gabime/spdlog"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-05",
+      "language": "C++",
+      "score": 8,
+      "sha": "fcf5529f043a9f445af921815a8013577a69ed75",
+      "slug": "google/googletest"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-06",
+      "language": "C++",
+      "score": 8,
+      "sha": "e0081476ab5ce61a4efc2d8e7f3196a9cb3f137f",
+      "slug": "CLIUtils/CLI11"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": true,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-07",
+      "language": "C++",
+      "score": 10,
+      "sha": "eccc4b1075e26f92df7d43cb585988867e65fbb5",
+      "slug": "jbeder/yaml-cpp"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-08",
+      "language": "C++",
+      "score": 9,
+      "sha": "7440d55e581abea0a69bc29967df8b0dd9a66b97",
+      "slug": "google/benchmark"
+    },
+    {
+      "checks": {
+        "bounded_file_size": false,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-09",
+      "language": "C++",
+      "score": 8,
+      "sha": "eff33cfb3b55efb344cd6f82cbebde6335c0175c",
+      "slug": "abseil/abseil-cpp"
+    },
+    {
+      "checks": {
+        "bounded_file_size": true,
+        "has_agent_or_arch_doc": true,
+        "has_ci": true,
+        "has_lint_or_format": true,
+        "has_lockfile": true,
+        "has_security_or_codeowners": false,
+        "has_single_cmd_entry": true,
+        "has_test_dir": true,
+        "has_type_discipline": true,
+        "healthy_test_ratio": true
+      },
+      "checks_match": true,
+      "id": "cpp-10",
+      "language": "C++",
+      "score": 9,
+      "sha": "d44d4f6e66232d716af82f00a063759e9d0e50d6",
+      "slug": "doctest/doctest"
+    }
+  ],
+  "scored": 60,
+  "submitted": 60
+}

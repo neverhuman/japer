@@ -1,0 +1,5855 @@
+{
+  "arms": {
+    "incumbent_ungated_rebase": {
+      "arrival_to_resolution_minutes": {
+        "iqr": 7.6994,
+        "max": 26.2126,
+        "mean": 10.8477,
+        "median": 10.6366,
+        "p25": 6.7641,
+        "p75": 14.4636,
+        "p95": 19.6227
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "total_gate_runs": 375,
+      "wasted_gate_runs": 261
+    },
+    "serial_exact_head": {
+      "arrival_to_resolution_minutes": {
+        "iqr": 8.9501,
+        "max": 34.2126,
+        "mean": 14.6926,
+        "median": 13.5108,
+        "p25": 10.3742,
+        "p75": 19.3243,
+        "p95": 27.0621
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "total_gate_runs": 114,
+      "wasted_gate_runs": 0
+    },
+    "speculative_batch_queue": {
+      "arrival_to_resolution_minutes": {
+        "iqr": 0.0,
+        "max": 7.8362,
+        "mean": 3.9151,
+        "median": 4.0,
+        "p25": 4.0,
+        "p75": 4.0,
+        "p95": 4.0096
+      },
+      "outcomes": {
+        "merged": 108,
+        "rejected_conflict": 6,
+        "rejected_test_fail": 6
+      },
+      "total_gate_runs": 120,
+      "wasted_gate_runs": 6
+    }
+  },
+  "matched_all": true,
+  "paired_mean_difference": {
+    "serial_vs_incumbent": {
+      "bootstrap_95_ci": [
+        3.1129,
+        4.7068
+      ],
+      "diff_a_minus_b": 3.8449
+    },
+    "speculative_vs_incumbent": {
+      "bootstrap_95_ci": [
+        -7.9266,
+        -5.9705
+      ],
+      "diff_a_minus_b": -6.9326
+    },
+    "speculative_vs_serial": {
+      "bootstrap_95_ci": [
+        -12.093,
+        -9.513
+      ],
+      "diff_a_minus_b": -10.7775
+    }
+  },
+  "revision": "877f5c9b21a1d5b82417f611a20a4e38e99537d9",
+  "rows": [
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 3.815,
+      "completion_min": 7.815,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_001",
+      "rebase_count": 0,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 9.7539,
+      "completion_min": 13.7539,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_002",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 16.4128,
+      "completion_min": 20.4128,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_003",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 21.5695,
+      "completion_min": 25.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_06",
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_004",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 22.7556,
+      "completion_min": 29.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_005",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.8139,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 24.4849,
+      "completion_min": 33.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_006",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.0846,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 27.6309,
+      "completion_min": 37.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_007",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.9386,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 28.73,
+      "completion_min": 41.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_008",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.8395,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 30.5963,
+      "completion_min": 45.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11",
+        "mod_30"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_009",
+      "rebase_count": 4,
+      "time_to_resolution_min": 14.9732,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 36.0967,
+      "completion_min": 49.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_010",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.4728,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 36.6681,
+      "completion_min": 53.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_011",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.9014,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 38.9348,
+      "completion_min": 57.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_012",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.6347,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 42.8199,
+      "completion_min": 61.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_013",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.7496,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 44.2749,
+      "completion_min": 65.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_014",
+      "rebase_count": 6,
+      "time_to_resolution_min": 21.2946,
+      "total_gate_runs": 6,
+      "wasted_gate_runs": 5
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 49.7414,
+      "completion_min": 69.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_24"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_015",
+      "rebase_count": 5,
+      "time_to_resolution_min": 19.8281,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 54.0577,
+      "completion_min": 73.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_016",
+      "rebase_count": 5,
+      "time_to_resolution_min": 19.5118,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 64.9398,
+      "completion_min": 77.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_13",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_017",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.6297,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 68.0657,
+      "completion_min": 81.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_018",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.5038,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 68.6166,
+      "completion_min": 85.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_019",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.9529,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 77.7209,
+      "completion_min": 89.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_020",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.8486,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 98.8678,
+      "completion_min": 102.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_021",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 100.9192,
+      "completion_min": 100.9192,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_01",
+        "mod_18",
+        "mod_23"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_022",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 101.9375,
+      "completion_min": 106.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_023",
+      "rebase_count": 2,
+      "time_to_resolution_min": 4.9303,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 102.4465,
+      "completion_min": 110.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_024",
+      "rebase_count": 3,
+      "time_to_resolution_min": 8.4213,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 103.3442,
+      "completion_min": 114.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_025",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.5236,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 104.7328,
+      "completion_min": 118.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_026",
+      "rebase_count": 4,
+      "time_to_resolution_min": 14.135,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 107.8246,
+      "completion_min": 122.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_027",
+      "rebase_count": 4,
+      "time_to_resolution_min": 15.0432,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 114.2394,
+      "completion_min": 126.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_028",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.6284,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 117.1646,
+      "completion_min": 130.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_029",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.7032,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 121.5672,
+      "completion_min": 121.5672,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_030",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 124.9207,
+      "completion_min": 134.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_031",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.9471,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 126.686,
+      "completion_min": 138.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_032",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.1818,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 139.9706,
+      "completion_min": 143.9706,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_033",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 143.4082,
+      "completion_min": 147.4082,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_034",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 156.5277,
+      "completion_min": 160.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_035",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 156.8108,
+      "completion_min": 164.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_036",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.7169,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 159.4242,
+      "completion_min": 168.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_32"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_037",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.1035,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 162.0446,
+      "completion_min": 172.5277,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_038",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.4831,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 162.2084,
+      "completion_min": 172.5277,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_02",
+        "mod_03"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_039",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.3193,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 169.8535,
+      "completion_min": 173.8535,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_040",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 171.3133,
+      "completion_min": 177.8535,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_041",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.5402,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 190.2724,
+      "completion_min": 194.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_042",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 190.884,
+      "completion_min": 198.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_043",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.3884,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 191.4822,
+      "completion_min": 202.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_12",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_044",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.7902,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 192.7546,
+      "completion_min": 206.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_23",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_045",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.5178,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 196.3145,
+      "completion_min": 196.3145,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_046",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 196.7102,
+      "completion_min": 210.2724,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_12"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_047",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.5622,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 197.374,
+      "completion_min": 210.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_10",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_048",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.8984,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 204.2559,
+      "completion_min": 214.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_049",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.0165,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 209.6848,
+      "completion_min": 218.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_050",
+      "rebase_count": 3,
+      "time_to_resolution_min": 8.5876,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 210.1292,
+      "completion_min": 222.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_051",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.1432,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 217.1103,
+      "completion_min": 226.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_052",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.1621,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 223.5834,
+      "completion_min": 230.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_053",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.689,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 227.846,
+      "completion_min": 234.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_054",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.4264,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 231.2044,
+      "completion_min": 238.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_055",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.068,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 232.0491,
+      "completion_min": 242.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_056",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.2233,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 234.2541,
+      "completion_min": 246.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_19"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_057",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.0183,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 234.255,
+      "completion_min": 250.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_22"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_058",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.0174,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 237.3792,
+      "completion_min": 254.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_059",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.8932,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 249.6124,
+      "completion_min": 258.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_060",
+      "rebase_count": 3,
+      "time_to_resolution_min": 8.66,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 252.2003,
+      "completion_min": 262.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_061",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.0721,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 252.3267,
+      "completion_min": 266.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_062",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.9457,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 254.4041,
+      "completion_min": 270.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_10",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_063",
+      "rebase_count": 4,
+      "time_to_resolution_min": 15.8683,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 261.9578,
+      "completion_min": 274.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_064",
+      "rebase_count": 4,
+      "time_to_resolution_min": 12.3146,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 266.7058,
+      "completion_min": 278.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_065",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.5666,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 276.6126,
+      "completion_min": 282.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_066",
+      "rebase_count": 2,
+      "time_to_resolution_min": 5.6598,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 289.3421,
+      "completion_min": 293.3421,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_067",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 296.3458,
+      "completion_min": 300.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_068",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 296.6075,
+      "completion_min": 304.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_069",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.7383,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 303.123,
+      "completion_min": 308.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_070",
+      "rebase_count": 2,
+      "time_to_resolution_min": 5.2228,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 306.7712,
+      "completion_min": 312.3458,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_08",
+        "mod_20"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_071",
+      "rebase_count": 2,
+      "time_to_resolution_min": 5.5746,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 307.6437,
+      "completion_min": 312.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_072",
+      "rebase_count": 2,
+      "time_to_resolution_min": 4.7021,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 308.0082,
+      "completion_min": 316.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_073",
+      "rebase_count": 3,
+      "time_to_resolution_min": 8.3376,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 308.0883,
+      "completion_min": 308.0883,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_09"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_074",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 313.4985,
+      "completion_min": 320.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_075",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.8473,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 318.3039,
+      "completion_min": 324.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_076",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.0419,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 320.1498,
+      "completion_min": 328.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_077",
+      "rebase_count": 3,
+      "time_to_resolution_min": 8.196,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 323.0196,
+      "completion_min": 332.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_078",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.3262,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 329.8378,
+      "completion_min": 336.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_079",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.508,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 332.9971,
+      "completion_min": 340.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_080",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.3487,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 336.7255,
+      "completion_min": 344.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_081",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.6203,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 342.1282,
+      "completion_min": 348.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_05",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_082",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.2176,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 345.5485,
+      "completion_min": 352.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_083",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.7973,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 349.7623,
+      "completion_min": 356.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_084",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.5835,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 353.5566,
+      "completion_min": 360.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_085",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.7892,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 356.8526,
+      "completion_min": 364.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_086",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.4932,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 357.1082,
+      "completion_min": 368.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_087",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.2376,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 357.1865,
+      "completion_min": 372.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_088",
+      "rebase_count": 4,
+      "time_to_resolution_min": 15.1593,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 364.9222,
+      "completion_min": 376.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_07",
+        "mod_08",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_089",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.4236,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 370.0173,
+      "completion_min": 380.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03",
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_090",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.3285,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 373.9898,
+      "completion_min": 384.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_05",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_091",
+      "rebase_count": 3,
+      "time_to_resolution_min": 10.356,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 374.4859,
+      "completion_min": 388.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_092",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.8599,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 377.8977,
+      "completion_min": 392.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_093",
+      "rebase_count": 4,
+      "time_to_resolution_min": 14.4481,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 380.0129,
+      "completion_min": 396.3458,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_08"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_094",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.3329,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 384.9155,
+      "completion_min": 396.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_095",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.4303,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 385.8358,
+      "completion_min": 400.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_096",
+      "rebase_count": 4,
+      "time_to_resolution_min": 14.51,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 387.1947,
+      "completion_min": 404.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_097",
+      "rebase_count": 5,
+      "time_to_resolution_min": 17.1511,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 388.1873,
+      "completion_min": 388.1873,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_098",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 389.4582,
+      "completion_min": 408.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_099",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.8876,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 393.3126,
+      "completion_min": 412.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_100",
+      "rebase_count": 5,
+      "time_to_resolution_min": 19.0332,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 394.0543,
+      "completion_min": 416.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_101",
+      "rebase_count": 6,
+      "time_to_resolution_min": 22.2915,
+      "total_gate_runs": 6,
+      "wasted_gate_runs": 5
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 394.1332,
+      "completion_min": 420.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_102",
+      "rebase_count": 7,
+      "time_to_resolution_min": 26.2126,
+      "total_gate_runs": 7,
+      "wasted_gate_runs": 6
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 405.3794,
+      "completion_min": 424.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_103",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.9664,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 410.2401,
+      "completion_min": 428.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_104",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.1057,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 412.7339,
+      "completion_min": 432.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_105",
+      "rebase_count": 5,
+      "time_to_resolution_min": 19.6119,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 427.2375,
+      "completion_min": 436.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_106",
+      "rebase_count": 3,
+      "time_to_resolution_min": 9.1083,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 429.0568,
+      "completion_min": 440.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_02",
+        "mod_20"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_107",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.289,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 429.31,
+      "completion_min": 444.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_108",
+      "rebase_count": 4,
+      "time_to_resolution_min": 15.0358,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 437.181,
+      "completion_min": 448.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_109",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.1648,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 437.4158,
+      "completion_min": 452.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_110",
+      "rebase_count": 4,
+      "time_to_resolution_min": 14.93,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 442.9864,
+      "completion_min": 456.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_111",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.3594,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 447.1333,
+      "completion_min": 460.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_112",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.2125,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 451.198,
+      "completion_min": 464.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_113",
+      "rebase_count": 4,
+      "time_to_resolution_min": 13.1478,
+      "total_gate_runs": 4,
+      "wasted_gate_runs": 3
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 451.8156,
+      "completion_min": 468.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_114",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.5302,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 455.5579,
+      "completion_min": 472.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_115",
+      "rebase_count": 5,
+      "time_to_resolution_min": 16.7879,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 457.4839,
+      "completion_min": 476.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_116",
+      "rebase_count": 5,
+      "time_to_resolution_min": 18.8619,
+      "total_gate_runs": 5,
+      "wasted_gate_runs": 4
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 458.7856,
+      "completion_min": 480.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_117",
+      "rebase_count": 6,
+      "time_to_resolution_min": 21.5602,
+      "total_gate_runs": 6,
+      "wasted_gate_runs": 5
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 459.2645,
+      "completion_min": 484.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_118",
+      "rebase_count": 7,
+      "time_to_resolution_min": 25.0813,
+      "total_gate_runs": 7,
+      "wasted_gate_runs": 6
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 462.4881,
+      "completion_min": 462.4881,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_119",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "incumbent_ungated_rebase",
+      "arrival_min": 476.5242,
+      "completion_min": 488.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_120",
+      "rebase_count": 3,
+      "time_to_resolution_min": 11.8216,
+      "total_gate_runs": 3,
+      "wasted_gate_runs": 2
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 3.815,
+      "completion_min": 7.815,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_001",
+      "rebase_count": 0,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 9.7539,
+      "completion_min": 13.7539,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_002",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 16.4128,
+      "completion_min": 20.4128,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_003",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 21.5695,
+      "completion_min": 25.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_06",
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_004",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 22.7556,
+      "completion_min": 29.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_005",
+      "rebase_count": 1,
+      "time_to_resolution_min": 6.8139,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 24.4849,
+      "completion_min": 33.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_006",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.0846,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 27.6309,
+      "completion_min": 37.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_007",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.9386,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 28.73,
+      "completion_min": 41.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_008",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.8395,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 30.5963,
+      "completion_min": 45.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11",
+        "mod_30"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_009",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.9732,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 36.0967,
+      "completion_min": 49.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_010",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.4728,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 36.6681,
+      "completion_min": 53.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_011",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.9014,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 38.9348,
+      "completion_min": 57.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_012",
+      "rebase_count": 1,
+      "time_to_resolution_min": 18.6347,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 42.8199,
+      "completion_min": 61.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_013",
+      "rebase_count": 1,
+      "time_to_resolution_min": 18.7496,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 44.2749,
+      "completion_min": 65.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_014",
+      "rebase_count": 1,
+      "time_to_resolution_min": 21.2946,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 49.7414,
+      "completion_min": 69.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_24"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_015",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.8281,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 54.0577,
+      "completion_min": 73.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_016",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.5118,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 64.9398,
+      "completion_min": 77.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_13",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_017",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.6297,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 68.0657,
+      "completion_min": 81.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_018",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.5038,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 68.6166,
+      "completion_min": 85.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_019",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.9529,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 77.7209,
+      "completion_min": 89.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_020",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.8486,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 98.8678,
+      "completion_min": 102.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_021",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 100.9192,
+      "completion_min": 102.8678,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_01",
+        "mod_18",
+        "mod_23"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_022",
+      "rebase_count": 1,
+      "time_to_resolution_min": 1.9486,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 101.9375,
+      "completion_min": 106.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_023",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.9303,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 102.4465,
+      "completion_min": 110.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_024",
+      "rebase_count": 1,
+      "time_to_resolution_min": 8.4213,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 103.3442,
+      "completion_min": 114.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_025",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.5236,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 104.7328,
+      "completion_min": 118.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_026",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.135,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 107.8246,
+      "completion_min": 122.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_027",
+      "rebase_count": 1,
+      "time_to_resolution_min": 15.0432,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 114.2394,
+      "completion_min": 126.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_028",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.6284,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 117.1646,
+      "completion_min": 130.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_029",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.7032,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 121.5672,
+      "completion_min": 130.8678,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_030",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.3006,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 124.9207,
+      "completion_min": 134.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_031",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.9471,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 126.686,
+      "completion_min": 138.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_032",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.1818,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 139.9706,
+      "completion_min": 143.9706,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_033",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 143.4082,
+      "completion_min": 147.9706,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_034",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.5624,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 156.5277,
+      "completion_min": 160.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_035",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 156.8108,
+      "completion_min": 164.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_036",
+      "rebase_count": 1,
+      "time_to_resolution_min": 7.7169,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 159.4242,
+      "completion_min": 168.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_32"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_037",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.1035,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 162.0446,
+      "completion_min": 172.5277,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_038",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.4831,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 162.2084,
+      "completion_min": 176.5277,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_02",
+        "mod_03"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_039",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.3193,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 169.8535,
+      "completion_min": 180.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_040",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.6742,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 171.3133,
+      "completion_min": 184.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_041",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.2144,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 190.2724,
+      "completion_min": 194.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_042",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 190.884,
+      "completion_min": 198.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_043",
+      "rebase_count": 1,
+      "time_to_resolution_min": 7.3884,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 191.4822,
+      "completion_min": 202.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_12",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_044",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.7902,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 192.7546,
+      "completion_min": 206.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_23",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_045",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.5178,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 196.3145,
+      "completion_min": 206.2724,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_046",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.9579,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 196.7102,
+      "completion_min": 210.2724,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_12"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_047",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.5622,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 197.374,
+      "completion_min": 214.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_10",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_048",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.8984,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 204.2559,
+      "completion_min": 218.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_049",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.0165,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 209.6848,
+      "completion_min": 222.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_050",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.5876,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 210.1292,
+      "completion_min": 226.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_051",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.1432,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 217.1103,
+      "completion_min": 230.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_052",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.1621,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 223.5834,
+      "completion_min": 234.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_053",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.689,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 227.846,
+      "completion_min": 238.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_054",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.4264,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 231.2044,
+      "completion_min": 242.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_055",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.068,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 232.0491,
+      "completion_min": 246.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_056",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.2233,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 234.2541,
+      "completion_min": 250.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_19"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_057",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.0183,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 234.255,
+      "completion_min": 254.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_22"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_058",
+      "rebase_count": 1,
+      "time_to_resolution_min": 20.0174,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 237.3792,
+      "completion_min": 258.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_059",
+      "rebase_count": 1,
+      "time_to_resolution_min": 20.8932,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 249.6124,
+      "completion_min": 262.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_060",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.66,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 252.2003,
+      "completion_min": 266.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_061",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.0721,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 252.3267,
+      "completion_min": 270.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_062",
+      "rebase_count": 1,
+      "time_to_resolution_min": 17.9457,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 254.4041,
+      "completion_min": 274.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_10",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_063",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.8683,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 261.9578,
+      "completion_min": 278.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_064",
+      "rebase_count": 1,
+      "time_to_resolution_min": 16.3146,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 266.7058,
+      "completion_min": 282.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_065",
+      "rebase_count": 1,
+      "time_to_resolution_min": 15.5666,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 276.6126,
+      "completion_min": 286.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_066",
+      "rebase_count": 1,
+      "time_to_resolution_min": 9.6598,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 289.3421,
+      "completion_min": 293.3421,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_067",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 296.3458,
+      "completion_min": 300.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_068",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 296.6075,
+      "completion_min": 304.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_069",
+      "rebase_count": 1,
+      "time_to_resolution_min": 7.7383,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 303.123,
+      "completion_min": 308.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_070",
+      "rebase_count": 1,
+      "time_to_resolution_min": 5.2228,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 306.7712,
+      "completion_min": 312.3458,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_08",
+        "mod_20"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_071",
+      "rebase_count": 1,
+      "time_to_resolution_min": 5.5746,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 307.6437,
+      "completion_min": 316.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_072",
+      "rebase_count": 1,
+      "time_to_resolution_min": 8.7021,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 308.0082,
+      "completion_min": 320.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_073",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.3376,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 308.0883,
+      "completion_min": 320.3458,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_09"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_074",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.2575,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 313.4985,
+      "completion_min": 324.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_075",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.8473,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 318.3039,
+      "completion_min": 328.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_076",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.0419,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 320.1498,
+      "completion_min": 332.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_077",
+      "rebase_count": 1,
+      "time_to_resolution_min": 12.196,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 323.0196,
+      "completion_min": 336.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_078",
+      "rebase_count": 1,
+      "time_to_resolution_min": 13.3262,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 329.8378,
+      "completion_min": 340.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_079",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.508,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 332.9971,
+      "completion_min": 344.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_080",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.3487,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 336.7255,
+      "completion_min": 348.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_081",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.6203,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 342.1282,
+      "completion_min": 352.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_05",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_082",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.2176,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 345.5485,
+      "completion_min": 356.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_083",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.7973,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 349.7623,
+      "completion_min": 360.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_084",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.5835,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 353.5566,
+      "completion_min": 364.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_085",
+      "rebase_count": 1,
+      "time_to_resolution_min": 10.7892,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 356.8526,
+      "completion_min": 368.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_086",
+      "rebase_count": 1,
+      "time_to_resolution_min": 11.4932,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 357.1082,
+      "completion_min": 372.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_087",
+      "rebase_count": 1,
+      "time_to_resolution_min": 15.2376,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 357.1865,
+      "completion_min": 376.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_088",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.1593,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 364.9222,
+      "completion_min": 380.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_07",
+        "mod_08",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_089",
+      "rebase_count": 1,
+      "time_to_resolution_min": 15.4236,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 370.0173,
+      "completion_min": 384.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03",
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_090",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.3285,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 373.9898,
+      "completion_min": 388.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_05",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_091",
+      "rebase_count": 1,
+      "time_to_resolution_min": 14.356,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 374.4859,
+      "completion_min": 392.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_092",
+      "rebase_count": 1,
+      "time_to_resolution_min": 17.8599,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 377.8977,
+      "completion_min": 396.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_093",
+      "rebase_count": 1,
+      "time_to_resolution_min": 18.4481,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 380.0129,
+      "completion_min": 400.3458,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_08"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_094",
+      "rebase_count": 1,
+      "time_to_resolution_min": 20.3329,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 384.9155,
+      "completion_min": 404.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_095",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.4303,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 385.8358,
+      "completion_min": 408.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_096",
+      "rebase_count": 1,
+      "time_to_resolution_min": 22.51,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 387.1947,
+      "completion_min": 412.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_097",
+      "rebase_count": 1,
+      "time_to_resolution_min": 25.1511,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 388.1873,
+      "completion_min": 412.3458,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_098",
+      "rebase_count": 1,
+      "time_to_resolution_min": 24.1585,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 389.4582,
+      "completion_min": 416.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_099",
+      "rebase_count": 1,
+      "time_to_resolution_min": 26.8876,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 393.3126,
+      "completion_min": 420.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_100",
+      "rebase_count": 1,
+      "time_to_resolution_min": 27.0332,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 394.0543,
+      "completion_min": 424.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_101",
+      "rebase_count": 1,
+      "time_to_resolution_min": 30.2915,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 394.1332,
+      "completion_min": 428.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_102",
+      "rebase_count": 1,
+      "time_to_resolution_min": 34.2126,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 405.3794,
+      "completion_min": 432.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_103",
+      "rebase_count": 1,
+      "time_to_resolution_min": 26.9664,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 410.2401,
+      "completion_min": 436.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_104",
+      "rebase_count": 1,
+      "time_to_resolution_min": 26.1057,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 412.7339,
+      "completion_min": 440.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_105",
+      "rebase_count": 1,
+      "time_to_resolution_min": 27.6119,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 427.2375,
+      "completion_min": 444.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_106",
+      "rebase_count": 1,
+      "time_to_resolution_min": 17.1083,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 429.0568,
+      "completion_min": 448.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_02",
+        "mod_20"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_107",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.289,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 429.31,
+      "completion_min": 452.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_108",
+      "rebase_count": 1,
+      "time_to_resolution_min": 23.0358,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 437.181,
+      "completion_min": 456.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_109",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.1648,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 437.4158,
+      "completion_min": 460.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_110",
+      "rebase_count": 1,
+      "time_to_resolution_min": 22.93,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 442.9864,
+      "completion_min": 464.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_111",
+      "rebase_count": 1,
+      "time_to_resolution_min": 21.3594,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 447.1333,
+      "completion_min": 468.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_112",
+      "rebase_count": 1,
+      "time_to_resolution_min": 21.2125,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 451.198,
+      "completion_min": 472.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_113",
+      "rebase_count": 1,
+      "time_to_resolution_min": 21.1478,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 451.8156,
+      "completion_min": 476.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_114",
+      "rebase_count": 1,
+      "time_to_resolution_min": 24.5302,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 455.5579,
+      "completion_min": 480.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_115",
+      "rebase_count": 1,
+      "time_to_resolution_min": 24.7879,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 457.4839,
+      "completion_min": 484.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_116",
+      "rebase_count": 1,
+      "time_to_resolution_min": 26.8619,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 458.7856,
+      "completion_min": 488.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_117",
+      "rebase_count": 1,
+      "time_to_resolution_min": 29.5602,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 459.2645,
+      "completion_min": 492.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_118",
+      "rebase_count": 1,
+      "time_to_resolution_min": 33.0813,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 462.4881,
+      "completion_min": 492.3458,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_119",
+      "rebase_count": 1,
+      "time_to_resolution_min": 29.8577,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "serial_exact_head",
+      "arrival_min": 476.5242,
+      "completion_min": 496.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_120",
+      "rebase_count": 1,
+      "time_to_resolution_min": 19.8216,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 3.815,
+      "completion_min": 7.815,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_001",
+      "rebase_count": 0,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 9.7539,
+      "completion_min": 13.7539,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_002",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 16.4128,
+      "completion_min": 20.4128,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_003",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 21.5695,
+      "completion_min": 25.5695,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_06",
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_004",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 22.7556,
+      "completion_min": 26.7556,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_005",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 24.4849,
+      "completion_min": 28.4849,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_006",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 27.6309,
+      "completion_min": 31.6309,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_007",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 28.73,
+      "completion_min": 32.73,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_008",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 30.5963,
+      "completion_min": 34.5963,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11",
+        "mod_30"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_009",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 36.0967,
+      "completion_min": 40.0967,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_010",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 36.6681,
+      "completion_min": 40.6681,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_011",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 38.9348,
+      "completion_min": 42.9348,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_06",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_012",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 42.8199,
+      "completion_min": 46.8199,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_013",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 44.2749,
+      "completion_min": 48.2749,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_014",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 49.7414,
+      "completion_min": 53.7414,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_24"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_015",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 54.0577,
+      "completion_min": 58.0577,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_016",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 64.9398,
+      "completion_min": 68.9398,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_13",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_017",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 68.0657,
+      "completion_min": 72.0657,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_018",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 68.6166,
+      "completion_min": 72.6166,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_019",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 77.7209,
+      "completion_min": 81.7209,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_020",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 98.8678,
+      "completion_min": 102.8678,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_021",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 100.9192,
+      "completion_min": 100.9192,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_01",
+        "mod_18",
+        "mod_23"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_022",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 101.9375,
+      "completion_min": 105.9375,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_023",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 102.4465,
+      "completion_min": 106.4465,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_024",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 103.3442,
+      "completion_min": 107.3442,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_025",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 104.7328,
+      "completion_min": 108.7328,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_026",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 107.8246,
+      "completion_min": 111.8246,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_027",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 114.2394,
+      "completion_min": 118.2394,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_028",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 117.1646,
+      "completion_min": 121.1646,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_029",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 121.5672,
+      "completion_min": 121.5672,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_030",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 124.9207,
+      "completion_min": 128.9207,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_17"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_031",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 126.686,
+      "completion_min": 130.686,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_032",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 139.9706,
+      "completion_min": 143.9706,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_033",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 143.4082,
+      "completion_min": 147.9706,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_034",
+      "rebase_count": 2,
+      "time_to_resolution_min": 4.5624,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 156.5277,
+      "completion_min": 160.5277,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_035",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 156.8108,
+      "completion_min": 160.8108,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_036",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 159.4242,
+      "completion_min": 163.4242,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_06",
+        "mod_32"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_037",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 162.0446,
+      "completion_min": 166.0446,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_23"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_038",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 162.2084,
+      "completion_min": 170.0446,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_02",
+        "mod_03"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_039",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.8362,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 169.8535,
+      "completion_min": 174.0446,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_040",
+      "rebase_count": 2,
+      "time_to_resolution_min": 4.1911,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 171.3133,
+      "completion_min": 175.3133,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_041",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 190.2724,
+      "completion_min": 194.2724,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_042",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 190.884,
+      "completion_min": 194.884,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_043",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 191.4822,
+      "completion_min": 195.4822,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_12",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_044",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 192.7546,
+      "completion_min": 196.7546,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_23",
+        "mod_31"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_045",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 196.3145,
+      "completion_min": 196.3145,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_046",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 196.7102,
+      "completion_min": 200.7102,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_12"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_047",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 197.374,
+      "completion_min": 204.7102,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_10",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_048",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.3362,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 204.2559,
+      "completion_min": 208.2559,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_049",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 209.6848,
+      "completion_min": 213.6848,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_06"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_050",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 210.1292,
+      "completion_min": 214.1292,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_051",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 217.1103,
+      "completion_min": 221.1103,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_052",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 223.5834,
+      "completion_min": 227.5834,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_39"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_053",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 227.846,
+      "completion_min": 231.846,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_054",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 231.2044,
+      "completion_min": 235.2044,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_055",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 232.0491,
+      "completion_min": 236.0491,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_05"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_056",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 234.2541,
+      "completion_min": 238.2541,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_19"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_057",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 234.255,
+      "completion_min": 238.255,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_22"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_058",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 237.3792,
+      "completion_min": 241.3792,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_059",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 249.6124,
+      "completion_min": 253.6124,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_060",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 252.2003,
+      "completion_min": 256.2003,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_061",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 252.3267,
+      "completion_min": 256.3267,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_062",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 254.4041,
+      "completion_min": 258.4041,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_10",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_063",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 261.9578,
+      "completion_min": 265.9578,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_064",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 266.7058,
+      "completion_min": 270.7058,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_065",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 276.6126,
+      "completion_min": 280.6126,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_066",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 289.3421,
+      "completion_min": 293.3421,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_18"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_067",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 296.3458,
+      "completion_min": 300.3458,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_068",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 296.6075,
+      "completion_min": 300.6075,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_069",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 303.123,
+      "completion_min": 307.123,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_070",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 306.7712,
+      "completion_min": 310.7712,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_08",
+        "mod_20"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_071",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 307.6437,
+      "completion_min": 314.7712,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_072",
+      "rebase_count": 2,
+      "time_to_resolution_min": 7.1275,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 308.0082,
+      "completion_min": 314.7712,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_073",
+      "rebase_count": 2,
+      "time_to_resolution_min": 6.763,
+      "total_gate_runs": 2,
+      "wasted_gate_runs": 1
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 308.0883,
+      "completion_min": 308.0883,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_09"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_074",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 313.4985,
+      "completion_min": 317.4985,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_075",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 318.3039,
+      "completion_min": 322.3039,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_09"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_076",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 320.1498,
+      "completion_min": 324.1498,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_077",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 323.0196,
+      "completion_min": 327.0196,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_078",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 329.8378,
+      "completion_min": 333.8378,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_079",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 332.9971,
+      "completion_min": 336.9971,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_080",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 336.7255,
+      "completion_min": 340.7255,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_081",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 342.1282,
+      "completion_min": 346.1282,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_05",
+        "mod_16"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_082",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 345.5485,
+      "completion_min": 349.5485,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_083",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 349.7623,
+      "completion_min": 353.7623,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_084",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 353.5566,
+      "completion_min": 357.5566,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_12"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_085",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 356.8526,
+      "completion_min": 360.8526,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_086",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 357.1082,
+      "completion_min": 361.1082,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_087",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 357.1865,
+      "completion_min": 361.1865,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_088",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 364.9222,
+      "completion_min": 368.9222,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_07",
+        "mod_08",
+        "mod_33"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_089",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 370.0173,
+      "completion_min": 374.0173,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03",
+        "mod_04"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_090",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 373.9898,
+      "completion_min": 377.9898,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_02",
+        "mod_05",
+        "mod_36"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_091",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 374.4859,
+      "completion_min": 378.4859,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_092",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 377.8977,
+      "completion_min": 381.8977,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_34"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_093",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 380.0129,
+      "completion_min": 384.0129,
+      "ground_truth_fault": "test_fail",
+      "modules": [
+        "mod_00",
+        "mod_08"
+      ],
+      "outcome": "rejected_test_fail",
+      "pr_id": "pr_094",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 384.9155,
+      "completion_min": 388.9155,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_095",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 385.8358,
+      "completion_min": 389.8358,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_04",
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_096",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 387.1947,
+      "completion_min": 391.1947,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_04",
+        "mod_38"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_097",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 388.1873,
+      "completion_min": 388.1873,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_02"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_098",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 389.4582,
+      "completion_min": 393.4582,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_14"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_099",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 393.3126,
+      "completion_min": 397.3126,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_05",
+        "mod_26"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_100",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 394.0543,
+      "completion_min": 398.0543,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_08"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_101",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 394.1332,
+      "completion_min": 398.1332,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_102",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 405.3794,
+      "completion_min": 409.3794,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_103",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 410.2401,
+      "completion_min": 414.2401,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_104",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 412.7339,
+      "completion_min": 416.7339,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_105",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 427.2375,
+      "completion_min": 431.2375,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_02"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_106",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 429.0568,
+      "completion_min": 433.0568,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_02",
+        "mod_20"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_107",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 429.31,
+      "completion_min": 433.31,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_02",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_108",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 437.181,
+      "completion_min": 441.181,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_109",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 437.4158,
+      "completion_min": 441.4158,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_27"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_110",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 442.9864,
+      "completion_min": 446.9864,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_111",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 447.1333,
+      "completion_min": 451.1333,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_15"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_112",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 451.198,
+      "completion_min": 455.198,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_03"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_113",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 451.8156,
+      "completion_min": 455.8156,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_07"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_114",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 455.5579,
+      "completion_min": 459.5579,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_01",
+        "mod_11"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_115",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 457.4839,
+      "completion_min": 461.4839,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01",
+        "mod_10"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_116",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 458.7856,
+      "completion_min": 462.7856,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_05",
+        "mod_13"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_117",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 459.2645,
+      "completion_min": 463.2645,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_01"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_118",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 462.4881,
+      "completion_min": 462.4881,
+      "ground_truth_fault": "conflict",
+      "modules": [
+        "mod_00",
+        "mod_03",
+        "mod_05"
+      ],
+      "outcome": "rejected_conflict",
+      "pr_id": "pr_119",
+      "rebase_count": 1,
+      "time_to_resolution_min": 0.0,
+      "total_gate_runs": 0,
+      "wasted_gate_runs": 0
+    },
+    {
+      "arm": "speculative_batch_queue",
+      "arrival_min": 476.5242,
+      "completion_min": 480.5242,
+      "ground_truth_fault": "none",
+      "modules": [
+        "mod_00",
+        "mod_21"
+      ],
+      "outcome": "merged",
+      "pr_id": "pr_120",
+      "rebase_count": 1,
+      "time_to_resolution_min": 4.0,
+      "total_gate_runs": 1,
+      "wasted_gate_runs": 0
+    }
+  ],
+  "workload": "c3341a05d5817a5d2ff2c868439e6ab2e42063770d8fb6744343d6ffcda66020"
+}

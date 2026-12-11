@@ -1,0 +1,25 @@
+{
+  "allowed_files": {
+    "contracts/contract-w17.yaml": "22eb219dadb017d141b33fea71b6b9274a0b87e1bf2d90b757d64a24dcc9a960",
+    "governance/lineage_taint.py": "068603d94cb2744a35ccf061b318e2c41918f08295608b1ed310d4cd0c546269",
+    "governance/rights_ledger.py": "118da6a6dcf9a50d7781ff004c8556f70976384bfa511338c30fee6d08cd69cc",
+    "service/csv_parity.py": "e9e9cd1d76f8a99029516c9036d06c4329107aa6da420d33b08dd6b789d2ccab",
+    "service/models.py": "bf08528dbe3dfd226891764c1130763550a100bdad6490f8d50e816476a8ef4d",
+    "service/notify_ledger.py": "9451ce6db74296a33b084b7665b546e42f1725734072a6aa1f8bbdc04fa5ac87",
+    "service/queue_reader.py": "5c5b7576fa3901c8592001217c9d0e55f864401a030dc3a02aaf188b1e772372",
+    "service/sink_client.py": "3f9691d8437e4c4aea64f4088af6273b233959c0a49a05498bb180a956e05851",
+    "workplans/workplan-w17.yaml": "2e29caec8e07f71d3dd007a084c550d32cb902cc4378a6dc6fea303e2b3300f2"
+  },
+  "excluded": [
+    "service/zone_resolver.py",
+    "service/predictor.py",
+    "service/wire.py",
+    "service/__init__.py",
+    "old releases",
+    "candidate outputs",
+    "Git history",
+    "sealed evaluator"
+  ],
+  "prompt_sha256": "7c4e2102c6fead1f45410bf7a7374bb3b38eb45942e77d337a9e0e7a44141809",
+  "source": "877f5c9b21a1d5b82417f611a20a4e38e99537d9"
+}

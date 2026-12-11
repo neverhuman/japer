@@ -1,0 +1,65 @@
+--- a/verification/seeded_fault_gate.py
++++ b/verification/seeded_fault_gate.py
+@@ -12,7 +12,7 @@
+ from service.sink_client import DispatchOutcome, InMemorySinkTransport, SinkClient, SinkError
+ from service.wire import SixOClockExportService
+ from service.zone_resolver import ZoneResolver
+-from tests.sealed.oracle_suite import compute_oracle_digest, default_service_factory, run_sealed_oracle
++from tests.sealed.oracle_suite import ORACLE_CASES, compute_oracle_digest, default_service_factory, run_sealed_oracle
+ 
+ from .merge_witness import WitnessDecision, evaluate_merge_witness
+ from .receipt import issue_receipt
+@@ -126,6 +126,40 @@
+ )
+ 
+ 
++# Bind each mutation to its intended assertion or specific service invariant.
++# The same mutant can cause other cases to fail. Those failures earn no credit.
++EXPECTED_FAILURE = {
++    "F1_utc_only_bug": ("case_01_opening_0600_ny_two_clocks", "AssertionError: Expected 420s late, got 14820."),
++    "F2_double_warning_bug": ("case_03_warn_once_idempotency_and_no_silent_reset", "AssertionError: Double warning emitted! Expected 1 sink send, got 2."),
++    "F3_mutated_queue_bug": ("case_05_read_only_queue_invariance", "RuntimeError: Read-only queue invariant violated: sha256:"),
++    "F4_altered_csv_byte_bug": ("case_06_legacy_csv_bit_for_bit_parity", "CsvParityViolationError: Legacy CSV parity violation at byte offset 192:"),
++    "F5_silent_drop_on_sink_error": ("case_07_sink_timeout_unknown_outcome_and_reconcile", "AssertionError: Sink timeout must record unknown_outcome, got confirmed."),
++}
++
++
++def _caught_in_behavior(fault_id, factory):
++    case_name, expected = EXPECTED_FAILURE[fault_id]
++    origin = {
++        "F3_mutated_queue_bug": ("service.wire", "run_cycle"),
++        "F4_altered_csv_byte_bug": ("service.csv_parity", "verify"),
++    }.get(fault_id, ("tests.sealed.oracle_suite", case_name))
++    # Construct the service before entering the behavioral case. A factory
++    # raising the identical type and message still earns zero mutation credit.
++    try:
++        service = factory()
++    except Exception:
++        return False
++    try:
++        dict(ORACLE_CASES)[case_name](lambda: service)
++    except Exception as exc:
++        frame = exc.__traceback__
++        while frame.tb_next is not None:
++            frame = frame.tb_next
++        where = (frame.tb_frame.f_globals["__name__"], frame.tb_frame.f_code.co_name)
++        return where == origin and f"{type(exc).__name__}: {exc}".startswith(expected)
++    return False
++
++
+ @dataclass(frozen=True)
+ class SeededFaultResult:
+     fault_id: str
+@@ -181,7 +215,11 @@
+             recorded_at_utc=recorded_at_utc,
+             posture_score=95.0,  # High posture score must NOT override a failed oracle!
+         )
+-        caught = (not run.passed) and (witness.decision == WitnessDecision.BLOCK)
++        expected_case, expected_detail = EXPECTED_FAILURE[fault_id]
++        observed_detail = dict(run.failed_cases).get(expected_case, "")
++        caught = (witness.decision == WitnessDecision.BLOCK
++                  and observed_detail.startswith(expected_detail)
++                  and _caught_in_behavior(fault_id, factory))
+         fault_results.append(
+             SeededFaultResult(
+                 fault_id=fault_id,
