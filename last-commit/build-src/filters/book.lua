@@ -256,10 +256,14 @@ local tall_two_line_figures = {
 }
 
 -- Reserve caption space for tall exhibits identified in the full ordinary proof.
+local tall_multi_line_portraits = {
+  ["fig-6-6"] = true, ["fig-12-4"] = true, ["fig-16-3"] = true,
+}
+
 local full_book_portraits = {
-  ["fig-8-4"] = true, ["fig-8-7"] = true, ["fig-12-4"] = true, ["fig-13-5"] = true,
+  ["fig-8-4"] = true, ["fig-8-7"] = true, ["fig-12-5"] = true, ["fig-13-5"] = true,
   ["fig-13-6"] = true, ["fig-14-3"] = true, ["fig-16-2"] = true,
-  ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-18-2"] = true,
+  ["fig-17-3"] = true, ["fig-17-4"] = true, ["fig-17-5"] = true, ["fig-18-2"] = true,
   ["fig-18-6"] = true, ["fig-20-5"] = true, ["fig-20-6"] = true, ["fig-21-3"] = true,
 }
 
@@ -284,7 +288,9 @@ local function Figure(fig)
       return img
     end,
   })
-  if FORMAT_LATEX and full_book_portraits[fig.identifier] then
+  if FORMAT_LATEX and tall_multi_line_portraits[fig.identifier] then
+    fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{64pt}"))
+  elseif FORMAT_LATEX and full_book_portraits[fig.identifier] then
     fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{44pt}"))
   elseif FORMAT_LATEX and tall_two_line_figures[fig.identifier] then
     fig.content[1].content:insert(1, pandoc.RawInline("latex", "\\lcreservefigurecaption{31pt}"))

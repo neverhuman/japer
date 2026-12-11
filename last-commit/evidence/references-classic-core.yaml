@@ -1,0 +1,301 @@
+# Verified CSL entries for 13 classic software-engineering and AI references cited in Ch 6, 7, 13, 14.
+# Extracted verbatim from verified commit 40a534e:last-commit/evidence/references.yaml
+# so book/last-commit-agy builds with 0 pandoc-citeproc warnings without conflicting with references.yaml.
+
+references:
+- id: barr2015
+  type: article-journal
+  author:
+  - family: Barr
+    given: Earl T.
+  - family: Harman
+    given: Mark
+  - family: McMinn
+    given: Phil
+  - family: Shahbaz
+    given: Muzammil
+  - family: Yoo
+    given: Shin
+  title: 'The Oracle Problem in Software Testing: A Survey'
+  container-title: IEEE Transactions on Software Engineering
+  volume: '41'
+  issue: '5'
+  page: 507-525
+  issued:
+    date-parts:
+    - - 2015
+      - 5
+  DOI: 10.1109/TSE.2014.2372785
+- id: belady1976
+  type: article-journal
+  author:
+  - family: Belady
+    given: L. A.
+  - family: Lehman
+    given: M. M.
+  title: A Model of Large Program Development
+  container-title: IBM Systems Journal
+  volume: '15'
+  issue: '3'
+  page: 225-252
+  issued:
+    date-parts:
+    - - 1976
+  DOI: 10.1147/sj.153.0225
+- id: bradner1997
+  type: report
+  author:
+  - family: Bradner
+    given: Scott
+  title: Key Words for Use in RFCs to Indicate Requirement Levels
+  genre: RFC
+  number: '2119'
+  collection-title: BCP
+  collection-number: '14'
+  publisher: RFC Editor
+  issued:
+    date-parts:
+    - - 1997
+      - 3
+  DOI: 10.17487/RFC2119
+  note: Best Current Practice. Updated by RFC 8174. The RFC prints its title as Key
+    words for use in RFCs to Indicate Requirement Levels.
+- id: feathers2005
+  type: book
+  author:
+  - family: Feathers
+    given: Michael C.
+  title: Working Effectively with Legacy Code
+  collection-title: Robert C. Martin Series
+  publisher: Prentice Hall Professional Technical Reference
+  publisher-place: Upper Saddle River, NJ
+  issued:
+    date-parts:
+    - - 2005
+  ISBN: 0-13-117705-2
+  note: Copyright 2005; first printing, September 2004. No DOI found.
+- id: fowler2004
+  type: webpage
+  author:
+  - family: Fowler
+    given: Martin
+  title: Specification By Example
+  container-title: '[martinfowler.com]{.nocase}'
+  issued:
+    date-parts:
+    - - 2004
+      - 3
+      - 18
+  URL: https://martinfowler.com/bliki/SpecificationByExample.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+- id: howden1978
+  type: article-journal
+  author:
+  - family: Howden
+    given: William E.
+  title: Theoretical and Empirical Studies of Program Testing
+  container-title: IEEE Transactions on Software Engineering
+  volume: SE-4
+  issue: '4'
+  page: 293-298
+  issued:
+    date-parts:
+    - - 1978
+      - 7
+  DOI: 10.1109/TSE.1978.231514
+- id: krakovna2020
+  type: webpage
+  author:
+  - family: Krakovna
+    given: Victoria
+  - family: Uesato
+    given: Jonathan
+  - family: Mikulik
+    given: Vladimir
+  - family: Rahtz
+    given: Matthew
+  - family: Everitt
+    given: Tom
+  - family: Kumar
+    given: Ramana
+  - family: Kenton
+    given: Zac
+  - family: Leike
+    given: Jan
+  - family: Legg
+    given: Shane
+  title: 'Specification gaming: the flip side of AI ingenuity'
+  container-title: Google DeepMind
+  issued:
+    date-parts:
+    - - 2020
+      - 4
+      - 21
+  URL: https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: First on DeepMind's blog (deepmind.com, archived from April 22, 2020); the
+    page now lives at deepmind.google.
+- id: kwa2025
+  type: paper-conference
+  author:
+  - family: Kwa
+    given: Thomas
+  - family: West
+    given: Ben
+  - family: Becker
+    given: Joel
+  - family: Deng
+    given: Amy
+  - family: Garcia
+    given: Katharyn
+  - family: Hasin
+    given: Max
+  - family: Jawhar
+    given: Sami
+  - family: Kinniment
+    given: Megan
+  - family: Rush
+    given: Nate
+  - family: Von Arx
+    given: Sydney
+  - family: Bloom
+    given: Ryan
+  - family: Broadley
+    given: Thomas
+  - family: Du
+    given: Haoxing
+  - family: Goodrich
+    given: Brian
+  - family: Jurkovic
+    given: Nikola
+  - family: Miles
+    given: Luke Harold
+  - family: Nix
+    given: Seraphina
+  - family: Lin
+    given: Tao
+  - family: Painter
+    given: Chris
+  - family: Parikh
+    given: Neev
+  - family: Rein
+    given: David
+  - family: Koba Sato
+    given: Lucas Jun
+  - family: Wijk
+    given: Hjalmar
+  - family: Ziegler
+    given: Daniel M.
+  - family: Barnes
+    given: Elizabeth
+  - family: Chan
+    given: Lawrence
+  title: Measuring AI Ability to Complete Long Software Tasks
+  container-title: Advances in Neural Information Processing Systems
+  volume: '38'
+  event-title: 39th Conference on Neural Information Processing Systems (NeurIPS 2025)
+  publisher: Neural Information Processing Systems Foundation, Inc.
+  issued:
+    date-parts:
+    - - 2025
+  DOI: 10.52202/085713-3086
+  note: 'Authors as printed in the paper and in arXiv v4 (26); the proceedings page
+    and Crossref list 25, without Chris Painter. No pages: the proceedings page gives
+    92213-92266, Crossref and the DOI''s landing page 102382-102435. Preprint arXiv:2503.14499
+    (v1 March 18, 2025; v4 July 10, 2026).'
+- id: leiba2017
+  type: report
+  author:
+  - family: Leiba
+    given: Barry
+  title: Ambiguity of Uppercase [vs]{.nocase} Lowercase in RFC 2119 Key Words
+  genre: RFC
+  number: '8174'
+  collection-title: BCP
+  collection-number: '14'
+  publisher: RFC Editor
+  issued:
+    date-parts:
+    - - 2017
+      - 5
+  DOI: 10.17487/RFC8174
+  note: Best Current Practice. Updates RFC 2119. Crossref's metadata gives another
+    title; this is the one the RFC prints.
+- id: meyer1992
+  type: article-journal
+  author:
+  - family: Meyer
+    given: Bertrand
+  title: Applying "Design by Contract"
+  container-title: Computer
+  volume: '25'
+  issue: '10'
+  page: 40-51
+  issued:
+    date-parts:
+    - - 1992
+      - 10
+  DOI: 10.1109/2.161279
+- id: peters2004
+  type: webpage
+  author:
+  - family: Peters
+    given: Tim
+  title: PEP 20 – The Zen of Python
+  container-title: Python Enhancement Proposals
+  issued:
+    date-parts:
+    - - 2004
+      - 8
+      - 19
+  URL: https://peps.python.org/pep-0020/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Informational PEP, status Active. Tim Peters first posted the aphorisms to
+    python-list on June 4, 1999.
+- id: sutton2019
+  type: post-weblog
+  author:
+  - family: Sutton
+    given: Rich
+  title: The Bitter Lesson
+  container-title: Incomplete Ideas
+  issued:
+    date-parts:
+    - - 2019
+      - 3
+      - 13
+  URL: http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Listed on his home page under 'Incomplete Ideas (blog)' as 'The Bitter Lesson
+    3/13/2019'.
+- id: weyuker1982
+  type: article-journal
+  author:
+  - family: Weyuker
+    given: Elaine J.
+  title: On Testing Non-Testable Programs
+  container-title: The Computer Journal
+  volume: '25'
+  issue: '4'
+  page: 465-470
+  issued:
+    date-parts:
+    - - 1982
+      - 11
+  DOI: 10.1093/comjnl/25.4.465

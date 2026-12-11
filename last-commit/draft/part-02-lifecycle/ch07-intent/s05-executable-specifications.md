@@ -9,7 +9,8 @@ Examples check single points, whereas a property asserts an invariant across eve
 ```yaml
 contract_id: W-17
 outcomes:
-  - warn_once_key: [export_attempt_id, deadline_revision, subscribed_recipient]
+  - warn_once_key:
+      [export_attempt_id, deadline_revision, subscribed_recipient]
   - lateness_judge: customer_arrival_utc > deadline_utc
 non_goals:
   - legacy_csv_bytes: bit_for_bit_unchanged

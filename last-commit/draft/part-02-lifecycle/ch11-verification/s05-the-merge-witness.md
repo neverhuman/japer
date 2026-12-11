@@ -27,9 +27,9 @@ In Jeryu's portal design, the default branch advances solely through a gated mer
   "decision": "block",
   "hard_cap_triggered": "required_oracle_failed",
   "receipts": [
-    {"check_id": "static-audit", "result": "pass", "digest": "sha256:<static-log-hash>"},
-    {"check_id": "visible-unit-suite", "result": "pass", "digest": "sha256:<unit-log-hash>"},
-    {"check_id": "protected-oracle-w17", "result": "fail", "digest": "sha256:<oracle-log-hash>"}
+    {"check": "static-audit", "status": "pass", "sha256": "<h1..>"},
+    {"check": "visible-suite", "status": "pass", "sha256": "<h2..>"},
+    {"check": "oracle-w17", "status": "fail", "sha256": "<h3..>"}
   ]
 }
 ```
