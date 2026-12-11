@@ -1,0 +1,120 @@
+{
+  "experiment": "E-1",
+  "title": "Day-0 Multi-Class Cheapest-Tier Routing Pilot (30 Unseen Tasks x 5 Classes)",
+  "date_utc": "2026-12-11",
+  "preregistration_commit": "e3902a8",
+  "suite_commit": "bd78404",
+  "scoring_note": "Exact frozen Stage 1 (small) and Stage 2 (mid) candidate submissions scored under /usr/bin/python3 pytest; escalation applied strictly on genuine Stage 1 failures.",
+  "n_tasks": 30,
+  "missing_telemetry_rows": 0,
+  "overall": {
+    "cheapest_tier_coverage": 1.0,
+    "first_pass_k": 16,
+    "first_pass_rate": 0.5333,
+    "first_pass_ci95": [
+      0.3614,
+      0.6977
+    ],
+    "escalations_k": 14,
+    "escalation_rate": 0.4667,
+    "escalation_ci95": [
+      0.3023,
+      0.6386
+    ],
+    "escalation_recovery_k": 14,
+    "final_validated_k": 30,
+    "final_validated_rate": 1.0,
+    "final_validated_ci95": [
+      0.8865,
+      1.0
+    ],
+    "unresolved_k": 0,
+    "total_output_chars": 264512,
+    "chars_per_validated_outcome": 8817.1,
+    "total_wall_s": 1296.36,
+    "median_stage1_wall_s": 9.25
+  },
+  "by_class": {
+    "bugfix": {
+      "n": 6,
+      "first_pass_k": 4,
+      "first_pass_rate": 0.6667,
+      "first_pass_ci95": [
+        0.3,
+        0.9032
+      ],
+      "final_pass_k": 6,
+      "final_pass_rate": 1.0,
+      "final_pass_ci95": [
+        0.6097,
+        1.0
+      ],
+      "escalations": 2
+    },
+    "data_transform": {
+      "n": 6,
+      "first_pass_k": 1,
+      "first_pass_rate": 0.1667,
+      "first_pass_ci95": [
+        0.0301,
+        0.5635
+      ],
+      "final_pass_k": 6,
+      "final_pass_rate": 1.0,
+      "final_pass_ci95": [
+        0.6097,
+        1.0
+      ],
+      "escalations": 5
+    },
+    "parser_edge": {
+      "n": 6,
+      "first_pass_k": 5,
+      "first_pass_rate": 0.8333,
+      "first_pass_ci95": [
+        0.4365,
+        0.9699
+      ],
+      "final_pass_k": 6,
+      "final_pass_rate": 1.0,
+      "final_pass_ci95": [
+        0.6097,
+        1.0
+      ],
+      "escalations": 1
+    },
+    "refactor": {
+      "n": 6,
+      "first_pass_k": 3,
+      "first_pass_rate": 0.5,
+      "first_pass_ci95": [
+        0.1876,
+        0.8124
+      ],
+      "final_pass_k": 6,
+      "final_pass_rate": 1.0,
+      "final_pass_ci95": [
+        0.6097,
+        1.0
+      ],
+      "escalations": 3
+    },
+    "test_authoring": {
+      "n": 6,
+      "first_pass_k": 3,
+      "first_pass_rate": 0.5,
+      "first_pass_ci95": [
+        0.1876,
+        0.8124
+      ],
+      "final_pass_k": 6,
+      "final_pass_rate": 1.0,
+      "final_pass_ci95": [
+        0.6097,
+        1.0
+      ],
+      "escalations": 3
+    }
+  },
+  "scope_note": "Day-0 sealed verification pilot on 30 unseen Python tasks (small=flash_lite -> mid=flash escalation). The 14-calendar-day production survival window and live production billing remain pending [A-01] [A-10] [B-01] [B-02]."
+}
