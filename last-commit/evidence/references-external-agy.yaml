@@ -1,0 +1,604 @@
+# External source bibliography supplement for The Last Commit (CSL YAML).
+# Maintained in agy's disjoint lane so Waves 2-5 can cherry-pick or merge keys
+# into evidence/references.yaml without conflict. Do not edit references.yaml here.
+#
+# Verification boundary (see evidence/external-reverification.md, checked December 10, 2026):
+# - Every live entry below corresponds to a ledger X-01..X-30 row or blueprint v0.1 carryover
+#   item corroborated by web-search indexing (and URLs recorded in docs/05-evidence-ledger.md).
+# - Web-search verification confirms existence, bibliographic identity, and identifiers, NOT
+#   a line-by-line read of the full PDF or raw HTML page. Open the primary source before
+#   printing a verbatim quotation (max 14 words, one per source) or secondary statistics.
+# - Author/byline metadata comes from indexed/primary records as noted per entry (no "others"
+#   stubs; 26 of 38 entries cross-checked against primary pages by Claude on December 11, 2026,
+#   and RT-claude-01..05 applied). Still check unversioned pages for updates before Wave 6 lock.
+# - Already present in evidence/references.yaml (not duplicated here):
+#     * L-02 -> bockeler2026 (harness-engineering article)
+#     * L-12 / X-21 (part) -> dora2026 (DORA metrics guide)
+# - Intentionally omitted as live entries (keep [VERIFY] until primary source is pinned):
+#     * X-24 (unpinned experiment E-4 model-card slot: ~32B dense + ~40B-total MoE coder)
+#     * X-25 (veox.ai/resources/unnatural-selection — no direct indexed match Dec 10, 2026)
+#     * X-26 (Karpathy Feb 2026 post on "agentic engineering" — pin exact X post permalink/day)
+#     * X-27 (GitHub June 2026 rollout / AI Credits — pin exact changelog or blog URL)
+#     * Seven unnamed carryover items at docs/05-evidence-ledger.md line 243 (title-overlap
+#       findings, "1,000,000x engineers" quote, additional harness articles, five-levels
+#       article, AGENTS.md measurement post, cascade-vs-speech-to-speech vendor article,
+#       three early-career employment sources, and practitioner IP guidance [COUNSEL]).
+
+references:
+
+# --------------------------------------------------------------------------- X-01 to X-07 (ledger checkmark)
+
+- id: osmani-agentic-eng
+  type: book
+  author: [{family: Osmani, given: Addy}]
+  title: Agentic Engineering
+  publisher: O'Reilly Media
+  issued: {date-parts: [[2027]]}
+  URL: https://www.oreilly.com/library/view/~/0642572392291/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-01. Early release (product ID 0642572392291); confirm final page count (listed 350 pp.) and publication month (early vs. September 2027) at Wave 6."
+
+- id: techcrunch2026-flint
+  type: article-newspaper
+  author: [{family: Mehta, given: Aditya}]
+  title: "Recursive Launches Flint, a Laptop Coding Model It Says Was Largely Built by AI"
+  container-title: TechCrunch
+  issued: {date-parts: [[2026, 10, 21]]}
+  URL: https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-AI/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-02. Evidence class: Reported."
+
+- id: mindstudio2026-eureka
+  type: webpage
+  author: [{literal: MindStudio}]
+  title: "Recursive AI Eureka Machine and Flint Explainer"
+  container-title: "[MindStudio Blog]{.nocase}"
+  issued: {date-parts: [[2026]]}
+  URL: https://www.mindstudio.ai/blog/recursive-ai-eureka-machine-self-improvement
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-03. Secondary explainer; prefer primary Recursive posts (recursive2026-research, recursive2026-flint). Confirm exact headline and publication date if cited."
+
+- id: decoder2026-flint
+  type: webpage
+  author: [{family: Kemper, given: Jonathan}]
+  title: "Recursive Shows First Result of Its AI-Driven Research Process with Flint"
+  container-title: The Decoder
+  issued: {date-parts: [[2026, 10, 22]]}
+  URL: https://the-decoder.com/recursive-shows-first-result-of-its-ai-driven-research-process-with-flint/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-04. Evidence class: Reported."
+
+- id: socher2026-autoresearch
+  type: speech
+  author: [{family: Socher, given: Richard}]
+  title: First Steps Toward Automated AI Research
+  event-title: "AI Engineer World's Fair 2026"
+  issued: {date-parts: [[2026]]}
+  URL: https://ai.engineer/talks/first-steps-toward-automated-ai-research
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-05. Open official talk page before quoting verbatim."
+
+- id: metr2026-q4
+  type: webpage
+  author:
+    - {family: Kinniment, given: Megan}
+    - {family: Shetty, given: Manish}
+    - {family: Goodrich, given: Brian}
+    - {family: Putz, given: Matt}
+    - {family: Bondera, given: Spruce}
+    - {family: Huang, given: Rowan}
+    - {family: Jurkovic, given: Nikola}
+    - {family: Gabor, given: Jonathan}
+    - {family: Sykes, given: Oscar}
+    - {family: Saurous, given: Rif A.}
+    - {family: Barnes, given: Beth}
+  title: "[AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure]{.nocase}"
+  container-title: METR
+  issued: {date-parts: [[2026, 11, 20]]}
+  URL: https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-06 (primary). Author order from METR's on-page BibTeX block (RT-claude-03). Open primary page before quoting exact horizon bounds or confidence intervals."
+
+- id: mittr2026-metr
+  type: article-magazine
+  author: [{family: Huckins, given: Grace}]
+  title: "The Most Misunderstood Graph in AI Just Got a Major Update"
+  container-title: MIT Technology Review
+  issued: {date-parts: [[2026, 11, 20]]}
+  URL: https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-06 (secondary coverage). Prefer metr2026-q4 for figures."
+
+- id: karpathy2026-autoresearch
+  type: software
+  author: [{family: Karpathy, given: Andrej}]
+  title: "[autoresearch]{.nocase}"
+  publisher: GitHub
+  issued: {date-parts: [[2026, 3]]}
+  URL: https://github.com/karpathy/autoresearch
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-07. Record cited commit SHA when opened during Chapter 15 drafting."
+
+# --------------------------------------------------------------------------- X-08 to X-23, X-30 (ledger dagger, web-confirmed)
+
+- id: tie2026-autoresearch-survey
+  type: article
+  author:
+    - {family: Tie, given: Guiyao}
+    - {family: Shi, given: Jiawen}
+    - {family: Song, given: Dingjie}
+    - {family: Huang, given: Yixiao}
+    - {family: Sheng, given: Ziji}
+    - {family: Zhou, given: Xueyang}
+    - {family: Liu, given: Daizong}
+    - {family: Zhou, given: Pan}
+    - {family: Chen, given: Yongchao}
+    - {family: Xu, given: Ran}
+    - {family: He, given: Lifang}
+    - {family: Wen, given: Qingsong}
+    - {family: Li, given: Manling}
+    - {family: Lu, given: Cong}
+    - {family: Li, given: Shuai}
+    - {family: Xie, given: Pengtao}
+    - {family: Yuan, given: Yixuan}
+    - {family: Meng, given: Rui}
+    - {family: Xing, given: Lei}
+    - {family: Sun, given: Lichao}
+    - {family: Xiong, given: Caiming}
+    - {family: Yu, given: Philip S.}
+    - {family: Gao, given: Jianfeng}
+  title: "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery"
+  publisher: arXiv
+  number: "arXiv:2605.23204"
+  issued: {date-parts: [[2026, 5]]}
+  URL: https://arxiv.org/abs/2605.23204
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-08. Open primary arXiv PDF before quoting in Chapter 15."
+
+- id: kong2026-autoresearch-roadmap
+  type: article
+  author:
+    - {family: Kong, given: Lingdong}
+    - {family: Sun, given: Xian}
+    - {family: Chow, given: Wei}
+    - {family: Li, given: Linfeng}
+    - {family: Lin, given: Kevin Qinghong}
+    - {family: Zhang, given: Xuan Billy}
+    - {family: Wang, given: Song}
+    - {family: Li, given: Rong}
+    - {family: Wu, given: Qing}
+    - {family: Gao, given: Wei}
+    - {family: Wang, given: Yingshuo}
+    - {family: Xie, given: Shaoyuan}
+    - {family: Liu, given: Jiachen}
+    - {family: Qu, given: Leigang}
+    - {family: Li, given: Shijie}
+    - {family: Ng, given: Lai Xing}
+    - {family: Cottereau, given: Benoit R.}
+    - {family: Liu, given: Ziwei}
+    - {family: Chua, given: Tat-Seng}
+    - {family: Ooi, given: Wei Tsang}
+  title: "AI for Auto-Research: Roadmap & User Guide"
+  publisher: arXiv
+  number: "arXiv:2605.18661"
+  issued: {date-parts: [[2026, 5]]}
+  URL: https://arxiv.org/abs/2605.18661
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-08. Open primary arXiv PDF before quoting in Chapter 15."
+
+- id: xin2026-eurekagent
+  type: article
+  author:
+    - {family: Xin, given: Amy}
+    - {family: Siow, given: Jiening}
+    - {family: Wang, given: Junjie}
+    - {family: Yao, given: Zijun}
+    - {family: Zhang, given: Fanjin}
+    - {family: Song, given: Jian}
+    - {family: Hou, given: Lei}
+    - {family: Li, given: Juanzi}
+  title: "EurekAgent: Agent Environment Engineering Is All You Need for Autonomous Scientific Discovery"
+  publisher: arXiv
+  number: "arXiv:2606.13662"
+  issued: {date-parts: [[2026, 6]]}
+  URL: https://arxiv.org/abs/2606.13662
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-09. Open primary arXiv PDF before quoting in Chapter 15."
+
+- id: farahbakhsh2026-agentdiscover
+  type: article
+  author:
+    - {family: Farahbakhsh, given: Mahdi}
+    - {family: Sela, given: Ilan}
+    - {family: Doudi, given: Fatemeh}
+    - {family: Kunde, given: Vishnu Teja}
+    - {family: Narayanan, given: Krishna}
+    - {family: Chamberland, given: Jean-Francois}
+    - {family: Kalathil, given: Dileep}
+  title: "AgentDiscover: Autonomous Discovery with Minimal Search Scaffolding"
+  publisher: arXiv
+  number: "arXiv:2610.05334"
+  issued: {date-parts: [[2026, 10]]}
+  URL: https://arxiv.org/abs/2610.05334
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-10. Confirm author diacritics and full PDF before quoting in Chapters 15 or 17."
+
+- id: ishibashi2026-harness-discovery
+  type: article
+  author:
+    - {family: Ishibashi, given: Yoichi}
+    - {family: Yano, given: Taro}
+    - {family: Oyamada, given: Masafumi}
+  title: "Effective Harness Engineering for Algorithm Discovery with Coding Agents"
+  publisher: arXiv
+  number: "arXiv:2605.15221"
+  issued: {date-parts: [[2026, 5]]}
+  URL: https://arxiv.org/abs/2605.15221
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-11. Open primary arXiv record before quoting in Chapter 15."
+
+- id: peng2026-swespot
+  type: article
+  author:
+    - {family: Peng, given: Jinjun}
+    - {family: Saebo, given: Magnus}
+    - {family: Zhong, given: Tianjun}
+    - {family: Yang, given: Junfeng}
+    - {family: Zhang, given: Shi-Xiong}
+    - {family: Ray, given: Baishakhi}
+    - {family: Chen, given: Simin}
+    - {family: Ding, given: Yangruibo}
+  title: "SWE-Spot: Building Small Repo-Experts with Repository-Centric Learning"
+  publisher: arXiv
+  number: "arXiv:2601.21649v2"
+  issued: {date-parts: [[2026, 10, 13]]}
+  URL: https://arxiv.org/abs/2601.21649v2
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-12. Pinned to arXiv v2 (October 13, 2026; v1 posted January 2026 had a different author list, per RT-claude-01). Note compact model scale (e.g., 4B, not 30-100B). Open primary arXiv PDF before quoting in Chapter 14."
+
+- id: zhu2025-agentic-rl-repair
+  type: article
+  author:
+    - {family: Zhu, given: Siyu}
+    - {family: Karpovich, given: Anastasiya}
+    - {family: Chen, given: Albert}
+    - {family: Koscheka, given: Jessica}
+    - {family: Jannu, given: Shailesh}
+    - {family: Wen, given: Di}
+    - {family: Zhu, given: Yuqing}
+    - {family: Jain, given: Rohit}
+    - {family: Geramifard, given: Alborz}
+  title: "Agentic Reinforcement Learning for Real-World Code Repair"
+  publisher: arXiv
+  number: "arXiv:2510.22075"
+  issued: {date-parts: [[2025, 10]]}
+  URL: https://arxiv.org/abs/2510.22075
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-13. Open primary arXiv PDF before citing lift percentages in Chapter 14."
+
+- id: golubev2025-long-context-swe-rl
+  type: article
+  author:
+    - {family: Golubev, given: Alexander}
+    - {family: Trofimova, given: Maria}
+    - {family: Polezhaev, given: Sergei}
+    - {family: Badertdinov, given: Ibragim}
+    - {family: Nekrashevich, given: Maksim}
+    - {family: Shevtsov, given: Anton}
+    - {family: Karasik, given: Simon}
+    - {family: Abramov, given: Sergey}
+    - {family: Andriushchenko, given: Andrei}
+    - {family: Fisin, given: Filipp}
+    - {family: Skvortsov, given: Sergei}
+    - {family: Yangel, given: Boris}
+  title: "Training Long-Context, Multi-Turn Software Engineering Agents with Reinforcement Learning"
+  publisher: arXiv
+  number: "arXiv:2508.03501"
+  issued: {date-parts: [[2025, 8]]}
+  URL: https://arxiv.org/abs/2508.03501
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-14. Open primary arXiv PDF before citing SWE-bench Verified scores in Chapter 14."
+
+- id: taylor-bio
+  type: webpage
+  author: [{family: Taylor, given: Jepson}]
+  title: Author Biography
+  container-title: "[jepsontaylor.com]{.nocase}"
+  URL: https://sites.google.com/jepsontaylor.com/home/bio
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-15. Confirm canonical URL with author ([AUTHOR]) during Wave 5 front-matter lock."
+
+- id: recursive2026-research
+  type: webpage
+  author: [{literal: Recursive}]
+  title: First Steps Toward Automated AI Research
+  container-title: Recursive
+  issued: {date-parts: [[2026]]}
+  URL: https://recursive.com/updates/first-steps-toward-automated-ai-research
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-16. Evidence class: Project-reported. Confirm exact publication date on primary page when drafting Chapter 15."
+
+- id: recursive2026-flint
+  type: webpage
+  author: [{literal: Recursive}]
+  title: Introducing Flint
+  container-title: Recursive
+  issued: {date-parts: [[2026, 10]]}
+  URL: https://recursive.com/updates/introducing-recursive-flint
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger X-16. Title verified from page heading/title tag (RT-claude-04). Day omitted because visible date (October 18, 2026) differs from page metadata (December 8, 2026). Evidence class: Project-reported (39.8B total MoE, ~2.5B active, Apache 2.0)."
+
+- id: deepmind2025-alphaevolve
+  type: webpage
+  author: [{literal: Google DeepMind}]
+  title: "AlphaEvolve: A Gemini-Powered Coding Agent for Designing Advanced Algorithms"
+  container-title: Google DeepMind
+  issued: {date-parts: [[2025, 5, 14]]}
+  URL: https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-17. Companion technical paper: arXiv:2506.13131 (submitted June 16, 2025). Confirm release scope (controller vs. problem/verification artifacts) on primary page and repository https://github.com/google-deepmind/alphaevolve."
+
+- id: yang2024-sweagent
+  type: article
+  author:
+    - {family: Yang, given: John}
+    - {family: Jimenez, given: Carlos E.}
+    - {family: Wettig, given: Alexander}
+    - {family: Lieret, given: Kilian}
+    - {family: Yao, given: Shunyu}
+    - {family: Narasimhan, given: Karthik}
+    - {family: Press, given: Ofir}
+  title: "[SWE-agent]{.nocase}: Agent-Computer Interfaces Enable Automated Software Engineering"
+  publisher: arXiv
+  number: "arXiv:2405.15793"
+  issued: {date-parts: [[2024, 5]]}
+  URL: https://arxiv.org/abs/2405.15793
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-18. Also published at NeurIPS 2024. Open primary record before quoting."
+
+- id: wang2024-openhands
+  type: article
+  author:
+    - {family: Wang, given: Xingyao}
+    - {family: Li, given: Boxuan}
+    - {family: Song, given: Yufan}
+    - {family: Xu, given: Frank F.}
+    - {family: Tang, given: Xiangru}
+    - {family: Zhuge, given: Mingchen}
+    - {family: Pan, given: Jiayi}
+    - {family: Song, given: Yueqi}
+    - {family: Li, given: Bowen}
+    - {family: Singh, given: Jaskirat}
+    - {family: Tran, given: Hoang H.}
+    - {family: Li, given: Fuqiang}
+    - {family: Ma, given: Ren}
+    - {family: Zheng, given: Mingzhang}
+    - {family: Qian, given: Bill}
+    - {family: Shao, given: Yanjun}
+    - {family: Muennighoff, given: Niklas}
+    - {family: Zhang, given: Yizhe}
+    - {family: Hui, given: Binyuan}
+    - {family: Lin, given: Junyang}
+    - {family: Brennan, given: Robert}
+    - {family: Peng, given: Hao}
+    - {family: Ji, given: Heng}
+    - {family: Neubig, given: Graham}
+  title: "[OpenHands]{.nocase}: An Open Platform for AI Software Developers as Generalist Agents"
+  publisher: arXiv
+  number: "arXiv:2407.16741"
+  issued: {date-parts: [[2024, 7]]}
+  URL: https://arxiv.org/abs/2407.16741
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-18. Repository: https://github.com/OpenHands/OpenHands. Open primary record before citing versioned benchmarks."
+
+- id: yegge2026-gastown
+  type: software
+  author: [{family: Yegge, given: Steve}]
+  title: Gas Town
+  publisher: GitHub
+  issued: {date-parts: [[2026, 1, 1]]}
+  URL: https://github.com/gastownhall/gastown
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-18. Open repository directly and note release tag/commit if citing implementation details in Chapters 9 or 10."
+
+- id: mueller2025-mothernet
+  type: paper-conference
+  author:
+    - {family: Mueller, given: Andreas}
+    - {family: Curino, given: Carlo}
+    - {family: Ramakrishnan, given: Raghu}
+  title: "MotherNet: Fast Training and Inference via Hyper-Network Transformers"
+  container-title: "Proceedings of the Thirteenth International Conference on Learning Representations (ICLR)"
+  issued: {date-parts: [[2025]]}
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-19. Generates child tabular classifier weights (not source code) in one forward pass. Add OpenReview URL when opened for Chapter 17."
+
+- id: yang2025-swesmith
+  type: article
+  author:
+    - {family: Yang, given: John}
+    - {family: Lieret, given: Kilian}
+    - {family: Jimenez, given: Carlos E.}
+    - {family: Wettig, given: Alexander}
+    - {family: Khandpur, given: Kabir}
+    - {family: Zhang, given: Yanzhe}
+    - {family: Hui, given: Binyuan}
+    - {family: Press, given: Ofir}
+    - {family: Schmidt, given: Ludwig}
+    - {family: Yang, given: Diyi}
+  title: "[SWE-smith]{.nocase}: Scaling Data for Software Engineering Agents"
+  publisher: arXiv
+  number: "arXiv:2504.21798"
+  issued: {date-parts: [[2025, 4]]}
+  URL: https://arxiv.org/abs/2504.21798
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-20. Open primary arXiv PDF before quoting in Chapter 14."
+
+- id: pan2024-swegym
+  type: article
+  author:
+    - {family: Pan, given: Jiayi}
+    - {family: Wang, given: Xingyao}
+    - {family: Neubig, given: Graham}
+    - {family: Jaitly, given: Navdeep}
+    - {family: Ji, given: Heng}
+    - {family: Suhr, given: Alane}
+    - {family: Zhang, given: Yizhe}
+  title: "Training Software Engineering Agents and Verifiers with SWE-Gym"
+  publisher: arXiv
+  number: "arXiv:2412.21139"
+  issued: {date-parts: [[2024, 12]]}
+  URL: https://arxiv.org/abs/2412.21139
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-20. Also published at ICML 2025. Open primary arXiv PDF before quoting in Chapter 14."
+
+- id: dettmers2023-qlora
+  type: article
+  author:
+    - {family: Dettmers, given: Tim}
+    - {family: Pagnoni, given: Artidoro}
+    - {family: Holtzman, given: Ari}
+    - {family: Zettlemoyer, given: Luke}
+  title: "QLoRA: Efficient Finetuning of Quantized LLMs"
+  publisher: arXiv
+  number: "arXiv:2305.14314"
+  issued: {date-parts: [[2023, 5]]}
+  URL: https://arxiv.org/abs/2305.14314
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-20. Also presented at NeurIPS 2023. Open primary arXiv PDF before quoting in Chapter 14."
+
+- id: slsa-v1-2
+  type: standard
+  author: [{literal: "Supply-chain Levels for Software Artifacts (SLSA)"}]
+  title: SLSA Specification
+  version: "1.2"
+  URL: https://slsa.dev/spec/v1.2/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-21 (SLSA component; for DORA metrics see dora2026 in evidence/references.yaml). Source Track sections live under /spec/v1.2/tracks and /spec/v1.2/source-requirements."
+
+- id: usco2025-copyrightability
+  type: report
+  author: [{literal: "U.S. Copyright Office"}]
+  title: "Copyright and Artificial Intelligence, Part 2: Copyrightability"
+  publisher: "Library of Congress, U.S. Copyright Office"
+  publisher-place: Washington, DC
+  issued: {date-parts: [[2025, 1, 29]]}
+  URL: https://www.copyright.gov/ai/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-22. [COUNSEL] Retain legal review token in Chapters 19 and 20."
+
+- id: uspto2025-inventorship
+  type: legislation
+  author: [{literal: "U.S. Patent and Trademark Office"}]
+  title: "Revised Inventorship Guidance for AI-Assisted Inventions"
+  container-title: Federal Register
+  volume: "90"
+  page: "54636"
+  issued: {date-parts: [[2025, 11, 28]]}
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-22. 90 FR 54636 (rescinds February 2024 guidance). [COUNSEL] Retain legal review token in Chapters 19 and 20."
+
+- id: wipo-trade-secrets
+  type: report
+  author: [{literal: "World Intellectual Property Organization"}]
+  title: "WIPO Guide to Trade Secrets and Innovation"
+  publisher: WIPO
+  publisher-place: Geneva
+  URL: https://www.wipo.int/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-22. Pin exact guide URL and publication year before Wave 6. [COUNSEL]"
+
+- id: github2026-octoverse
+  type: report
+  author: [{literal: GitHub}]
+  title: "Octoverse: Commits, Pushes, Reach New Highs in 2026 as Developers Build with Agents"
+  container-title: The GitHub Blog
+  publisher: GitHub
+  issued: {date-parts: [[2026, 10, 28]]}
+  URL: https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-28. [VERIFY] Indexed URL (github.blog redirects to blog.github.com; companion portal https://octoverse.github.com/). Open primary page directly before clearing the ledger's 'do not print without it' gate. Note wording nuance: >40% of pull requests in September 2026 started with a detectable agent-generated first draft (up from 17% in March 2026), not simply unsupervised 'opened by agents'."
+
+- id: raman2026-github-git-storage
+  type: webpage
+  author:
+    - {family: Raman, given: Karthik}
+    - {family: Celenza, given: Brian}
+  title: "Inside GitHub's New Git Storage Architecture"
+  container-title: The GitHub Blog
+  issued: {date-parts: [[2026, 11, 5]]}
+  URL: https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-29. [VERIFY] Project Rubicon (github.blog redirects to blog.github.com). Open primary blog post directly before clearing [VERIFY] or printing throughput figures; covers GitHub only (do not pluralize to 'incumbents' without a second pinned platform source)."
+
+- id: agents-md-spec
+  type: standard
+  author: [{literal: "Agentic AI Foundation"}]
+  title: "[AGENTS.md]{.nocase}"
+  publisher: Linux Foundation
+  URL: https://agents.md/
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger X-30. Open project-level agent instruction format hosted under AAIF (https://aaif.io/)."
+
+# --------------------------------------------------------------------------- Confirmed blueprint v0.1 carryover items (ledger line 243)
+
+- id: taylor2026-zitpit
+  type: article
+  author:
+    - {family: Taylor, given: Jepson}
+    - {family: Brousseau, given: Chris}
+    - {family: Hildebrandt, given: Jordan}
+    - {family: Quinn, given: Kelli}
+  title: "ZitPit: Consumer-Side Admission Control for Agentic Software Intake"
+  publisher: arXiv
+  number: "arXiv:2604.06241"
+  issued: {date-parts: [[2026, 4]]}
+  URL: https://arxiv.org/abs/2604.06241
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger line 243 carryover. Author's own group (VEOX Research Group) — disclose affiliation if cited in Chapter 19. Open primary arXiv PDF before quoting."
+
+- id: assumpcao2025-codeevolve
+  type: article
+  author:
+    - {family: Assumpção, given: Henrique}
+    - {family: Ferreira, given: Diego}
+    - {family: Campos, given: Leandro}
+    - {family: Murai, given: Fabricio}
+  title: "[CodeEvolve]{.nocase}: An Open Source Evolutionary Coding Agent for Algorithmic Discovery and Optimization"
+  publisher: arXiv
+  number: "arXiv:2510.14150"
+  issued: {date-parts: [[2025, 10]]}
+  URL: https://arxiv.org/abs/2510.14150
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger line 243 carryover. Confirm diacritics and open primary arXiv PDF before quoting in Chapter 15."
+
+- id: lin2026-agentic-harness
+  type: article
+  author:
+    - {family: Lin, given: Jiahang}
+    - {family: Liu, given: Shichun}
+    - {family: Pan, given: Chengjun}
+    - {family: Lin, given: Lizhi}
+    - {family: Dou, given: Shihan}
+    - {family: Xi, given: Zhiheng}
+    - {family: Huang, given: Xuanjing}
+    - {family: Yan, given: Hang}
+    - {family: Han, given: Zhenhua}
+    - {family: Gui, given: Tao}
+    - {family: Jiang, given: Yu-Gang}
+  title: "Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses"
+  publisher: arXiv
+  number: "arXiv:2604.25850v5"
+  issued: {date-parts: [[2026, 4]]}
+  URL: https://arxiv.org/abs/2604.25850v5
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Ledger line 243 carryover. 11-author v4/v5 order (added Yu-Gang Jiang 11th, per RT-claude-02). Open primary arXiv PDF before quoting in Chapters 9 or 13."
+
+- id: thaler2026-cert-denied
+  type: legal_case
+  title: "Thaler v. Perlmutter"
+  authority: "U.S. Supreme Court"
+  number: "No. 25-449"
+  issued: {date-parts: [[2026, 3, 2]]}
+  accessed: {date-parts: [[2026, 12, 10]]}
+  note: "Ledger line 243 carryover. Certiorari denied March 2, 2026, leaving intact the D.C. Circuit ruling. [COUNSEL] Retain legal review token in Chapter 20."

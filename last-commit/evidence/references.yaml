@@ -1,0 +1,319 @@
+# Bibliography for The Last Commit, in CSL YAML, rendered as Chicago notes by pandoc --citeproc
+# (build-src/csl/chicago-notes-bibliography-access-dates.csl).
+#
+# A key may be cited only after the source was opened and checked: published works against the
+# work itself or its publisher's record (see evidence/ledger-additions.md, which records where and
+# what each supports), repository files at the revision the ledger pins (see evidence/reverification.md).
+# Never add a key from memory.
+#
+# Repository files: author is the system, title is the file path, container is the repository and
+# revision. Full note: Admiralty, "data/history/README.md," repository admiralty, revision
+# 56e97250b487, accessed December 10, 2026, URL. Short note: Admiralty, "data/history/README.md."
+# Titles are wrapped in [..]{.nocase} so citeproc does not title-case paths.
+
+references:
+
+# --------------------------------------------------------------------------- published works
+
+- id: royce1970
+  type: paper-conference
+  author: [{family: Royce, given: Winston W.}]
+  title: Managing the Development of Large Software Systems
+  container-title: "Proceedings, IEEE WESCON"
+  publisher-place: Los Angeles
+  issued: {date-parts: [[1970, 8]]}
+  page: "1-9"
+  note: "Reprinted in Proceedings of the 9th International Conference on Software Engineering (1987), 328-38."
+
+- id: royce1987
+  type: paper-conference
+  author: [{family: Royce, given: Winston W.}]
+  title: Managing the Development of Large Software Systems
+  container-title: Proceedings of the 9th International Conference on Software Engineering
+  issued: {date-parts: [[1987]]}
+  page: "328-338"
+  note: "Reprint of the 1970 WESCON paper. The book's quotation is cited to this printing's page."
+
+- id: boehm1988
+  type: article-journal
+  author: [{family: Boehm, given: Barry W.}]
+  title: A Spiral Model of Software Development and Enhancement
+  container-title: Computer
+  volume: "21"
+  issue: "5"
+  page: "61-72"
+  issued: {date-parts: [[1988, 5]]}
+  DOI: 10.1109/2.59
+
+- id: bockeler2026
+  type: webpage
+  author: [{family: Böckeler, given: Birgitta}]
+  title: Harness Engineering for Coding Agent Users
+  container-title: "[martinfowler.com]{.nocase}"
+  issued: {date-parts: [[2026, 4, 2]]}
+  URL: https://martinfowler.com/articles/harness-engineering.html
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: forsgren2018
+  type: book
+  author: [{family: Forsgren, given: Nicole}, {family: Humble, given: Jez}, {family: Kim, given: Gene}]
+  title: "Accelerate: The Science of Lean Software and DevOps"
+  publisher: IT Revolution Press
+  publisher-place: Portland, OR
+  issued: {date-parts: [[2018]]}
+  ISBN: "9781942788331"
+
+- id: reis2022
+  type: book
+  author: [{family: Reis, given: Joe}, {family: Housley, given: Matt}]
+  title: "Fundamentals of Data Engineering: Plan and Build Robust Data Systems"
+  publisher: O'Reilly Media
+  issued: {date-parts: [[2022]]}
+  ISBN: "9781098108304"
+
+# Chapter 10 lineage (checked December 10, 2026; see evidence/ledger-additions.md)
+
+- id: brooks1975
+  type: book
+  author: [{family: Brooks, given: Frederick P., suffix: Jr.}]
+  title: "The Mythical Man-Month: Essays on Software Engineering"
+  publisher: Addison-Wesley
+  publisher-place: Reading, MA
+  issued: {date-parts: [[1975]]}
+  ISBN: "0-201-00650-2"
+
+- id: simon1971
+  type: chapter
+  author: [{family: Simon, given: Herbert A.}]
+  title: Designing Organizations for an Information-Rich World
+  editor: [{family: Greenberger, given: Martin}]
+  container-title: Computers, Communications, and the Public Interest
+  publisher: Johns Hopkins Press
+  publisher-place: Baltimore
+  issued: {date-parts: [[1971]]}
+  page: "37-72"
+
+- id: wilson1927
+  type: article-journal
+  author: [{family: Wilson, given: Edwin B.}]
+  title: "Probable Inference, the Law of Succession, and Statistical Inference"
+  container-title: Journal of the American Statistical Association
+  volume: "22"
+  issue: "158"
+  page: "209-212"
+  issued: {date-parts: [[1927, 6]]}
+  DOI: 10.1080/01621459.1927.10502953
+
+- id: strathern1997
+  type: article-journal
+  author: [{family: Strathern, given: Marilyn}]
+  title: "\"Improving Ratings\": Audit in the British University System"
+  container-title: European Review
+  volume: "5"
+  issue: "3"
+  page: "305-321"
+  issued: {date-parts: [[1997, 7]]}
+  DOI: "10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4"
+
+- id: goodhart1984
+  type: chapter
+  author: [{family: Goodhart, given: C. A. E.}]
+  title: "Problems of Monetary Management: The UK Experience"
+  container-title: "Monetary Theory and Practice: The UK Experience"
+  publisher: Macmillan
+  publisher-place: London
+  issued: {date-parts: [[1984]]}
+  page: "91-121"
+  DOI: 10.1007/978-1-349-17295-5_4
+
+- id: campbell1979
+  type: article-journal
+  author: [{family: Campbell, given: Donald T.}]
+  title: Assessing the Impact of Planned Social Change
+  container-title: Evaluation and Program Planning
+  volume: "2"
+  issue: "1"
+  page: "67-90"
+  issued: {date-parts: [[1979]]}
+  DOI: 10.1016/0149-7189(79)90048-X
+
+- id: campbell2011
+  type: article-journal
+  author: [{family: Campbell, given: Donald T.}]
+  title: Assessing the Impact of Planned Social Change
+  container-title: Journal of MultiDisciplinary Evaluation
+  volume: "7"
+  issue: "15"
+  page: "3-43"
+  issued: {date-parts: [[2011, 2]]}
+  URL: https://journals.sfu.ca/jmde/index.php/jmde_1/article/view/297
+  accessed: {date-parts: [[2026, 12, 11]]}
+  note: "Reprint of Occasional Paper #8, Public Affairs Center, Dartmouth College, December 1976."
+
+- id: dora2026
+  type: webpage
+  author: [{family: Harvey, given: Nathen}]
+  title: "DORA's Software Delivery Performance Metrics"
+  container-title: DORA
+  issued: {date-parts: [[2026, 1, 5]]}
+  URL: https://dora.dev/guides/dora-metrics/
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- repository files
+# Admiralty, revision 56e97250b487 (committed December 1, 2026)
+
+- id: admiralty-readme
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-playbook
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[captains/MODEL_ROUTING_PLAYBOOK.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/captains/MODEL_ROUTING_PLAYBOOK.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-metric-dictionary
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/architecture/legacy-metric-dictionary.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/legacy-metric-dictionary.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-history-readme
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[data/history/README.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-history-csv
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[data/history/timeseries/history.csv]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/timeseries/history.csv
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-usage-csv
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[data/history/ledger/model_usage.csv]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/ledger/model_usage.csv
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-harness
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/harness.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/harness.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-release-status
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/release-status.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/release-status.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-opencode-ssh
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/opencode-ssh.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/opencode-ssh.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-context-governor
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/architecture/context-governor.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/context-governor.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-native-observer
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/native-observer.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/native-observer.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-economics
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/architecture/economics.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/economics.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-planner
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[crates/admiralty-harness/src/planner.rs]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/crates/admiralty-harness/src/planner.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-single-binary
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/single-binary.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/single-binary.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# Jeryu, portal revision ddad62bee9e3 (October 30, 2026); deploy revision e86e44fbef08 (November 3, 2026)
+
+- id: jeryu-readme
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository jeryu, revision ddad62bee9e3]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu/blob/ddad62bee9e3/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-scorecard
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/scorecard.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/scorecard.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-agent-forge
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/agent-forge.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/agent-forge.md
+  accessed: {date-parts: [[2026, 12, 11]]}
+
+- id: jeryu-release
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/release.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/release.md
+  accessed: {date-parts: [[2026, 12, 11]]}
+
+# Jankurai standard, revision c9ad653a1c15 (October 29, 2026)
+
+- id: jankurai-moonshot
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/moonshot.md]{.nocase}"
+  container-title: "[repository jankurai-audit-standard, revision c9ad653a1c15]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/moonshot.md
+  accessed: {date-parts: [[2026, 12, 10]]}

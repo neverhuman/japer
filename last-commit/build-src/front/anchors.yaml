@@ -1,0 +1,10 @@
+# Metadata for the anchor-chapter review build (make pdf html NAME=anchors CHAPTERS=2,10).
+title: The Last Commit
+pagetitle: The Last Commit
+subtitle: Agentic Engineering from the First Agent to the Autonomous Fleet
+author: Jepson Taylor
+draftline: "Anchor chapters 2 and 10 · review draft of December 10, 2026"
+barline: "Review draft · Chapters 2 and 10"
+description: "Review draft of the anchor chapters of The Last Commit: the agentic engineering lifecycle, and orchestration."
+toc: true
+lang: en-US

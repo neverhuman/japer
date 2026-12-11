@@ -1,0 +1,272 @@
+# Pinned repository-file bibliography supplement for The Last Commit (CSL YAML).
+# Maintained in agy's disjoint lane for Waves 2-5; loaded automatically alongside
+# evidence/references.yaml and evidence/references-external-agy.yaml (commit 145fda8)
+# and matched by tools/evidence_pack.py's "Cite as" lookup (commit 244cdbc).
+#
+# Every entry below was verified at its pinned revision on December 10, 2026 in
+# evidence/reverification.md (status "confirmed" or "confirmed with correction").
+# Formats follow evidence/references.yaml lines 9-12 ([..]{.nocase} preserves file paths).
+#
+# Already present in evidence/references.yaml (31 keys at a22473c; not duplicated here):
+#   admiralty-readme, admiralty-playbook, admiralty-metric-dictionary,
+#   admiralty-history-readme, admiralty-history-csv, admiralty-usage-csv,
+#   admiralty-harness, admiralty-release-status, admiralty-opencode-ssh,
+#   admiralty-context-governor, admiralty-native-observer, admiralty-economics,
+#   admiralty-planner, admiralty-single-binary,
+#   jeryu-readme, jeryu-scorecard, jeryu-agent-forge, jeryu-release,
+#   jankurai-moonshot.
+#
+# Intentionally omitted (do NOT add keys):
+#   - R-AD-14 and R-OT-02: source filenames contain restricted terms (L11).
+#   - model_usage_2026-10-18.jsonl: banned in print by docs/05-evidence-rules.md (0498ef3);
+#     cite admiralty-usage-csv (model_usage.csv) instead.
+#   - Directory-only ledger pointers (jeryu-forge/agent/, docs/adr/, captains/) and
+#     not-checkable supplied-file rows (R-EZ-*, R-OT-04..07).
+
+references:
+
+# --------------------------------------------------------------------------- Admiralty (56e97250b487)
+
+- id: admiralty-seeded-manifest
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[benchmarks/seeded/manifest.json]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/benchmarks/seeded/manifest.json
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-models
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/models.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/models.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-py-to-rust
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[PY_TO_RUST_PLAN.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/PY_TO_RUST_PLAN.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: admiralty-workplan-import
+  type: webpage
+  author: [{literal: Admiralty}]
+  title: "[docs/operators/workplan-import.md]{.nocase}"
+  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
+  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/workplan-import.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Jankurai hub (b9d5e05d34b8)
+
+- id: jankurai-hub-readme
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository jankurai, revision b9d5e05d34b8]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai/blob/b9d5e05d34b8/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Jankurai standard (c9ad653a1c15)
+
+- id: jankurai-standard
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/agent-native-standard.md]{.nocase}"
+  container-title: "[repository jankurai-audit-standard, revision c9ad653a1c15]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/agent-native-standard.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-mission
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/mission.md]{.nocase}"
+  container-title: "[repository jankurai-audit-standard, revision c9ad653a1c15]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/mission.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-jep-0001
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[docs/jeps/JEP-0001-governance-and-rfc-process.md]{.nocase}"
+  container-title: "[repository jankurai-audit-standard, revision c9ad653a1c15]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/jeps/JEP-0001-governance-and-rfc-process.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Jankurai paper (ac84c60fa193)
+
+- id: jankurai-paper
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/jankurai.md]{.nocase}"
+  container-title: "[repository jankurai-audit-paper, revision ac84c60fa193]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/jankurai.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-rubric-legacy
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/sections/03_rubric_and_rankings.md]{.nocase}"
+  container-title: "[repository jankurai-audit-paper, revision ac84c60fa193]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/sections/03_rubric_and_rankings.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-stack-ranking-tex
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/tex/sections/08_stack_ranking.tex]{.nocase}"
+  container-title: "[repository jankurai-audit-paper, revision ac84c60fa193]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/tex/sections/08_stack_ranking.tex
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-language-history-legacy
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/sections/01_language_history.md]{.nocase}"
+  container-title: "[repository jankurai-audit-paper, revision ac84c60fa193]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/sections/01_language_history.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jankurai-language-compression-tex
+  type: webpage
+  author: [{literal: Jankurai}]
+  title: "[paper/tex/sections/03_language_compression.tex]{.nocase}"
+  container-title: "[repository jankurai-audit-paper, revision ac84c60fa193]{.nocase}"
+  URL: https://github.com/neverhuman/jankurai-audit-paper/blob/ac84c60fa193/paper/tex/sections/03_language_compression.tex
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Jeryu deploy (e86e44fbef08) & core (8b3a789f41f8)
+
+- id: jeryu-graphql
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/graphql.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/graphql.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-merge-queue
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/merge-queue.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/merge-queue.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-workcell
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[docs/workcell.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/workcell.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-release-scripts
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[scripts/release/README.md]{.nocase}"
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/scripts/release/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jeryu-core-merge-test
+  type: webpage
+  author: [{literal: Jeryu}]
+  title: "[crates/jeryu-gitd/tests/merge.rs]{.nocase}"
+  container-title: "[repository jeryu-core, revision 8b3a789f41f8]{.nocase}"
+  URL: https://github.com/neverhuman/jeryu-core/blob/8b3a789f41f8/crates/jeryu-gitd/tests/merge.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- DOPE (3808969b45fa)
+
+- id: dope-readme
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository dope, revision 3808969b45fa]{.nocase}"
+  URL: https://github.com/neverhuman/dope/blob/3808969b45fa/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-ceo-brief
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[docs/briefs/ceo-brief.md]{.nocase}"
+  container-title: "[repository dope, revision 3808969b45fa]{.nocase}"
+  URL: https://github.com/neverhuman/dope/blob/3808969b45fa/docs/briefs/ceo-brief.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-roadmap
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[ROADMAP.md]{.nocase}"
+  container-title: "[repository dope, revision 3808969b45fa]{.nocase}"
+  URL: https://github.com/neverhuman/dope/blob/3808969b45fa/ROADMAP.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-status
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[STATUS.md]{.nocase}"
+  container-title: "[repository dope, revision 3808969b45fa]{.nocase}"
+  URL: https://github.com/neverhuman/dope/blob/3808969b45fa/STATUS.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: dope-scoreboard-v4
+  type: webpage
+  author: [{literal: DOPE}]
+  title: "[bench/real-world/results/scoreboard/v4.0.0/README.md]{.nocase}"
+  container-title: "[repository dope, revision 3808969b45fa]{.nocase}"
+  URL: https://github.com/neverhuman/dope/blob/3808969b45fa/bench/real-world/results/scoreboard/v4.0.0/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+# --------------------------------------------------------------------------- Voice repositories: JSR (5b69bf1a9250), XSR (491381dfeba2), ISR (325a57409e15)
+
+- id: jsr-readme
+  type: webpage
+  author: [{literal: Isosyll}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository jsr, revision 5b69bf1a9250]{.nocase}"
+  URL: https://github.com/neverhuman/jsr/blob/5b69bf1a9250/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: jsr-v5-release
+  type: webpage
+  author: [{literal: Isosyll}]
+  title: "[docs/ultra/releases/v5.0.0.md]{.nocase}"
+  container-title: "[repository jsr, revision 5b69bf1a9250]{.nocase}"
+  URL: https://github.com/neverhuman/jsr/blob/5b69bf1a9250/docs/ultra/releases/v5.0.0.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: xsr-readme
+  type: webpage
+  author: [{literal: XSR}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository xsr, revision 491381dfeba2]{.nocase}"
+  URL: https://github.com/neverhuman/xsr/blob/491381dfeba2/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: isr-readme
+  type: webpage
+  author: [{literal: ISR}]
+  title: "[README.md]{.nocase}"
+  container-title: "[repository isr, revision 325a57409e15]{.nocase}"
+  URL: https://github.com/neverhuman/isr/blob/325a57409e15/README.md
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: isr-bench-e2e
+  type: webpage
+  author: [{literal: ISR}]
+  title: "[crates/isr-cli/src/bench_e2e.rs]{.nocase}"
+  container-title: "[repository isr, revision 325a57409e15]{.nocase}"
+  URL: https://github.com/neverhuman/isr/blob/325a57409e15/crates/isr-cli/src/bench_e2e.rs
+  accessed: {date-parts: [[2026, 12, 10]]}
+
+- id: isr-bench-interrupt
+  type: webpage
+  author: [{literal: ISR}]
+  title: "[crates/isr-cli/src/bench_interrupt.rs]{.nocase}"
+  container-title: "[repository isr, revision 325a57409e15]{.nocase}"
+  URL: https://github.com/neverhuman/isr/blob/325a57409e15/crates/isr-cli/src/bench_interrupt.rs
+  accessed: {date-parts: [[2026, 12, 10]]}

@@ -1,0 +1,5 @@
+# Intermediate files of the typeset build. The PDF and HTML editions are kept.
+*
+!.gitignore
+!*.pdf
+!*.html
