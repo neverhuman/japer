@@ -1,0 +1,21 @@
+## Containment {#sec-19-3}
+
+Containment starts outside the weights, assuming arbitrary tool calls behind locked boundary doors.
+
+### Least Privilege for a Non-Human {#sec-19-3-1}
+
+Offering eight examples of design principles in 1975, Saltzer and Schroeder wrote under *least privilege*{.def} that each program "should operate using the least set of privileges necessary to complete the job" [@saltzer1975]. <!-- L-52 --> Omitting surplus rights blocks bugs and hostile directives early, so a migration checker holding SQL `EXPLAIN` fails on drop commands while adding friction whenever legitimate tasks widen. <!-- illustrative -->
+
+### Network, File System, Secrets {#sec-19-3-2}
+
+Guard outbound network, file systems, and secrets. In 1973, Butler Lampson showed confined programs leak confidential data over legitimate, storage, or covert channels [@lampson1973]. <!-- L-Ch19-2 --> Jeryu holds three unreconciled sandbox accounts: a folder jail (`cgroups` v2, Landlock, `no_new_privs`, `seccomp-bpf`, fail-closed, pull-request-only egress, barring Docker and `sudo`), a Firecracker admission gate (`host_launch_denied` on auto, Docker, or native, suspending prior runs), and a portal hardened container [@jeryu-workcell] [@jeryu-readme] [A-18]. <!-- R-JY-08 --> Denying egress blocks ad-hoc fetches, though pull-request egress keeps a text channel open.
+
+### Limits That Hold Whatever the Model Decides {#sec-19-3-3}
+
+Figure 19-2 layers four independent barriers around the untrusted core. In October 1972 (Volume I, section 3.2.2), James P. Anderson required a *reference validation mechanism*{.def} to stay tamper proof, always invoked, and small enough to verify [@anderson1972]. <!-- L-Ch19-3 --> Model guardrails miss all three criteria. Admiralty's opt-in `trusted_local` wires serialized merges, detached verification, commit trailers, per-task worktrees, CLI adapters, a fake agent, and exit-time tool revocation [@admiralty-harness] [@admiralty-release-status] [A-18]. <!-- R-AD-03 --> It skips VM isolation, excludes hostile hosts, and leaves committed writes intact at exit.
+
+![Figure 19-2. Four nested external containment rings around an untrusted model core, paired with the boundary where a local-host profile stops.](../figures/ch19/fig-19-2-containment-rings.svg){#fig-19-2 alt="Five nested left-aligned rectangles moving from an advisory core outward through four containment rings, with a footer bar below. The innermost dotted white box is tagged 0 Advisory and reads model and prompt text, not a security boundary, arbitrary output assumed. Ring 1 is a light shaded solid box for the tool and grant gate covering allowlisted actions, read-only default, expiry, and hard stop. Ring 2 is a dashed white box for the workspace and process jail covering per-task checkout, non-root execution, and pull-request-only egress. Ring 3 is a medium gray solid box for network, file system, and secrets covering deny-by-default egress, no ambient keys, and overt versus covert exit channels. Ring 4 is a dual-bordered white box for the host or VM isolation boundary noting that a trusted-local profile stops at rings 2 and 3 and leaves a hostile host out of scope. The footer notes that external enforcement holds whatever the model emits and lists three mediator properties: tamper proof, always invoked, and small enough to verify."}
+
+<!-- L-Ch19-2 L-Ch19-3 --> <!-- index: containment; least privilege; confinement; reference validation mechanism; Run the Numbers -->
+
+> **Run the Numbers.** Multiply reachable targets by active window to price an over-broad standing token. <!-- illustrative --> Suppose your personal login carries write, merge, and secret-read access across 40 repositories for 24 hours a day over 90 days. <!-- illustrative --> That standing exposure equals 86,400 repo-hours. <!-- illustrative --> Swap it for a scoped task grant covering 1 repository branch for 0.25 hours (15 minutes), restricted to pull requests with secrets withheld: 0.25 repo-hours. <!-- illustrative --> That is illustrative arithmetic, not a fleet measurement. <!-- illustrative --> Shrink the grant first, then keep verifying every diff, because a hostile edit within authorized branch scope still lands cleanly inside 0.25 repo-hours. <!-- illustrative -->
