@@ -1,3 +1,4 @@
+# Repository files: the URL is kept as x-repository-url, which no citation style renders, until the author decides public repository names (A-18). The note prints the system, the file, the revision and the access date.
 # Bibliography for The Last Commit, in CSL YAML, rendered as Chicago notes by pandoc --citeproc
 # (build-src/csl/chicago-notes-bibliography-access-dates.csl).
 #
@@ -166,112 +167,112 @@ references:
   type: webpage
   author: [{literal: Admiralty}]
   title: "[README.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/README.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/README.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-playbook
   type: webpage
   author: [{literal: Admiralty}]
   title: "[captains/MODEL_ROUTING_PLAYBOOK.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/captains/MODEL_ROUTING_PLAYBOOK.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/captains/MODEL_ROUTING_PLAYBOOK.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-metric-dictionary
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/architecture/legacy-metric-dictionary.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/legacy-metric-dictionary.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/legacy-metric-dictionary.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-history-readme
   type: webpage
   author: [{literal: Admiralty}]
   title: "[data/history/README.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/README.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/README.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-history-csv
   type: webpage
   author: [{literal: Admiralty}]
   title: "[data/history/timeseries/history.csv]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/timeseries/history.csv
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/timeseries/history.csv
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-usage-csv
   type: webpage
   author: [{literal: Admiralty}]
   title: "[data/history/ledger/model_usage.csv]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/ledger/model_usage.csv
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/data/history/ledger/model_usage.csv
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-harness
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/operators/harness.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/harness.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/harness.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-release-status
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/operators/release-status.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/release-status.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/release-status.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-opencode-ssh
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/operators/opencode-ssh.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/opencode-ssh.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/opencode-ssh.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-context-governor
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/architecture/context-governor.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/context-governor.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/context-governor.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-native-observer
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/operators/native-observer.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/native-observer.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/native-observer.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-economics
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/architecture/economics.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/economics.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/architecture/economics.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-planner
   type: webpage
   author: [{literal: Admiralty}]
   title: "[crates/admiralty-harness/src/planner.rs]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/crates/admiralty-harness/src/planner.rs
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/crates/admiralty-harness/src/planner.rs
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: admiralty-single-binary
   type: webpage
   author: [{literal: Admiralty}]
   title: "[docs/operators/single-binary.md]{.nocase}"
-  container-title: "[repository admiralty, revision 56e97250b487]{.nocase}"
-  URL: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/single-binary.md
+  container-title: "[repository admiralty, revision 56e97250b487, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/admiralty/blob/56e97250b487/docs/operators/single-binary.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 # Jeryu, portal revision ddad62bee9e3 (October 30, 2026); deploy revision e86e44fbef08 (November 3, 2026)
@@ -280,32 +281,32 @@ references:
   type: webpage
   author: [{literal: Jeryu}]
   title: "[README.md]{.nocase}"
-  container-title: "[repository jeryu, revision ddad62bee9e3]{.nocase}"
-  URL: https://github.com/neverhuman/jeryu/blob/ddad62bee9e3/README.md
+  container-title: "[repository jeryu, revision ddad62bee9e3, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu/blob/ddad62bee9e3/README.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: jeryu-scorecard
   type: webpage
   author: [{literal: Jeryu}]
   title: "[docs/scorecard.md]{.nocase}"
-  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
-  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/scorecard.md
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/scorecard.md
   accessed: {date-parts: [[2026, 12, 10]]}
 
 - id: jeryu-agent-forge
   type: webpage
   author: [{literal: Jeryu}]
   title: "[docs/agent-forge.md]{.nocase}"
-  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
-  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/agent-forge.md
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08, read December 11, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/agent-forge.md
   accessed: {date-parts: [[2026, 12, 11]]}
 
 - id: jeryu-release
   type: webpage
   author: [{literal: Jeryu}]
   title: "[docs/release.md]{.nocase}"
-  container-title: "[repository jeryu-deploy, revision e86e44fbef08]{.nocase}"
-  URL: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/release.md
+  container-title: "[repository jeryu-deploy, revision e86e44fbef08, read December 11, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jeryu-deploy/blob/e86e44fbef08/docs/release.md
   accessed: {date-parts: [[2026, 12, 11]]}
 
 # Jankurai standard, revision c9ad653a1c15 (October 29, 2026)
@@ -314,6 +315,6 @@ references:
   type: webpage
   author: [{literal: Jankurai}]
   title: "[docs/moonshot.md]{.nocase}"
-  container-title: "[repository jankurai-audit-standard, revision c9ad653a1c15]{.nocase}"
-  URL: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/moonshot.md
+  container-title: "[the Jankurai standard's repository [A-18], revision c9ad653a1c15, read December 10, 2026]{.nocase}"
+  x-repository-url: https://github.com/neverhuman/jankurai-audit-standard/blob/c9ad653a1c15/docs/moonshot.md
   accessed: {date-parts: [[2026, 12, 10]]}

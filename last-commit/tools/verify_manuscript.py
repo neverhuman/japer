@@ -196,8 +196,8 @@ NOT_X_BUT_Y_RE = re.compile(
 # What a trace comment may hold: IDs (R-AD-18, T-04, GAP-01, S-29) and the three special traces, nothing else.
 TRACE_LIST_RE = re.compile(r"(?:(?:[A-Z][A-Z0-9-]*\d[a-z]?|spine|lab|illustrative)[,\s]*)+")
 META_BLEED_RE = re.compile(
-    r"\bthe\s+spine\b|\bat\s+the\s+pin\b|\bledger\s+rows?\b|\bthe\s+evidence\s+ledger\b|\bdagger(?:ed)?\b"
-    r"|\bChapter\s+\d+\s+owns\b|\bthe\s+brief\b|\bwork\s+order\b|\bevidence\s+pack\b|\bteaching\s+draft\b"
+    r"\bthe\s+spine\b|\bat\s+the\s+pin\b|\bthe\s+evidence\s+ledger\b|\bdagger(?:ed)?\b"
+    r"|\bChapter\s+\d+\s+owns\b|\bthe\s+brief\b|\bevidence\s+pack\b|\bteaching\s+draft\b"
     r"|\bhome\s+chapter\b|\bR-[A-Z]{2}-\d{2}\b", re.I)
 SEE_FIGURE_RE = re.compile(r"^(?:See|As)\s+Figure\s+\d+-\d+\b", re.M)
 HEDGE_STACK_RE = re.compile(r"\b(?:may|might|could)\s+(?:potentially|possibly|perhaps|conceivably)\b", re.I)
@@ -284,6 +284,15 @@ def reverified() -> dict[str, str]:
         return out
     for m in re.finditer(r"^\|\s*\**((?:R-[A-Z]{2}|[A-Z])-\d{2}[a-z]?)\**\s*\|\s*([^|]+?)\s*\|", p.read_text(), re.M):
         out[m.group(1)] = m.group(2).strip().lower()
+    return out
+
+
+def bibliography_entries() -> dict[str, dict]:
+    """Every CSL entry under evidence/, by key."""
+    out: dict[str, dict] = {}
+    for p in sorted(EVIDENCE.glob("references*.yaml")):
+        for r in (yaml.safe_load(p.read_text()) or {}).get("references", []):
+            out[str(r["id"])] = r
     return out
 
 
@@ -542,7 +551,8 @@ class Verifier:
                                                   or b.anchor.split("-")[-1] in CLOSER_ANCHORS):
                 c.warn(where(b), f"A-head with an anchor the brief does not have: {b.anchor}")
 
-        # L03: section budgets within 20% (boxes, figures and tables excluded).
+        # L03: section budgets within 20%. Tables and captions spend their section's budget, as the chapter
+        # ceiling counts them (docs/04-format.md); boxes have their own limits and are excluded.
         c = self.checks["L03"]
         moved = {}
         bp = RECORDS / f"{self.ch.tag}.budgets.json"
@@ -551,7 +561,7 @@ class Verifier:
         for s in self.ch.sections:
             budget = int(moved.get(s.number, s.words))
             n = sum(count_words(b.text) for b in self.all_blocks
-                    if b.section == s.anchor and b.kind in ("para", "list", "heading"))
+                    if b.section == s.anchor and b.kind in ("para", "list", "heading", "table", "caption"))
             self.section_words[s.number] = n
             if not n:
                 continue
@@ -865,8 +875,25 @@ class Verifier:
 
     # ----------------------------------------------------------------- L11 L12 sanitization, protected phrases
 
+    def cited_sources(self, c11: Check) -> None:
+        """A note prints its source's title, container, publisher, URL and note. None may carry what running
+        text may not (found by the Chapter 2 planner: repository URLs under the account, a code-named repository)."""
+        entries = bibliography_entries()
+        cited = {k for b in self.blocks for k in re.findall(r"@([\w:.#$%&+?<>~/-]+)", b.text)}
+        rules = [(ACCOUNTS, "account name"), (CODE_NAMES, "repository code name"), (EMAILS, "email address"),
+                 (HOSTS, "host name")] + PRIVATE
+        for k in sorted(cited & set(entries)):
+            for field in ("title", "container-title", "collection-title", "publisher", "URL", "note", "author"):
+                v = str(entries[k].get(field, ""))
+                for rx, label in rules:
+                    if rx.search(v):
+                        c11.fail("references", f"@{k} would print its {label} in the {field} field: fix the entry in evidence/")
+                if field != "URL" and (MODEL_NAMES.search(v) or MODEL_NAMES_ANY_CASE.search(v)):
+                    c11.warn("references", f"@{k} prints a model or product name in its {field}: a dated exhibit only")
+
     def sanitize(self) -> None:
         c11, c12 = self.checks["L11"], self.checks["L12"]
+        self.cited_sources(c11)
         hidden_rules = [(HOSTS, "host name"), (IPS, "address"), (PATHS, "absolute path"), (EMAILS, "email address"),
                         (ACCOUNTS, "account name"), (CODE_NAMES, "repository code name")] + PRIVATE
         for b in self.blocks:

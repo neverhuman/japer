@@ -427,7 +427,10 @@ def plain(text: str, keep_comments: bool = False) -> str:
     t = re.sub(r"\[([^\]]+)\]\{[^}]*\}", r"\1", t)  # bracketed spans
     t = re.sub(r"\{#[^}]*\}", " ", t)
     t = re.sub(r"\*([^*]+)\*\{\.def\}", r"\1", t)  # glossary mark *term*{.def} (docs/04-format.md)
-    t = re.sub(r"[*_`]", "", t)
+    t = re.sub(r"[*`]", "", t)
+    # Emphasis underscores go; underscores inside a word stay, so snake_case identifiers survive
+    # (the Lab's tuple fields, and names joined by underscores that L11 must still see).
+    t = re.sub(r"(?<![A-Za-z0-9])_+|_+(?![A-Za-z0-9])", "", t)
     return t
 
 

@@ -332,3 +332,39 @@ def test_a_sentence_copied_from_the_spine_is_spine_exempt():
     line = next(x for x in spine.splitlines() if "export_attempt_id" in x)
     copied = shingles(plain(line.lstrip("- ")).lower())
     assert copied and copied <= shingles(plain(spine).lower())
+
+
+# From the Chapter 2 planner's risk list (records/ch02.plan.md, section 10, R-1, R-3, R-4, R-8).
+
+def test_plain_keeps_snake_case_and_the_lab_tuple_passes_L14():
+    from manuscript_lib import plain
+
+    assert plain("the _export_attempt_id_ field and *emphasis*") == "the export_attempt_id field and emphasis"
+    lab = ("> **The Lab (constructed).** Station 2. Order W-17's warning fires once per tuple of `export_attempt_id`, "
+           "`deadline_revision` and `subscribed_recipient`. <!-- lab -->\n")
+    msgs = _items(run(_section("A sentence.\n\n" + lab)), "L14")
+    assert not any("tuple is named without" in m for m in msgs)
+
+
+def test_section_budget_counts_tables_and_captions():
+    table = ("Table: Table 2-9. A caption of several words for the count.\n\n| Stage | Product |\n|--------|---------|\n"
+             "| Intent | The contract and its non-goals |\n| Planning | The plan with a check per step |\n")
+    with_table = run(_section("A sentence that stands alone here.\n\n" + table))["stats"]["section_words"]["2.9"]
+    without = run(_section("A sentence that stands alone here."))["stats"]["section_words"]["2.9"]
+    assert with_table > without + 15
+
+
+def test_cited_sources_are_scanned_for_what_notes_print(monkeypatch):
+    import verify_manuscript as vm
+
+    clean = _items(run(_section("The harness isolates each task. <!-- R-AD-03 --> [@admiralty-harness]")), "L11")
+    assert not any("would print" in m for m in clean)
+    fake = {"leaky": {"id": "leaky", "URL": "https://example.com/neverhuman/repo", "title": "t"}}
+    monkeypatch.setattr(vm, "bibliography_entries", lambda: fake)
+    leaky = _items(run(_section("A fact. <!-- R-AD-03 --> [@leaky]")), "L11")
+    assert any("@leaky would print its account name in the URL field" in m for m in leaky)
+
+
+def test_work_order_is_a_book_term_not_production_vocabulary():
+    warn = _items(run(_section("Each work order names its contract.")), "L22", "warn")
+    assert not any("production vocabulary" in m for m in warn)
