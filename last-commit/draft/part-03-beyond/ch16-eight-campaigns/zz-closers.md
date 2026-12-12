@@ -1,10 +1,10 @@
 ## Where the Human Stays {#sec-16-human}
 
-Three decisions stay in your hands across thousands of automated evaluations. <!-- spine --> A named owner signs the objective in field one, enforces the allowed noun or owner-decision override in fields two and eight, and clears data, ethics, and rights in field nine. <!-- spine -->
+Three decisions stay in your hands across thousands of automated evaluations. <!-- spine --> A named owner signs the objective in field one, enforces the allowed noun or owner-decision override in fields two and eight, and clears rights in field nine. <!-- spine -->
 
 ## Open Problems {#sec-16-open}
 
-Two home problems stay open here. Evaluator gaming under stronger search (GAP-13) narrows only when the scoring oracle stays sealed from the proposer and every discard remains archived. <!-- GAP-13 --> First-artifact joint measurement (GAP-19) asks whether committing a candidate prior to external feedback can deliver both structural novelty and held-out utility on one artifact. Chapter 17 executes the four-arm automated E-7 pilot behind a SHA-256 commit boundary, leaving the human-expert arm and independent external replay open. <!-- GAP-19 E-7 B-10 --> Across the physical-design tracks reviewed above, fabrication testing and independent replication stay open. <!-- B-13 -->
+Two home problems stay open here. Evaluator gaming under stronger search (GAP-13) narrows only when the scoring oracle stays sealed from the proposer and every discard remains archived. <!-- GAP-13 --> First-artifact joint measurement (GAP-19) asks whether committing a candidate prior to external feedback can deliver both structural novelty and held-out utility on one artifact. Chapter 17 executes the four-arm automated E-7 pilot behind a SHA-256 commit boundary, leaving the human-expert arm and independent external replay open. <!-- GAP-19 E-7 B-10 --> Across the physical-design analogies reviewed above, fabrication testing and independent replication stay open. <!-- B-13 -->
 
 ## Half-Life {#sec-16-halflife}
 
@@ -12,7 +12,7 @@ Two home problems stay open here. Evaluator gaming under stronger search (GAP-13
 
 ## Conclusion {#sec-16-conclusion}
 
-You can now run any claim of machine invention through seven gates before repeating its headline score, and capture the full run on one nine-field campaign card. <!-- spine --> Putting wins, losses, nulls, holds, and overrides into the same schema strips out selective reporting. The paired fluid-screen analogy kept an 8-of-8 sweep beside a 0-of-10 defeat, the 356-formula null preserved the baseline as a finished asset, the companion E-7 benchmark logged both a 12-of-12 first-artifact pass and an iterative overfitting loss, and the portfolio ledger held uncleared tracks off the shipping line. <!-- R-OT-04 R-OT-05 R-OT-06 R-DP-09 R-VX-11 E-7 --> Refusing to pool unrelated rows stops one average from erasing reality gaps or open clearances. Every search card so far depended on iterative feedback loops against a locked judge. Chapter 17 (*The First Artifact: From Problem to Committed Solution*) tests whether a model can commit a novel, accurate solution on its first artifact before any external repair loop runs. <!-- spine --> <!-- index: GAP-13; GAP-19; B-10; B-13; E-7 -->
+You can now run any claim of machine invention through seven gates before repeating its headline score, and capture the full run on one nine-field campaign card. <!-- spine --> Putting software wins, overfitting catches, finished nulls, pre-registered holds, and explicit overrides into one schema strips out selective reporting. The publicly replayable E-7 benchmark paired a 12-of-12 first-artifact pass with an iterative overfitting loss. <!-- E-7 --> The 356-formula null preserved the baseline as a finished asset, the nightly query-plan card wired control and discard tracking into pull-request review, and the fluid-screen analogy showed why unequal budgets never pool. <!-- R-OT-04 R-OT-05 R-OT-06 R-DP-09 R-VX-11 --> Every search loop so far relied on iterative runtime feedback against a locked judge. Chapter 17 tests whether a model can commit a clean, novel, accurate solution on its first artifact before any external repair loop runs. <!-- spine --> <!-- index: GAP-13; GAP-19; B-10; B-13; E-7 -->
 
 ## Additional Resources {#sec-16-resources}
 

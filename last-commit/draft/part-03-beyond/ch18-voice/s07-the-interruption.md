@@ -1,16 +1,8 @@
 ## The Interruption {#sec-18-7}
 
-Halting a speaking agent cleanly and logging the exact syllable where playback stopped prevents downstream turns from acting on words the listener never heard. <!-- index: floor control -->
-
-### Floor Control {#sec-18-7-1}
-
-User speech that cuts across active system playback to reclaim the floor is *barge-in*{.def}. <!-- index: barge-in --> Speakers overlap routinely with brief backchannels like "mm-hmm" to encourage continuation rather than take the turn [@sacks1974]. Treating every microphone spike as a hard stop causes jarring cutoffs on coughs and desk bumps. Reliable floor control layers acoustic echo cancellation to subtract speaker output from capture alongside dynamic hangover timers separating quick backchannels from sustained speech.
-
-### Stopping Mid-Sentence {#sec-18-7-2}
+Halting a speaking agent cleanly and logging the exact syllable where playback stopped prevents downstream turns from acting on words the listener never heard. <!-- index: floor control; barge-in --> User speech that cuts across active system playback to reclaim the floor is *barge-in*{.def}. Speakers overlap routinely with brief backchannels like "mm-hmm" to encourage continuation rather than take the turn [@sacks1974]. Treating every microphone spike as a hard stop causes jarring cutoffs on coughs and desk bumps. Reliable floor control layers acoustic echo cancellation to subtract speaker output from capture alongside dynamic hangover timers separating quick backchannels from sustained speech.
 
 Once a real floor claim confirms, cancellation travels backward across Figure 18-2. Flush the audio playback ring buffer so the speaker drops quiet immediately, abort queued synthesis frames, and halt speculative reasoning streams before they dispatch stale reads. Any tool call already in flight needs explicit lifecycle tracking (completed, canceled safely, or still running asynchronously) so the next turn reads ground-truth state.
-
-### What Was Said and What Was Not {#sec-18-7-3}
 
 Pressing stop on streaming chat leaves a visible line on screen shared by human and agent. Canceled speech leaves zero visible edge unless the runtime maps its playback cursor back onto synthesized tokens. When you interrupt an alert readout mid-list saying "mute that one," splitting delivered audio from buffered unspoken text keeps downstream reasoning from binding "that one" to an unheard item waiting in memory. <!-- illustrative -->
 

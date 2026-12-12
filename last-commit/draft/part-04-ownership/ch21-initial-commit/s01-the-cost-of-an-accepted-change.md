@@ -1,12 +1,6 @@
 ## The Cost of an Accepted Change {#sec-21-1}
 
-Cheap generation moves software economics onto the cost of verifying, shipping, and keeping a change alive in production.
-
-### When Code Is Nearly Free: Where Value Accrues {#sec-21-1-1}
-
-When drafting code nears zero cost, inspection, production survival, incident attribution, and reviewer attention cap throughput. Picture a high-speed printing press beside a small editorial desk: cheaper ink floods editors with drafts while fact-checking pace holds steady. Chapter 3 locks in that validation bound and the Six Zeros capability model. <!-- spine --> Fast drafts win during throwaway exploration, yet once code serves customers, one validated outcome beats high patch volume that exhausts reviewers. <!-- index: validated outcome, leverage, attention -->
-
-### An Intelligence Profit-and-Loss Statement {#sec-21-1-2}
+Cheap generation moves software economics onto the cost of verifying, shipping, and keeping a change alive in production. When drafting code nears zero cost, inspection, production survival, incident attribution, and reviewer attention cap throughput. Picture a high-speed printing press beside a small editorial desk: cheaper ink floods editors with drafts while fact-checking pace holds steady. Chapter 3 locks in that validation bound and the Six Zeros capability model. <!-- spine --> Fast drafts win during throwaway exploration, yet once code serves customers, one validated outcome beats high patch volume that exhausts reviewers. <!-- index: validated outcome, leverage, attention -->
 
 An *intelligence profit-and-loss statement*{.def} pairs validated outcomes with human attention, cycle time, tokens, compute, and energy, marking missing inputs unknown and holding savings claims pending a fixed cohort. <!-- R-AD-12 R-JY-07 --> Admiralty enforces fixed cohorts and warns, "Even a comparable pair is not a causal experiment" [@admiralty-economics]. <!-- R-AD-12 --> Jeryu holds outcomes pending until 14 days pass and incident attribution closes, reports nearest-rank median and p85, and rules that missing data "yields unknown with a reason, not zero" [@jeryu-scorecard]. <!-- R-JY-07 --> Public logs record tokens on 8 of 1,126 event rows [@admiralty-usage-csv]. <!-- R-AD-18 -->
 
@@ -31,7 +25,5 @@ Table: Table 21-1. Line items and rules for an intelligence profit-and-loss stat
 > - Model tokens and compute: `$312` (`$13.00` per outcome, while public logs hold 8 of 1,126 rows) <!-- illustrative R-AD-18 -->
 > - Whole-device energy: `unknown` (wall boundary unmeasured, never zero) <!-- illustrative R-JY-07 -->
 > - `savings_claim`: `false` (waits on a pre-registered paired E-1 cohort) <!-- illustrative R-AD-12 E-1 --> <!-- index: Run the Numbers -->
-
-### What Stays Scarce: Intent, Taste, Accountability, Attention {#sec-21-1-3}
 
 Four inputs stay scarce as code generation turns cheap: intent defines the outcome worth buying, taste selects what checks admit, accountability names the answering human, and attention sets the fixed weekly denominator where every noisy diff displaces a higher-stakes decision. <!-- spine --> <!-- index: agentic engineer -->

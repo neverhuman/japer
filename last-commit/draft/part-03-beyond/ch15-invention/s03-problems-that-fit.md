@@ -1,22 +1,12 @@
 ## Problems That Fit {#sec-15-3}
 
-Screen a candidate problem against four structural tests before writing search code.
+Screen a candidate problem against four structural tests before writing search code. First, automated search demands a protected oracle the generator cannot read, probe, or modify. Automating proposals while keeping judgment manual trips the validation bound straightaway, turning human review bandwidth into the throttle on throughput. Chapter 11 covers how protected oracles, receipts, and merge witnesses anchor verification. Benchmarking a binary serializer or verifying a scheduling invariant clears this bar because correctness resolves mechanically. Asking the generating model to grade its own candidate merges doer and judge, breaking Principle 7 because shared blind spots applaud themselves. <!-- spine -->
 
-### A Machine-Checkable Objective {#sec-15-3-1}
+Second, each check must run cheaply enough to fund both the search arm and an equal-budget random control. A check taking two weeks to settle starves iteration count, letting disciplined hand engineering pull ahead of serial trial and error. <!-- illustrative --> Contrast a millisecond serialization microbenchmark against a multi-week live revenue test. Fast surrogates earn a place during early filtering when candidate counts stay high, provided you label those scores as computational screens until heavier verification runs downstream. <!-- spine -->
 
-Automated search demands a protected oracle the generator cannot read, probe, or modify. Automating proposals while keeping judgment manual trips the validation bound straightaway, turning human review bandwidth into the throttle on throughput. Chapter 11 covers how protected oracles, receipts, and merge witnesses anchor verification. Benchmarking a binary serializer or verifying a scheduling invariant clears this bar because correctness resolves mechanically. Asking the generating model to grade its own candidate merges doer and judge, breaking Principle 7 because shared blind spots applaud themselves. <!-- spine -->
+Third and fourth, exploration pays off when viable implementations exceed manual enumeration and bad draws fail safely off the production path. Most early mutations crash or regress. Principle 6 contains that blast radius inside disposable sandboxes where timeouts and segfaults trigger clean resets instead of paging an on-call engineer. <!-- spine --> Scoring route-packing rules on replayed manifests consumes bounded compute alone. Mutating live checkout routing turns every exploratory probe into an outage. Tight feasibility constraints sharpen search by keeping your budget on deployable candidates. <!-- spine -->
 
-### Cheap Evaluation {#sec-15-3-2}
-
-Each check must run cheaply enough to fund both the search arm and an equal-budget random control. A check taking two weeks to settle starves iteration count, letting disciplined hand engineering pull ahead of serial trial and error. <!-- illustrative --> Contrast a millisecond serialization microbenchmark against a multi-week live revenue test. Fast surrogates earn a place during early filtering when candidate counts stay high, provided you label those scores as computational screens until heavier verification runs downstream. <!-- spine -->
-
-### A Large Space and a Tolerable Cost of Failure {#sec-15-3-3}
-
-Exploration pays off when viable implementations exceed manual enumeration and bad draws fail safely off the production path. Most early mutations crash or regress. Principle 6 contains that blast radius inside disposable sandboxes where timeouts and segfaults trigger clean resets instead of paging an on-call engineer. <!-- spine --> Scoring route-packing rules on replayed manifests consumes bounded compute alone. Mutating live checkout routing turns every exploratory probe into an outage. Tight feasibility constraints sharpen search by keeping your budget on deployable candidates. <!-- spine -->
-
-### Problems That Do Not Fit {#sec-15-3-4}
-
-Skip automated search when judgment-heavy work lacks an oracle (GAP-03), when scoring one candidate costs too much to repeat, or when a failed mutant breaks live operations. <!-- GAP-03 spine --> Higher proposal volume adds zero signal to product roadmaps or brand rewrites. Respect simulator ceilings as well: computational screens stay screens until tested in the target environment. <!-- R-OT-04 --> Table 15-1 scores six contrasting problems across all four tests. The Lab below opens order W-17's predictor rule to bounded search and records its six-field output. <!-- spine --> <!-- index: oracle; GAP-03 -->
+Skip automated search when judgment-heavy work lacks an oracle, when scoring one candidate costs too much to repeat, or when a failed mutant breaks live operations. <!-- GAP-03 spine --> Higher proposal volume adds zero signal to product roadmaps or brand rewrites. Respect simulator ceilings as well: computational screens stay screens until tested in the target environment. <!-- R-OT-04 --> Table 15-1 scores six contrasting problems across all four tests. The Lab below opens order W-17's predictor rule to bounded search and records its six-field output. <!-- spine --> <!-- index: oracle; GAP-03 -->
 
 Table: Table 15-1. Problems that fit an invention loop and problems that do not.
 

@@ -1,10 +1,8 @@
 ## The Campaign Card {#sec-16-2}
 
-Every bounded search pairs an objective, an evaluator, a spending cap, a matched control, and an observed outcome. <!-- spine --> Locking runs into one nine-field template blocks cherry-picking before anyone builds a review deck, as Table 16-1 maps out. <!-- spine -->
+Every bounded search pairs an objective, an evaluator, a spending cap, a matched control, and an observed outcome. <!-- spine --> Locking runs into one nine-field template blocks cherry-picking before anyone builds a review deck, as Table 16-1 maps out. <!-- spine --> A *campaign card*{.def} is a fixed nine-field table recording one bounded search in standard order, including nulls, holds, and overrides. <!-- spine --> Keep finished cards tight (under 90 words, following Appendix B's template) so missing controls or unverified tiers stand out immediately, the same way reproducibility checklists catch omitted baselines [@pineau2021]. <!-- spine --> Hurried summaries drop fields five and seven first.
 
-### Nine Fields {#sec-16-2-1}
-
-A *campaign card*{.def} is a fixed nine-field table recording one bounded search in standard order, including nulls, holds, and overrides. <!-- spine --> Keep finished cards tight (under 90 words, following Appendix B's template) so missing controls or unverified tiers stand out immediately, the same way reproducibility checklists catch omitted baselines [@pineau2021]. <!-- spine --> Hurried summaries drop fields five and seven first. This chapter spotlights four complete, inspectable records: W-17's nine-field template, a paired fluid screen showing external verification outside code, a 356-formula negative run, and the open E-7 companion benchmark (`experiments/e07_first_artifact/`). <!-- spine R-OT-05 R-OT-06 E-7 --> Remaining uncleared or held tracks sit in one compact portfolio ledger in Section 16.7 so clearance gates stay visible without drowning the page in redactions.
+This chapter leads with inspectable software records: W-17's template, a nightly software-optimization card, the replayable E-7 benchmark (`experiments/e07_first_artifact/`), and a 356-formula null run. <!-- spine E-7 R-OT-06 --> Cleared physical-domain tracks appear briefly as cross-domain analogies for simulator reality gaps. <!-- R-OT-05 --> Remaining held or uncleared tracks sit in one compact portfolio ledger in Section 16.7 so clearance gates stay visible without drowning the page in redactions. <!-- R-OT-05 -->
 
 Table: Table 16-1. The nine fields of a campaign card and how uncleared or null entries are recorded.
 
@@ -20,13 +18,7 @@ Table: Table 16-1. The nine fields of a campaign card and how uncleared or null 
 | 8 | Status | State, noun | Hold or blank |
 | 9 | Rights | License, lineage | Open clearance |
 
-### Screen, Report, Physical {#sec-16-2-2}
-
-Field two assigns the judge to screen, report, or physical tier, and field eight repeats that tier in plain English so readers can't lift a headline score free of its boundary. <!-- spine --> A simulation proxy stays at screen tier, a benchmark write-up sits at report tier, and a live shadow run or built hardware trial reaches physical tier. You promote the noun only after promoting the test.
-
-### How to Fill in a Null {#sec-16-2-3}
-
-When a search finishes with zero lift, fill field six completely with the denominator, the zero-crossing interval, and the retained baseline. <!-- spine --> Leaving field six blank or typing zero blurs a completed negative result with missing work. <!-- spine --> The Lab box below formats W-17's predictor search as a complete nine-field card. <!-- spine --> <!-- index: campaign; campaign card; null result; The Lab (constructed) -->
+Field two assigns the judge to screen, report, or physical tier. Field eight repeats that tier in plain English so readers can't lift a headline score free of its boundary. <!-- spine --> A simulation proxy stays at screen tier, a benchmark write-up sits at report tier, and a production shadow run or built hardware trial reaches physical tier. You promote the noun only after promoting the test. When a search finishes with zero lift, fill field six with the denominator, the zero-crossing interval, and the retained baseline. <!-- spine --> Leaving it blank or typing zero blurs a completed negative result with missing work. <!-- spine --> The Lab box below formats W-17's deadline-predictor search as a complete nine-field card. <!-- spine --> <!-- index: campaign; campaign card; null result; The Lab (constructed) -->
 
 > **The Lab (constructed).**
 >

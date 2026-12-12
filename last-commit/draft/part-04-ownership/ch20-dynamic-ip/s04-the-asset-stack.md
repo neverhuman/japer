@@ -2,25 +2,11 @@
 
 Every layer of the *asset stack*{.def}, the ordered inventory of generator layers accumulated across the lifecycle, already emerges from disciplined work in Parts II and III because each encodes decisions the next rebuild would otherwise rediscover. <!-- spine --> <!-- index: asset stack; rights ledger -->
 
-### Contracts and Oracles {#sec-20-4-1}
+First, Intent supplies explicit obligations and boundaries, and Verification supplies the protected oracle authorized to reject flawed candidates. <!-- spine --> Versioning both keeps future rebuilds targeting the agreed promise rather than incidental quirks inside yesterday's binary. Second, Chapter 6's canonical codebase supplies repository rules agents navigate cleanly, and Planning adds versioned workplans slicing obligations into checked tasks. <!-- spine --> Shipping only a compiled binary resembles leaving behind the factory jigs, bill of materials, and inspection gauges needed to stamp a revised part. <!-- index: contract; oracle; canon; workplan -->
 
-Intent supplies explicit obligations and boundaries, and Verification supplies the protected oracle authorized to reject flawed candidates. <!-- spine --> Versioning both keeps future rebuilds targeting the agreed promise rather than incidental quirks inside yesterday's binary. <!-- index: contract; oracle -->
+Third, Execution turns recurring fixes into harness rules, and Chapter 13's eval suites define what better means alongside failure traces. Keeping rejected schema-migration cases in the suite stops a rebuilt payroll importer from reintroducing four filing defects. <!-- illustrative --> Fourth, Orchestration contributes fixed-cohort routing records, Specialization adds canon-tuned weights paired with Model Cards, Invention supplies search setups with evaluators, and Chapter 17 adds compressed solvers. Document trace corpora using standardized datasheets [@gebru2021-datasheets]. <!-- spine --> <!-- index: harness; eval suite; tuned weights; solver -->
 
-### Canon and Workplans {#sec-20-4-2}
-
-Chapter 6's canonical codebase supplies repository rules agents navigate cleanly, and Planning adds versioned workplans slicing obligations into checked tasks. <!-- spine --> Shipping only a compiled binary resembles leaving behind the factory jigs, bill of materials, and inspection gauges needed to stamp a revised part. <!-- index: canon; workplan -->
-
-### Harness Rules and Eval Suites {#sec-20-4-3}
-
-Execution turns recurring fixes into harness rules, and Chapter 13's eval suites define what better means alongside failure traces. Keeping rejected schema-migration cases in the suite stops a rebuilt payroll importer from reintroducing four filing defects. <!-- illustrative --> <!-- index: harness; eval suite -->
-
-### Traces, Tuned Weights, Solvers {#sec-20-4-4}
-
-Orchestration contributes fixed-cohort routing records, Specialization adds canon-tuned weights paired with Model Cards, Invention supplies search setups with evaluators, and Chapter 17 adds compressed solvers. Document trace corpora using standardized datasheets [@gebru2021-datasheets]. <!-- spine --> <!-- index: tuned weights; solver -->
-
-### Provenance Records {#sec-20-4-5}
-
-Integration retains release records, Campaigns keep nine-field cards, and Voice logs causal turns, handing off to Chapter 19's provenance ledger and OpenSSF SLSA v1.2 [@slsa-v1-2]. <!-- X-21 --> Discard scratch prompts while preserving every versioned artifact that constrains, tests, builds, or evidences releases. Table 20-1 maps the five layers to their lifecycle homes, and Figure 20-2 aligns the stack with a per-component rights ledger. <!-- index: provenance record -->
+Fifth, Integration retains release records, Campaigns keep nine-field cards, and Voice logs causal turns, handing off to Chapter 19's provenance ledger and OpenSSF SLSA v1.2 [@slsa-v1-2]. <!-- X-21 --> Discard scratch prompts while preserving every versioned artifact that constrains, tests, builds, or evidences releases. Table 20-1 maps the five layers to their lifecycle homes, and Figure 20-2 aligns the stack with a per-component rights ledger. <!-- index: provenance record -->
 
 Table: Table 20-1. The five generator stack layers mapped to earlier Asset Notes, action rights, and update signals.
 

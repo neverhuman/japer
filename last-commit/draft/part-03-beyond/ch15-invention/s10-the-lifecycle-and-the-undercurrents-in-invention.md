@@ -1,22 +1,12 @@
 ## The Lifecycle and the Undercurrents in Invention {#sec-15-10}
 
-When an optimizer writes the winning change, every shared lifecycle control stays locked, and three undercurrents bite hardest. <!-- spine -->
+When an optimizer writes the winning change, every shared lifecycle control stays locked, and three undercurrents bite hardest. <!-- spine --> As mapped in Figure 15-1, search runs inside Execution and Learning without adding stages. Intent sets the objective, Planning bounds mutable paths, Verification runs the evaluator, Integration gates admission, and Learning appends the archive. An evolved routing table or predictor rule crosses the same checks, sign-offs, and rollback path as any human pull request, mirroring W-17's surviving rule. <!-- spine --> <!-- index: Execution; Learning -->
 
-### Where the Loop Sits on the Lifecycle {#sec-15-10-1}
+Principle 8 binds machine-searched artifacts to one accountable human per shipped change. <!-- spine --> That owner chose the objective, approved the budget, and holds the evaluator, answering for production behavior even when evolved parameters look unfamiliar. Provenance lives in the six-field search record logging target, judge, budget, baseline, discards, and champion. Legal questions around protectability of machine-written code, inventorship, and liability wait for Chapter 20. <!-- spine GAP-16 --> <!-- index: Accountability; Provenance; GAP-16 -->
 
-As mapped in Figure 15-1, search runs inside Execution and Learning without adding stages. Intent sets the objective, Planning bounds mutable paths, Verification runs the evaluator, Integration gates admission, and Learning appends the archive. An evolved routing table or predictor rule crosses the same checks, sign-offs, and rollback path as any human pull request, mirroring W-17's surviving rule. <!-- spine --> <!-- index: Execution; Learning -->
+Optimizers probe edge paths people overlook, turning runtime security into action-space containment under Principle 5 and blast-radius limits under Principle 6. <!-- spine --> Keep search sandboxes read-only against production stores, mirroring W-17's untouched export queue. Block outbound network calls and runtime package installs during scoring to shut down shortcuts before execution, because research loops ingesting external text carry the same prompt-injection and dependency exposure as coding agents. <!-- spine GAP-07 --> <!-- index: Security; GAP-07 -->
 
-### Accountability and Provenance for a Design Nobody Wrote {#sec-15-10-2}
-
-Principle 8 binds machine-searched artifacts to one accountable human per shipped change. <!-- spine --> That owner chose the objective, approved the budget, and holds the evaluator, answering for production behavior even when evolved parameters look unfamiliar. Provenance lives in the six-field search record logging target, judge, budget, baseline, discards, and champion. Open legal questions on protectability of machine-written code, inventorship, and liability (GAP-16) wait for Chapter 20. <!-- spine GAP-16 --> <!-- index: Accountability; Provenance; GAP-16 -->
-
-### Security: A Search That Explores What It Should Not {#sec-15-10-3}
-
-Optimizers probe edge paths people overlook, turning runtime security into action-space containment (Principle 5) and blast-radius limits (Principle 6). <!-- spine --> Keep search sandboxes read-only against production stores, mirroring W-17's untouched export queue. Block outbound network calls and runtime package installs during scoring to shut down shortcuts before execution. Prompt injection and unapproved dependency pulls remain open (GAP-07), and research loops ingesting external papers carry the same exposure. <!-- spine GAP-07 --> <!-- index: Security; GAP-07 -->
-
-### Economics: The Cost of One Evaluation {#sec-15-10-4}
-
-Principle 12 requires pricing the full campaign ahead of launch. <!-- spine --> Total spend equals per-evaluation cost times every search draw, control draw, invalid run, and discard, plus generator tokens and verifier upkeep. Estimate cloud compute hours for an overnight compiler-flag sweep before dispatching workers, because unmeasured costs are never zero. <!-- R-AD-12 spine --> Table 15-3 summarizes all six undercurrents for invention loops, pairing the three deep checks above with the standing obligations on Observability and Entropy. <!-- index: Economics -->
+Principle 12 requires pricing the full campaign ahead of launch. <!-- spine --> Total spend equals per-evaluation cost times every search draw, control draw, invalid run, and discard, plus generator tokens and verifier upkeep. Estimate cloud compute hours for an overnight compiler-flag sweep before dispatching workers, because unmeasured costs are never zero. <!-- R-AD-12 spine --> Table 15-3 summarizes all six undercurrents for invention loops, pairing these three checks with the standing obligations on Observability and Entropy. <!-- index: Economics -->
 
 Table: Table 15-3. How the six undercurrents apply to an invention loop.
 

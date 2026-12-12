@@ -1,20 +1,14 @@
-## When the Single Shot Wins {#sec-17-8}
+## When First-Artifact Commitment Wins {#sec-17-8}
 
-Suppose a future solver clears E-7 inside a bounded domain. Under that condition, first-artifact commitment beats run-time search across three regimes because fixed-latency inference removes repeated external verifier round trips while keeping final verification intact. <!-- E-7 spine -->
+Suppose a future solver clears the first-artifact test inside a bounded domain. Under that condition, first-artifact commitment beats run-time search across three regimes because fixed-latency inference removes repeated external verifier round trips while keeping final verification intact. <!-- E-7 spine -->
 
-### Latency-Bound Work {#sec-17-8-1}
+First, tight response budgets favor first-artifact emission. When a database optimizer must emit a custom query plan inside a millisecond, an iterative loop invoking a benchmark harness arrives too late. Weak output still backfires, because a fast miss triggers retries and recovery that cost more than a slower hit.
 
-Tight response budgets favor first-artifact emission. When a database optimizer must emit a custom query plan inside a millisecond, an iterative loop invoking a benchmark harness arrives too late. Weak output still backfires, because a fast miss triggers retries and recovery that cost more than a slower hit.
-
-### High Volume, Narrow Families {#sec-17-8-2}
-
-Repeated demand inside one stable family lets upfront training earn back its fixed cost. Figure 17-6 plots an illustrative cumulative cost curve anchored at zero, showing where amortized training crosses below per-task search and steps up when distribution shift forces retraining. <!-- illustrative --> Past that crossing point, fresh arrivals pay pennies of inference instead of a full search loop, whereas early drift strands compute in stale weights. <!-- index: break-even -->
+Second, repeated demand inside one narrow, stable family lets upfront training earn back its fixed cost. Figure 17-6 plots an illustrative cumulative cost curve anchored at zero, showing where amortized training crosses below per-task search and steps up when distribution shift forces retraining. <!-- illustrative --> Past that crossing point, fresh arrivals pay pennies of inference instead of a full search loop, whereas early drift strands compute in stale weights. <!-- index: break-even -->
 
 ![Figure 17-6. Illustrative cumulative cost curves comparing per-task search against upfront training across one stable family, with a retraining step.](../figures/ch17/fig-17-5-breakeven-curve.svg){#fig-17-6 alt="Line chart with both axes starting at zero. The horizontal axis shows tasks solved in one family N from 0 to 2,000, and the vertical axis shows cumulative cost in illustrative units from 0 to 2,500, with a badge stating illustrative units and model only. A light gray region left of N equals 1,000 is labeled Loop cheaper, and the white region right of 1,000 is labeled Single shot cheaper at equal quality. A dashed black line with hollow circles for the run-time loop starts at 0 and rises steeply to 2,400 at N equals 2,000. A solid accent line with filled squares for the single shot starts at 1,000, marked fixed C_train, and rises gently to 1,400 at N equals 2,000. The lines cross at a filled diamond at N equals 1,000 and cost 1,200, labeled Break-even N star equals 1,000. At N equals 1,500, a dotted gray branch steps upward by 400 units with a triangle marker, labeled If retrained after shift."}
 
-### A First Draft for Search {#sec-17-8-3}
-
-Hybrid pipelines combine both mechanisms cleanly. A nightly routing heuristic can start from a first-artifact seed instead of a cold initialization, cutting wasted early iterations while keeping iterative repair ready whenever constraints shift overnight. <!-- spine -->
+Third, hybrid pipelines combine both mechanisms cleanly. A nightly routing heuristic can start from a first-artifact seed instead of a cold initialization, cutting wasted early iterations while keeping iterative repair ready whenever constraints shift overnight. <!-- spine -->
 
 > **Run the Numbers.** Break-even volume compares fixed training against per-task search whenever `c_shot < c_loop` at matching quality: `N* = C_train / (c_loop - c_shot)`. In Figure 17-6's unit model, set `C_train = 1,000`, `c_loop = 1.2`, and `c_shot = 0.2`, hitting payback at `N* = 1,000` tasks. <!-- illustrative --> When shift forces a 400-unit retraining pass at task 1,500, break-even climbs to 1,400 tasks. <!-- illustrative --> Include failed training runs, synthetic data generation, and offline checks inside `C_train` so overhead stays visible. <!-- illustrative --> <!-- index: Run the Numbers; break-even -->
 

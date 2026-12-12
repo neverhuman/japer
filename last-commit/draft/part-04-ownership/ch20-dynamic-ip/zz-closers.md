@@ -4,7 +4,7 @@ People decide what the firm owns, opens, retires, and promises to customers, hol
 
 ## Open Problems {#sec-20-open}
 
-Three open problems sit with this chapter. <!-- index: GAP-12; GAP-16; GAP-20; B-07 --> **GAP-12** tracks checkpoint decay rates alongside trace privacy and usage permissions. <!-- GAP-12 B-07 --> **GAP-16** leaves legal liability, patent inventorship, and copyright reach for generated code unresolved pending three-jurisdiction counsel review. <!-- GAP-16 --> **GAP-20** remains open at the production and legal boundary: our three-attempt E-9 clean-room drill on executable W-17 exposed an omitted manifest export in Attempt 1, caught retained tainted derivatives in Attempt 2, and surfaced an undocumented `DeniedAction` interface inside quarantined `wire.py` in Attempt 3 (`PARTIAL HOLD`, Closure #2), leaving live production E-9 and US/UK/EU counsel sign-off open. <!-- GAP-20 E-9 -->
+Three open problems sit with this chapter. <!-- index: GAP-12; GAP-16; GAP-20; B-07 --> **GAP-12** tracks checkpoint decay rates alongside trace privacy and usage permissions. <!-- GAP-12 B-07 --> **GAP-16** leaves legal liability, patent inventorship, and copyright reach for generated code unresolved pending three-jurisdiction counsel review. <!-- GAP-16 --> **GAP-20** remains open at the production and legal boundary: the three-attempt E-9 clean-room drill on executable W-17 exposed an omitted manifest export in Attempt 1, caught retained tainted derivatives in Attempt 2, and surfaced an undocumented `DeniedAction` interface inside quarantined `wire.py` in Attempt 3 (`PARTIAL HOLD`, Closure #2), leaving live production E-9 and US/UK/EU counsel sign-off open. <!-- GAP-20 E-9 -->
 
 ## Half-Life {#sec-20-halflife}
 

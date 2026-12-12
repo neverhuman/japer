@@ -1,12 +1,6 @@
 ## Valuation and a Dynamic IP Program {#sec-20-12}
 
-Generator governance earns its upkeep when priced as switchability and adaptation speed, verified by recurring drills instead of one-time audits. <!-- index: valuation -->
-
-### Valuing a Rate of Improvement {#sec-20-12-1}
-
-Dynamic capabilities research provides strategic language without a dollar formula [@teece1997]. <!-- spine --> Price switchability by tracking how fast you can swap a retired model, port an evaluation bundle, and meet shifting rules under build, license, or buy choices. Renting a frontier planner behind a clean interface while owning contracts, evaluators, and your rights ledger beats training everything internally when training spend outweighs switching risk. Compare Figure 20-1 with the scenario below. <!-- index: rate of improvement -->
-
-### Roles, Cadence, and a First Ninety Days {#sec-20-12-2}
+Generator governance earns its upkeep when priced as switchability and adaptation speed, verified by recurring drills instead of one-time audits. <!-- index: valuation --> Dynamic capabilities research provides strategic language without a dollar formula [@teece1997]. <!-- spine --> Price switchability by tracking how fast you can swap a retired model, port an evaluation bundle, and meet shifting rules under build, license, or buy choices. Renting a frontier planner behind a clean interface while owning contracts, evaluators, and your rights ledger beats training everything internally when training spend outweighs switching risk. Compare Figure 20-1 with the scenario below. <!-- index: rate of improvement -->
 
 Embed bookkeeping into routine releases like continuous accounting keeps quarterly closes clean. Assign an inventory steward, counsel contact, and evaluator owner per core capability. Sequence ninety startup days: pick one capability and map its five-layer stack in days 1 to 30, link grants and lineage in days 31 to 60, and run a scoped drill in days 61 to 90. <!-- illustrative --> Gate maturity on closed drill defects rather than calendar dates so quarterly refreshes catch expired grants before diligence does.
 

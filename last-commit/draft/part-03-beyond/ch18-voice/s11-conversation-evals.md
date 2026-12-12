@@ -1,14 +1,8 @@
 ## Conversation Evals {#sec-18-11}
 
-Isolated component scores on ASR, reasoning, or TTS miss real breakages because a voice turn passes only when meaning, gated action, and barge-in timing hold together under load. <!-- index: conversation evals -->
+Isolated component scores on ASR, reasoning, or TTS miss real breakages because a voice turn passes only when meaning, gated action, and barge-in timing hold together under load. <!-- index: conversation evals --> Text evals miss acoustic overlap, clipped identifiers, and stale playback cursors. Score voice sessions jointly across three axes: captured meaning, contract-compliant tool calls without stray mutations, and endpointing plus barge-in latency. Tightening a silence timer drops median delay while slicing the trailing digit off a cluster ID: aggregate word error barely moves, yet dispatch fails silently. Run lightweight unit checks on every commit and full multi-turn audio suites at release gates.
 
-### Meaning, Action, Timing {#sec-18-11-1}
-
-Text evals miss acoustic overlap, clipped identifiers, and stale playback cursors. Score voice sessions jointly across three axes: captured meaning, contract-compliant tool calls without stray mutations, and endpointing plus barge-in latency. Tightening a silence timer drops median delay while slicing the trailing digit off a cluster ID: aggregate word error barely moves, yet dispatch fails silently. Run lightweight unit checks on every commit and full multi-turn audio suites at release gates.
-
-### Sealed Test Sets {#sec-18-11-2}
-
-Speakers repeat phrasing and entity names across turns in one dialogue, so splitting utterances randomly leaks patterns into evaluation. Partition test suites by complete conversation ID behind a protected oracle the tuning loop cannot inspect or edit. <!-- spine --> Gate prompt edits, phrase-biasing lists, memory policies, and endpointing thresholds on those sealed conversations before release. <!-- index: sealed test sets -->
+Speakers repeat phrasing and entity names across turns in one dialogue, so splitting utterances randomly leaks patterns into evaluation. Partition test suites by complete conversation ID behind a protected oracle the tuning loop cannot inspect or edit. <!-- spine --> Gate prompt edits, phrase-biasing lists, memory isolation policies, and endpointing thresholds on those sealed conversations before release. <!-- index: sealed test sets -->
 
 > **Questions to Ask.** Before trusting a voice system claim:
 >
