@@ -1,6 +1,8 @@
 # *The Last Commit: Agentic Engineering from the First Agent to the Autonomous Fleet*
 
-**V3 review.** [Read the revised book and replay the new software campaign](v3-review/README.md). The downloads below archive the v2 release.
+**V4 author review** · [Download the current edition](v4-review/README.md) · [Read the feedback report](docs/22-v4-disposition.md) · [Archived V3](v3-review/README.md)
+
+## V2 archive
 
 **Author:** Jepson Taylor  
 **Edition:** **v2 Complete 21-Chapter Edition (`main` / `book/last-commit-v2`)**  
