@@ -1,0 +1,25 @@
+{
+  "registration": {
+    "revision": "75b069e51f31ff3e0866dbfedfb149bb122222af",
+    "path": "docs/forge/results/forge-v2-fleet-preregistration.json",
+    "sha256": "bd8c31d6e418083a886e2a5364c9b816518af1d6160ca6ceb81e995900a9a761"
+  },
+  "results": {
+    "revision": "452246cf588a67120d1ebacdd4b727fc841a5ca3",
+    "path": "docs/results/forge-v2-fleet-summary-v1.json",
+    "sha256": "035658ee46be81768fa9864819f243fdc218617061db30605dc38e17ab021243"
+  },
+  "run_receipt": {
+    "revision": "452246cf588a67120d1ebacdd4b727fc841a5ca3",
+    "path": "docs/forge/results/forge-v2-fleet-run-receipt.json",
+    "sha256": "2a39be63024c84724413a7d83fc8860b09145be6fb520126d8b94933971a2c6c"
+  },
+  "endpoint": "best de novo search versus best equal-budget random search by screen rank",
+  "evaluations_per_seed_per_arm": 768384,
+  "paired_seeds": 8,
+  "wins": 8,
+  "ties": 0,
+  "losses": 0,
+  "registered_one_sided_sign_test": 0.00390625,
+  "two_sided_sign_test_sensitivity": 0.0078125
+}

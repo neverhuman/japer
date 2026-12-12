@@ -15,18 +15,20 @@ The separate, optional audit needs Jankurai 1.7.6. From last-commit run the comm
 
 ```sh
 mkdir -p build
-out=$(mktemp -d "$PWD/build/observations.XXXXXXXX")
+out=$(mktemp -d "build/observations.XXXXXXXX")
 mkdir "$out/lab"
 git archive HEAD:last-commit/companion/w17-lab | tar -x -C "$out/lab" --exclude=AGENTS.md
-jankurai rules export "$out/lab" --out "$out/rules.json"
+jankurai rules export "$out/lab" --out "$PWD/$out/rules.json"
 for case in report after
 do
   if test "$case" = after; then cp companion/w17-lab/AGENTS.md "$out/lab/"; fi
-  jankurai audit "$out/lab" --json "$out/$case.json" --md "$out/$case.md" \
-    --repair-queue-jsonl "$out/$case.queue" --score-history "$out/history" || test -s "$out/$case.json" || exit 1
+  jankurai audit "$out/lab" --json "$PWD/$out/$case.json" --md "$PWD/$out/$case.md" \
+    --repair-queue-jsonl "$PWD/$out/$case.queue" --score-history "$PWD/$out/history" || test -s "$out/$case.json" || exit 1
 done
 python3 companion/audit/extract.py "$out" > "$out/comparison.json"
-diff -u companion/audit/observations.json "$out/comparison.json"
+diff -u companion/audit/fixture.json "$out/comparison.json"
 ```
 
 Both original decisions failed conformance. The captured observations use the working lab directory. Compare findings and environment if the fixture differs. Keep raw reports local. A queue line from this binary can lack rerun_command. Validate before consuming it as a record under the public schema in §6.8.
+
+The archived copy scores 48 both times with 11 then 10 findings. The working tree scored 41 and 48 with 28 then 27 findings. Git visibility and generated files are potential confounders. Inspect the dimensions before comparing a tracked repository with an extracted directory.

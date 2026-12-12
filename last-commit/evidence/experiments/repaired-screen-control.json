@@ -1,0 +1,12 @@
+{
+  "source_revision": "be2ac4f4016b8928fa3424f5d45668e26129fede",
+  "file": "docs/results/wave4-evolution-proof-v1.json",
+  "source_sha256": "2e7192e2aff6ceceadc1f1efc03682ac602d784138cde05fc9dc265efdbd0885",
+  "metric": "final_best_kpi_score",
+  "evaluations_per_seed_per_arm": 450,
+  "paired_seeds": 10,
+  "wins": 0,
+  "ties": 0,
+  "losses": 10,
+  "average_difference": -0.804948
+}
