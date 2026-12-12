@@ -11,6 +11,7 @@ FORMS = {
 CARDS = {
     "C.2": ("Did the planner and worker integrate a passing parent?", "planner-worker-results"),
     "C.7": ("Did the first committed artifact pass all three gates?", "artifact-results"),
+    "C.8": ("What does the matched-byte control actually teach?", "compiled-data-results"),
     "C.9": ("What did the replacement resolver pass?", "resolver-results"),
 }
 
