@@ -40,12 +40,12 @@ jobs:
       - name: Run verifier and policy unit tests
         working-directory: last-commit
         run: |
-          python3 -m venv "$RUNNER_TEMP/ci-venv"
-          "$RUNNER_TEMP/ci-venv/bin/pip" install --quiet pytest pyyaml
+          python3 -m venv --system-site-packages "$RUNNER_TEMP/ci-venv"
+          "$RUNNER_TEMP/ci-venv/bin/pip" install --prefer-binary --no-cache-dir --quiet pytest pyyaml
           "$RUNNER_TEMP/ci-venv/bin/python" -m pytest -q tools/tests/
 
   executable-tests:
-    name: W-17 companion lab and experiment suites
+    name: W-17 companion lab and core experiment suites
     # One job per disposable KVM guest; no host mounts, private controller keys, or LAN access.
     runs-on: # zizmor: ignore[self-hosted-runner]
       group: neverhuman-lan
@@ -57,13 +57,36 @@ jobs:
           persist-credentials: false
       - name: Provision Python test venv
         run: |
-          python3 -m venv "$RUNNER_TEMP/exp-venv"
-          "$RUNNER_TEMP/exp-venv/bin/pip" install --quiet pytest pyyaml numpy scipy pandas scikit-learn
+          python3 -m venv --system-site-packages "$RUNNER_TEMP/exp-venv"
+          "$RUNNER_TEMP/exp-venv/bin/pip" install --prefer-binary --no-cache-dir --quiet pytest pyyaml
       - name: Run W-17 companion lab pytest suite
         working-directory: last-commit/companion/w17-lab
         run: |
           "$RUNNER_TEMP/exp-venv/bin/python" -m pytest -q
-      - name: Run pre-registered experiment test suites
+      - name: Run core pre-registered experiment test suites
         working-directory: last-commit
         run: |
-          make -C experiments PYTHON="$RUNNER_TEMP/exp-venv/bin/python" test
+          make -C experiments PYTHON="$RUNNER_TEMP/exp-venv/bin/python" \
+            test-common test-gap09 test-e01 test-e02 test-e03 test-e04 \
+            test-e05 test-e06 test-e07 test-e09 test-e10 test-p4
+
+  experiment-e08-tabular:
+    name: E-8 open tabular experiment suite
+    # One job per disposable KVM guest; no host mounts, private controller keys, or LAN access.
+    runs-on: # zizmor: ignore[self-hosted-runner]
+      group: neverhuman-lan
+      labels: [self-hosted, Linux, X64, lan-ci, ubuntu24]
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Provision scientific Python venv
+        run: |
+          python3 -m venv --system-site-packages "$RUNNER_TEMP/e8-venv"
+          "$RUNNER_TEMP/e8-venv/bin/pip" install --prefer-binary --no-cache-dir --quiet \
+            pytest numpy scipy pandas scikit-learn
+      - name: Run E-8 open tabular experiment tests
+        working-directory: last-commit
+        run: |
+          make -C experiments PYTHON="$RUNNER_TEMP/e8-venv/bin/python" test-e08
