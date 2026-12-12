@@ -544,10 +544,10 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
     bio_y = bar_y + 12.0
     el.append(svg_text(lx, bio_y, "ABOUT THE AUTHOR", size=8.6, fill=cfg["eyebrow_fg"], family=FONT_SANS, weight="bold", letter_spacing=1.3))
     bio_lines = [
-        "Jepson Taylor is an AI systems architect and",
-        "engineering leader focused on verification-first",
-        "agentic infrastructure, automated software",
-        "factories, and high-reliability production fleets.",
+        "Jepson Taylor is an engineer and systems builder",
+        "focused on autonomous coding fleets and Dynamic IP.",
+        "Earlier, he worked in process control and fault",
+        "detection on a 20,000-wafer-per-month Micron fab.",
     ]
     for i, bl in enumerate(bio_lines):
         el.append(svg_text(lx, bio_y + 16.0 + i * 13.5, bl, size=9.6, fill=cfg["muted_fg"], family=FONT_SERIF))

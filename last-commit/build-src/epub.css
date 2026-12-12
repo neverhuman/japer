@@ -1,0 +1,143 @@
+/* The Last Commit: reflowable EPUB3 stylesheet for Kindle, Apple Books, and Kobo. */
+body {
+  font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+  line-height: 1.52;
+  color: #1A1A1A;
+  margin: 0.6em 0.8em;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Linux Biolinum O", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.22;
+  color: #14191F;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 1.65em;
+  margin-top: 1.2em;
+  margin-bottom: 0.55em;
+  padding-bottom: 0.25em;
+  border-bottom: 2px solid #16697A;
+}
+
+h1.part-title {
+  font-size: 1.85em;
+  margin-top: 2.2em;
+  border-bottom: 3px solid #16697A;
+  color: #16697A;
+}
+
+h2 {
+  font-size: 1.28em;
+  margin-top: 1.3em;
+  margin-bottom: 0.4em;
+}
+
+h3 {
+  font-size: 1.08em;
+  margin-top: 1.0em;
+  margin-bottom: 0.3em;
+}
+
+p {
+  margin: 0.55em 0;
+  text-align: left;
+}
+
+code, pre {
+  font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  font-size: 0.85em;
+}
+
+pre {
+  background: #F3F3F0;
+  border-left: 3px solid #5E5E5E;
+  padding: 0.65em 0.8em;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+div.box {
+  background: #F3F3F0;
+  border-left: 3.5px solid #5E5E5E;
+  padding: 0.65em 0.9em;
+  margin: 1.0em 0;
+  font-size: 0.94em;
+}
+
+div.box-lab, div.box-advice, div.box-tryit {
+  border-left-color: #16697A;
+}
+
+div.box-thesis {
+  background: #FFFFFF;
+  border-left: none;
+  border-top: 2px solid #16697A;
+  border-bottom: 1px solid #16697A;
+  padding: 0.7em 0.4em;
+}
+
+p.box-label {
+  font-family: "Linux Biolinum O", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.78em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #16697A;
+  margin: 0 0 0.35em 0;
+}
+
+figure {
+  margin: 1.1em 0;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  font-family: "Linux Biolinum O", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.86em;
+  color: #3B4650;
+  text-align: left;
+  margin-top: 0.4em;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.9em 0;
+  font-family: "Linux Biolinum O", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.86em;
+}
+
+th, td {
+  border-top: 1px solid #C9C9C6;
+  border-bottom: 1px solid #C9C9C6;
+  padding: 0.35em 0.45em;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  border-top: 2px solid #1A1A1A;
+  border-bottom: 1.5px solid #1A1A1A;
+  font-weight: bold;
+}
+
+dfn {
+  font-style: italic;
+}
+
+span.token {
+  font-family: "Linux Biolinum O", sans-serif;
+  font-size: 0.82em;
+  color: #16697A;
+}

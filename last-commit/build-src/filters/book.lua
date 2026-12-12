@@ -11,7 +11,7 @@
 -- Chapters: "# Title {#ch-N}" keeps its book number in print.
 
 local FORMAT_LATEX = FORMAT:match("latex") ~= nil
-local FORMAT_HTML = FORMAT:match("html") ~= nil
+local FORMAT_HTML = (FORMAT:match("html") ~= nil) or (FORMAT:match("epub") ~= nil)
 local ROOT = "."
 local MODE = "review" -- "review" shows workflow tokens; "reader" omits build-pipeline tokens for clean reading.
 
@@ -326,13 +326,26 @@ local function CodeBlock(cb)
   return nil
 end
 
--- Chapters keep their book number in print; front-matter chapters are unnumbered.
+-- Chapters keep their book number in print; part dividers and front-matter chapters are unnumbered.
 local MAINMATTER = false
 local function Header(h)
   if h.level ~= 1 then return nil end
+  local part_num = h.identifier:match("^part%-(%d+)$")
   local n = h.identifier:match("^ch%-(%d+)$")
   local title = pandoc.utils.stringify(h.content)
   if FORMAT_LATEX then
+    if part_num then
+      local label, rest = title:match("^(Part%s+[IVX]+):%s*(.+)$")
+      label = label or ("Part " .. part_num)
+      rest = rest or title
+      local pre = ""
+      if not MAINMATTER then
+        pre = "\\mainmatter\n"
+        MAINMATTER = true
+      end
+      return pandoc.RawBlock("latex", pre
+        .. "\\lcpartpage{" .. latex_escape(label) .. "}{" .. latex_escape(rest) .. "}\\label{" .. h.identifier .. "}")
+    end
     if n then
       local short = title:match("^([^:]+):") or title
       local ltx = pandoc.write(pandoc.Pandoc({ pandoc.Plain(h.content) }), "latex"):gsub("%s+$", "")
@@ -348,6 +361,10 @@ local function Header(h)
     return pandoc.RawBlock("latex",
       "\\chapter*{" .. latex_escape(title) .. "}\\addcontentsline{toc}{chapter}{" .. latex_escape(title) .. "}"
       .. "\\markboth{" .. latex_escape(title) .. "}{" .. latex_escape(title) .. "}")
+  end
+  if FORMAT_HTML and part_num then
+    h.classes:insert("part-title")
+    return h
   end
   if FORMAT_HTML and n then
     h.attributes["data-chapter"] = n

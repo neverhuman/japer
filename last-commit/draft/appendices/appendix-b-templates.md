@@ -4,6 +4,8 @@ Every template in this book is printed in full once here, and individual chapter
 
 ## B.1 Contract {.unnumbered}
 
+<!-- index: contract template -->
+
 Table: Table B-1. Contract template (Chapters 2 and 7, see Figure 7-2).
 
 | Field | Guidance / blank entry | Example line (The Lab, constructed: W-17) |
@@ -18,6 +20,8 @@ Table: Table B-1. Contract template (Chapters 2 and 7, see Figure 7-2).
 | Signer | Accountable role, date UTC | Product owner, {YYYY-MM-DD} UTC |
 
 ## B.2 Authority Grant {.unnumbered}
+
+<!-- index: authority grant template -->
 
 Table: Table B-2. Authority grant template, verbatim match to Figure 7-4 (Chapters 7 and 19).
 
@@ -37,6 +41,8 @@ Table: Table B-2. Authority grant template, verbatim match to Figure 7-4 (Chapte
 | 12. Signature | Signer role, timestamp UTC | Product owner, {timestamp UTC} |
 
 ## B.3 Work Order {.unnumbered}
+
+<!-- index: workplan template; work order template -->
 
 Table: Table B-3. Work order template: one outcome, owner, writer per path, and check (Chapters 8 and 10).
 
@@ -117,7 +123,7 @@ Table: Table B-5. Verification receipt template issued by an isolated verifier (
 
 ## B.5b Merge Witness {.unnumbered}
 
-Emit one stored merge witness per candidate revision to turn isolated receipts into a single deterministic merge decision under hard caps (Chapter 11, Section 11.5).
+Emit one stored merge witness per candidate revision to turn isolated receipts into a single deterministic merge decision under hard caps (Chapter 11, Section 11.5). <!-- index: merge witness template -->
 
 Table: Table B-5b. Merge witness template (Chapter 11, see Figure 11-4).
 
@@ -162,7 +168,7 @@ Table: Table B-7. Compatibility matrix row template, one row per surface (Chapte
 
 ## B.8 Campaign Card {.unnumbered}
 
-Serves Chapters 15 and 16 in the exact nine-field order established in Section 16.2 (Table 16-1).
+Serves Chapters 15 and 16 in the exact nine-field order established in Section 16.2 (Table 16-1). <!-- index: campaign card template -->
 
 Table: Table B-8. Nine-row campaign card template (Chapters 15 and 16).
 
@@ -181,6 +187,7 @@ Table: Table B-8. Nine-row campaign card template (Chapters 15 and 16).
 ## B.9 Asset and Rights Inventory {.unnumbered}
 
 <!-- COUNSEL -->
+<!-- index: asset and rights inventory; regeneration drill dossier -->
 
 *Legal-scope note (Chapter 20).* This template is an engineering governance inventory for tracking provenance, lineage, and permissions across generated assets. It is not legal advice. Every team should have qualified counsel review authorship, training-data, model-terms, confidentiality, and transfer rights across applicable jurisdictions before relying on an inventory for external reuse or distribution.
 

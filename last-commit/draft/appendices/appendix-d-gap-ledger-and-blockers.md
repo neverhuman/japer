@@ -4,6 +4,8 @@ This appendix tracks the 20 open engineering, empirical, and governance gaps nam
 
 ## The 20 Open Gaps {.unnumbered}
 
+<!-- index: Gap Ledger; ranked blockers -->
+
 Table: Table D-1. The 20 open gaps, reconciled with Appendix C public pilots and mapped to stages, chapters, and blockers.
 
 | ID | Gap and current status | Stage | Source, chapters, and blocker |

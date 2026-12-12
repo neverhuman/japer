@@ -68,6 +68,21 @@
 }
 \chapterstyle{lastcommit}
 
+\newcommand{\lcpartpage}[2]{%
+  \clearpage
+  \thispagestyle{lcopen}%
+  \phantomsection
+  \addcontentsline{toc}{part}{#1: #2}%
+  \markboth{#1: #2}{#1: #2}%
+  \vspace*{1.05in}%
+  {\spacedsans\small\color{accent}\MakeUppercase{#1}\par}%
+  \nobreak\vskip 0.18in%
+  {\sffamily\bfseries\fontsize{25}{30}\selectfont\raggedright #2\par}%
+  \nobreak\vskip 0.20in%
+  {\color{accent}\rule{1.05in}{1.3pt}\par}%
+  \nobreak\vskip 0.40in%
+}
+
 % ---------------------------------------------------------------- running heads
 \makepagestyle{lc}
 \makeevenhead{lc}{\sffamily\footnotesize\thepage\hspace{1.4em}{\color{gray1}\leftmark}}{}{}
@@ -147,6 +162,7 @@
 % ---------------------------------------------------------------- links
 \usepackage{imakeidx}
 \makeindex[intoc]
+\AtBeginEnvironment{theindex}{\markboth{Index}{Index}}
 \usepackage[hidelinks]{hyperref}
 \usepackage{bookmark}
 \hypersetup{pdftitle={$pagetitle$}, pdfauthor={$author$}, pdfsubject={$subtitle$}}

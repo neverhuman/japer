@@ -25,7 +25,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from manuscript_lib import ROOT, assemble_text, atom_paths, load_chapter, split_front_matter  # noqa: E402
 
-from reader_matter import reader_matter  # noqa: E402
+from reader_matter import part_opener, reader_matter  # noqa: E402
+
+PART_STARTS = {1: 1, 6: 2, 15: 3, 19: 4}
 
 BUILD = ROOT / "build"
 SRC = ROOT / "build-src"
@@ -47,6 +49,10 @@ def joined_markdown(name: str, chapters: list[int], include_matter: bool = False
     before, after = reader_matter(ROOT) if include_matter else ([], [])
     parts.extend(before)
     for n in chapters:
+        if include_matter and n in PART_STARTS:
+            opener = part_opener(ROOT, PART_STARTS[n])
+            if opener:
+                parts.append(opener)
         ch = load_chapter(n)
         if not atom_paths(ch):
             raise SystemExit(f"chapter {n} has no draft atoms")

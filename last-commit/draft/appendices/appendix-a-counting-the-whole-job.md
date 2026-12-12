@@ -6,7 +6,7 @@ In every blank cell, `unknown` paired with the record that would fill it is alwa
 
 ## A.1 Autonomy Scorecard (Blank) {.unnumbered}
 
-Fill out Table A-1 before claiming a rung or reporting a speedup (Chapter 3). In column 3, record a dated value with its source, or `unknown` plus the missing record.
+Fill out Table A-1 before claiming a rung or reporting a speedup (Chapter 3). In column 3, record a dated value with its source, or `unknown` plus the missing record. <!-- index: autonomy scorecard (blank); whole-job counting sheet -->
 
 Table: Table A-1. Blank autonomy scorecard for one class of work and window (aligned with Table 3-1).
 

@@ -14,6 +14,9 @@ APPENDICES = (
 )
 
 
+INDEX_KEEP_RE = re.compile(r"<!--(?!\s*index:).*?-->", re.S)
+
+
 def unnumbered_part(source: str) -> str:
     """Matter headings share the contents page but do not advance chapter numbering."""
     def mark(match):
@@ -24,7 +27,17 @@ def unnumbered_part(source: str) -> str:
             return heading[:-1] + " .unnumbered}"
         return heading + " {.unnumbered}"
 
-    return re.sub(r"(?m)^#{1,6} [^\n]+$", mark, COMMENT_RE.sub("", source)).strip()
+    return re.sub(r"(?m)^#{1,6} [^\n]+$", mark, INDEX_KEEP_RE.sub("", source)).strip()
+
+
+def part_opener(root: Path, part_num: int) -> str | None:
+    """Return a clean Part I-IV opener page marked {#part-N} if present."""
+    path = root / "draft" / "part-titles" / f"part-0{part_num}-title.md"
+    if not path.exists():
+        return None
+    text = INDEX_KEEP_RE.sub("", path.read_text()).strip()
+    text = re.sub(r"(?m)^(# [^\n]+?)(?:\s*\{[^}]*\})?$", rf"\1 {{#part-{part_num} .unnumbered}}", text, count=1)
+    return text
 
 
 def reader_matter(root: Path) -> tuple[list[str], list[str]]:
