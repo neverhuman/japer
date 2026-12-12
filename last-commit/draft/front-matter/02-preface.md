@@ -81,7 +81,7 @@ Table: Table P-2. Verification summary for *The Last Commit*.
 
 | Control | How it operated on this manuscript |
 | ---------------------- | ------------------------------------------------------------ |
-| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, five appendices, and 77 figures |
+| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, four appendices, and 101 figures |
 | Automated gates | Scripted checks for structure, budgets, bare percentages, citations, sanitization, and B&W-safe vector typography |
 | Human accountability | Author owns Chapters 1 and 21, every Thesis and My Advice box, primary-source sign-off, and print release |
 

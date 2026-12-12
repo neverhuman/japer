@@ -101,7 +101,7 @@ SPEC = """# Figure 10-4: {title}
 - **Section:** 10.7 Four Things Called "Completed", 10.8 Defining a Cohort Before You Route, and 10.9 Cost per Validated Outcome (aligned with Appendix A)
 - **Purpose:** Show in one exhibit how a frozen cohort reconciles every arriving order to an exact mutually exclusive sum (`38 -> 8 out of scope -> 30 frozen = 24 validated + 3 declined + 2 reverted/reworked + 1 pending = 30`) and why only the fourth meaning of "completed" (14-day Validated Outcome) enters the denominator of Cost per Validated Outcome.
 - **Data:** Illustrative reconciled 30-order cohort numbers matching Chapter 10 and Appendix A (`38` arriving, `8` out of scope, `30` frozen roster = `24` validated + `3` declined + `2` reverted/reworked + `1` pending = `30` exact). Marked explicitly as `ILLUSTRATIVE LEDGER`.
-- **Elements:** Opaque white `367.2 x 516.0 pt` backdrop (`5.10 x 7.17 in`); header with bold `10.5 pt` title, inverted top-right badge `ILLUSTRATIVE LEDGER`, `8.2 pt` subtitle, and `1.00 pt` ink rule. **Panel A (top):** inverted `A` badge and `8.8 pt` bold title `Frozen 30-order cohort funnel (exact mutually exclusive sum)`; Row 1 zero-based intake bar (`38` arriving = `30` tinted frozen roster + `8` hatched out of scope); converging trapezoid funnel guides across a dashed `ROSTER FROZEN BEFORE DISPATCH` divider into Row 2 full-width exact partition bar of the `30` frozen orders (`24` solid accent validated, `3` open white heavy-bordered declined, `2` diagonally hatched reverted/reworked, `1` gray pending); four aligned mini-cards detailing each disposition and a bold exact-reconciliation bar (`24 + 3 + 2 + 1 = 30 exact`). **Panel B (bottom):** divider, inverted `B` badge, and `8.8 pt` bold title `Four meanings of "completed" -> Cost per Validated Outcome`; four stacked horizontal stage cards connected by downward progression arrows distinguishing Step 1 (`Worker claims done`, activity only), Step 2 (`Self-reported pass`, self-judged), Step 3 (`Independent check pass`, Day-0 gate only), and Step 4 (`14-day Validated Outcome`, solid accent rail, checkmark badge, `COUNTS (24)`); downward arrow into a bordered unit-economics formula strip (`Cost per Validated Outcome = All cohort cost (tokens, retries, declined, upkeep, attention) / 24 Validated Outcomes`). Italic footer notes illustrative reconciled ledger scope. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (secondary labels `8.1-8.6 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
+- **Elements:** Opaque white `367.2 x 462.0 pt` backdrop (`5.10 x 6.42 in`); header with bold `10.3 pt` title, inverted top-right badge `ILLUSTRATIVE LEDGER`, `8.2 pt` subtitle, and `1.00 pt` ink rule. **Panel A (top):** inverted `A` badge and `8.8 pt` bold title `Frozen 30-order cohort funnel (exact mutually exclusive sum)`; Row 1 zero-based intake bar (`38` arriving = `30` tinted frozen roster + `8` hatched out of scope); converging trapezoid funnel guides across a dashed `ROSTER FROZEN BEFORE DISPATCH` divider into Row 2 full-width exact partition bar of the `30` frozen orders (`24` solid accent validated, `3` open white heavy-bordered declined, `2` diagonally hatched reverted/reworked, `1` gray pending); four aligned mini-cards detailing each disposition and a bold exact-reconciliation bar (`24 + 3 + 2 + 1 = 30 exact`). **Panel B (bottom):** divider, inverted `B` badge, and `8.8 pt` bold title `Four meanings of "completed" -> Cost per Validated Outcome`; four stacked horizontal stage cards connected by downward progression arrows distinguishing Step 1 (`Worker claims done`, activity only), Step 2 (`Self-reported pass`, self-judged), Step 3 (`Independent check pass`, Day-0 gate only), and Step 4 (`14-day Validated Outcome`, solid accent rail, checkmark badge, `COUNTS (24)`); downward arrow into a bordered unit-economics formula strip (`Cost per Validated Outcome = All cohort cost (tokens, retries, declined, upkeep, attention) / 24 Validated Outcomes`). Italic footer notes illustrative reconciled ledger scope. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (secondary labels `8.1-8.6 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
 - **The one thing to see:** Honest fleet accounting freezes the roster before dispatch, accounts for every single order without hiding declines or later failures, and counts only closed 14-day validated outcomes when computing unit cost.
 - **Caption:** {caption}
 - **Alt text:** {alt}
@@ -187,7 +187,7 @@ def rich_text(
 
 def draw() -> str:
     W = round(TEXT_WIDTH_IN * PT_PER_IN, 1)  # 367.2 pt
-    H = 516.0
+    H = 462.0
     mx = 6.0
     right = W - mx  # 361.2 pt
     cw = right - mx  # 355.2 pt
@@ -203,21 +203,21 @@ def draw() -> str:
     body: list[str] = [fill_rect(0.0, 0.0, W, H, PAPER)]
 
     # ── Header ───────────────────────────────────────────────────────────────
-    body.append(text(mx, 17.2, DISPLAY_TITLE, size=10.3, weight="bold", fill=INK, anchor="start"))
-    bw, bh = 104.0, 15.2
-    body.append(rect(right - bw, 5.2, bw, bh, fill=INK, stroke=INK, sw=0.85, rx=2.0))
-    body.append(text(right - bw / 2.0, 15.7, BADGE, size=8.0, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(text(mx, 30.8, SUBTITLE, size=8.2, fill=GRAY_DARK, anchor="start"))
-    body.append(line(mx, 38.0, right, 38.0, stroke=INK, sw=1.00))
+    body.append(text(mx, 16.5, DISPLAY_TITLE, size=10.3, weight="bold", fill=INK, anchor="start"))
+    bw, bh = 104.0, 14.8
+    body.append(rect(right - bw, 4.8, bw, bh, fill=INK, stroke=INK, sw=0.85, rx=2.0))
+    body.append(text(right - bw / 2.0, 15.1, BADGE, size=8.0, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx, 29.6, SUBTITLE, size=8.2, fill=GRAY_DARK, anchor="start"))
+    body.append(line(mx, 36.0, right, 36.0, stroke=INK, sw=1.00))
 
     # ================================================================ PANEL A
     # Frozen 30-order cohort funnel (38 -> 8 out of scope -> 30 exact)
     # ================================================================
-    body.extend(panel_tag(mx, 44.0, "A"))
+    body.extend(panel_tag(mx, 41.0, "A"))
     body.append(
         text(
             mx + 18.0,
-            54.2,
+            51.2,
             "Frozen 30-order cohort funnel (38 arriving, 30 exact roster)",
             size=8.8,
             weight="bold",
@@ -229,30 +229,30 @@ def draw() -> str:
     # Row 1: 38 arriving orders bar
     bar_x = mx
     bar_w = cw  # 355.2 pt
-    y_in = 71.0
-    h_in = 22.0
+    y_in = 66.5
+    h_in = 20.0
     w_in_30 = (roster / arriving) * bar_w  # 280.42 pt
     w_in_8 = bar_w - w_in_30               # 74.78 pt
 
-    body.append(text(bar_x, y_in - 4.0, "Arriving intake: 38 orders", size=8.3, weight="bold", fill=INK, anchor="start"))
-    body.append(text(right, y_in - 4.0, "Pre-routing exclusion", size=8.1, style="italic", fill=GRAY_DARK, anchor="end"))
+    body.append(text(bar_x, y_in - 3.6, "Arriving intake: 38 orders", size=8.3, weight="bold", fill=INK, anchor="start"))
+    body.append(text(right, y_in - 3.6, "Pre-routing exclusion", size=8.1, style="italic", fill=GRAY_DARK, anchor="end"))
 
     # Admitted 30 segment (tinted solid)
     body.append(rect(bar_x, y_in, w_in_30, h_in, fill=TINT, stroke=INK, sw=1.00))
-    body.append(text(bar_x + w_in_30 / 2.0, y_in + 14.0, "30 admitted to frozen roster (78.9%)", size=8.5, weight="bold", fill=INK))
+    body.append(text(bar_x + w_in_30 / 2.0, y_in + 13.0, "30 admitted to frozen roster (78.9%)", size=8.5, weight="bold", fill=INK))
 
     # Excluded 8 segment (hatched white)
     x_ex = bar_x + w_in_30
     body.append(fill_rect(x_ex, y_in, w_in_8, h_in, PAPER))
     body.extend(clip_diag_hatch(x_ex, y_in, w_in_8, h_in, step=5.2, slope=-1, stroke=GRAY_DARK, sw=0.85))
     body.append(rect(x_ex, y_in, w_in_8, h_in, fill="none", stroke=INK, sw=1.00))
-    body.append(fill_rect(x_ex + 5.5, y_in + 4.2, w_in_8 - 11.0, 13.6, PAPER))
-    body.append(text(x_ex + w_in_8 / 2.0, y_in + 13.8, "8 out of scope", size=8.1, weight="bold", fill=INK))
+    body.append(fill_rect(x_ex + 5.5, y_in + 3.4, w_in_8 - 11.0, 13.2, PAPER))
+    body.append(text(x_ex + w_in_8 / 2.0, y_in + 12.8, "8 out of scope", size=8.1, weight="bold", fill=INK))
 
     # Funnel transition across ROSTER FROZEN line -> full-width 30-order partition
-    y_frz = 112.0
-    y_part = 128.0
-    h_part = 24.0
+    y_frz = 102.0
+    y_part = 116.5
+    h_part = 22.0
 
     # Funnel trapezoid guides from [bar_x, bar_x + w_in_30] -> [bar_x, right]
     trap_d = (
@@ -265,7 +265,7 @@ def draw() -> str:
 
     # Bold Freeze Rule label centered in funnel
     body.append(line(bar_x, y_frz, right, y_frz, stroke=ACCENT, sw=1.10, dash="4.0,2.2"))
-    body.append(fill_rect(W / 2.0 - 94.0, y_frz - 6.2, 188.0, 12.2, PAPER))
+    body.append(fill_rect(W / 2.0 - 94.0, y_frz - 6.0, 188.0, 12.0, PAPER))
     body.append(text(W / 2.0, y_frz + 2.8, "ROSTER FROZEN BEFORE DISPATCH (N = 30)", size=8.1, weight="bold", fill=ACCENT))
 
     # Row 2: 30-order exact partition bar (24 + 3 + 2 + 1 = 30)
@@ -281,31 +281,31 @@ def draw() -> str:
 
     # 24 Validated (solid ACCENT)
     body.append(rect(x0, y_part, w_val, h_part, fill=ACCENT, stroke=INK, sw=1.05))
-    body.append(text(x0 + w_val / 2.0, y_part + 15.0, "24 validated (80.0%)", size=8.8, weight="bold", fill=PAPER))
+    body.append(text(x0 + w_val / 2.0, y_part + 14.0, "24 validated (80.0%)", size=8.8, weight="bold", fill=PAPER))
 
     # 3 Declined (open white, heavy INK border)
     body.append(rect(x1, y_part, w_dec, h_part, fill=PAPER, stroke=INK, sw=1.15))
-    body.append(text(x1 + w_dec / 2.0, y_part + 15.0, "3", size=8.6, weight="bold", fill=INK))
+    body.append(text(x1 + w_dec / 2.0, y_part + 14.0, "3", size=8.6, weight="bold", fill=INK))
 
     # 2 Reverted / reworked (tinted + diagonal hatch /)
     body.append(fill_rect(x2, y_part, w_rev, h_part, TINT))
     body.extend(clip_diag_hatch(x2, y_part, w_rev, h_part, step=5.0, slope=1, stroke=GRAY_DARK, sw=0.85))
     body.append(rect(x2, y_part, w_rev, h_part, fill="none", stroke=INK, sw=1.05))
-    body.append(fill_rect(x2 + w_rev / 2.0 - 5.2, y_part + 5.2, 10.4, 13.6, PAPER))
-    body.append(text(x2 + w_rev / 2.0, y_part + 15.0, "2", size=8.5, weight="bold", fill=INK))
+    body.append(fill_rect(x2 + w_rev / 2.0 - 5.2, y_part + 4.4, 10.4, 13.2, PAPER))
+    body.append(text(x2 + w_rev / 2.0, y_part + 14.0, "2", size=8.5, weight="bold", fill=INK))
 
     # 1 Pending (solid GRAY_LIGHT)
     body.append(rect(x3, y_part, w_pnd, h_part, fill=GRAY_LIGHT, stroke=INK, sw=1.05))
-    body.append(text(x3 + w_pnd / 2.0, y_part + 15.0, "1", size=8.4, weight="bold", fill=INK))
+    body.append(text(x3 + w_pnd / 2.0, y_part + 14.0, "1", size=8.4, weight="bold", fill=INK))
 
     # Four aligned disposition breakdown cards directly below the bar
-    cards_y = 169.0
-    cards_h = 37.0
+    cards_y = 154.0
+    cards_h = 34.5
     gap = 5.0
     card_w = (cw - 3 * gap) / 4.0  # 85.05 pt
 
     seg_mids = [x0 + w_val / 2.0, x1 + w_dec / 2.0, x2 + w_rev / 2.0, x3 + w_pnd / 2.0]
-    elbow_ys = [y_part + h_part + 4.5, y_part + h_part + 7.8, y_part + h_part + 11.1, y_part + h_part + 14.0]
+    elbow_ys = [y_part + h_part + 4.0, y_part + h_part + 7.0, y_part + h_part + 10.0, y_part + h_part + 12.8]
     card_specs = [
         ("24 Validated", "Shipped & stayed", "14-day window", "val"),
         ("3 Declined", "Sent to human", "before dispatch", "dec"),
@@ -327,7 +327,7 @@ def draw() -> str:
         )
         body.append(rect(cx, cards_y, card_w, cards_h, fill=PAPER, stroke=GRAY_DARK, sw=0.90, rx=1.6))
         # Top swatch bar encoding matching the bar above
-        sw_h = 4.2
+        sw_h = 3.8
         if kind == "val":
             body.append(fill_rect(cx + 0.5, cards_y + 0.5, card_w - 1.0, sw_h, ACCENT))
         elif kind == "dec":
@@ -338,18 +338,18 @@ def draw() -> str:
         else:
             body.append(fill_rect(cx + 0.5, cards_y + 0.5, card_w - 1.0, sw_h, GRAY_LIGHT))
 
-        body.append(text(cx + 4.8, cards_y + 15.2, c_hdr, size=8.4, weight="bold", fill=ACCENT if kind == "val" else INK, anchor="start"))
-        body.append(text(cx + 4.8, cards_y + 25.0, c_l1, size=8.1, fill=INK, anchor="start"))
-        body.append(text(cx + 4.8, cards_y + 33.8, c_l2, size=8.0, fill=GRAY_DARK, anchor="start"))
+        body.append(text(cx + 4.8, cards_y + 14.0, c_hdr, size=8.4, weight="bold", fill=ACCENT if kind == "val" else INK, anchor="start"))
+        body.append(text(cx + 4.8, cards_y + 23.2, c_l1, size=8.1, fill=INK, anchor="start"))
+        body.append(text(cx + 4.8, cards_y + 31.8, c_l2, size=8.0, fill=GRAY_DARK, anchor="start"))
 
     # Exact reconciliation footer line for Panel A
-    rec_y = 211.0
-    rec_h = 18.0
+    rec_y = 193.0
+    rec_h = 17.0
     body.append(rect(mx, rec_y, cw, rec_h, fill=TINT, stroke=GRAY_DARK, sw=0.85, rx=1.4))
     body.append(
         rich_text(
             W / 2.0,
-            rec_y + 12.0,
+            rec_y + 11.4,
             [
                 ("Exact sum: ", "bold"),
                 ("24 validated + 3 declined + 2 reverted/reworked + 1 pending = ", "normal"),
@@ -362,16 +362,16 @@ def draw() -> str:
     )
 
     # Divider between Panel A and Panel B
-    body.append(line(mx, 234.5, right, 234.5, stroke=GRAY_LIGHT, sw=0.90))
+    body.append(line(mx, 215.0, right, 215.0, stroke=GRAY_LIGHT, sw=0.90))
 
     # ================================================================ PANEL B
     # Four meanings of "completed" -> Cost per Validated Outcome
     # ================================================================
-    body.extend(panel_tag(mx, 242.5, "B"))
+    body.extend(panel_tag(mx, 221.0, "B"))
     body.append(
         text(
             mx + 18.0,
-            252.7,
+            231.2,
             f"Four meanings of \"completed\"  {ARROW}  Cost per Validated Outcome",
             size=8.8,
             weight="bold",
@@ -411,9 +411,9 @@ def draw() -> str:
         ),
     ]
 
-    sy = 264.0
-    sh = 34.0
-    sgap = 11.0
+    sy = 240.0
+    sh = 30.0
+    sgap = 9.0
     for idx, (num, title_s, desc_s, pill_s, is_valid) in enumerate(steps):
         y = sy + idx * (sh + sgap)
         bg = TINT if is_valid else PAPER
@@ -425,7 +425,7 @@ def draw() -> str:
 
         # Left circular/square step badge
         bx = mx + 10.5
-        by = y + 9.0
+        by = y + 7.0
         bsz = 16.0
         if is_valid:
             body.append(rect(bx, by, bsz, bsz, fill=ACCENT, stroke=INK, sw=0.95, rx=2.0))
@@ -436,30 +436,30 @@ def draw() -> str:
 
         # Stage title & description
         tx = mx + 33.5
-        body.append(text(tx, y + 13.8, title_s, size=8.7, weight="bold", fill=ACCENT if is_valid else INK, anchor="start"))
-        body.append(text(tx, y + 26.2, desc_s, size=8.1, fill=INK if is_valid else GRAY_DARK, anchor="start"))
+        body.append(text(tx, y + 12.2, title_s, size=8.7, weight="bold", fill=ACCENT if is_valid else INK, anchor="start"))
+        body.append(text(tx, y + 23.6, desc_s, size=8.1, fill=INK if is_valid else GRAY_DARK, anchor="start"))
 
         # Right status pill
-        pw, ph = 70.0, 15.0
+        pw, ph = 70.0, 14.5
         px = right - pw - 6.0
         py_p = y + (sh - ph) / 2.0
         if is_valid:
             body.append(rect(px, py_p, pw, ph, fill=ACCENT, stroke=INK, sw=0.95, rx=1.8))
-            body.append(text(px + pw / 2.0, py_p + 10.5, pill_s, size=8.1, weight="bold", fill=PAPER))
+            body.append(text(px + pw / 2.0, py_p + 10.2, pill_s, size=8.1, weight="bold", fill=PAPER))
         else:
             body.append(rect(px, py_p, pw, ph, fill=PAPER, stroke=GRAY_DARK, sw=0.85, rx=1.8, dash="2.8,1.8" if idx < 2 else ""))
-            body.append(text(px + pw / 2.0, py_p + 10.5, pill_s, size=8.0, weight="bold", fill=GRAY_DARK))
+            body.append(text(px + pw / 2.0, py_p + 10.2, pill_s, size=8.0, weight="bold", fill=GRAY_DARK))
 
         # Downward connector arrow to next stage
         if idx < 3:
             ax = bx + bsz / 2.0
-            body.append(line(ax, y + sh + 0.6, ax, y + sh + sgap - 1.2, stroke=INK if idx == 2 else GRAY_DARK, sw=1.05, marker="arrow" if idx == 2 else "arrow-gray"))
+            body.append(line(ax, y + sh + 0.5, ax, y + sh + sgap - 1.0, stroke=INK if idx == 2 else GRAY_DARK, sw=1.05, marker="arrow" if idx == 2 else "arrow-gray"))
 
     # Downward arrow from Step 4 into Cost per Validated Outcome box
-    y_step4_bot = sy + 3 * (sh + sgap) + sh  # 433.0
-    fm_y = 446.0
-    fm_h = 40.0
-    body.append(line(mx + 18.5, y_step4_bot + 0.8, mx + 18.5, fm_y - 1.5, stroke=ACCENT, sw=1.30, marker="arrow-accent"))
+    y_step4_bot = sy + 3 * (sh + sgap) + sh  # 387.0
+    fm_y = 398.0
+    fm_h = 36.0
+    body.append(line(mx + 18.5, y_step4_bot + 0.6, mx + 18.5, fm_y - 1.2, stroke=ACCENT, sw=1.30, marker="arrow-accent"))
 
     # Cost per Validated Outcome formula strip
     body.append(rect(mx, fm_y, cw, fm_h, fill=TINT, stroke=INK, sw=1.15, rx=2.0))
@@ -467,7 +467,7 @@ def draw() -> str:
     body.append(
         rich_text(
             mx + 11.0,
-            fm_y + 14.5,
+            fm_y + 13.4,
             [
                 ("Cost per Validated Outcome  =  ", "bold"),
                 ("All cohort cost (tokens, retries, declined, upkeep)", "normal"),
@@ -478,7 +478,7 @@ def draw() -> str:
     body.append(
         rich_text(
             126.0,
-            fm_y + 28.8,
+            fm_y + 27.0,
             [
                 (f"{DIV}  24 closed 14-day Validated Outcomes", "bold"),
                 ("  (Steps 1–3 excluded)", "normal"),
@@ -489,11 +489,11 @@ def draw() -> str:
     )
 
     # ── Footer ───────────────────────────────────────────────────────────────
-    body.append(line(mx, 493.5, right, 493.5, stroke=GRAY_LIGHT, sw=0.85))
+    body.append(line(mx, 441.0, right, 441.0, stroke=GRAY_LIGHT, sw=0.85))
     body.append(
         text(
             mx,
-            506.0,
+            453.0,
             "Illustrative reconciled cohort (Ch. 10 & App. A). Track human attention and operating labor alongside spend.",
             size=8.1,
             style="italic",

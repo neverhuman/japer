@@ -22,7 +22,7 @@ By Jepson Taylor
 
 © 2026 Jepson Taylor. All rights reserved. [AUTHOR: confirm publication year]
 
-Agents helped draft this book from the author's outline, style rules, and evidence ledger, and *How This Book Was Made* in the Preface records the drafting division, verification posture, and human ownership behind the finished text.
+Agents helped draft this book from the author's outline, style rules, and evidence ledger, and *Eating Our Own Cooking: How This Manuscript Was Verified* in the Preface records the drafting division, verification posture, and human ownership behind the finished text.
 
 Paperback ISBN: [AUTHOR: paperback ISBN]\
 Hardcover ISBN: [AUTHOR: hardcover ISBN]\

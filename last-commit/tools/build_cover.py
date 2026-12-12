@@ -484,7 +484,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
     parts = [
         ("PART I  ·  FOUNDATION", "Two meanings of commit, the six-stage lifecycle, leverage accounting, and architecture."),
         ("PART II  ·  THE LIFECYCLE", "Canonical habitats, signed contracts, workplans, harnesses, verification, merge queues, and tuning."),
-        ("PART III  ·  BEYOND", "Automated invention loops, unpooled field notes, single-shot synthesis, and voice control."),
+        ("PART III  ·  FRONTIER", "Software search loops, inspectable discovery campaigns, first-artifact synthesis, and voice control."),
         ("PART IV  ·  OWNERSHIP", "External containment, accountable humans, Dynamic IP regeneration drills, and the initial commit."),
     ]
     py = box_y + 42.0
@@ -614,7 +614,7 @@ def build_back_svg(concept_key: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--concept", choices=sorted(CONCEPTS.keys()), default="a")
-    ap.add_argument("--pages", type=int, default=538)
+    ap.add_argument("--pages", type=int, default=517)
     ap.add_argument("--all-concepts", action="store_true")
     ap.add_argument("--panels", action="store_true", help="Also emit standalone 7x10 front-7x10.pdf and back-7x10.pdf for digital full-book PDF")
     ap.add_argument("--brain-dir", type=Path, default=None)

@@ -48,7 +48,7 @@ Compile every companion at the whole-order level (Chapter 3). Counting leaves as
 Table: Table A-3. Reconciled illustrative parent-order cohort ledger for routine bugfixes (April 1 to April 14, 2026).
 
 | Cohort line item | Count | Share / basis | Rule enforced |
-| --------------------------------------- | ----- | ---------------------------- | --------------------------------------------- |
+| ---------------------------------- | ---------- | -------------------------- | ------------------------------------------- |
 | Arriving bugfix orders | 38 | Intake total | All arriving orders before filtering |
 | Excluded before intake (out of scope) | 8 | 8 of 38 arriving | Auth migrations and billing-ledger writes excluded by pre-routing rule |
 | **Frozen pre-routed cohort roster** | **30** | **30 of 38 covered (78.9%)** | **Fixed denominator for all dispositions** |

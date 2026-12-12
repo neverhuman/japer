@@ -79,7 +79,7 @@ def validate_epub(output: Path, mode: str = "reader") -> dict:
             raise SystemExit("EPUB3 invalid: wrong mimetype content")
 
         names = set(zf.namelist())
-        xhtml_count = svg_count = img_count = 0
+        xhtml_count = svg_count = inline_svg_count = img_count = 0
         all_text: list[str] = []
         for name in sorted(names):
             if name.endswith((".xhtml", ".opf", ".ncx", ".xml")):
@@ -90,8 +90,11 @@ def validate_epub(output: Path, mode: str = "reader") -> dict:
                     raise SystemExit(f"EPUB3 XML parse error in {name}: {exc}") from exc
                 if name.endswith(".xhtml"):
                     xhtml_count += 1
+                    inline_svg_count += sum(
+                        1 for el in root_el.iter() if el.tag.endswith("}svg") or el.tag == "svg"
+                    )
                     all_text.append("".join(root_el.itertext()))
-            elif name.endswith(".svg"):
+            elif name.endswith((".svg", ".svgz")):
                 svg_count += 1
             elif name.endswith((".png", ".jpg", ".jpeg")):
                 img_count += 1
@@ -120,6 +123,7 @@ def validate_epub(output: Path, mode: str = "reader") -> dict:
             "bytes": output.stat().st_size,
             "xhtml_files": xhtml_count,
             "svg_figures": svg_count,
+            "inline_svg_figures": inline_svg_count,
             "raster_images": img_count,
             "reader_leaks": leaks,
             "text_chars": len(joined),
