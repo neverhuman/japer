@@ -37,8 +37,50 @@ local function latex_escape(s)
   return (s:gsub("\\", "\\textbackslash{}"):gsub("([#$%%&_{}])", "\\%1"):gsub("~", "\\textasciitilde{}"):gsub("%^", "\\textasciicircum{}"))
 end
 
--- Index comments contain literal subjects. Quote makeindex's level, sort, page
--- formatting and escape characters before writing the term to the .idx file.
+-- Index comments contain literal subjects. Clean boilerplate meta-entries,
+-- normalize casing canonically so "Accountability" and "accountability" merge,
+-- and quote makeindex's special characters before writing to the .idx file.
+local INDEX_DROP = {
+  ["additional resources"] = true, ["conclusion"] = true, ["half-life"] = true,
+  ["open problems"] = true, ["where the human stays"] = true, ["try it"] = true,
+  ["thesis"] = true, ["my advice"] = true, ["failure file"] = true,
+  ["engine room"] = true, ["run the numbers"] = true, ["questions to ask"] = true,
+  ["asset note"] = true, ["the lab"] = true, ["a-17"] = true,
+}
+
+local PROPER_TERMS = {
+  ["admiralty"] = "Admiralty", ["jankurai"] = "Jankurai", ["jeryu"] = "Jeryu",
+  ["micron"] = "Micron", ["dope"] = "DOPE", ["git"] = "Git", ["github"] = "GitHub",
+  ["jujutsu"] = "Jujutsu", ["gitbutler"] = "GitButler", ["sapling"] = "Sapling",
+  ["mcp"] = "MCP", ["tost"] = "TOST", ["metr"] = "METR", ["dora"] = "DORA",
+  ["soc 2"] = "SOC 2", ["sqlite"] = "SQLite", ["python"] = "Python", ["rust"] = "Rust",
+  ["typescript"] = "TypeScript", ["yaml"] = "YAML", ["json"] = "JSON", ["csv"] = "CSV",
+  ["utc"] = "UTC", ["ci"] = "CI", ["api"] = "API", ["hmac"] = "HMAC", ["sha-256"] = "SHA-256",
+  ["w-17"] = "W-17", ["dynamic ip"] = "Dynamic IP", ["static ip"] = "Static IP",
+  ["brooks's law"] = "Brooks's law", ["amdahl's law"] = "Amdahl's law",
+  ["goodhart's law"] = "Goodhart's law", ["conway's law"] = "Conway's law",
+  ["karpathy"] = "Karpathy, Andrej", ["langchain"] = "LangChain",
+  ["baitbench"] = "BaitBench", ["coral"] = "CORAL", ["terminal bench 2.0"] = "Terminal Bench 2.0",
+}
+
+local function normalize_index_term(raw)
+  local s = raw:gsub("^%s+", ""):gsub("%s+$", ""):gsub("%s+", " ")
+  if s == "" then return nil end
+  local lo = s:lower()
+  if INDEX_DROP[lo] then return nil end
+  if PROPER_TERMS[lo] then return PROPER_TERMS[lo] end
+  -- Keep explicit IDs (GAP-01, T-04, B-02, E-3, PL001, PB001, HLT-001, F1, I4) and "Surname, First" entries as-is.
+  if s:match("^[A-Z][A-Z0-9]*%-%d") or s:match("^P[LB]%d%d%d") or s:match("^[FI]%d%d?$") or s:find(",") then
+    return s
+  end
+  -- Lowercase ordinary noun phrases whose first word is capitalized only by sentence position,
+  -- while preserving acronyms inside (e.g., "CI gate", "API contract").
+  if s:match("^[A-Z][a-z]") then
+    return s:sub(1, 1):lower() .. s:sub(2)
+  end
+  return s
+end
+
 local function index_term(s)
   return latex_escape(s):gsub('(["!@|])', '"%1')
 end
@@ -74,12 +116,21 @@ local function match_token(s)
 end
 
 -- Join a run of Str/Space starting at i and look for a token at its start.
+local definition_ids = {}
 local function def_inline(emph)
+  if FORMAT == "docx" then return emph end
   local term = pandoc.utils.stringify(emph)
   if FORMAT_LATEX then
-    return pandoc.RawInline("latex", "\\lcdef{" .. latex_escape(term) .. "}")
+    local norm = normalize_index_term(term)
+    if norm then
+      return pandoc.RawInline("latex", "\\emph{" .. latex_escape(term) .. "}\\index{" .. index_term(norm) .. "}")
+    end
+    return pandoc.RawInline("latex", "\\emph{" .. latex_escape(term) .. "}")
   end
-  return pandoc.RawInline("html", '<dfn id="def-' .. term:lower():gsub("[^%w]+", "-") .. '">' .. html_escape(term) .. "</dfn>")
+  local id = "def-" .. term:lower():gsub("[^%w]+", "-")
+  definition_ids[id] = (definition_ids[id] or 0) + 1
+  if definition_ids[id] > 1 then id = id .. "-" .. definition_ids[id] end
+  return pandoc.RawInline("html", '<dfn id="' .. id .. '">' .. html_escape(term) .. "</dfn>")
 end
 
 local READER_STRIP_PATTERNS = {
@@ -183,15 +234,19 @@ local function RawInline(el)
     if FORMAT_LATEX then
       local out = {}
       for term in idx:gmatch("[^;]+") do
-        out[#out + 1] = "\\index{" .. index_term(term:gsub("^%s+", ""):gsub("%s+$", "")) .. "}"
+        local norm = normalize_index_term(term)
+        if norm then
+          out[#out + 1] = "\\index{" .. index_term(norm) .. "}"
+        end
       end
+      if #out == 0 then return {} end
       return pandoc.RawInline("latex", table.concat(out))
     end
     return {}
   end
   -- The screen edition shows a comment only if it is a trace list: IDs and the special
   -- traces "spine", "lab" and "illustrative". Any other comment is an editor's note and is dropped.
-  if FORMAT_HTML and is_trace_list(body) then
+  if FORMAT_HTML and MODE ~= "reader" and is_trace_list(body) then
     return pandoc.RawInline("html", '<span class="trace">' .. html_escape(body) .. "</span>")
   end
   return {}
@@ -206,6 +261,7 @@ end
 
 -- Boxes.
 local function BlockQuote(el)
+  if FORMAT == "docx" then return nil end
   local first = el.content[1]
   if not first or first.t ~= "Para" or not first.content[1] or first.content[1].t ~= "Strong" then
     return nil
@@ -387,6 +443,28 @@ local function Meta(meta)
   return nil
 end
 
+-- Join short subheads to the paragraph they introduce. Keep the destination
+-- and printed section number for technical references and chapter reviews.
+local function join_sections(blocks)
+  local out, i = pandoc.List(), 1
+  while i <= #blocks do
+    local h, body = blocks[i], blocks[i + 1]
+    if h.t == "Header" and h.level == 3 and h.identifier:match("^sec%-%d")
+      and body and body.t == "Para" and #pandoc.utils.stringify(h.content) <= 85 then
+      local label = pandoc.Inlines(h.content)
+      if not pandoc.utils.stringify(label):match("[.?!]$") then label:insert(pandoc.Str(".")) end
+      local line = pandoc.Inlines({pandoc.Span({pandoc.Strong(label)}, pandoc.Attr(h.identifier)), pandoc.Space()})
+      line:extend(body.content)
+      out:insert(pandoc.Para(line))
+      i = i + 2
+    else
+      out:insert(h)
+      i = i + 1
+    end
+  end
+  return out
+end
+
 -- Inlines runs in a pass of its own, before RawInline and RawBlock, so it sees every comment still in place:
 -- the token loop stops at any element that is not a word or a space, so a comment of any kind (a trace, an
 -- index tag or an editor's note) ends an author token on screen and in print alike, as words() counts it.
@@ -395,4 +473,5 @@ return {
   { Inlines = Inlines },
   { RawInline = RawInline, RawBlock = RawBlock },
   { BlockQuote = BlockQuote, Figure = Figure, Table = Table, CodeBlock = CodeBlock, Header = Header },
+  { Blocks = join_sections },
 }

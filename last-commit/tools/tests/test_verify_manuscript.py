@@ -245,6 +245,8 @@ def test_trace_to_a_superseded_addition_names_its_replacement():
 def test_record_cannot_overrule_the_reverification_log(tmp_path, monkeypatch):
     import verify_manuscript as vm
 
+    # Freeze the negative case independently of later primary-source reviews.
+    monkeypatch.setattr(vm, "reverified", lambda: {"R-DP-09": "not checkable"})
     (tmp_path / "ch02.record.yaml").write_text("dagger_facts_reverified: [R-DP-09]\n")
     monkeypatch.setattr(vm, "RECORDS", tmp_path)
     v = Verifier(load_chapter(2), _section("A plain sentence."), partial=True, only_section="2.9")
@@ -368,3 +370,17 @@ def test_cited_sources_are_scanned_for_what_notes_print(monkeypatch):
 def test_work_order_is_a_book_term_not_production_vocabulary():
     warn = _items(run(_section("Each work order names its contract.")), "L22", "warn")
     assert not any("production vocabulary" in m for m in warn)
+
+
+def test_v4_three_digit_lineage():
+    from verify_manuscript import known_ids
+    assert "L-102" in known_ids()[0]
+
+
+def test_v4_early_warning_is_a_closing_case_only():
+    for n in (1, 21):
+        verifier = Verifier(load_chapter(n), "", partial=True, only_section=None)
+        from manuscript_lib import parse_blocks
+        box = next(iter(parse_blocks("> **The Lab (constructed).** W-17 warns at 05:20.")))
+        verifier.lab_facts(box, "W-17 warns at 05:20.")
+        assert bool(verifier.checks["L14"].items) == (n == 1)

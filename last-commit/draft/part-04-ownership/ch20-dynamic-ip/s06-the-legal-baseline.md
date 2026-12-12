@@ -14,7 +14,7 @@ Patent inventorship sits separately. The USPTO published *Revised Inventorship G
 
 ### Trade Secrets and Contracts {#sec-20-6-3}
 
-Undisclosed information and contracts remain separate from licenses and data rights. WTO TRIPS Article 39.2(b) sets a treaty floor enforced through domestic statutes for undisclosed information that "has commercial value because it is secret" [@wto1994-trips-art39]. <!-- X-22 --> Domestic statutes exclude independent creation and lawful reverse engineering, and WIPO's 2024 guide offers operational orientation [@wipo-trade-secrets]. <!-- X-22 --> <!-- index: trade secrets; undisclosed information -->
+Undisclosed information and contracts remain separate from licenses and data rights. WTO TRIPS Article 39.2(b) sets a treaty floor enforced through domestic statutes for undisclosed information that "has commercial value because it is secret" [@wto1994-trips-art39]. <!-- X-22 --> Ask counsel how local law treats independent creation and reverse engineering. WIPO’s 2024 guide provides a starting point [@wipo-trade-secrets]. <!-- X-22 --> <!-- index: trade secrets; undisclosed information -->
 
 ### Three Jurisdictions, Briefly {#sec-20-6-4}
 

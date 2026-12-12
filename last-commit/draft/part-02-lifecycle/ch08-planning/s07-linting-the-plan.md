@@ -38,9 +38,9 @@ Table: Table 8-1. Companion plan-lint rules versus adjacent blind spots needing 
 
 Zero hard errors gate execution admission (Principle 1). <!-- spine --> When mechanical renames exceed caps like 64 tasks or 12 paths, use logged overrides or codemods instead of disabling lint. <!-- R-AD-04 --> Admiralty's read-only preview (`admiralty workplan --file`) handles up to 1 MiB and 1,000 tasks, prints deterministic digests, and warns that "a preview is not an import transaction or revision mechanism" [@admiralty-workplan-import]. <!-- R-AD-15 --> Prune noisy warnings aggressively, because engineers quietly route around loud checkers [@johnson1978]. <!-- L-55c -->
 
-> **Engine Room.** Field Reference: Read-Only Planning and Static Plan Lint (Admiralty 0.1.0, reviewed December 2026). <!-- R-AD-04 -->
+> **Engine Room.** Field Reference: Read-Only Planning and Static Plan Lint (Admiralty 0.1.0, planner, December 2026). <!-- R-AD-04 -->
 >
-> **What it is.** A universal pre-dispatch gate pairing a read-only planner (capped at 3 repair passes) with zero-I/O static graph linting (`PL001`–`PL013`), baseline preflight (`PB001`–`PB004`), and deterministic digest previews up to 1 MiB and 1,000 tasks [@admiralty-planner; @admiralty-harness-lint; @admiralty-harness-baseline; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
+> **What it is.** Admission uses a universal pre-dispatch gate pairing a read-only planner (capped at 3 repair passes) with zero-I/O static graph linting (`PL001`–`PL013`), baseline preflight (`PB001`–`PB004`), and deterministic digest previews up to 1 MiB and 1,000 tasks [@admiralty-planner; @admiralty-harness-lint; @admiralty-harness-baseline; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
 >
 > **Wins.** Catches dependency cycles, overlapping write paths, missing base-failing checks, and oversized context capsules in milliseconds before spending worker tokens [@admiralty-harness-lint; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
 >
@@ -48,6 +48,6 @@ Zero hard errors gate execution admission (Principle 1). <!-- spine --> When mec
 >
 > **Blocker.** Production matched-spend cohorts comparing planner tiers on unseen enterprise parent orders remain open beyond Section 8.11's controlled pilot. <!-- B-04 -->
 >
-> **How it closes.** Run live production E-2 cohorts at matched spend, publish full parent-order tables, and track pinned revisions in the companion repository. <!-- E-2 B-04 -->
+> **How it closes.** Run live production E-2 cohorts at matched spend, publish full parent-order tables, and retain the revision used for planning. <!-- E-2 B-04 -->
 
 <!-- index: Engine Room -->

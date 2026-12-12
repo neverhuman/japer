@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Integration {#sec-12-15}
 
-Every undercurrent maps onto concrete forge and release controls. Table 12-4 summarizes all six before we examine the three that bite hardest in Integration: Security, Provenance, and Observability. <!-- spine --> <!-- index: undercurrent -->
+Every undercurrent maps onto concrete forge and release controls. For Integration, start with these rows in Table 12-4. Security, Provenance, and Observability. <!-- spine --> <!-- index: undercurrent -->
 
 Table: Table 12-4. How the six undercurrents act on Integration.
 

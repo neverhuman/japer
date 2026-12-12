@@ -16,7 +16,7 @@ Provenance equals the completed nine-field card preserving inputs, seeds, discar
 
 ### Economics: Evaluations Bought per Result {#sec-16-8-3}
 
-Count economics in evaluations bought whenever dollar costs remain unmeasured, keeping unknown amounts distinct from zero. The hand-tool sweep ran 296,400 computational evaluations with zero built units, and the fluid-screen lanes logged 8 registered pairs (768,384 evaluations per arm per seed) and 10 paired trials (450 per arm per seed) with zero water trials. <!-- R-OT-04 R-OT-05 --> In `Admiralty`'s economics specification, unknown amounts stay separate from zero, `savings_claim` stays false, and a paired score falls short of a causal cost claim [@admiralty-economics]. <!-- R-AD-12 --> Treating idle compute as free hides queue congestion, test-bench scarcity, and engineer hours, much like oil explorers logging dry holes beside producing wells. <!-- index: Execution; Learning; Provenance; Economics; Accountability; Asset Note; Try It -->
+Count economics in evaluations bought whenever dollar costs remain unmeasured, keeping unknown amounts distinct from zero. The fluid-screen lanes logged 8 registered pairs (768,384 evaluations per arm per seed) and 10 paired trials (450 per arm per seed) with zero water trials. <!-- R-OT-05 --> In `Admiralty`'s economics specification, unknown amounts stay separate from zero, `savings_claim` stays false, and a paired score falls short of a causal cost claim [@admiralty-economics]. <!-- R-AD-12 --> Treating idle compute as free hides queue congestion, test-bench scarcity, and engineer hours, much like oil explorers logging dry holes beside producing wells. <!-- index: Execution; Learning; Provenance; Economics; Accountability; Asset Note; Try It -->
 
 > **Try It.**
 >

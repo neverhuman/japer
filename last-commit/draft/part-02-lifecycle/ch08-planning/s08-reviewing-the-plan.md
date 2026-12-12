@@ -26,7 +26,7 @@ Borrow Fagan's three buckets of missing, wrong, and extra requirements as a fast
 
 Return defective drafts to the planner instead of hand-patching one leaf, because manual tweaks pull sibling contracts and content digests out of sync. Enforce Fagan's firm exit criteria [@fagan1976, 201], <!-- L-55d --> re-lint every revision, and re-review whenever cross-leaf interfaces or authority bounds move.
 
-> **The Lab (constructed).** [LAB] Starting from signed contract W-17 and its four-axis grant, a read-only frontier planner drafts a seven-leaf workplan covering queue reading, time-zone resolution, delivery prediction, duplicate suppression, sink delivery, CSV byte parity, and integration wiring. <!-- spine illustrative -->
+> **The Lab (constructed).** Starting from signed contract W-17 and its four-axis grant, a read-only frontier planner drafts a seven-leaf workplan covering queue reading, time-zone resolution, delivery prediction, duplicate suppression, sink delivery, CSV byte parity, and integration wiring. <!-- spine illustrative -->
 >
 > Static lint rejects draft one when two parallel leaves claim the same clock module, then rejects draft two when the CSV leaf omits an executable check. <!-- illustrative --> Draft three passes static lint (`PL001`–`PL013`) with seven disjoint write paths, seven checks, six small-tier leaves, and one mid-tier integration order with a written rationale. <!-- illustrative -->
 >

@@ -1,4 +1,4 @@
-# Part IV: Security, Ownership, and What Comes Next
+# Part IV: Authority and Ownership
 
 A high-throughput software factory raises the blast radius of every loose boundary. Chapters 19 to 21 focus on keeping, governing, and compounding what the first three parts build. Chapter 19 confronts autonomous attackers and confused-deputy failures with hard containment and one accountable human per change. Chapter 20 defines Dynamic IP, using a live regeneration drill to show why the generator outlasts any single static repository. Chapter 21 maps roles, staged adoption, and the enduring work of building an engineering organization that improves on every completed job.
 

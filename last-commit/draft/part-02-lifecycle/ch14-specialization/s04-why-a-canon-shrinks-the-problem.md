@@ -8,7 +8,7 @@ Tim Peters posted nineteen Python aphorisms on June 4, 1999, later recorded as P
 
 ### Fewer Languages, Fewer Patterns {#sec-14-4-2}
 
-Cutting languages shrinks vocabulary fragmentation and build quirks at once. In SWE-Spot (October 13, 2026), Peng and colleagues explored repository-centric specialization on 4-billion-parameter models, offering directional intuition while staying silent on larger canonical brackets [@peng2026-swespot]. <!-- X-12 --> Tight repetition still risks overfitting to surface filenames.
+Cutting languages shrinks vocabulary fragmentation and build quirks at once. In SWE-Spot, Peng and colleagues explored repository-centric specialization on 4-billion-parameter models, offering directional intuition while staying silent on larger canonical brackets [@peng2026-swespot]. <!-- X-12 --> Tight repetition still risks overfitting to surface filenames.
 
 ### Errors That Teach as Labels {#sec-14-4-3}
 

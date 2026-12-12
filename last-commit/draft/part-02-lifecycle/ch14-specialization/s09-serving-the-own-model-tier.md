@@ -14,9 +14,9 @@ Dedicated GPUs lower marginal token spend and keep diffs inside your network bou
 
 Assign a qualified specialist strictly to tier 0 for narrow, check-backed leaves while leaving frontier planners untouched above it. <!-- R-AD-08 --> When morning bursts fill reserved GPUs, spill overflow leaves to the cheapest hosted tier and escalate failing runs upward cleanly. <!-- illustrative --> <!-- index: Engine Room; Failure File -->
 
-> **Engine Room.** Field Reference: Own-Model Tier Slot and Qualification Pattern (Admiralty 0.1.0, reviewed December 2026) [@admiralty-models; @admiralty-opencode-ssh]. <!-- R-AD-08 R-AD-09 -->
+> **Engine Room.** Field Reference: Own-Model Tier Slot and Qualification Pattern (Admiralty 0.1.0, routing policy, December 2026) [@admiralty-models; @admiralty-opencode-ssh]. <!-- R-AD-08 R-AD-09 -->
 >
-> **What it is.** A universal routing pattern reserving tier 0 below the cheapest hosted tier for a self-hosted specialist paired with an isolated pre-traffic qualification gate. <!-- R-AD-08 R-AD-09 -->
+> **What it is.** Qualification uses a universal routing pattern reserving tier 0 below the cheapest hosted tier for a self-hosted specialist paired with an isolated pre-traffic qualification gate. <!-- R-AD-08 R-AD-09 -->
 >
 > **Wins.** Expresses routing policy separately from vendor price claims and validates one installed local loop offline across 8 oracle methods and 80 seeded cases before taking work [@admiralty-models; @admiralty-opencode-ssh]. <!-- R-AD-08 R-AD-09 -->
 >

@@ -4,13 +4,13 @@ Binding every clause of intent to its verifying check turns a wish list into an 
 
 ### Contract Equals Intent Plus Check {#sec-7-4-1}
 
-A *contract*{.def} is intent plus a check: outcomes, constraints, non-goals, delegated authority, and how each clause will be verified. <!-- spine --> Intent without a check is a wish. <!-- index: contract -->
+Write the *contract*{.def} so a stranger can check the outcomes, constraints, non-goals, delegated authority, and how each clause will be verified. <!-- spine --> Intent without a check is a wish. <!-- index: contract -->
 
 Bertrand Meyer's Design by Contract defined "the relationship between the client (the caller) and the supplier (the called routine)" [@meyer1992, 42] using assertions embedded inside source files. When an agent regenerates source files on demand, embedded assertions regenerate with them, so deciding checks must live outside the worker's write path.
 
 Figure 7-2 lays out W-17's contract on one page, pairing each clause with its check and custodian. Alongside the tuple definition and read-only queue rule, every forecasting obligation carries its lead-time, prediction-time input, false-alert cost, and temporal-split gates under product-owner custody.
 
-![Figure 7-2. [LAB] Constructed contract W-17 on one page, pairing each clause with its check and custodian.](../figures/ch07/fig-07-2-contract-w17.svg){#fig-7-2 alt="A one-page contract in a frame labeled the Lab, constructed, titled contract W-17 and signed by the product owner. A three-column table pairs each line with its check and custodian across Outcomes, Constraints, Non-goals, Authority grant, and Stop-and-ask triggers, with deciding checks held by the product owner outside worker write access."}
+![Figure 7-2. Constructed contract W-17 on one page, pairing each clause with its check and custodian.](../figures/ch07/fig-07-2-contract-w17.svg){#fig-7-2 alt="A one-page contract in a frame labeled the Lab, constructed, titled contract W-17 and signed by the product owner. A three-column table pairs each line with its check and custodian across Outcomes, Constraints, Non-goals, Authority grant, and Stop-and-ask triggers, with deciding checks held by the product owner outside worker write access."}
 
 ### Interfaces, Invariants, and Budgets {#sec-7-4-2}
 

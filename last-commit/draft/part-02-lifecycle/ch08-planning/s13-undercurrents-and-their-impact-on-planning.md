@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Planning {#sec-8-13}
 
-Every undercurrent encodes concrete fields onto the workplan before any worker boots. Table 8-3 summarizes all six before we unpack the three that bite hardest in Planning: Accountability, Security, and Economics. <!-- spine --> <!-- index: Accountability; Security; Provenance; Observability; Economics; Entropy -->
+Every undercurrent encodes concrete fields onto the workplan before any worker boots. For Planning, start with these rows in Table 8-3. Accountability, Security, and Economics. <!-- spine --> <!-- index: Accountability; Security; Provenance; Observability; Economics; Entropy -->
 
 Table: Table 8-3. How the six undercurrents act on Planning.
 

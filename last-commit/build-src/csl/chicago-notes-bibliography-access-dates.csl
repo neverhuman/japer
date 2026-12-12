@@ -5471,32 +5471,10 @@
   </macro>
   <!-- 4.10. URL or persistent identifier -->
   <macro name="source-date-accessed-DOI-URL-bib">
-    <group delimiter=". ">
-      <choose>
-        <if match="none" variable="DOI URL"/>
-        <else-if variable="accessed">
-          <group delimiter=" ">
-            <text term="accessed" text-case="capitalize-first"/>
-            <date form="text" variable="accessed"/>
-          </group>
-        </else-if>
-      </choose>
-      <text macro="source-DOI-URL"/>
-    </group>
+    <text macro="source-DOI-URL"/>
   </macro>
   <macro name="source-date-accessed-DOI-URL-note">
-    <group delimiter=", ">
-      <choose>
-        <if match="none" variable="DOI URL"/>
-        <else-if variable="accessed">
-          <group delimiter=" ">
-            <text term="accessed"/>
-            <date form="text" variable="accessed"/>
-          </group>
-        </else-if>
-      </choose>
-      <text macro="source-DOI-URL"/>
-    </group>
+    <text macro="source-DOI-URL"/>
   </macro>
   <macro name="source-DOI-URL">
     <choose>

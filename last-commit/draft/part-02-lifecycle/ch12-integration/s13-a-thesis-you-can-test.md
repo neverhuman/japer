@@ -22,7 +22,7 @@ This thesis turns on identity, exact-head integration, and queue mechanics under
 >
 > **Blocker.** Live client-version parity, hosted release storage, and per-agent account retirement remain open ahead of production forge replacement. <!-- B-06 B-03 -->
 >
-> **How it closes.** Complete live E-5 compatibility matrices and production E-10 queue comparisons, retire the shared service account, and track pinned revisions in the companion repository. <!-- E-5 E-10 B-03 -->
+> **How it closes.** Complete live E-5 compatibility matrices and production E-10 queue comparisons, retire the shared service account, and retain the revision used for the queue replay. <!-- E-5 E-10 B-03 -->
 
 ### The Measurements That Would Show It {#sec-12-13-2}
 

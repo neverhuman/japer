@@ -1,0 +1,7 @@
+references:
+- id: veox2026-unnatural
+  type: webpage
+  author: [{literal: VEOX Research}]
+  title: "Unnatural Selection: why good ML teams plateau"
+  URL: https://veox.ai/resources/unnatural-selection
+  accessed: {date-parts: [[2026, 12, 12]]}

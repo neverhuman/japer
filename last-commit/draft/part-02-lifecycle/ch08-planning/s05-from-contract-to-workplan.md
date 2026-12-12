@@ -6,7 +6,7 @@ Isolated leaves rarely deliver a full customer promise alone. Planning ties them
 
 A *workplan*{.def} is a dependency graph of work orders derived from one contract. <!-- spine --> Chapter 7 hands Planning its fixed input: the signed contract, its independent checks, and its four-axis authority grant. <!-- spine --> Every contract clause must map to at least one leaf, leaving zero orphaned obligations. Enforce the parent-order rule strictly: splitting a parent order into leaves can lift leaf pass rates without lifting parent pass rates, because the parent earns one final disposition only after integrated checks pass. <!-- spine --> Figure 8-4 maps W-17 into seven linted leaves with disjoint write paths, checks, and starting tiers. <!-- spine illustrative -->
 
-![Figure 8-4. [LAB] Constructed contract W-17 mapped side by side to its seven-leaf workplan, showing owned paths, checks, starting tiers, and lint pass.](../figures/ch08/fig-08-4-contract-to-workplan.svg){#fig-8-4 alt="Side-by-side diagram for constructed order W-17 mapping five contract groups to seven dependency-linked leaves with disjoint write paths, declared checks, six small-tier leaves, and one mid-tier integration order, closing on a draft-three lint pass."}
+![Figure 8-4. Constructed contract W-17 mapped side by side to its seven-leaf workplan, showing owned paths, checks, starting tiers, and lint pass.](../figures/ch08/fig-08-4-contract-to-workplan.svg){#fig-8-4 alt="Side-by-side diagram for constructed order W-17 mapping five contract groups to seven dependency-linked leaves with disjoint write paths, declared checks, six small-tier leaves, and one mid-tier integration order, closing on a draft-three lint pass."}
 
 <!-- spine illustrative -->
 

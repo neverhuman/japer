@@ -18,7 +18,7 @@
 \setmainfont{EB Garamond}[Numbers={Lining,Proportional}, Ligatures={TeX,Common}]
 \setsansfont{Linux Biolinum O}[Scale=MatchLowercase, Ligatures=TeX]
 \setmonofont{DejaVu Sans Mono}[Scale=0.78]
-\newfontfamily\spacedsans{Linux Biolinum O}[LetterSpace=9, Scale=MatchLowercase]
+\newfontfamily\spacedsans{Linux Biolinum O}[LetterSpace=2.5, Scale=MatchLowercase]
 \linespread{1.03}
 \usepackage[protrusion=true,expansion=true,final]{microtype}
 \setlength{\parindent}{1.15em}
@@ -42,11 +42,11 @@
 \settocdepth{section}
 \setpnumwidth{2em}
 \setsecheadstyle{\sffamily\bfseries\Large\raggedright}
-\setbeforesecskip{-1.7\onelineskip plus -0.5\onelineskip minus -0.2\onelineskip}
-\setaftersecskip{0.65\onelineskip plus 0.1\onelineskip}
-\setsubsecheadstyle{\sffamily\bfseries\large\raggedright}
-\setbeforesubsecskip{-1.25\onelineskip plus -0.3\onelineskip minus -0.1\onelineskip}
-\setaftersubsecskip{0.45\onelineskip plus 0.1\onelineskip}
+\setbeforesecskip{-1.3\onelineskip plus -0.4\onelineskip minus -0.2\onelineskip}
+\setaftersecskip{0.42\onelineskip plus 0.1\onelineskip}
+\setsubsecheadstyle{\sffamily\bfseries\normalsize\raggedright}
+\setbeforesubsecskip{-0.48\onelineskip plus -0.2\onelineskip minus -0.1\onelineskip}
+\setaftersubsecskip{0.10\onelineskip plus 0.05\onelineskip}
 \setsubsubsecheadstyle{\sffamily\itshape\normalsize\raggedright}
 \setbeforesubsubsecskip{-1\onelineskip plus -0.2\onelineskip}
 \setaftersubsubsecskip{0.3\onelineskip}
@@ -145,8 +145,8 @@
 \usepackage{needspace}
 \tcbset{
   lcbase/.style={enhanced, breakable, sharp corners, boxrule=0pt, frame hidden, colback=boxbg,
-    left=10pt, right=10pt, top=7pt, bottom=8pt, before skip=12pt plus 2pt, after skip=12pt plus 2pt,
-    fontupper=\small\setlength{\parskip}{0.5em}\setlength{\parindent}{0pt}},
+    left=10pt, right=10pt, top=7pt, bottom=8pt, before skip=8pt plus 2pt, after skip=8pt plus 2pt,
+    fontupper=\small\setlength{\parskip}{0.3em}\setlength{\parindent}{0pt}},
 }
 \newtcolorbox{lcbox}[2]{lcbase, borderline west={2.2pt}{0pt}{#1},
   before upper={{\spacedsans\scriptsize\bfseries\color{#1}\MakeUppercase{#2}}\par\vspace{0.15em}}}

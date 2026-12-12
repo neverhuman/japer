@@ -8,7 +8,7 @@ Manage models as a portfolio across Chapter 4's tiers: frontier, mid, small, and
 
 ### What to Demand of Any Forge {#sec-5-6-2}
 
-Demand scoped agent accounts, an immutable gate bound to the exact merge revision, and hard enforcement barring any worker from approving its own pull request, paired with full receipt export. GitHub documents that its cloud agent cannot approve or merge a pull request and bars the requester from approving it either [@github-agent-risks]. <!-- X-23 --> GitLab describes an agent workflow converting issues into merge requests [@gitlab-duo-agent-platform]. <!-- X-23 --> Turn vendor documentation straight into an acceptance test: submit a change where author and approver collide and verify that the platform blocks it.
+Demand scoped agent accounts, an immutable gate bound to the exact merge revision, and hard enforcement barring any worker from approving its own pull request, paired with full receipt export. GitHub documents that its cloud agent cannot approve or merge a pull request [@github-agent-risks]. <!-- X-23 --> GitLab describes a workflow that recommends reviewers for a merge request [@gitlab-duo-agent-platform]. <!-- X-23 --> Turn vendor documentation straight into an acceptance test: submit a change where author and approver collide and verify that the platform blocks it.
 
 ### Compatibility as a Matrix {#sec-5-6-3}
 

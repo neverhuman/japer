@@ -2,6 +2,6 @@ Adding a merge queue looks like an obvious cure for agent-scale contention until
 
 Faster code editing buys nothing when your platform traps changes in rebase storms or ships them without a way back. On a Micron wafer line, nobody pushes a new etch recipe across 20,000 wafers a month in one blast. <!-- spine --> You run a pilot lot through metrology, hold observation across full cycles, and pin the prior verified recipe so any shift engineer can revert cold. <!-- spine --> A software change earns validated-outcome status only after it deploys cleanly, survives observation with attribution intact, and stays recoverable by someone who never wrote it. <!-- spine -->
 
-You'll specify what an integration platform must enforce at agent scale and distinguish eager refreshing from serial and speculative queues. You'll also bind releases to composite digests, run fail-closed observation windows, and rehearse cold rollbacks across Integration (Figure 12-1). <!-- spine -->
+Would you spend another test run on this change if the base moved while you were reading the result? Figure 12-1 places that cost at the merge queue. <!-- illustrative -->
 
-![Figure 12-1. The agentic engineering lifecycle with Integration highlighted, showing where verified changes enter release, observation, and recovery.](../figures/ch12/fig-12-1-lifecycle.svg){#fig-12-1 alt="Six equal boxes in a row from Intent through Learning with Integration highlighted and a dotted bottom arrow showing escaped defects reopening earlier stages."}
+![Figure 12-1. Lifecycle focus, Integration.](../figures/ch12/fig-12-1-lifecycle.svg){#fig-12-1 alt="Lifecycle strip highlighting Integration."}

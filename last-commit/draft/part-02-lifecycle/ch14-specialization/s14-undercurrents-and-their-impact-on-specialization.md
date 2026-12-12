@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Specialization {#sec-14-14}
 
-Every undercurrent binds straight onto the weight binary, because fine-tuning freezes code idioms, licensing obligations, and fixed capital inside a file no diff tool can read. Table 14-3 summarizes all six before we examine the three that bite hardest in Specialization: Provenance, Observability, and Economics. <!-- spine --> <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy -->
+Every undercurrent binds straight onto the weight binary, because fine-tuning freezes code idioms, licensing obligations, and fixed capital inside a file no diff tool can read. For Specialization, start with these rows in Table 14-3. Provenance, Observability, and Economics. <!-- spine --> <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy -->
 
 Table: Table 14-3. How the six undercurrents act on Specialization.
 

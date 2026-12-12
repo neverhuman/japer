@@ -41,7 +41,7 @@ BOOK_TITLE_BOT = "COMMIT"
 BOOK_SUBTITLE_1 = "Agentic Engineering from the"
 BOOK_SUBTITLE_2 = "First Agent to the Autonomous Fleet"
 BOOK_AUTHOR = "JEPSON TAYLOR"
-BOOK_EYEBROW = "VERIFICATION-FIRST SOFTWARE ARCHITECTURE"
+BOOK_EYEBROW = "AGENTIC ENGINEERING · VERIFICATION FIRST"
 
 CONCEPTS = {
     "a": {
@@ -250,7 +250,7 @@ def render_front_panel(
             family=FONT_SANS,
             weight="bold",
             anchor="middle",
-            letter_spacing=2.1,
+            letter_spacing=0.6,
         )
     )
 
@@ -272,7 +272,7 @@ def render_front_panel(
             family=FONT_SANS,
             weight="bold",
             anchor="middle",
-            letter_spacing=3.4,
+            letter_spacing=0.7,
         )
     )
     el.append(
@@ -285,7 +285,7 @@ def render_front_panel(
             family=FONT_SANS,
             weight="bold",
             anchor="middle",
-            letter_spacing=5.2,
+            letter_spacing=0.8,
         )
     )
 
@@ -337,7 +337,7 @@ def render_front_panel(
             family=FONT_SANS,
             weight="bold",
             anchor="middle",
-            letter_spacing=4.2,
+            letter_spacing=0.7,
         )
     )
     return el
@@ -403,12 +403,12 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
         svg_text(
             lx,
             oy + 0.68 * PT_PER_IN,
-            "SOFTWARE ENGINEERING  /  AI SYSTEMS ARCHITECTURE",
+            "AGENTIC ENGINEERING / CONTROL SYSTEMS FOR SOFTWARE",
             size=8.6,
             fill=cfg["eyebrow_fg"],
             family=FONT_SANS,
             weight="bold",
-            letter_spacing=1.5,
+            letter_spacing=0.45,
         )
     )
 
@@ -417,7 +417,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
         svg_text(
             lx,
             oy + 1.18 * PT_PER_IN,
-            "Code generation became cheap.",
+            "The job finished. The file was late.",
             size=20.0,
             fill=cfg["title_fg"],
             family=FONT_SANS,
@@ -428,7 +428,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
         svg_text(
             lx,
             oy + 1.48 * PT_PER_IN,
-            "Verification, integration, and ownership became the job.",
+            "Build the controls that catch the difference.",
             size=14.5,
             fill=cfg["accent"] if not cfg["dark"] else "#6CC5D8",
             family=FONT_SANS,
@@ -477,7 +477,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
             fill=cfg["eyebrow_fg"],
             family=FONT_SANS,
             weight="bold",
-            letter_spacing=1.3,
+            letter_spacing=0.5,
         )
     )
 
@@ -510,7 +510,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
             fill=cfg["title_fg"],
             family=FONT_SANS,
             weight="bold",
-            letter_spacing=1.1,
+            letter_spacing=0.5,
         )
     )
     el.append(
@@ -542,7 +542,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
 
     # Author note on left of barcode
     bio_y = bar_y + 12.0
-    el.append(svg_text(lx, bio_y, "ABOUT THE AUTHOR", size=8.6, fill=cfg["eyebrow_fg"], family=FONT_SANS, weight="bold", letter_spacing=1.3))
+    el.append(svg_text(lx, bio_y, "ABOUT THE AUTHOR", size=8.6, fill=cfg["eyebrow_fg"], family=FONT_SANS, weight="bold", letter_spacing=0.5))
     bio_lines = [
         "Jepson Taylor is an engineer and systems builder",
         "focused on autonomous coding fleets and Dynamic IP.",

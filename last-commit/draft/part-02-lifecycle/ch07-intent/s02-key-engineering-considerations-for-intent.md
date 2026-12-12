@@ -20,4 +20,4 @@ Any unchecked clause gets decided privately during execution. Naming the custodi
 
 ### Which check must the worker never see? {#sec-7-2-5}
 
-Hold deciding acceptance cases outside the workspace when iterative retries can turn exposed fixtures into gaming targets, judged across all six verification axes in Section 7.6. <!-- index: Intent -->
+Hold deciding acceptance cases outside the workspace when iterative retries can turn exposed fixtures into gaming targets, judged across all six verification questions in Section 7.6. <!-- index: Intent -->

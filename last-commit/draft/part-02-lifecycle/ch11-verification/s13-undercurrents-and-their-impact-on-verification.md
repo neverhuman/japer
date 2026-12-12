@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Verification {#sec-11-13}
 
-Every undercurrent acts directly on the verification gate, scaled to your risk-tier table so trivial edits avoid needless drag. Table 11-4 summarizes all six before we unpack the three that bite hardest in Verification: Security, Provenance, and Observability. <!-- spine -->
+Every undercurrent acts directly on the verification gate, scaled to your risk-tier table so trivial edits avoid needless drag. For Verification, start with these rows in Table 11-4. Security, Provenance, and Observability. <!-- spine -->
 
 Table: Table 11-4. How the six undercurrents act on Verification.
 

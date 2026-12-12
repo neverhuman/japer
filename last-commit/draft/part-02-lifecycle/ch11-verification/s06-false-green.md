@@ -1,6 +1,6 @@
 ## False Green {#sec-11-6}
 
-All-green pipelines turn hazardous when you mistake status icons for sound behavior. Every false green exploits a concrete break in one of Chapter 7's six verification axes.
+All-green pipelines turn hazardous when you mistake status icons for sound behavior. Every false green exploits a concrete break in one of Chapter 7's six verification questions.
 
 ### Tests the Worker Wrote {#sec-11-6-1}
 

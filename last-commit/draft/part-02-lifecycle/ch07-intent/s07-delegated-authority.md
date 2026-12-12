@@ -29,7 +29,7 @@ Standing orders pin recurring rules across every contract. In October 2026 I iss
 
 A clean decision request states the open fork, candidate choices, and what parallel work can proceed meanwhile. Fix three stop triggers before launch: an unsettled contract term, an unconfirmed external effect, or a task requiring wider authority. Decline uncheckable asks openly, because impossible objectives return to Intent and humans hold the stop control. <!-- spine -->
 
-> **The Lab (constructed).** [LAB] The product owner seals selected acceptance cases for W-17 outside worker read and write paths. <!-- lab -->
+> **The Lab (constructed).** The product owner seals selected acceptance cases for W-17 outside worker read and write paths. <!-- lab -->
 >
 > Under the forecast obligation, temporal replay cases enforce a minimum 30-minute warning lead time ahead of cutoff using strictly prediction-time queue metrics, penalize false-alert noise past ceiling, test cross-timezone conversion, and score an upstream green job whose file arrives late as a miss. <!-- lab --> Under the notification obligation, a genuine contractual deadline revision after an initial warning requires one fresh alert per tuple of `export_attempt_id`, `deadline_revision`, and `subscribed_recipient`, while re-forecasts and polls leave the tuple intact. <!-- lab -->
 >

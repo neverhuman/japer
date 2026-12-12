@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Learning {#sec-13-13}
 
-Every undercurrent presses concrete controls onto your eval suites, traces, and datasets. Table 13-2 summarizes all six before we unpack the three that bite hardest in Learning: Security, Provenance, and Observability.
+Every undercurrent presses concrete controls onto your eval suites, traces, and datasets. For Learning, start with these rows in Table 13-2. Security, Provenance, and Observability.
 
 Table: Table 13-2. How the six undercurrents act on Learning.
 

@@ -1,6 +1,6 @@
 ## Undercurrents and Their Impact on Execution {#sec-9-13}
 
-Every undercurrent acts at tool-call time and cannot be bolted on after exit. Table 9-4 summarizes all six before we unpack the three that bite hardest in Execution: Security, Observability, and Economics. <!-- spine --> <!-- index: undercurrents -->
+Every undercurrent acts at tool-call time and cannot be bolted on after exit. For Execution, start with these rows in Table 9-4. Security, Observability, and Economics. <!-- spine --> <!-- index: undercurrents -->
 
 Table: Table 9-4. How the six undercurrents act on single-worker Execution.
 

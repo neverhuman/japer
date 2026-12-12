@@ -16,7 +16,7 @@ Exploration pays off when viable implementations exceed manual enumeration and b
 
 ### Problems That Do Not Fit {#sec-15-3-4}
 
-Skip automated search when judgment-heavy work lacks an oracle (GAP-03), when scoring one candidate costs too much to repeat, or when a failed mutant breaks live operations. <!-- GAP-03 spine --> Higher proposal volume adds zero signal to product roadmaps or brand rewrites. Respect simulator ceilings as well: computational screens stay screens until tested in the target environment. <!-- R-OT-04 --> Table 15-1 scores six contrasting problems across all four tests. The Lab below opens order W-17's predictor rule to bounded search and records its six-field output. <!-- spine --> <!-- index: oracle; GAP-03 -->
+Skip automated search when judgment-heavy work lacks an oracle (GAP-03), when scoring one candidate costs too much to repeat, or when a failed mutant breaks live operations. <!-- GAP-03 spine --> Higher proposal volume adds zero signal to product roadmaps or brand rewrites. Respect simulator ceilings as well: computational screens stay screens until tested in the target environment. <!-- B-13 --> Table 15-1 scores six contrasting problems across all four tests. The Lab below opens order W-17's predictor rule to bounded search and records its six-field output. <!-- spine --> <!-- index: oracle; GAP-03 -->
 
 Table: Table 15-1. Problems that fit an invention loop and problems that do not.
 

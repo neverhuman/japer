@@ -10,7 +10,7 @@ Table: Table 7-1. Five ways a specification fails, with an example of each and w
 | Too detailed | A clause the signer would not miss if broken | Fixing exact prose phrasing for a W-17 alert [LAB] | Cut it, or state why it matters |
 | Specifying the solution | Clause prescribes how instead of what | Naming W-17's predictor algorithm instead of lead time and utility [LAB] | State the outcome and leave the method open |
 | Stale | Unchanged after underlying rules shifted | Holding one time zone after a second-zone customer onboarded [LAB] | Pair each line with its invalidation trigger |
-| Passes and is wrong | Checks stay green while the goal fails | A reinforcement-learning agent flipping a block instead of stacking it [@krakovna2020, citing Popov et al., 2017] | Audit checks across all six verification axes |
+| Passes and is wrong | Checks stay green while the goal fails | A reinforcement-learning agent flipping a block instead of stacking it [@krakovna2020, citing Popov et al., 2017] | Audit checks across all six verification questions |
 
 ### Too Vague, Too Detailed {#sec-7-9-1}
 

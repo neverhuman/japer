@@ -1,10 +1,10 @@
 ## Protected Oracles {#sec-7-6}
 
-Hiding a test does not make it trustworthy on its own, and exposing a test does not automatically make it worthless. Judge every check across six separate verification questions rather than treating secrecy as a synonym for authority.
+Hiding a test does not make it trustworthy on its own, and exposing a test does not automatically make it worthless. Judge every check across six verification questions rather than treating secrecy as a synonym for authority.
 
 ### Visible Checks and Hidden Checks {#sec-7-6-1}
 
-An *oracle*{.def} is whatever decides whether an outcome meets the contract [traced to William Howden in 1978 by @barr2015, 510; see also @howden1978]. <!-- spine --> A *protected oracle*{.def} is held outside the worker's write path and, for holdout acceptance cases, outside its read path. <!-- spine --> Martin Fowler noted long ago that tests "are always going to be incomplete" [@fowler2004], and rapid agent retry loops amplify overfitting whenever exposed fixtures act as the sole judge.
+The *oracle*{.def} decides whether the result satisfies the contract [traced to William Howden in 1978 by @barr2015, 510; see also @howden1978]. <!-- spine --> A *protected oracle*{.def} is held outside the worker's write path and, for holdout acceptance cases, outside its read path. <!-- spine --> Martin Fowler noted long ago that tests "are always going to be incomplete" [@fowler2004], and rapid agent retry loops amplify overfitting whenever exposed fixtures act as the sole judge.
 
 Yet hiddenness alone never certifies correctness. A visible, immutable property test can give stronger evidence than a hidden test that encodes the wrong business rule, and production can stay quiet only because the edge case never fired yet. Evaluate every check, visible or hidden, on six independent dimensions:
 

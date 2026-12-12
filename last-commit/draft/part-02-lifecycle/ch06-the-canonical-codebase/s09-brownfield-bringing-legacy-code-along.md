@@ -24,7 +24,7 @@ Rarely does a decade-old tree fit one rule across every folder. Mark three auton
 
 Ratchets lock direction above your baseline, allowing tracked counts to drop on any commit while blocking upward drift. Budget for upkeep honestly, because owner maps and test maps shift whenever teams reorganize or split services. A stale map misroutes trusting workers to wrong checks, which is why our evaluation counts net gain strictly after subtracting map maintenance. <!-- B-05 -->
 
-> **The Lab (constructed).** [LAB] Before any worker touches the W-17 tree, the repository owner maps accountability and proof lanes.
+> **The Lab (constructed).** Before any worker touches the W-17 tree, the repository owner maps accountability and proof lanes.
 >
 > Every path receives one owner role except the legacy queue client, which stays ownerless. The test map routes each directory to its smallest check, wiring the export path to a byte-for-byte comparison with the legacy CSV because those bytes do not change. <!-- lab --> The generated zone binds its output path to its source and regeneration command.
 >

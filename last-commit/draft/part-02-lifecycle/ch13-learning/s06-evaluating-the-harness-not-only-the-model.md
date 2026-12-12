@@ -1,6 +1,6 @@
 ## Evaluating the Harness, Not Only the Model {#sec-13-6}
 
-Because an agent is a model plus a harness, changing both together destroys attribution for any score move. <!-- spine -->
+If you replace the harness while upgrading the model, you lose the comparison that would tell you which change helped. <!-- spine -->
 
 ### Same Model, Different Harness {#sec-13-6-1}
 

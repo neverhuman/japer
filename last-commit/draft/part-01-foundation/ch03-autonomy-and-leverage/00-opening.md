@@ -2,6 +2,4 @@ Walk into a Monday morning engineering review after a team rolls out coding agen
 
 Every claim about how much faster agents made your team is a fraction, whether or not anyone wrote it as one. Ask three questions before trusting any speedup slide: what the numerator counts, whose hours sit in the denominator, and what baseline it compares against. A number that cannot answer those three questions cannot be audited, and a number nobody can audit cannot guide engineering investment.
 
-In semiconductor process control, I learned to distrust station throughput metrics that ignored yield and rework downstream. This chapter builds the matching ruler for software: the whole-job leverage fraction, the attention ceiling that bounds it, and the Six Zeros capability map whose exponents serve as a bottleneck model rather than a measured fleet average. <!-- spine --> By the end of the chapter, you'll be able to count a whole job honestly, diagnose your team's rung, separate conceptual capability models from empirical pilot data, and pinpoint the single bottleneck between you and the next order of magnitude.
-
-We start with the fraction and the whole job behind it, move to Amdahl's Law for attention and the capability ladder it bounds, contrast that model against our pre-registered cheapest-tier pilot, and close on the scorecard that records what you can verify today.
+Ask for the rejected orders before you sign the capacity purchase. Count the hours spent getting them moving again. <!-- illustrative -->

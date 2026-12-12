@@ -53,3 +53,8 @@ clean:
 paperback:
 	$(PY) tools/build_book.py --name $(NAME) --chapters $(CHAPTERS) --formats pdf --skip-figures --mode $(MODE) $(if $(filter 1,$(MATTER)),--reader-matter)
 	$(PY) tools/kdp_proof.py build/$(NAME).tex build/$(NAME)-kdp
+
+.PHONY: v4
+v4:
+	$(MAKE) CHAPTERS=$$(seq -s, 21) NAME=v4 MODE=reader MATTER=1 paperback
+	$(PY) tools/review_package.py

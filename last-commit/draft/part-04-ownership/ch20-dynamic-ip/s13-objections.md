@@ -8,7 +8,7 @@ Skeptics note that firms guarded tooling and test benches as trade secrets long 
 
 ### Regeneration Is Not Ownership {#sec-20-13-2}
 
-Strong critics press harder: fast rebuilds stop zero competitors from copying public behavior, building equivalents independently, or asserting patents, and trade-secret statutes under TRIPS Article 39 grant zero exclusivity over independent creation [@wto1994-trips-art39]. <!-- X-22 --> Concede that point directly. Regenerability delivers continuity, adaptation speed, and clean transfer readiness, while patents, secrecy, contracts, and distribution carry legal exclusion. <!-- index: independent creation -->
+A competitor may develop equivalent behavior independently. Ask counsel what protection would survive that scenario under the applicable law [@wto1994-trips-art39]. <!-- X-22 --> Regenerability delivers continuity, adaptation speed, and clean transfer readiness, while patents, secrecy, contracts, and distribution carry legal exclusion. <!-- index: independent creation -->
 
 ### Customers Will Ask for the Generator {#sec-20-13-3}
 

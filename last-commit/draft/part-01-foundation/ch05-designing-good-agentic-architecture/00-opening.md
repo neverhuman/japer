@@ -2,4 +2,4 @@ An agent workflow can pass every component check and still fail as an engineerin
 
 Inspect the last agent change your team accepted. Does its receipt bind the exact revision checked, the worker's scoped grant, and the person who authorized the release? When a worker passes checks on its branch and submits a different revision for merge, upgrading to a stronger model leaves the exact same structural hole behind.
 
-In semiconductor fab control, I learned that safety lives in physical interlocks rather than polite operator reminders. By the end of this chapter, you'll be able to audit any agentic architecture against twelve durable principles, compare architectural topologies by what rejection costs, assign a named owner to every one-way door, and schedule clear review horizons for the perishable tools underneath. <!-- spine -->
+In semiconductor control I learned to ask which interlock would still work if the operator ignored the reminder. Try that question on the grant attached to your last release. <!-- illustrative -->

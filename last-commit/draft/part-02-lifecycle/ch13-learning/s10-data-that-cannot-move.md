@@ -28,7 +28,7 @@ A byte limit also says little about disclosure risk. A formal privacy claim need
 
 The evaluator can establish predictive performance on held-out cases. The owner still decides which artifacts may leave.
 
-> **The Lab (constructed).** [LAB] After W-17 clears its fourteen-night observation window, the eval lead converts its trace, receipts, and incident log (joined by digest `D1`) into fourteen eval cases: ten visible regression cases and four hidden cases, including a fresh `deadline_revision` variant testing `export_attempt_id`, `deadline_revision`, and `subscribed_recipient` while keeping the queue read-only and CSV bytes unchanged. <!-- illustrative -->
+> **The Lab (constructed).** After W-17 clears its fourteen-night observation window, the eval lead converts its trace, receipts, and incident log (joined by digest `D1`) into fourteen eval cases: ten visible regression cases and four hidden cases, including a fresh `deadline_revision` variant testing the attempt ID together with the revised deadline and subscriber while keeping the queue read-only and CSV bytes unchanged. <!-- illustrative -->
 >
 > Next, an external builder trains a miss predictor from a compiled tabular summary produced inside the firewall (carrying zero formal differential privacy) and scored inside on real rows. <!-- illustrative --> The candidate posts +0.012 ROC-AUC (95% confidence interval [−0.018, +0.042]), spanning zero without clearing a pre-registered noninferiority bound, so the verdict is HOLD. <!-- illustrative -->
 >

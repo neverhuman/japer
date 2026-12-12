@@ -8,11 +8,11 @@ Table: Table 16-3. Portfolio ledger of the eight discovery tracks and companion 
 | ---------------------- | --------------------------- | ------------- | ----------------------------- | -------------------------------------- | ------------------------------- |
 | 1. Hand-tool evolution | Held (verified 0/4 wave) | Screen | Cold start (non-random) | Prior wave 0/4, later scores held | Unbuilt, clearance open |
 | 2. Fluid-screen search | Spotlight 9-field card | Screen | Equal-budget random | C1: 8/8 (768,384/arm), C2: 0/10 (-0.805) | Dry screen, water test open |
-| 3. EEG adaptive fusion | Held vendor report | Report | Unaudited internal table | Unverified lifts held off card | Mock stub, external audit open |
+| 3. EEG adaptive fusion | Held vendor report | Report | Unaudited internal table | Unverified lifts held off card | Independent replay open |
 | 4. Data compiler (DOPE) | Compact hold card | Screen or dev | Baselines (29/33 exposed) | +0.5 to +3.4 TS across 6 panels | HOLD under v4 bar (E-8) |
 | 5. Speech recognizer | Compact override card | Screen, live | Streaming baseline (Ch. 18) | Missed registered edit gates | Owner decision release |
-| 6. Feature search null | Spotlight 9-field null | Screen | Original baseline | 356 formulas, diff-AUC CIs cross 0 | Finished null, baseline kept |
-| 7. Learned first moves | Held track (Ch. 17) | Screen, MS | Canonical recipe ensemble | Outcome-selected atlas, split ranks | Public replay open |
+| 6. Cache tie | Full card | Synthetic | Random and LRU | All miss every request | Measure reuse |
+| 7. Gallery selection | Worked example | Illustrative | Full roster | Selection inflates the rate | Require every task |
 | 8. Single-shot source | Held track (Ch. 17) | Screen, MS | Separate utility pilot | Speed split from utility track | Public replay open |
 | E-7 First-artifact pilot | Spotlight companion card | Screen, open | Retrieval, best-of-4, iter-4 | 12/12 first-artifact, iter-4 lost E7-10 | Human arm and outside replay |
 
@@ -22,15 +22,15 @@ Without an equal-budget random control, both fluid-screen lanes read like plausi
 
 ### The Evaluator's Tier Bounds the Claim {#sec-16-7-2}
 
-Field eight inherits field two's ceiling, keeping nouns honest ahead of the reality gap [@jakobi1995]. <!-- spine --> Dry screens stay dry, `DOPE` stays at `HOLD`, and `JSR`'s owner-decision release marks a missed gate rather than a pass. <!-- R-OT-04 R-OT-05 R-DP-09 R-VX-11 --> Promote a noun only after promoting the test.
+Field eight inherits field two's ceiling, keeping nouns honest ahead of the reality gap [@jakobi1995]. <!-- spine --> Dry screens stay dry, `DOPE` stays at `HOLD`, and `JSR`'s owner-decision release marks a missed gate rather than a pass. <!-- R-OT-05 R-DP-09 R-VX-11 --> Promote a noun only after promoting the test.
 
 ### Warm Starts Matter {#sec-16-7-3}
 
-Treat a warm start as a baseline, never as proof of search lift. Comparing warm-started islands against a cold-start anchor measures initialization advantage rather than equal-budget search skill. <!-- R-OT-04 --> Keep initialization explicit in field three and match budgets in field five.
+Treat a warm start as a baseline, never as proof of search lift. Comparing warm-started islands against a cold-start anchor measures initialization advantage rather than equal-budget search skill. <!-- spine --> Keep initialization explicit in field three and match budgets in field five.
 
 ### A Null Is an Asset {#sec-16-7-4}
 
-Retaining the baseline across 356 feature formulas protects future compute budgets and fights file-drawer bias [@rosenthal1979]. <!-- R-OT-06 --> I treat a held negative result as a finished engineering asset, because a portfolio that prints only wins has already pooled by omission. <!-- spine --> When leadership asks for one rolled-up hit-rate KPI across unrelated campaigns, hand them the portfolio ledger instead.
+Publishing a tie alongside the winning cache run protects future compute budgets and fights file-drawer bias [@rosenthal1979]. <!-- illustrative --> I treat a held negative result as a finished engineering asset, because a portfolio that prints only wins has already pooled by omission. <!-- spine --> When leadership asks for one rolled-up hit-rate KPI across unrelated campaigns, hand them the portfolio ledger instead.
 
 ### Rights Travel with the Artifact {#sec-16-7-5}
 

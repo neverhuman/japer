@@ -4,7 +4,7 @@ Concurrent workers stay governable only when one controller holds dispatch state
 
 ### Topologies, and Why One Controller {#sec-10-3-1}
 
-Peer swarms let agents chat freely and negotiate edits, amplifying coordination noise because nobody arbitrates collisions or halts loops. A *single-controller fleet*{.def} puts one coordinator over orders, leases, and budgets. Admiralty models that tree from Owner to Admiral to Commodores^[The 2026 fleet briefs use *captains* and *super captain* for the roles Admiralty's README names Commodores and Admiral [@admiralty-readme; @admiralty-native-observer].] to workers on Rust and SQLite [@admiralty-readme]. <!-- R-AD-01 --> One dispatch log gives you one stop switch. <!-- index: single-controller fleet; Admiralty -->
+Peer swarms let agents chat freely and negotiate edits, amplifying coordination noise because nobody arbitrates collisions or halts loops. A *single-controller fleet*{.def} puts one coordinator over orders, leases, and budgets. Admiralty models that tree from Owner to Admiral to Commodores to workers on Rust and SQLite [@admiralty-readme]. <!-- R-AD-01 --> One dispatch log gives you one stop switch. <!-- index: single-controller fleet; Admiralty -->
 
 ### Roles and Independent Judgment {#sec-10-3-2}
 

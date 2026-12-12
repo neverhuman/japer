@@ -4,4 +4,4 @@ Two reflexes will feel familiar to you. One blames the model and switches to a p
 
 A stronger model changes only the worker. Rewriting a prompt edits two unnamed upstream artifacts at once, namely the contract specifying what must hold and the plan dividing that work into checkable pieces. <!-- spine --> When agent work breaks, stop blaming vibes and inspect the six stations of the lifecycle in order. The first missing or flawed artifact tells you exactly where to intervene before the team pays for another run.
 
-Use the lifecycle to take any piece of agent work, at any scale, and pinpoint which lifecycle stage failed. We map the six stages and their return paths, examine the six undercurrents running beneath them, join engineering and operational timelines, and compare how three concrete systems name the same control loop.
+Circle the first place where a failed check could have sent the work back. If nobody owns that return path, a faster worker only shortens the trip to the same dead end. <!-- illustrative -->

@@ -11,7 +11,7 @@ Execution; an impossible objective leaves Verification and returns to Intent; a
 dotted line from Integration runs back beneath every stage, labeled "an escaped
 defect reopens the stage that let it through". Then one band for the substrate,
 the canonical codebase, and one band with the six undercurrents in spine order.
-The current chapter's stage is filled. The figure is not redrawn or relabeled.
+The current chapter's stage is filled. After Chapter 2, use a compact locator.
 
     python3 tools/figures/lifecycle.py        # master and every chapter variant
 """
@@ -86,6 +86,18 @@ ELEMENTS = (
 def draw(highlight: set[str] | None = None) -> str:
     hl = highlight or set()
     W = TEXT_WIDTH_IN * PT_PER_IN
+    if hl:
+        labels = ["Canonical codebase"] if hl == {"substrate"} else STAGES
+        body = []
+        width = W / len(labels)
+        for i, label in enumerate(labels):
+            on = label in hl or hl == {"substrate"}
+            body.append(rect(i * width + 1, 1, width - 2, 21,
+                             fill=INK if on else PAPER, sw=0.9))
+            body.append(text((i + .5) * width, 15, label, 9.5,
+                             weight="bold" if on else "normal", fill=PAPER if on else INK))
+        label = "Canonical codebase" if hl == {"substrate"} else " and ".join(x for x in STAGES if x in hl)
+        return svg(W, 23, body, TITLE, f"Lifecycle strip highlighting {label}.")
     mx, gap = 0.6, 7.6
     bw = (W - 2 * mx - 5 * gap) / 6
     bh = 30.0
@@ -174,11 +186,12 @@ def write(dest: Path, fid: str, highlight: set[str] | None, purpose: str, see: s
     alt = ALT
     if highlight:
         names = " and ".join(sorted(highlight, key=lambda s: (STAGES + ["substrate"]).index(s)))
-        hl_line = f" Filled, with a heavier border: {names}."
-        alt = ALT + f" The {names} {'band is' if highlight == {'substrate'} else 'stage is'} filled and outlined more heavily."
+        if highlight == {"substrate"}:
+            names = "Canonical codebase"
+        alt = f"Lifecycle strip highlighting {names}."
     dest.with_name(dest.name + ".spec.md").write_text(
         SPEC.format(fid=fid, title=TITLE + (f", {names} highlighted" if highlight else ""), purpose=purpose,
-                    elements=ELEMENTS, hl_line=hl_line, see=see, alt=alt)
+                    elements="Dark fill marks the active stage or substrate." if highlight else ELEMENTS, hl_line=hl_line, see=see, alt=alt)
     )
 
 

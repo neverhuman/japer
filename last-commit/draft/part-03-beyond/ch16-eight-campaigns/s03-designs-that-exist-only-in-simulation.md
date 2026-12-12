@@ -1,10 +1,10 @@
 ## Designs That Exist Only in Simulation {#sec-16-3}
 
-Cross-domain physical simulators test the exact same verifier discipline you need in a software factory: when the oracle is external and the control shares the budget, the loop stays honest even outside code. <!-- R-OT-04 R-OT-05 spine -->
+Cross-domain physical simulators test the exact same verifier discipline you need in a software factory: when the oracle is external and the control shares the budget, the loop stays honest even outside code. <!-- R-OT-05 spine -->
 
-### An Evolved Hand Tool: 296,400 Evaluations {#sec-16-3-1}
+### When Every Candidate Fails {#sec-16-3-1}
 
-One physical-design track scaled warm-started island search to 296,400 simulation evaluations without an equal-budget random control, a full discard log, or a fabricated prototype. <!-- R-OT-04 --> Because those gates remain open, its unverified geometry scores belong in the portfolio ledger (Table 16-3) rather than in running prose. What earns a place on the page is the verified repository snapshot below, where binary hard gates rejected an entire wave instead of bending to pass one. <!-- R-OT-02 -->
+Imagine a gate that rejected every proposal on Monday. On Tuesday, the search team asks for half the tolerance back. Before changing a threshold, find out whether the failure came from the candidate, the measurement, or an impossible specification. A failed wave can be a perfectly good test of the gate.
 
 > **Failure File.**
 >

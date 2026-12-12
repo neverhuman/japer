@@ -1,6 +1,8 @@
 ## The Loop at the Center {#sec-9-1}
 
-Stepping away from the terminal ends your job as the model's eyes and brakes. Here an *agent*{.def} is a model plus a harness, placing operational control outside the token stream. <!-- spine --> Its *harness*{.def} is everything around the model that governs what it sees, what it may invoke, when it stops, and what counts as done. <!-- spine --> <!-- index: agent; harness -->
+Try the five decisions in `factory.py`. The controller keeps a manifest containing the base, input digest, permitted output and review allowance. A worker can offer only forecast values. Three available minutes cannot cover a four-minute review. <!-- illustrative --> A queue edit is refused. A forecast based on completion alone goes back for repair. A new base invalidates the receipt. Only the correct proposal against current inputs passes. The exercise admits data, never arbitrary worker code. Run the fault cases in `tests/test_factory.py` against your own adapter before granting it a write.
+
+Stepping away from the terminal ends your job as the model's eyes and brakes. The harness controls what the *agent*{.def} can do outside the token stream. <!-- spine --> Its *harness*{.def} is everything around the model that governs what it sees, what it may invoke, when it stops, and what counts as done. <!-- spine --> <!-- index: agent; harness -->
 
 ### Observe, Decide, Act, Check {#sec-9-1-1}
 

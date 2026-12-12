@@ -11,7 +11,7 @@ How the tools use this file:
 
 The ledger itself is not edited here. Corrections are proposed to its owner in `records/proposals-for-the-package.md`.
 
-## Summary
+## Original Wave 0 summary
 
 | Family | Entries read | Confirmed | Confirmed with correction | Not confirmed | Not checkable |
 |---|---:|---:|---:|---:|---:|
@@ -95,7 +95,7 @@ The ledger itself is not edited here. Corrections are proposed to its owner in `
 | R-DP-06 | confirmed | † | dope | 3808969b45fa | 2026-12-10 | ROADMAP.md |
 | R-DP-07 | confirmed with correction | ✓ | dope | 3808969b45fa | 2026-12-10 | STATUS.md |
 | R-DP-08 | confirmed | ✓ | dope | 3808969b45fa | 2026-12-10 | bench/real-world/results/scoreboard/v4.0.0/README.md; bench/real-world/results/scoreboard/v4.0.0/table.md; bench/real-world/results/scoreboard/v4.0.0/results.json |
-| R-DP-09 | not checkable | † | none (supplied file) | n/a; cross-check at 3808969b45fa | 2026-12-10 | CHANGELOG.md; bench/real-world/results/scoreboard/v4.0.0/README.md |
+| R-DP-09 | confirmed with correction | † | V4 primary review | 3808969b45fa | 2026-12-12 | CHANGELOG.md lines 3–30. Version 4.0.1 keeps the 4.0.0 weights. Six development panels gained 0.5–3.4 transfer points over v3. The frozen scientific gate remained on hold. |
 | R-VX-01 | confirmed | ✓ | jsr | 5b69bf1a9250 | 2026-12-10 | README.md; CHANGELOG.md |
 | R-VX-02 | confirmed | ✓ | jsr | 5b69bf1a9250 | 2026-12-10 | README.md; CHANGELOG.md |
 | R-VX-03 | confirmed | ✓ | jsr | 5b69bf1a9250 | 2026-12-10 | README.md |
@@ -106,18 +106,18 @@ The ledger itself is not edited here. Corrections are proposed to its owner in `
 | R-VX-08 | confirmed with correction | † | isr | 325a57409e15 | 2026-12-10 | crates/isr-cli/src/bench_e2e.rs; crates/isr-cli/src/bench_interrupt.rs; crates/isr-audio/src/barge_in.rs; crates/isr-audio/src/aec.rs; README.md; docs/testing.md; docs/architecture.md; docs/release.md |
 | R-VX-09 | not checkable | † | none (supplied file) | n/a; cross-check at 5b69bf1a9250 | 2026-12-10 | README.md; docs/ultra/releases/v5.0.0.md |
 | R-VX-10 | not checkable | † | none (supplied file) | n/a; cross-check at 491381dfeba2 | 2026-12-10 | README.md; Cargo.toml |
-| R-VX-11 | not checkable | † | none (supplied file) | n/a; cross-check at 5b69bf1a9250 | 2026-12-10 | README.md; docs/ultra/releases/v4.1.0.md; docs/ultra/releases/v4.2.0.md |
+| R-VX-11 | confirmed with correction | † | V4 primary review | 5b69bf1a9250 | 2026-12-12 | README.md, measured on one pinned core paragraph. The live release missed its registered edit gates. The owner decided to release. The final pass met its gates. |
 | R-VX-12 | not checkable | † | none (supplied file) | n/a; cross-check at 5b69bf1a9250 | 2026-12-10 | research/H51_engine_efficiency/pq/README.md; docs/ultra/NEXT_WAVES_PROPOSAL.md; research/H17_spec_corrections/README.md |
 | R-OT-01 | confirmed with correction | ✓ | jeryu-deploy | e86e44fbef08 | 2026-12-10 | docs/agent-forge.md |
 | R-OT-02 | confirmed | ✓ | admiralty | 56e97250b487 | 2026-12-10 | captains/captain_[project code name]_BRIEF.md |
 | R-OT-03 | confirmed | ✓ | admiralty | 56e97250b487 | 2026-12-10 | captains/captain_[project code name]_BRIEF.md; captains/captain_dope_BRIEF.md; captains/captain_[project code name]_BRIEF.md; captains/captain_[project code name]_BRIEF.md; captains/addendum2_[project code name].md; captains/addendum1_[project code name].txt; captains/kickoff_[project code name].txt |
 | R-OT-04 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
-| R-OT-05 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
+| R-OT-05 | confirmed with correction | † | V4 primary review | 452246cf588a and paired receipts | 2026-12-12 | Replayed both tools/experiments screen scripts against pinned Git objects. Both outputs matched evidence/experiments byte for byte. Eight wins in eight pairs at 768,384 evaluations per arm and seed. Zero in ten at 450. Different endpoints, no pooled estimate or physical claim. |
 | R-OT-06 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
 | R-OT-07 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
 | R-OT-08 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
-| R-EZ-01 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
-| R-EZ-02 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
+| R-EZ-01 | confirmed with correction | † | V4 primary review | 6e8ac6427658 | 2026-12-12 | EurekaZero.tex lines 462, 915, 1029 and 1374. Warm synthetic source return had a median of case medians of 13.26 ms. Numerical utility belongs to a separate track. |
+| R-EZ-02 | confirmed with correction | † | V4 primary review | 6e8ac6427658 | 2026-12-12 | EurekaZero.tex lines 480 and 1378. Ten successful builds, one optimized compilation per case, median 0.394 seconds. |
 | R-EZ-03 | not checkable | † | none (supplied file) | n/a | 2026-12-10 |  |
 | S-01 | confirmed | none | admiralty | 56e97250b487 | 2026-12-10 | captains/MODEL_ROUTING_PLAYBOOK.md |
 | S-07 | confirmed with correction | none | admiralty | 56e97250b487 | 2026-12-10 | docs/architecture/legacy-metric-dictionary.md; captains/MODEL_ROUTING_PLAYBOOK.md; data/history/README.md |
@@ -127,6 +127,22 @@ The ledger itself is not edited here. Corrections are proposed to its owner in `
 | S-17 | confirmed with correction | none | jeryu-deploy | e86e44fbef08 | 2026-12-10 | deploy docs/release.md; deploy crates/jeryu-api/src/github/releases.rs; deploy crates/jeryu-api/API_SURFACE.md (lines 30-42); portal README.md |
 | S-21 | confirmed with correction | none | admiralty | 56e97250b487 | 2026-12-10 | captains/MODEL_ROUTING_PLAYBOOK.md; captains/captain_[project code name]_BRIEF.md; captains/[project code name]_BRIEF.md |
 | G-AD | confirmed with correction | none | admiralty | 56e97250b487 | 2026-12-10 | README.md; docs/operators/release-status.md; docs/operators/harness.md; docs/operators/harness-migration.md; docs/operators/single-binary.md; docs/operators/models.md; docs/architecture/economics.md; benchmarks/seeded/manifest.json; crates/admiralty-harness/src/planner.rs; crates/admiralty-harness/p |
+| X-18 | confirmed with correction | † | V4 primary review | arXiv 2405.15793v1 | 2026-12-12 | SWE-agent, ACI design principles, first principle. Paraphrase the recommendation for simple actions with few options. No scope claims about other products. |
+| X-21 | confirmed with correction | † | V4 primary review | DORA metrics and SLSA 1.2 | 2026-12-12 | DORA delivery metrics guide, five metrics. SLSA tracks and source provenance. No claim of a particular implementation level. |
+| X-23 | confirmed with correction | † | V4 primary review | GitHub Copilot and GitLab Duo | 2026-12-12 | GitHub risks and mitigations, human review before merging. The cloud agent cannot approve or merge. GitLab Duo Agent Platform, reviewer recommendations. No assertion about requester approval. |
+| X-08 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2605.23204 and 2605.18661 abstracts. Workflow phases, automated research and critique. Survey scope only. |
+| X-09 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2606.13662 abstract. EurekAgent frames environment engineering for iterative discovery. |
+| X-10 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2610.05334 abstract. AgentDiscover records attempts and relationships in a server-maintained database. |
+| X-11 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2605.15221 abstract. Fixed-token comparison of breadth and depth. Removed the unverified poster and packing details. |
+| X-12 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2601.21649 abstract. Peng et al. study 4B repository experts. Removed the specific release date. |
+| X-13 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2510.22075 abstract. Zhu et al. describe the 32B repair study and failure to generalize across environments. |
+| X-14 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | arXiv 2508.03501 abstract. Golubev et al. use a 72B model with execution feedback. |
+| X-16 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | Recursive, Introducing Flint, opening description, and First Steps Toward Automated AI Research, benchmark table. Rounded 40B total and 2.5B active. No licensing or aggregate training cost conclusion. |
+| X-17 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | Google DeepMind AlphaEvolve announcement, kernel optimization section. Removed the repository date and implementation claim. |
+| X-19 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | MotherNet arXiv 2312.08598 abstract. Generates child network weights from a training set. No extrapolation to source generation. |
+| X-20 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | SWE-smith 2504.21798 and SWE-Gym 2412.21139 abstracts for training tasks. QLoRA 2305.14314 abstract for frozen quantized weights and adapters. No claim of internal deployment. |
+| X-22 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | USCO NewsNet 1060, Supreme Court docket 25-449, USPTO revised guidance notice, WIPO Guide to Trade Secrets and Innovation publication 4748 (2024), UKSC 2021/0201, GOV.UK report of 18 March 2026, EPO J 8/20, EUR-Lex 32009L0024 and WTO TRIPS Article 39.2(b). Bibliographic and scope check only. Counsel still required. |
+| X-25 | confirmed with correction | † | V4 primary review | cited editions | 2026-12-12 | VEOX Research, Unnatural Selection, seven-dataset comparison and EEG Eye State example. Author-affiliated description of entropy weighting only. Removed timing, mock-code and independent validation assertions. |
 
 ## Corrections
 
@@ -554,9 +570,9 @@ Each block gives what the files say, the correction, and any note the reader of 
 
 ### R-DP-09
 
-- **Status.** not checkable (ledger mark †).
-- **What the files say.** Cross-check only. CHANGELOG.md: 'v4 is at or above v3.0.0 on all six panels, by +0.5 to +3.4 TS'; 'Same model, same weights, same results as 4.0.0'; 'Scientific status stays HOLD under the frozen v4 pre-registration bar.'
-- **Note.** The ledger names a supplied specification, not a repository file. The pinned repository supports the substance in CHANGELOG.md ('Engine 4.0.0 - 2026-12-02': 'Learned SingleEncV8 weights ship for the first time'; 'Engine 4.0.1 - 2026-12-02': version bump, same weights). Caveats: the scoreboard says 'six panels', one of which is the exposed official actuarial split ('diagnostic only'), so 'six development panels' is looser than the file; the +0.5 to +3.4 figure comes from the v4.0.0 scoreboard (computed deltas 0.54 to 3.39).
+- **Status.** confirmed with correction.
+- **Correction.** CHANGELOG.md lines 3–30. Version 4.0.1 keeps the 4.0.0 weights. Six development panels gained 0.5–3.4 transfer points over v3. The frozen scientific gate remained on hold.
+
 
 ### R-VX-01
 
@@ -622,9 +638,9 @@ Each block gives what the files say, the correction, and any note the reader of 
 
 ### R-VX-11
 
-- **Status.** not checkable (ledger mark †).
-- **What the files say.** Cross-check only. README.md: 'released by owner decision after missing registered edit gates'; v4.1.0.md: 'live panel edits 734 against 722, miss'; 'Released by owner decision.'
-- **Note.** The ledger names a supplied specification. The pinned repository supports the substance (live missed a registered gate, 734 edits against 722, and was released) but its own words are 'owner decision', not 'owner override'; v4.1.0.md labels the gates 'Registered gates (from v3.1.0)'. Prefer the repository's wording.
+- **Status.** confirmed with correction.
+- **Correction.** README.md, measured on one pinned core paragraph. The live release missed its registered edit gates. The owner decided to release. The final pass met its gates.
+
 
 ### R-VX-12
 
@@ -659,9 +675,9 @@ Each block gives what the files say, the correction, and any note the reader of 
 
 ### R-OT-05
 
-- **Status.** not checkable (ledger mark †).
-- **What the files say.** none (source is a supplied file)
-- **Note.** Source is a supplied file. Arithmetic on the ledger's own figure: 8 wins in 8 seeds gives a one-sided sign-test p of 1/256 = 0.0039; the two-sided value is 0.0078. The ledger does not say which; state it before printing.
+- **Status.** confirmed with correction.
+- **Correction.** Replayed both tools/experiments screen scripts against pinned Git objects. Both outputs matched evidence/experiments byte for byte. Eight wins in eight pairs at 768,384 evaluations per arm and seed. Zero in ten at 450. Different endpoints, no pooled estimate or physical claim.
+
 
 ### R-OT-06
 
@@ -683,15 +699,15 @@ Each block gives what the files say, the correction, and any note the reader of 
 
 ### R-EZ-01
 
-- **Status.** not checkable (ledger mark †).
-- **What the files say.** none (source is an author manuscript)
-- **Note.** Author manuscript, not a repository file; section 1 says it was not available to this edition and its facts are carried from the 24-chapter package.
+- **Status.** confirmed with correction.
+- **Correction.** EurekaZero.tex lines 462, 915, 1029 and 1374. Warm synthetic source return had a median of case medians of 13.26 ms. Numerical utility belongs to a separate track.
+
 
 ### R-EZ-02
 
-- **Status.** not checkable (ledger mark †).
-- **What the files say.** none (source is a supplied file)
-- **Note.** Source is a supplied evidence file about a manuscript the ledger says was not seen.
+- **Status.** confirmed with correction.
+- **Correction.** EurekaZero.tex lines 480 and 1378. Ten successful builds, one optimized compilation per case, median 0.394 seconds.
+
 
 ### R-EZ-03
 
@@ -757,3 +773,85 @@ Each block gives what the files say, the correction, and any note the reader of 
 The four readers listed 34 kinds of name in the pinned files that must never print: the fleet's host names and machine directories, absolute and home paths, forge host names, account and organization names outside repository links, mirror repository names, and third-party repository owners and account handles in the audit paper's data. The verifier's private-terms list (kept outside this public repository) carries them; L11 fails a chapter that prints one.
 
 <!-- Private names are redacted to their labels, as in the evidence packs. An unredacted copy for local reproduction is kept outside Git, under the repository's .agent/private/ folder. -->
+
+### X-18
+
+- **Status.** confirmed with correction.
+- **Correction.** SWE-agent, ACI design principles, first principle. Paraphrase the recommendation for simple actions with few options. No scope claims about other products.
+
+
+### X-21
+
+- **Status.** confirmed with correction.
+- **Correction.** DORA delivery metrics guide, five metrics. SLSA tracks and source provenance. No claim of a particular implementation level.
+
+
+### X-23
+
+- **Status.** confirmed with correction.
+- **Correction.** GitHub risks and mitigations, human review before merging. The cloud agent cannot approve or merge. GitLab Duo Agent Platform, reviewer recommendations. No assertion about requester approval.
+
+### X-08
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2605.23204 and 2605.18661 abstracts. Workflow phases, automated research and critique. Survey scope only.
+
+### X-09
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2606.13662 abstract. EurekAgent frames environment engineering for iterative discovery.
+
+### X-10
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2610.05334 abstract. AgentDiscover records attempts and relationships in a server-maintained database.
+
+### X-11
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2605.15221 abstract. Fixed-token comparison of breadth and depth. Removed the unverified poster and packing details.
+
+### X-12
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2601.21649 abstract. Peng et al. study 4B repository experts. Removed the specific release date.
+
+### X-13
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2510.22075 abstract. Zhu et al. describe the 32B repair study and failure to generalize across environments.
+
+### X-14
+
+- **Status.** confirmed with correction.
+- **Correction.** arXiv 2508.03501 abstract. Golubev et al. use a 72B model with execution feedback.
+
+### X-16
+
+- **Status.** confirmed with correction.
+- **Correction.** Recursive, Introducing Flint, opening description, and First Steps Toward Automated AI Research, benchmark table. Rounded 40B total and 2.5B active. No licensing or aggregate training cost conclusion.
+
+### X-17
+
+- **Status.** confirmed with correction.
+- **Correction.** Google DeepMind AlphaEvolve announcement, kernel optimization section. Removed the repository date and implementation claim.
+
+### X-19
+
+- **Status.** confirmed with correction.
+- **Correction.** MotherNet arXiv 2312.08598 abstract. Generates child network weights from a training set. No extrapolation to source generation.
+
+### X-20
+
+- **Status.** confirmed with correction.
+- **Correction.** SWE-smith 2504.21798 and SWE-Gym 2412.21139 abstracts for training tasks. QLoRA 2305.14314 abstract for frozen quantized weights and adapters. No claim of internal deployment.
+
+### X-22
+
+- **Status.** confirmed with correction.
+- **Correction.** USCO NewsNet 1060, Supreme Court docket 25-449, USPTO revised guidance notice, WIPO Guide to Trade Secrets and Innovation publication 4748 (2024), UKSC 2021/0201, GOV.UK report of 18 March 2026, EPO J 8/20, EUR-Lex 32009L0024 and WTO TRIPS Article 39.2(b). Bibliographic and scope check only. Counsel still required.
+
+### X-25
+
+- **Status.** confirmed with correction.
+- **Correction.** VEOX Research, Unnatural Selection, seven-dataset comparison and EEG Eye State example. Author-affiliated description of entropy weighting only. Removed timing, mock-code and independent validation assertions.

@@ -2,7 +2,7 @@
 
 Every optimization spends compute before an artifact ever reaches production. Figure 17-1 highlights Execution and Learning, placing offline search and first-artifact commitment inside the existing six-stage lifecycle. <!-- spine --> <!-- index: Execution; Learning -->
 
-![Figure 17-1. The agentic engineering lifecycle highlighting Execution and Learning, locating offline search and single-pass emission.](../figures/ch17/fig-17-1-lifecycle.svg){#fig-17-1 alt="Six equal boxes in a row, Intent, Planning, Execution, Verification, Integration, and Learning, joined by solid forward arrows. A solid arrow runs above them from Learning back to Intent, labeled learning feeds the next intent. Below them, two dashed arrows leave Verification: one, labeled failed check, returns to Execution, and the other, labeled impossible objective, returns to Intent. A dotted line leaves Integration and runs back beneath every stage, labeled an escaped defect reopens the stage that let it through. Beneath the stages a band reads substrate, the canonical codebase, and beneath that a band holds the six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy. The Execution and Learning stages are filled and outlined more heavily."}
+![Figure 17-1. Lifecycle focus, Execution and Learning.](../figures/ch17/fig-17-1-lifecycle.svg){#fig-17-1 alt="Lifecycle strip highlighting Execution and Learning."}
 
 ### In the Loop, at Run Time {#sec-17-1-1}
 

@@ -8,11 +8,11 @@ Research agents extend the four-file loop by proposing hypotheses, editing code,
 
 ### What One Outside System Reports {#sec-15-7-2}
 
-Apply the four-item audit to one external system, noting zero outside replication. Recursive says its Eureka Machine proposed, implemented, and tested experiments across most of the build of Flint, an open-weight mixture-of-experts coding model released October 21, 2026 and finished "in under four months" [@recursive2026-flint]. <!-- X-16 --> TechCrunch covered Flint as a laptop coder Recursive described as "largely built by AI" [@techcrunch2026-flint]. <!-- X-02 --> Model documentation lists 40 billion total parameters (39.8 billion exact) and 2.5 billion active with the output head, or 2.2 billion in the body alone [@recursive2026-flint]. <!-- X-16 --> Whether a specialist coder raises retained changes per dollar remains open under E-4 alongside T-06. <!-- E-4 T-06 --> Released weights confirm a working artifact while leaving automation's true share unmeasured.
+Recursive describes its Eureka Machine helping develop Flint, a mixture-of-experts coding model [@recursive2026-flint]. <!-- X-16 --> That gives a release team a concrete artifact to inspect. Whether a specialist coder raises retained changes per dollar remains open under E-4 alongside T-06. <!-- E-4 T-06 --> Released weights confirm a working artifact while leaving automation's true share unmeasured.
 
 ### What Is Published and What Is Not {#sec-15-7-3}
 
-Separate public receipts from closed internals. Recursive published *First Steps Toward Automated AI Research* (June 11, 2026) and *Introducing Flint* (October 21, 2026), releasing June per-benchmark run budgets, Apache-2.0 output scripts, and Flint weights [@recursive2026-research; @recursive2026-flint]. <!-- X-16 --> Aggregate search compute, total training compute, agent counts, human-guided share, and the Eureka Machine controller stay unpublished [@recursive2026-flint; @decoder2026-flint]. <!-- X-04 X-16 --> Independent reporting noted unverified benchmarks and flagged that Flint "needs more guidance" on larger tasks [@decoder2026-flint]. <!-- X-04 --> Table 15-2 sorts this chapter's claims by evidence class.
+Read Recursive’s benchmark table beside its model announcement [@recursive2026-research; @recursive2026-flint]. <!-- X-16 --> Can you reconstruct the cost of the entire search, including rejected runs and human interventions, from those two exhibits? If you cannot, keep that cell blank. Table 15-2 sorts this chapter's claims by evidence class.
 
 Table: Table 15-2. Evidence classes for systems and claims in this chapter.
 

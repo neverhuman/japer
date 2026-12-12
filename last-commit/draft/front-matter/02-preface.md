@@ -1,5 +1,7 @@
 # Preface {.unnumbered}
 
+**Author review edition · V4.** The export service is a constructed lab. Treat the private campaigns, voice release accounts and first-artifact pilot as reported observations pending source review and independent replication. Legal passages await counsel. The companion distinguishes local checks from production evidence.
+
 ## How This Book Came to Be {#pref-p1}
 
 I have a love-and-hate relationship with software engineering. I love when engineers write crisp code that works cleanly under load and scales without drama. I hate when smart people over-optimize for imaginary futures and leave the team paying for it years later.
@@ -73,12 +75,12 @@ Each chapter separates core teaching prose from labeled boxes, so reading straig
 
 These decisions run on different clocks. A turn ends when the worker receives its tool result. A task ends when an independent check judges the candidate. A merge must answer for the combined revision. Release judgment extends through observation. Only then can the learning loop use the outcome to change a rule, or the innovation loop try a better way to meet the same deadline. Follow the evidence around those loops whenever the stages on the page look too orderly.
 
-**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/146ebe8). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
+**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/66c3f37). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
 
 ```sh
 mkdir book-companion && cd book-companion
 curl -fsSL -o book.tgz \
-  https://api.github.com/repositories/1252795807/tarball/146ebe8
+  https://api.github.com/repositories/1252795807/tarball/66c3f37
 tar -xzf book.tgz --strip-components=1
 cd last-commit/companion/w17-lab
 python3 -m venv .venv
@@ -107,11 +109,13 @@ This section is the single home for how claims, models, constructed examples, an
 
 **Six claim classes.** Every factual or analytical statement belongs to one of six classes: *Measured* claims carry a count, boundary, date, and named judge reproduced from primary data. *Project-reported* claims come from a project's own repository documentation and carry "the project reports" wording. *Reported* claims cite a third party whose method is unpublished. *Author thesis* claims appear inside `Thesis` boxes in first person alongside current evidence and the experiment that would overturn them, and never print as settled fact outside those boxes. *Projection* claims state explicit if-then assumptions. *Lab* statements belong exclusively to the constructed teaching case.
 
-**Teaching Lab (`[LAB]`) and Conceptual Models (`[MODEL]`).** The Lab follows order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
+**Teaching Lab and Conceptual Models (`[MODEL]`).** The Lab follows order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
 
 **Open gates and legal boundary.** Where a live production cohort, multi-GPU training run, hardware power measurement, or third-party audit remains open, the chapter states that status in plain English and ties it to `GAP-01` through `GAP-20` (Appendix D) and its pre-registered protocol (Appendix C). Chapters 19 and 20 provide engineering governance tools rather than legal counsel, with the legal boundary stated once in Chapter 20, Section 20.6.
 
 **Dated exhibits and typography.** Tool snapshots, model tiers, and reference-stack inspections appear in dated boxes naming the revision or date read. Inline `monospace` marks commands, paths, and identifiers such as `export_attempt_id`, while *italics* introduce newly defined terms and book titles.
+
+**Sources and revisions.** The book team checked the web references on December 10–12, 2026. Individual access dates and source paths are in the companion bibliography under `evidence/`. Start at [Jankurai](https://github.com/neverhuman/jankurai), [Admiralty](https://github.com/neverhuman/admiralty) or [Jeryu](https://github.com/neverhuman/jeryu). Use the revision in each note to identify the historical file. A public mirror may trail the working repository.
 
 ## Acknowledgments {#pref-p10}
 

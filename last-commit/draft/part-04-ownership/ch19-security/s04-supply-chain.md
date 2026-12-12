@@ -8,7 +8,7 @@ Allowing live package installs lets workers pick suppliers unattended because fi
 
 ### Build Provenance and Verified Installs {#sec-19-4-2}
 
-Ken Thompson showed why source inspection alone misses subverted build toolchains [@thompson1984]. Frameworks like `in-toto` chain signed attestations across build and packaging steps [@torresarias2019]. Jeryu's release installer checks checksums and `cosign` signatures against one pinned signer with zero defaults, while its host release runbook leaves host releases unsigned [@jeryu-readme] [@jeryu-release-scripts]. <!-- R-JY-16 R-JY-15 --> Delivery speed metrics like DORA's five throughput and instability indicators sit separate from security verification [@dora2026]. <!-- X-21 L-12 --> OpenSSF SLSA v1.2 defines Build Track L0 to L3 and Source Track L1 to L4 [@slsa-v1-2], and Jeryu claims zero SLSA levels today. <!-- X-21 -->
+Ken Thompson showed why source inspection alone misses subverted build toolchains [@thompson1984]. Frameworks like `in-toto` chain signed attestations across build and packaging steps [@torresarias2019]. Jeryu's release installer checks checksums and `cosign` signatures against one pinned signer with zero defaults, while its host release runbook leaves host releases unsigned [@jeryu-readme] [@jeryu-release-scripts]. <!-- R-JY-16 R-JY-15 --> Delivery speed metrics like DORA's five throughput and instability indicators sit separate from security verification [@dora2026]. <!-- X-21 L-12 --> OpenSSF SLSA v1.2 separates source and build requirements [@slsa-v1-2]. A signed checksum alone cannot establish a conformance level. <!-- X-21 -->
 
 ### Securing the Code Agents Write {#sec-19-4-3}
 

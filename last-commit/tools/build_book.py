@@ -124,7 +124,9 @@ def build_html(name: str, md: Path, mode: str = "review") -> dict:
     if r.returncode:
         print(r.stderr)
         raise SystemExit("pandoc (html) failed")
-    fragment = out.read_text()
+    # Pandoc repeats the same endnote container ID at every section.
+    # The individual footnote IDs and backlinks are already unique.
+    fragment = out.read_text().replace('<aside id="footnotes" class="footnotes ', '<aside class="footnotes ')
     (BUILD / f"{name}.artifact.html").write_text(fragment)
     # The fragment opens with its title, metas and styles; in the standalone page they belong in <head>.
     lead = re.match(r"(?:\s+|<title>.*?</title>|<meta\b[^>]*>|<style\b.*?</style>|<link\b[^>]*>)*", fragment, re.S)

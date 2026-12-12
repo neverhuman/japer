@@ -8,7 +8,7 @@ Every extra lane emits status pings, lint alerts, and clarifying questions. Herb
 
 ### An Attention Governor {#sec-10-4-2}
 
-Protect your focus with an *attention governor*{.def}, capping ordinary wakes per role and message size inside each window. Admiralty prototypes defaults per 60 logical ticks: 12 ordinary wakes for a worker, 4 for a captain (Commodore), and 2 for a super captain (Admiral) [@admiralty-context-governor; @admiralty-native-observer]. <!-- R-AD-11 --> Each role also keeps 2 critical reserve wakes and an 8 KiB body cap [@admiralty-context-governor]. <!-- R-AD-11 --> Its documentation labels those limits "policy examples, not measured optimal settings" and marks the module an unwired prototype [@admiralty-context-governor]. <!-- R-AD-11 --> <!-- index: attention governor -->
+Protect your focus with an *attention governor*{.def}, capping ordinary wakes per role and message size inside each window. Admiralty prototypes defaults per 60 logical ticks: 12 ordinary wakes for a worker, 4 for a Commodore, and 2 for the Admiral [@admiralty-context-governor; @admiralty-native-observer]. <!-- R-AD-11 --> Each role also keeps 2 critical reserve wakes and an 8 KiB body cap [@admiralty-context-governor]. <!-- R-AD-11 --> Its documentation labels those limits "policy examples, not measured optimal settings" and marks the module an unwired prototype [@admiralty-context-governor]. <!-- R-AD-11 --> <!-- index: attention governor -->
 
 ### When the Fleet Should Stay Silent {#sec-10-4-3}
 

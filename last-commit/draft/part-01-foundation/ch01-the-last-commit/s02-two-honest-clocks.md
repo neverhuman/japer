@@ -29,10 +29,10 @@ Here is the decision trail for the constructed export job.
 3. **Grant.** The worker can read the queue and edit the warning module on its branch. The evaluator belongs to another principal.
 4. **Attempt.** The worker checks the internal 05:58 finish and tries to mark the queue. <!-- illustrative --> Its own tests pass. <!-- spine -->
 5. **Receipt.** The independent replay sees the 06:07 delivery and records a missed warning. <!-- illustrative --> The grant refuses the attempted write. <!-- spine -->
-6. **Repair.** The worker forecasts from queue entry against the customer’s cutoff. It reruns the replay and stops on any clause the owner has yet to sign.
+6. **Repair.** A correct miss forecast at 05:40 leaves only 20 minutes before 06:00. <!-- illustrative --> The owner requires 30 minutes, so even an immediate alert fails. <!-- illustrative --> Request an earlier snapshot. It reruns the replay and stops on any clause the owner has yet to sign.
 7. **Cost.** In this example the owner spends about 18 minutes clarifying the promise, approving the grant and reading the receipt. <!-- illustrative --> To claim time saved, measure the same job under the old process. <!-- illustrative -->
 
-Later chapters revisit order W-17 inside labeled Lab boxes, layering a signed contract, workplan, trace, merge witness, and permission grant onto these same clocks while keeping legacy CSV bytes unchanged, before the closing chapter returns to the same dashboard one year later. <!-- spine --> <!-- index: W-17; validated outcome -->
+In the companion, run `python3 -m pytest tests/test_lead.py` from `w17-lab` to compare both warning times. <!-- illustrative --> Later chapters revisit order W-17 inside labeled Lab boxes, layering a signed contract, workplan, trace, merge witness, and permission grant onto these same clocks while keeping legacy CSV bytes unchanged, before the closing chapter returns to the same dashboard one year later. <!-- spine --> <!-- index: W-17; validated outcome -->
 
 > **The Lab (constructed).** Station 1 turns the operator's request on order W-17 into a structured intake separating three testable obligations while keeping legacy CSV bytes unchanged. <!-- spine -->
 >

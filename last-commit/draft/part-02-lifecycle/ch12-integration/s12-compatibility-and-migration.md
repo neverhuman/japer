@@ -13,6 +13,12 @@ Start with a shadow queue. It reads proposed changes and computes decisions alon
 | Promote it | Release or deployment approval | Witness binds artifact and configuration |
 | Recover | Revert and redeploy | Rehearsed rollback plus a persistent-state check |
 
+A [colocated Jujutsu workspace](https://docs.jj-vcs.dev/latest/git-compatibility/) lets a developer use Git tools in the same working copy. Test conflict handling before relying on that interchange. A [GitHub merge queue](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) checks the target together with changes ahead in line. <!-- R-JY-30 --> A team can adopt either capability and still need a record of who authorized deployment.
+
+Keep Git objects underneath. Give a change a stable order ID and record each attempt as a candidate, base, tested tree, judge and verdict. In the lab, B advances A while C still carries approval against A. Refresh C on B. Its fresh check fails, so the base stays at B and D can proceed. If you overwrite the original verdict you lose the explanation for the second test bill.
+
+For each arrival record both decisions, the tested trees, queue seconds, service seconds, reviewer minutes, rollback and attributed incidents after fourteen days. <!-- illustrative --> Pair by order and base. Inspect every disagreement before comparing medians. Stop the trial at the first false acceptance.
+
 Replay an ordinary merge, a stale-base change and a failed batch. Give the new queue authority over one low-risk branch only when its decisions can be explained and the old route can take over. This comparison concerns the controls a team configures. It makes no throughput claim about either host.
 
 ### Parity as a Matrix: Surface by Client Version {#sec-12-12-1}

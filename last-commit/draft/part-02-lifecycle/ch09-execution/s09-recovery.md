@@ -20,7 +20,7 @@ Crashing between dispatching an external write and logging its receipt creates a
 
 True recovery passes the replacement test when a fresh worker finishes safely with zero memory of the dead process. Revoke the dead attempt's grant first to block late writes, issue a fresh grant bound to the new attempt ID, attach the pinned manifest, and hand over the handoff note and reconciled receipts. <!-- B-03 GAP-04 -->
 
-> **The Lab (constructed).** [LAB] Station 9 runs the sink notifier leaf (`W-17-5`) from Station 8's workplan under Station 7's four-axis grant. <!-- spine --> The harness pins four context inputs into a manifest: contract excerpt, owner map, test map, and baseline commit. <!-- spine -->
+> **The Lab (constructed).** Station 9 runs the sink notifier leaf (`W-17-5`) from Station 8's workplan under Station 7's four-axis grant. <!-- spine --> The harness pins four context inputs into a manifest: contract excerpt, owner map, test map, and baseline commit. <!-- spine -->
 >
 > At minute nine, the worker reports done with green unit tests on a stubbed sink client. <!-- spine illustrative --> Checking Chapter 4's sealed failure matrix flags premature "done" whenever a worker stops on checks it controls, holding the exit unaccepted. <!-- spine --> On attempt two, the host kills the worker right after an outbound sink call before the ledger confirms delivery. <!-- spine -->
 >

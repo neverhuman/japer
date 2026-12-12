@@ -29,9 +29,9 @@ Table: Table 9-3. Single-worker isolation profiles compared by blast-radius ring
 | Folder jail or OCI container | Rings 1 to 3 (design) | Kernel limits, fail closed | Body design or Phase 3 |
 | Verified microVM runner | Rings 1 to 3 (gated 4) | Denies unverified selectors | Admission target, pending |
 
-> **Engine Room.** Field Reference: Worktree Isolation and Deterministic Harness Control (Admiralty 0.1.0, reviewed December 2026) [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
+> **Engine Room.** Field Reference: Worktree Isolation and Deterministic Harness Control (Admiralty 0.1.0, worker, December 2026) [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
 >
-> **What it is.** A universal execution pattern separating workspace isolation (per-task Git worktrees and commit trailers) from detached verification, exit-revoked per-run credentials, and observed provider identity logging [@admiralty-harness]. <!-- R-AD-03 -->
+> **What it is.** Isolation uses a universal execution pattern separating workspace isolation (per-task Git worktrees and commit trailers) from detached verification, exit-revoked per-run credentials, and observed provider identity logging [@admiralty-harness]. <!-- R-AD-03 -->
 >
 > **Wins.** Demonstrates clean single-worker hygiene offline across seeded faults (`F1`–`F8`) on real Git and SQLite paths without letting workers touch shared branches or unverified merges [@admiralty-harness; @admiralty-seeded-manifest]. <!-- R-AD-03 R-AD-05 R-AD-22 -->
 >

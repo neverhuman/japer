@@ -1,6 +1,6 @@
 ## The Merge Witness {#sec-11-5}
 
-Single receipts score narrow properties. At merge time, your controller needs one deterministic verdict combining every required check across all six verification axes.
+Single receipts score narrow properties. At merge time, your controller needs one deterministic verdict combining every required check across all six verification questions.
 
 ### Score Is Posture, Witness Is Decision {#sec-11-5-1}
 

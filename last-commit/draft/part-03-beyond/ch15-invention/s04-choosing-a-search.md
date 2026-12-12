@@ -14,7 +14,7 @@ Greedy hill-climbing hugs the first steep ridge it finds and traps search in a l
 
 ### Model-Guided Program Search {#sec-15-4-3}
 
-Conditioning a language model on the archive turns blind mutation into directed synthesis while keeping every loop obligation intact, because semantic drafts still emit syntax errors and regressions. FunSearch paired a language model with island archives in January 2024 to evolve isolated Python functions [@romeraparedes2024]. <!-- spine --> AlphaEvolve followed in a May 2025 blog post and June 2025 preprint reporting algorithm gains outside peer review, with a November 2026 repository providing a minimal local-evaluation implementation [@deepmind2025-alphaevolve; @novikov2025-alphaevolve]. <!-- X-17 --> CodeEvolve appeared in October 2026 at the Findings of EMNLP 2026 [@assumpcao2026-codeevolve]. <!-- spine --> When evolving a Python bin-packing scorer, archive broken generations beside fast winners.
+Conditioning a language model on the archive turns blind mutation into directed synthesis while keeping every loop obligation intact, because semantic drafts still emit syntax errors and regressions. FunSearch paired a language model with island archives in January 2024 to evolve isolated Python functions [@romeraparedes2024]. <!-- spine --> DeepMind reported using AlphaEvolve to improve computational kernels [@deepmind2025-alphaevolve]. <!-- X-17 --> CodeEvolve appeared in October 2026 at the Findings of EMNLP 2026 [@assumpcao2026-codeevolve]. <!-- spine --> When evolving a Python bin-packing scorer, archive broken generations beside fast winners.
 
 ### Self-Play {#sec-15-4-4}
 

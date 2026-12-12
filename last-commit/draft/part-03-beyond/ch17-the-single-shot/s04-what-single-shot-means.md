@@ -4,7 +4,7 @@ Loose slogans blur first-artifact commitment with fast hidden loops, so the term
 
 > **Thesis.** I believe foundation models are arriving that go from a problem to an executable solution in one pass. <!-- T-07 -->
 >
-> **Evidence today.** Unpublished author manuscripts report millisecond warm source emission on a small synthetic pilot and wins against a recipe ensemble in a separate track (Section 17.7), yet split delivery from utility across separate designs with no external replay. Section 17.6 runs four automated E-7 arms on 12 unseen Python suites behind a SHA-256 hash wall, leaving the human-expert arm and independent replay open. <!-- T-07 R-EZ-01 R-EZ-02 R-EZ-03 B-10 E-7 -->
+> **Evidence today.** The warm source pilot measured return time separately from numerical utility. Section 17.6 runs four automated E-7 arms on 12 unseen Python suites behind a SHA-256 hash wall, leaving the human-expert arm and independent replay open. <!-- T-07 R-EZ-01 R-EZ-02 B-10 E-7 -->
 >
 > **Test.** Full five-arm Experiment E-7 on unseen task families behind a forbidden-feedback boundary, adding a human-expert arm and independent replay beyond the four-arm automated Python pilot. <!-- E-7 -->
 

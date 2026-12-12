@@ -509,9 +509,10 @@ references:
   title: "WIPO Guide to Trade Secrets and Innovation"
   publisher: WIPO
   publisher-place: Geneva
-  URL: https://www.wipo.int/
+  URL: https://www.wipo.int/publications/en/details.jsp?id=4748&plang=EN
+  issued: {date-parts: [[2024]]}
   accessed: {date-parts: [[2026, 12, 10]]}
-  note: "Ledger X-22. Pin exact guide URL and publication year before Wave 6. [COUNSEL]"
+  note: "Ledger X-22. Publication 4748, 2024. [COUNSEL]"
 
 - id: github2026-octoverse
   type: report

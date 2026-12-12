@@ -14,7 +14,7 @@ Planners split the contract into checkable slices, verifiers run independent che
 >
 > - Who could edit the expected result of the check deciding acceptance?
 > - Which check would still pass if the worker misread the core obligation?
-> - Does the check test all six axes, or only hiddenness?
+> - Can you answer the six verification questions for this check?
 > - Which line would a second model interpret differently?
 > - What sensitive data or external effect sits inside this grant?
 > - If a call times out, how will the worker reconcile state before retrying?

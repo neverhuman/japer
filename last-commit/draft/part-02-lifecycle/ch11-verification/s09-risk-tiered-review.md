@@ -25,7 +25,7 @@ Witness-merged low-risk work still undergoes recorded periodic human sampling to
 
 > **Questions to Ask.** Before trusting any green build, ask six questions:
 >
-> - Does every check satisfy all six verification axes, not hiddenness alone?
+> - Which of the six verification questions is hardest to answer for your release gate?
 > - Could the worker read holdouts or alter assertions inside its sandbox?
 > - Does every passing check carry a stored receipt bound to this exact head commit?
 > - Are skipped suites and zero-case runs forced to emit `block`?

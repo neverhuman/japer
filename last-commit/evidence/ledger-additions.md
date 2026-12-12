@@ -27,3 +27,77 @@ These are lineage sources: they credit a borrowed term or place an idea in its h
 | L-12 ✓ | Published | `dora2026` | 10.7 (reserve) | DORA's current definitions: change fail rate is the ratio of deployments that need immediate intervention, such as a rollback or a hotfix; deployment rework rate is the ratio of unplanned deployments that follow an incident in production. | "The ratio of deployments that require immediate intervention following a deployment." | A web page that has changed (four metrics became five; MTTR was renamed). Cite with the access date. "Reached production and stayed" is this book's construct, not DORA's. Checked December 10, 2026. Reopened December 11, 2026. The page says "Last updated: January 5, 2026". |
 | L-13 | Superseded by the ledger | `admiralty-usage-csv` | 10.6, 10.8 | The unit of count. **Now in the ledger:** R-AD-18 and section 9 carry it as of `623d494` ("The 223 are task labels as the leads wrote them. 31 of those labels group more than one work item, and all 31 passed. The other 192 passed 185 times."). Cite R-AD-18, not this row. | as section 9 prints it | This row stays only as the record of the recount (`tools/tally_cohort.py`, `evidence/cohort-tally.md`; reproduced independently by agy, `records/cohort-sensitivity-check-agy.md`). The single-label Wilson interval (92.7% to 98.2%) is not in the ledger and is not printed. |
 | L-14 | Superseded by the ledger | `admiralty-usage-csv` | 10.6, 10.8 | First routed is not first judged. **Now in the ledger:** R-AD-18 and section 9 carry it, as corrected in `0498ef3`: the "none" clause is about the 247 labels first routed to the cheapest tier, not the 223 first judged there. Print section 9's wording as it stands; do not copy it from this row. Cite R-AD-18, not this row. | as section 9 prints it | The whole-export figure (45 of 396 labels never judged) is not in the ledger and is not printed. "Never judged in the export" is not "failed". |
+
+## V4 repository observations
+
+R-JK-30. Local Jankurai 1.7.6, standard 0.9.0, run 1797107497 and the root-instruction follow-up on the working W-17 directory. See companion/audit/observations.json and the two extracted-directory checks summarized in fixture.json. The latter held at 48. The first queue record for HLT-005-PYTHON-PRODUCT-TRUTH lacked rerun_command. The public b9d5e05 repair-queue schema requires it. No causal score or delivery claim follows.
+
+## V4 lineage concordance
+
+These legacy identifiers locate the cited CSL entries. A bibliographic mapping does not certify a quotation or extend a result to another population.
+
+- L-100 — schmid2026
+- L-101 — sutton2019
+- L-102 — mitchell2019
+- L-15 — amdahl1967
+- L-16 — graicunas1937
+- L-17 — parasuraman2000
+- L-18 — paulk1993
+- L-23 — dellacqua2023
+- L-24 — kwa2025
+- L-25 — workaccount2-2025
+- L-26 — krakovna2020
+- L-29 — sutton2019
+- L-30 — jimenez2024
+- L-31 — reis2022
+- L-32 — bezos2016
+- L-33 — conway1968
+- L-34 — fowler2003
+- L-35 — lin2026-scaling
+- L-39 — peters2004
+- L-40 — bradner1997
+- L-42 — feathers2005
+- L-43 — belady1976
+- L-55a — brooks1975
+- L-55b — parnas1972
+- L-55c — johnson1978
+- L-55d — fagan1976
+- L-63 — smith1982
+- L-64 — anthropic2024
+- L-65 — anthropic2025
+- L-66 — abbas2015
+- L-67 — hashimoto2026
+- L-68 — schmid2026
+- L-68a — brooks1987
+- L-68b — karpathy2025-vibecoding
+- L-68c — cunningham1992
+- L-68d — bainbridge1983
+- L-68e — becker2025-metr-rct
+- L-68f — backus1957
+- L-69 — yao2023
+- L-70 — saltzer1984
+- L-71 — gorman2025
+- L-72 — demillo1978
+- L-73 — glaessgen2012
+- L-74 — ctfphe1979
+- L-75 — bacchelli2013
+- L-76 — knight1986
+- L-77 — naur1985
+- L-79 — hoare2014
+- L-80 — zuul-gating
+- L-81 — ananthanarayanan2019
+- L-82 — humble2010
+- L-83 — governor2018
+- L-84 — winters2020
+- L-87 — grace2026
+- L-88 — zheng2023
+- L-89 — mcnemar1947
+- L-90 — cawley2010
+- L-91 — kwa2025
+- L-95 — peters2004
+- L-96 — shazeer2017
+- L-97 — lambert2025tulu
+- L-98 — amodei2016
+- L-99 — humble2010
+
+R-JY-30. Jujutsu Git compatibility, Colocated Jujutsu/Git workspaces and conflict caveats. GitHub Docs, Managing a merge queue, temporary branches and merge groups. Direct links in §12.12, reviewed 2026-12-12. Documentation only.

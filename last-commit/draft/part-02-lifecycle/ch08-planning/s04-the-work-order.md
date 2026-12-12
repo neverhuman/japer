@@ -4,7 +4,7 @@ Excerpted from Appendix B, the work order is Planning's atomic dispatch record. 
 
 ### One Outcome, One Owner, One Writer per Path, One Check {#sec-8-4-1}
 
-A *work order*{.def} is the smallest unit of delegated work: one outcome, one owner, one writer per path, and one check. <!-- spine --> One outcome keeps verification honest because bundled goals let partial progress hide a broken clause. <!-- spine --> One owner names the accountable human reviewer. One writer per path bars concurrent edits to shared files, blocking drive-by cleanups that collide at merge. One check binds the leaf to an executable pass criterion. Figure 8-3 shows the blank form. <!-- spine -->
+Stop splitting a *work order*{.def} once it has one outcome, one owner, one writer per path, and one check. <!-- spine --> One outcome keeps verification honest because bundled goals let partial progress hide a broken clause. <!-- spine --> One owner names the accountable human reviewer. One writer per path bars concurrent edits to shared files, blocking drive-by cleanups that collide at merge. One check binds the leaf to an executable pass criterion. Figure 8-3 shows the blank form. <!-- spine -->
 
 ![Figure 8-3. Anatomy of a blank work order: identity, single-writer scope, verification and tier, and execution bounds.](../figures/ch08/fig-08-3-work-order-anatomy.svg){#fig-8-3 alt="Framed blank work order form excerpted from Appendix B organized into four groups: identity, single-writer scope, verification and tier, and execution bounds, above a note that static lint validates structure prior to execution."}
 

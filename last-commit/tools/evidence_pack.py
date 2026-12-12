@@ -261,7 +261,7 @@ def pack(n: int) -> str:
     tally = EVIDENCE / "cohort-tally.md"
     if n in (3, 10, 14, 21) and tally.exists():
         out += ["## The cohort tally, reproduced for this edition", "", tally.read_text().split("\n", 2)[2], ""]
-    return redact("\n".join(out))
+    return redact("\n".join(out)).rstrip() + "\n"
 
 
 def main() -> int:
