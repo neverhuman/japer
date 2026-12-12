@@ -1,0 +1,143 @@
+{
+  "experiment": "E-7v2",
+  "title": "Unconfounded Matched-Tier Cryptographic First-Artifact Test (12 Families x 4 Arms)",
+  "date_utc": "2026-12-12",
+  "preregistration_commit": "bff3fc4",
+  "matched_generative_tier": "flash",
+  "ledger_verification": {
+    "ok": true,
+    "pre_commits": 48,
+    "post_results": 48,
+    "errors": []
+  },
+  "n_families": 12,
+  "total_committed_evaluations": 48,
+  "by_arm": {
+    "catalog_retrieval": {
+      "n": 12,
+      "tier": "catalog",
+      "delivered": 12,
+      "novel": 0,
+      "utility_pass": 0,
+      "joint_pass": 0,
+      "joint_pass_rate": 0.0,
+      "wilson_ci95": [
+        0.0,
+        0.2425
+      ],
+      "mean_utility_margin_pct": 0.0,
+      "mean_ast_distance": 0.0,
+      "median_wall_s": 0.34
+    },
+    "first_artifact_commit": {
+      "n": 12,
+      "tier": "flash",
+      "delivered": 12,
+      "novel": 12,
+      "utility_pass": 11,
+      "joint_pass": 11,
+      "joint_pass_rate": 0.9167,
+      "wilson_ci95": [
+        0.6461,
+        0.9851
+      ],
+      "mean_utility_margin_pct": 64.07,
+      "mean_ast_distance": 0.919,
+      "median_wall_s": 236.48
+    },
+    "best_of_4": {
+      "n": 12,
+      "tier": "flash",
+      "delivered": 12,
+      "novel": 12,
+      "utility_pass": 12,
+      "joint_pass": 12,
+      "joint_pass_rate": 1.0,
+      "wilson_ci95": [
+        0.7575,
+        1.0
+      ],
+      "mean_utility_margin_pct": 67.92,
+      "mean_ast_distance": 0.929,
+      "median_wall_s": 226.18
+    },
+    "iterative_loop_4": {
+      "n": 12,
+      "tier": "flash",
+      "delivered": 12,
+      "novel": 12,
+      "utility_pass": 12,
+      "joint_pass": 12,
+      "joint_pass_rate": 1.0,
+      "wilson_ci95": [
+        0.7575,
+        1.0
+      ],
+      "mean_utility_margin_pct": 67.58,
+      "mean_ast_distance": 0.912,
+      "median_wall_s": 405.01
+    }
+  },
+  "paired_contrasts": {
+    "first_artifact__minus__catalog": {
+      "a_joint_pass": 11,
+      "b_joint_pass": 0,
+      "pass_diff_pp": 91.67,
+      "pass_newcombe_ci95_pp": [
+        55.34,
+        98.51
+      ],
+      "mcnemar_p": 0.001,
+      "margin_diff_pp": 64.07,
+      "margin_bootstrap_ci95_pp": [
+        45.68,
+        81.6
+      ]
+    },
+    "first_artifact__minus__best_of_4": {
+      "a_joint_pass": 11,
+      "b_joint_pass": 12,
+      "pass_diff_pp": -8.33,
+      "pass_newcombe_ci95_pp": [
+        -35.39,
+        16.86
+      ],
+      "mcnemar_p": 1.0,
+      "margin_diff_pp": -3.85,
+      "margin_bootstrap_ci95_pp": [
+        -9.18,
+        0.21
+      ]
+    },
+    "first_artifact__minus__iterative_loop_4": {
+      "a_joint_pass": 11,
+      "b_joint_pass": 12,
+      "pass_diff_pp": -8.33,
+      "pass_newcombe_ci95_pp": [
+        -35.39,
+        16.86
+      ],
+      "mcnemar_p": 1.0,
+      "margin_diff_pp": -3.51,
+      "margin_bootstrap_ci95_pp": [
+        -8.46,
+        0.17
+      ]
+    },
+    "iterative_loop_4__minus__best_of_4": {
+      "a_joint_pass": 12,
+      "b_joint_pass": 12,
+      "pass_diff_pp": 0.0,
+      "pass_newcombe_ci95_pp": [
+        -24.25,
+        24.25
+      ],
+      "mcnemar_p": 1.0,
+      "margin_diff_pp": -0.34,
+      "margin_bootstrap_ci95_pp": [
+        -1.91,
+        1.08
+      ]
+    }
+  }
+}
