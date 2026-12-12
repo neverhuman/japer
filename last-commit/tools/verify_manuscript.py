@@ -86,6 +86,7 @@ IPS = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}\b")
 PATHS = re.compile(r"(?:(?<![\w.])/(?:home|Users|tmp|var|etc|opt|root|mnt|srv)/|~/|\b[A-Z]:\\)")
 EMAILS = re.compile(r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}")
 ACCOUNTS = re.compile(r"\b(neverhuman)\b")
+PUBLIC_STACK_URLS = re.compile(r"https://github\.com/neverhuman/(?:jankurai|jeryu|admiralty)(?:/[^\s)\"'>]*)?")
 CODE_NAMES = re.compile(r"\b(jeryu-forge|jankurai-audit)\b", re.I)
 
 
@@ -886,7 +887,8 @@ class Verifier:
             for field in ("title", "container-title", "collection-title", "publisher", "URL", "note", "author"):
                 v = str(entries[k].get(field, ""))
                 for rx, label in rules:
-                    if rx.search(v):
+                    chk_v = PUBLIC_STACK_URLS.sub("", v) if rx is ACCOUNTS else v
+                    if rx.search(chk_v):
                         c11.fail("references", f"@{k} would print its {label} in the {field} field: fix the entry in evidence/")
                 if field != "URL" and (MODEL_NAMES.search(v) or MODEL_NAMES_ANY_CASE.search(v)):
                     c11.warn("references", f"@{k} prints a model or product name in its {field}: a dated exhibit only")
@@ -904,7 +906,8 @@ class Verifier:
             hidden += [loc for loc in re.findall(r"\[@[^\],;]+,\s*([^\]]*)\]", b.text)]
             for h in hidden:
                 for rx, label in hidden_rules:
-                    for m in rx.finditer(h):
+                    chk_h = PUBLIC_STACK_URLS.sub("", h) if rx is ACCOUNTS else h
+                    for m in rx.finditer(chk_h):
                         c11.fail(where(b), f"{label} in a comment, link target or citation locator: '{m.group(0)}'", h)
             for c_body in re.findall(r"<!--\s*(.*?)\s*-->", b.text, re.S):
                 if not (TRACE_LIST_RE.fullmatch(c_body) or re.match(r"(?i)index:", c_body)):
@@ -916,7 +919,8 @@ class Verifier:
             dated_exhibit = b.kind == "box" and b.box == "engine"
             for rx, label in [(HOSTS, "host name"), (IPS, "address"), (PATHS, "absolute path"), (EMAILS, "email address"),
                               (ACCOUNTS, "account name"), (CODE_NAMES, "repository code name")] + PRIVATE:
-                for m in rx.finditer(text):
+                chk_t = PUBLIC_STACK_URLS.sub("", text) if rx is ACCOUNTS else text
+                for m in rx.finditer(chk_t):
                     if b.kind == "figure" and label in ("absolute path",):
                         continue
                     c11.fail(where(b), f"{label}: '{m.group(0)}'", text)
