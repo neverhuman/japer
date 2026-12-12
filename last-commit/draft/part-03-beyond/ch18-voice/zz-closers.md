@@ -12,7 +12,7 @@ GAP-18 tracks the open end-to-end voice measurement gap: whole-device power mete
 
 ## Conclusion {#sec-18-conclusion}
 
-The opening showed a single barge-in splitting what the listener heard from what an agent remembers saying, and why a six-lane hash-chained record keeps both sides intact. <!-- R-VX-07 --> Building a real voice engineering cockpit means overlapping streaming recognition, endpointing, nested reflex-and-escalation reasoning with durable memory, and streaming synthesis inside strict median and tail latency budgets. <!-- spine --> Keep a deterministic contract seam ahead of gated tools until direct voice-to-reasoning paths expose inspectable pre-dispatch receipts, and ground efficiency claims in honest whole-device boundaries rather than isolated CPU registers. Pair concise read-back confirmation with typed contracts and join every turn to the deployed release digest so every spoken command remains auditable after the call ends. Yet an auditable voice cockpit cannot verify who shares the room or contain ambient host credentials on its own. Intent can now enter by voice. Part IV asks how to secure, own, and staff what has been built, beginning in Chapter 19. <!-- spine -->
+Say “staging” while the assistant is still reading back “production.” On the next turn, inspect the work order. It should preserve the correction, what you heard and which revision still needs approval. That is the conversation the next operator has to inherit. <!-- spine --> Chapter 19 asks who had the authority to approve that action. <!-- spine -->
 
 ## Additional Resources {#sec-18-resources}
 

@@ -14,7 +14,7 @@ The human defines what "better" means and owns every evaluator, hidden-split adm
 
 ## Conclusion {#sec-13-conclusion}
 
-You can now turn completed work into leakage-guarded eval suites, calibrate executable and model-based graders, report paired intervals honestly, and separate harness gains from model changes. Apply Lakens's equivalence discipline whenever an interval crosses zero: failing to reject zero difference is never statistical parity, and establishing equivalence or noninferiority demands a pre-registered margin tested via TOST [@lakens2017]. That same rigor governed the opening status ledger, where tagging selection-exposed rows beside zero-crossing intervals turned tempting headlines into honest HOLD calls [@dope-status; @dope-readme]. <!-- R-DP-07 R-DP-03 --> When tables stay behind a firewall, enforce split-before-fitting and state privacy limits candidly. Keep every software lesson on the cheapest rung of the tuning ladder that holds before touching weights. You now hold evals and teachable episodes. Chapter 14 asks when a lesson belongs inside specialized weights.
+When a failure becomes a training example, set aside a case its author has never seen. A worker that improves only on the case used to coach it has learned something narrower than the team needs. The fresh case helps you decide whether to change the harness, change the routing, or keep both. <!-- spine --> Chapter 14 prices the choice to specialize the model. <!-- spine -->
 
 ## Additional Resources {#sec-13-resources}
 

@@ -14,7 +14,7 @@ A person states the business outcome, settles every ambiguity, signs the four-ax
 
 ## Conclusion {#sec-7-conclusion}
 
-You can now turn an informal request into an executable contract that survives regeneration, complete with lead time, causal prediction-time inputs, utility and false-alert bounds, and temporal replay rules when forecasting is involved. Rather than trusting hidden tests blindly or sorting permissions into naive reads and reversible writes, you now evaluate every check across six verification dimensions and bound every runtime action by consequences, confidentiality, recoverability, and reconciliation. That signed contract outlives generated code, because every future rewrite faces the same clauses, independent checks, and credential fences. Before launching a run, screen every draft against Table 7-1 so vague words and stale clauses fail early instead of burning retries. Yet handing an entire multi-module contract directly to one worker still forces it to juggle cross-cutting seams and competing failures at once. You have a contract, independent checks, and a grant. Chapter 8 divides that contract into pieces a smaller model can pass cleanly.
+Imagine the warning arrives after the customer’s cutoff. The predictor correctly anticipated a miss, yet the customer had no time to act. Put that case in the contract before dividing up the work. It gives the planner a concrete reason to reject an otherwise tidy plan. <!-- spine --> Chapter 8 gives that plan its integration test. <!-- spine -->
 
 ## Additional Resources {#sec-7-resources}
 

@@ -12,9 +12,9 @@ GAP-14 tracks reviewer attention against comprehension debt and an unbuilt early
 
 ## Conclusion {#sec-21-conclusion}
 
-You now hold the complete control discipline for building and running an agentic software organization. You can price validated outcomes instead of raw diff volume while keeping unknown cells visibly unknown and savings claims off until paired cohorts finish. You can split operator and toolmaker seats beneath one accountable human, climb rungs under a signed pilot operating agreement, and inspect real telemetry at 30-, 60-, and 90-day checkpoints rather than chasing arbitrary dates. <!-- spine -->
+The next team opens an empty repository. Give it the customer’s deadline, a read-only queue and a replay that will fail if a second alert goes out. The implementation can change tomorrow. Someone can still tell whether the promise was kept.
 
-You can pair human responsibility with real stop authority, audit all twenty open gaps beside reproducible public pilots, and keep contracts, protected oracles, and receipts intact even as temporary glue gets deleted. <!-- spine --> Start on one bounded service, commit your contract before the first generated line lands, and close every operational loop on honest receipts. When that machinery holds, the team has improved its ability to produce useful software and built a way for each completed job to improve the next one. The book ends here. The Gap Ledger continues on the companion site.
+Nothing you built today is sacred. The future developer is the system designer. <!-- spine -->
 
 ## Additional Resources {#sec-21-resources}
 

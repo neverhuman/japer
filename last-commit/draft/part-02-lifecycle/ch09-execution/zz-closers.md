@@ -13,7 +13,7 @@ You set the hardware-style execution limits before launch, approve unrecoverable
 
 ## Conclusion {#sec-9-conclusion}
 
-You can now audit the harness around a single coding worker before stepping away from its terminal. Instead of mistaking an exit code of 0 on an untouched stub like our October 18 `opencode-ssh` incident for finished work, you pin the worker's world inside a context manifest. <!-- R-AD-09 --> You bound its action space and blast radius, wire deterministic hooks like fab controller interlocks, and judge every stop with an independent check. You also hold a crash-recovery state machine that reconciles unknown-outcome effects before retrying, an append-only execution trace that redacts sensitive payloads at write time, and the habit of turning recurring errors into harness upgrades you can later delete. One harnessed worker can now finish a bounded leaf and stop truthfully. Chapter 10 scales from that single worker to multi-agent fleet orchestration, cost-aware routing, and auditing what share of real tasks the cheapest capable tier finishes. <!-- spine --> <!-- index: Conclusion -->
+Leave the worker with one uncomfortable question. If the notification call times out, how will its successor know whether the customer was already alerted? Store the original key and consult the sink. An honest pending order is worth more than a second alert. <!-- spine --> Chapter 10 asks what happens when several workers share that sink. <!-- spine -->
 
 ## Additional Resources {#sec-9-resources}
 

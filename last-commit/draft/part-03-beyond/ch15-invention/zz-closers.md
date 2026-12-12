@@ -12,7 +12,7 @@ Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an
 
 ## Conclusion {#sec-15-conclusion}
 
-You can now screen a software or engineering problem against four structural tests before spending compute, keeping judgment-heavy work with people whenever an oracle is missing. When a problem fits, you can wire a four-part invention loop around a container-locked evaluator, a declared budget, an equal-budget random baseline, and a permanent archive preserving losers beside winners. You also separate computational screen scores from written reports and real-world tests so lower tiers carry only their earned weight. Like the opening pipeline that held at 0 of 4 qualifying entries rather than relaxing a hard gate, honest search refuses to bend its ruler for a flattering chart. <!-- R-OT-02 --> Demand the locked scorer, total spend, random control, and discard pile before crediting any automated discovery claim. Applying those four checks gets sharp once real campaigns produce nulls, holds, and mixed screens. You have a loop and its evaluator. Chapter 16 audits real discovery campaigns, including their dead ends. <!-- spine -->
+Give the search a morning decision worth making. A candidate that beats the existing policy on held-out work earns a review. A loss should leave the baseline in place and a record of what was tried. Both outcomes tell the next team where to spend its budget. <!-- spine --> Chapter 16 opens the campaign record and examines what lost. <!-- spine -->
 
 ## Additional Resources {#sec-15-resources}
 

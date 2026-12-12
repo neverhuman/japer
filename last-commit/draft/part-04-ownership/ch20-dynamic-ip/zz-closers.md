@@ -12,7 +12,7 @@ Three open problems sit with this chapter. <!-- index: GAP-12; GAP-16; GAP-20; B
 
 ## Conclusion {#sec-20-conclusion}
 
-Suppose a competitor copied your product's external behavior and regenerated fresh code in seven days. <!-- illustrative --> What would still belong to your firm? You can now answer that question concretely. Inventory the five-layer asset stack already produced across Parts II and III, from contracts and protected oracles through provenance records. Pair every release digest with a per-component rights ledger and directed lineage graph that triggers stop-use and invalidates stale receipts the moment an upstream grant ends. Keep copyright, patents, trade secrets, contracts, licenses, and data rights separated into clean files for counsel. Test core capabilities against all five qualification gates, then run a second-team regeneration drill that surfaces hidden interfaces like `DeniedAction` before an outage or acquisition does. You know what the dynamic asset is and how to verify it survives change. Chapter 21 rearranges budgets, roles, supervision limits, and human commitment around that asset and closes the book. <!-- spine -->
+Hand the dossier to a team that did not build the system. Watch where they first need a grant, an undocumented interface or a judgment only the original author can supply. That first interruption tells the owner exactly what capability the organization still needs to preserve. <!-- spine --> Chapter 21 gives that team an empty repository and a first decision. <!-- spine -->
 
 ## Additional Resources {#sec-20-resources}
 

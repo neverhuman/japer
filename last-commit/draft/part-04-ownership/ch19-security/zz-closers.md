@@ -14,7 +14,7 @@ One named person answers for every accepted change, owns every authority grant a
 
 ## Conclusion {#sec-19-conclusion}
 
-You now hold the engineering controls required to govern autonomous workers without trusting untrusted text. Draw a one-page threat model so every external string meets a hard runtime gate. Stack four external containment rings outside the model weights, pin build provenance against explicit signers, and separate dedicated agent identity, expiring authority, and the accountable human into three linked records. Capture every run inside a verifiable, digest-backed accountability ledger so responders inspect signed facts instead of querying a suspect worker, then enforce the ten-line binary code on every live credential. That discipline unites both meanings of "commit," binding every code commit to a named human who answers for its reach and consequences. Each control costs rotation work, review time, or latency, and pricing those trade-offs turns unattributed output into a traceable organizational asset. You can say who answered for each change. Chapter 20 asks what the firm owns. <!-- spine -->
+Give the release owner a refused order and ask what they could do at the time. Could they see the target, understand the consequence and stop the action before it happened? A name in a log is a poor substitute for any one of those powers. <!-- spine --> Chapter 20 asks which of those powers another team can recover. <!-- spine -->
 
 ## Additional Resources {#sec-19-resources}
 

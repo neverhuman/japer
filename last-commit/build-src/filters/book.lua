@@ -322,7 +322,7 @@ local function CodeBlock(cb)
     local _, breaks = cb.text:gsub("\n", "")
     local reserve = breaks < 20 and ("\\Needspace{" .. (breaks + 3) .. "\\baselineskip}\n") or ""
     return pandoc.RawBlock("latex", reserve ..
-      "\\begin{Verbatim}[breaklines=true,breakanywhere=true,fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.8bp,rulecolor=\\color{gray2},framesep=0.8em]\n"
+      "\\begin{Verbatim}[breaklines=true,breakanywhere=true,breaksymbolleft={},breakanywheresymbolpre={},fontsize=\\small,xleftmargin=1.2em,frame=leftline,framerule=0.8bp,rulecolor=\\color{gray2},framesep=0.8em]\n"
       .. cb.text .. "\n\\end{Verbatim}")
   end
   return nil

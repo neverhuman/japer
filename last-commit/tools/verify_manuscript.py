@@ -1118,8 +1118,8 @@ class Verifier:
             c.fail("Open Problems", "Open Problems names no gap by ID")
         concl = " ".join(b.text for b in body("Conclusion") if b.kind == "para")
         cw = count_words(concl)
-        if not 120 <= cw <= 200:
-            c.fail("Conclusion", f"Conclusion is {cw} words, needs 120 to 200")
+        if not 30 <= cw <= 120:
+            c.fail("Conclusion", f"Conclusion is {cw} words, needs 30 to 120")
         handoff = self.ch.fields.get("Handoff", "")
         nxt = re.findall(r"Chapter (\d+)", handoff)
         tail = " ".join(sentences(concl)[-2:])

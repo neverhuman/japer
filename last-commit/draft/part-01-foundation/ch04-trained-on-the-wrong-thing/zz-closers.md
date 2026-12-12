@@ -12,7 +12,7 @@ Controlled live production evidence on whether these three remedies lift validat
 
 ## Conclusion {#sec-4-conclusion}
 
-You can now sort a failed agent task by its class before you reach for a stronger model or a longer prompt. Each class leaves a sign in the repository, has a countermeasure a harness can carry, and is likelier on tasks whose features you can name. The diagnosis traces two classes, and symptoms no class names, to five mismatches between what coding models learned from and what a repository needs, and maps each mismatch to the code, the platform, or the weights. Before you run the task, seal your forecast and mark the cells where available evidence gives you no reason to distinguish the tiers, so you can compare each prediction with the observed failure afterward. You have also read, without reply, the case that scale makes the remedies unnecessary. You have a diagnosis and three remedies. Chapter 5 turns them into principles and choices.
+Take one failure from the queue. Could the worker find the right module? Did its reward favor passing a local check over keeping the customer’s promise? Change the smallest condition that distinguishes those explanations and run the task again. The result earns the next intervention. <!-- spine --> Chapter 5 turns recurring failures into architectural requirements. <!-- spine -->
 
 ## Additional Resources {#sec-4-resources}
 

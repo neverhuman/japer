@@ -12,7 +12,7 @@ The weakest joints remain planning (GAP-01) and evidence quality (GAP-02). <!-- 
 
 ## Conclusion {#sec-2-conclusion}
 
-You can now take any failed piece of agent work, at whatever scale it ran, and walk it down six inspectable products, from the contract to what the system kept, until you hit the first one that is missing or wrong. Walked that way, the opening refactor failure points straight to Intent and Verification: the dropped nullable field was never locked into a contract or checked by an independent consumer oracle, so swapping models or rewriting prompts could never prevent it. Every stage leaves an artifact a person can inspect, every failure has a first upstream gap, and the fix belongs at that station. Contract W-17 now pins down what "once" means, and the Lab carries that definition through the rest of the book. You can locate a failure. Chapter 3 gives you the ruler: how to count what agents finish.
+When staging loses a field, put the contract, the plan and the check beside the change. If the promise is absent from the contract, another hour spent revising the worker’s prompt buys little. Fix the first place the promise disappeared. Then count what the repair cost. <!-- spine --> Chapter 3 gives that cost a denominator. <!-- spine -->
 
 ## Additional Resources {#sec-2-resources}
 

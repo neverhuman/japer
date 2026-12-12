@@ -15,7 +15,7 @@ You own fleet policy, freeze cohorts before dispatch, set spend and retry ceilin
 
 ## Conclusion {#sec-10-conclusion}
 
-You can now scale execution from one harnessed worker to a governed multi-agent fleet without letting coordination drag or noisy dashboards overtake your judgment. Put one controller over disjoint worktrees, enforce one writer per path, cap routine wakes with an attention governor, and test idle silence before trusting live quota. Run a routing ladder starting eligible leaves at the cheapest capable tier, escalating strictly on objective failure with structured handoffs, and declining unowned code to a person. When anyone quotes a headline completion rate, audit the denominator, judge, token gaps, and all four meanings of completed. Above all, freeze your cohort before dispatch and price every shift in cost per validated outcome. The fleet reports that it is done. Chapter 11 asks who says so. <!-- spine --> <!-- index: Conclusion -->
+Choose a parent order and follow its children through routing, retry and refusal. Bring the parent back to the person who judges delivery. If a cheap worker saves money on a leaf but leaves an expensive puzzle at integration, the controller should be able to show you both costs. <!-- spine --> Chapter 11 puts the judge itself to the test. <!-- spine -->
 
 ## Additional Resources {#sec-10-resources}
 

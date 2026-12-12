@@ -16,7 +16,7 @@ The reference forge documents a read-only GraphQL subset, returning a refusal po
 
 ## Conclusion {#sec-5-conclusion}
 
-On your opening change, mark the revision the judge checked, the first point at which it could have rejected the change, and what the worker could still do after a refusal. Now name the signer for a change that's expensive to undo. A team that can answer those questions can explain what it has delegated and where authority still rests. If the worker can still write the answer key, a green test tells you less than the workflow diagram suggests. If the protected test runs on an older revision, the evidence belongs to a different change. Assign both defects to an owner before buying a new tool. You can judge an architecture. Part II builds one, starting beneath the lifecycle with the codebase.
+On the opening change, find the revision the judge checked and the point where it could refuse the work. Now follow the refusal. If the worker can still release the change, you have found the first architectural repair to make. <!-- spine --> Chapter 6 starts with the repository the worker will inherit. <!-- spine -->
 
 ## Additional Resources {#sec-5-resources}
 

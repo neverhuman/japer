@@ -14,7 +14,7 @@ You own the verification frame: calibrating gates with seeded faults, auditing a
 
 ## Conclusion {#sec-11-conclusion}
 
-A green status light loses its ability to fool you once you separate doer from judge like an independent fab metrology station and evaluate every check across all six verification dimensions rather than secrecy alone. You now have a verification gate pairing visible immutable property tests and withheld holdouts with four-field receipts locked to an exact head commit. Behind those receipts sit a closed five-value merge witness under hard caps, a six-mode false-green catalog, and seeded-fault calibration confirming the gate still rejects real defects. Pre-diff risk tiers, logged human sampling, and a deliberate comprehension budget direct human attention where judgment still lacks an automated check. Even a clean witness verifies only one candidate commit before merge queues, progressive release, live observation, and rollback begin. A change has earned its merge witness. Chapter 12 carries it into production and back.
+Break a property the customer depends on and watch the judge. If the exact candidate still passes, keep it out of the queue and fix the check. Save the failing case alongside the receipt so the next reviewer can see what this judge is capable of catching. <!-- spine --> Chapter 12 follows the receipt through a merge and a release. <!-- spine -->
 
 ## Additional Resources {#sec-11-resources}
 

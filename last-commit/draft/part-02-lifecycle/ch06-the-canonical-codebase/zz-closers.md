@@ -12,7 +12,7 @@ GAP-09 asks whether existing production repositories are ready for coding agents
 
 ## Conclusion {#sec-6-conclusion}
 
-You can now inspect any unfamiliar repository, count the branches a worker must settle on entry, and shrink that friction with owner maps, routed proof lanes, and expiring exceptions. Before admitting another language, you can price it in tokens, CI minutes, and owner hours while keeping human attention separate from machine compute. You can distinguish a repository's static posture score from the merge witness a single change must pass. On brownfield trees, the first hour goes to observing, advising, mapping, and baselining while characterization tests fence undocumented behavior before an agent edits a line. Every remaining source of variety receives one explicit answer, standardize, wrap, or retain, paired with a stop signal. Your codebase now rejects structural drift fast, yet a spotless diff can pass every static check and still miss the customer's promise. Chapter 7 defines what right means for one request.
+Hand a fresh worker a failing case and a clean checkout. How does it find the owner, the file it may edit and the test that could tell it to stop? Follow the first wrong turn. That is a good place to spend your next hour on the repository. <!-- spine --> Chapter 7 asks how to turn the customer’s requirement into a check. <!-- spine -->
 
 ## Additional Resources {#sec-6-resources}
 

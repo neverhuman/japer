@@ -12,7 +12,7 @@ Work lacking an independent oracle on judgment-heavy tasks stays open under GAP-
 
 ## Conclusion {#sec-3-conclusion}
 
-Before adding another coding worker to a slow delivery line, inspect the orders already queued for human judgment. Pick one declared work class and window, divide validated parent outcomes by total human attention hours, and verify that your baseline used the same judge. Pair every completion figure with all five companions, mark missing release records as unknown alongside the log that would fill them, and keep Day-0 pilot check passes separate from 14-day production outcomes. <!-- spine --> Then ask which serial step still holds *h* high: if every worker waits behind the same manual review gate, faster code generation leaves real delivery flat while growing your queue. You can now count the whole job and isolate the bottleneck capping your rung. Chapter 4 diagnoses why capable models still fail inside real repositories even when your contract and checks look sound.
+Before adding a worker, follow a parent order all the way to the customer. Count the reviewer who untangled the merge and the operator who took the call. If the workers finish sooner and those two people spend longer, the team has found the next bottleneck. It has yet to establish a saving. <!-- spine --> Chapter 4 asks what kind of failure keeps sending work back to those people. <!-- spine -->
 
 ## Additional Resources {#sec-3-resources}
 

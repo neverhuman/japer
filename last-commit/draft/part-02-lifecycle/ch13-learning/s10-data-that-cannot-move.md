@@ -1,8 +1,10 @@
 ## Learning Across a Data Firewall {#sec-13-10}
 
+A team wants to learn from private failure traces. The owner needs to decide what an outside builder may see and where the final judgment will take place.
+
 ### The Firewall Problem {#sec-13-10-1}
 
-A team wants to learn from private failure traces. Start by splitting the real records. Keep one set inside the boundary, untouched by fitting and candidate selection.
+Start by splitting the real records. Keep one set inside the boundary, untouched by fitting and candidate selection.
 
 ### Compiling a Table into a Small Program {#sec-13-10-2}
 

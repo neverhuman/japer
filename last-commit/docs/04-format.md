@@ -64,7 +64,7 @@ The campaign card in Chapter 16 is a nine-row table, not a blockquote. Its templ
 
 After the last section, the closers are A-heads in this order: Where the Human Stays, Open Problems, Half-Life, Conclusion, Additional Resources. Together they take 350 words. Whom You'll Work With and the undercurrents section are numbered sections in the brief and come before the closers.
 
-Open Problems names gaps by ID, with one line each on what would close them. Half-Life has two labeled sentences: Durable and Perishable. The Conclusion says what the reader can now do and ends on the handoff. It is 120 to 200 words. Additional Resources lists 5 to 10 items, primary sources first, each with a one-line reason to read it.
+Open Problems names gaps by ID, with one line each on what would close them. Half-Life has two labeled sentences: Durable and Perishable. The Conclusion says what the reader can now do and ends on the handoff. Use 30 to 120 words for one consequential decision and the handoff. A chapter’s open evidence gates belong in Open Problems. Additional Resources lists 5 to 10 items, primary sources first, each with a one-line reason to read it.
 
 ## Figures
 

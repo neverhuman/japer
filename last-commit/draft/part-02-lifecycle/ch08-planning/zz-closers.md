@@ -12,7 +12,7 @@ GAP-01 asks when strongest-planner routing beats cheaper or single-agent baselin
 
 ## Conclusion {#sec-8-conclusion}
 
-You can now convert a signed contract into disjoint, check-bound work orders wired into an acyclic dependency graph with dedicated integration leaves. Keep your planner read-only so architecture never blurs into local patching, and apply strongest-planner routing conditionally based on fan-out, ambiguity, and receipt data rather than dogma. <!-- R-AD-06 --> Static plan lint stops cycles, path collisions, and missing base-failing checks in milliseconds. That reserves your eyes for semantic seams such as units, rounding rules, time zones, and exact output schemas. Our E-2 pilot showed why strict primary scoring must stay distinct from post-hoc forensics: an 18-of-24 `.py` JSON key-drop looked like weak small-model reasoning until trace inspection exposed a fixable harness seam. <!-- T-03 E-2 B-04 --> You also know when to leave indivisible, exploratory, or coupled work whole. You have a linted workplan. Chapter 9 hands one leaf to one worker and leaves it alone. <!-- spine -->
+Before dispatch, ask which leaf joins the pieces and what could make that leaf fail. A rounding rule missing from a shared interface will survive a beautiful dependency diagram. It is cheaper to settle that rule while the plan is still on the screen. <!-- spine --> Chapter 9 puts one worker inside the boundaries the plan established. <!-- spine -->
 
 ## Additional Resources {#sec-8-resources}
 

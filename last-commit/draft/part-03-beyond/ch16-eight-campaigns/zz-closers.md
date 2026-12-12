@@ -12,7 +12,7 @@ Two home problems stay open here. Evaluator gaming under stronger search (GAP-13
 
 ## Conclusion {#sec-16-conclusion}
 
-You can now run any claim of machine invention through seven gates before repeating its headline score, and capture the full run on one nine-field campaign card. <!-- spine --> Putting wins, losses, nulls, holds, and overrides into the same schema strips out selective reporting. The paired fluid-screen analogy kept an 8-of-8 sweep beside a 0-of-10 defeat, the 356-formula null preserved the baseline as a finished asset, the companion E-7 benchmark logged both a 12-of-12 first-artifact pass and an iterative overfitting loss, and the portfolio ledger held uncleared tracks off the shipping line. <!-- R-OT-04 R-OT-05 R-OT-06 R-DP-09 R-VX-11 E-7 --> Refusing to pool unrelated rows stops one average from erasing reality gaps or open clearances. Every search card so far depended on iterative feedback loops against a locked judge. Chapter 17 (*The First Artifact: From Problem to Committed Solution*) tests whether a model can commit a novel, accurate solution on its first artifact before any external repair loop runs. <!-- spine --> <!-- index: GAP-13; GAP-19; B-10; B-13; E-7 -->
+Ask the person presenting a win to show you the best alternative they could already deploy. In the cache exercise, ordinary LRU makes that a much harder conversation. Keep that comparison on the campaign card beside the favorable one. <!-- spine --> Chapter 17 asks what changes if the first candidate must stand on its own. <!-- spine -->
 
 ## Additional Resources {#sec-16-resources}
 

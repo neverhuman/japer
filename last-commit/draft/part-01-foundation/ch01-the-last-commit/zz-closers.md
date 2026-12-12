@@ -12,9 +12,7 @@ People stay anchored at both boundaries of software engineering. You decide what
 
 ## Conclusion {#sec-1-conclusion}
 
-Routine hand-typing is no longer the fastest path to right code. Engineering now turns on outcomes, authority bounds, and stored evidence. An agent pairs a model with the harness controlling what it reads, edits, and stops on, while institutional commitment still binds one named person rather than a diff. Cheap generation floods review with plausible patches, making accurate rejection, independent checks, and cleared evidence debt the binding constraint. <!-- spine -->
-
-Across product, security, legal, ML, and executive interfaces, dependable work rests on explicit artifacts and deployment gates. Those gates still hold when capability studies conflict, automation erodes rare-failure skill, and early-career paths narrow. You have a definition and its strongest objections. Chapter 2 draws the map the rest of the book uses, tracing the six stages, their codebase substrate, and the return paths that locate which stage broke before you touch a prompt or swap a model. <!-- spine -->
+When an engineer says the export is fixed, ask to see the file from the customer’s side of the handoff. Then ask who was allowed to change the code and who checked the arrival. Those questions give the green badge a meaning both people can defend. <!-- spine --> Chapter 2 follows that evidence back to the stage that first lost it. <!-- spine -->
 
 ## Additional Resources {#sec-1-resources}
 

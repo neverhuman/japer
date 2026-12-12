@@ -16,7 +16,7 @@ A named person owns release approval, deployment activation, and any inherently 
 
 ## Conclusion {#sec-12-conclusion}
 
-You can now diagnose where human-paced code platforms crack under agent volume and why naive queues backfire. In our 120-PR local E-10 replay, serial exact-head queueing worsened p95 wait from 15.6 to 23.6 minutes, while speculative `K = 4` batching dropped pre-gate wait to 0.01 minutes before the 4.0-minute gate run. <!-- E-10 --> You hold the controls required on any host: admission caps, exact-head queues separating eager refreshing from serial and speculative processing, distinct non-approving agent identities, and composite release digests fusing binary and configuration. Add fail-closed progressive holds, observation windows kept pending until attribution settles, and cold rollbacks any shift engineer can run. Before switching hosts, fill a pinned client-version compatibility matrix rather than trusting feature claims. The change is live and observed. Chapter 13 turns what happened into durable evals and lessons the system learns from.
+A merge may be clean while yesterday’s configuration is still live. Ask the release lead which artifact and configuration reached the customer, and what state a rollback would leave behind. Keep the observation open until someone can answer for that combination. <!-- spine --> Chapter 13 uses the outcome of that observation to build the next evaluation. <!-- spine -->
 
 ## Additional Resources {#sec-12-resources}
 

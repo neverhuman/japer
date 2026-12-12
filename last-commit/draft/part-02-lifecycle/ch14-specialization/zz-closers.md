@@ -13,7 +13,7 @@ People own the evaluators, data and training rights, promotion verdicts, and ret
 
 ## Conclusion {#sec-14-conclusion}
 
-You now hold a complete decision framework for coding-model specialization from pre-flight gates through bundle rollback and retirement. Exhaust context maps and harness fixes before touching weights. Treat the 30 to 100 billion range as an experimental bracket rather than a universal size floor, and qualify every candidate strictly on held-out receipts and unit economics. <!-- T-06 --> Curate tagged canonical snapshots alongside rights-cleared, receipt-joined trajectories sealed against unseen repository families and later timestamps. Climb from supervised baselines and adapters to reinforcement learning only behind read-only verifiable rewards. Promote full policy bundles through shadow and canary stages, monitor post-upgrade distribution drift like a calibrated fab recipe, and keep compensating shims ready to delete when stronger bases land. Until E-4 clears its amortized bar, Thesis T-06 stays open. <!-- T-06 E-4 --> Across Part II, your system learned to execute and improve work humans specified. Part III opens in Chapter 15, turning automated search loose on problems nobody has yet specified.
+Before buying a training run, price the same accepted work on the hosted route. Include the retries and the person who checks the result. If the internal candidate can clear the same bar at the volume you have, give it a bounded share of traffic and keep a route back. <!-- spine --> Chapter 15 turns to work for which the team does not yet know the best implementation. <!-- spine -->
 
 ## Additional Resources {#sec-14-resources}
 

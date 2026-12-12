@@ -12,7 +12,7 @@ People define the task families, guard the forbidden-feedback boundary, and judg
 
 ## Conclusion {#sec-17-conclusion}
 
-You can now dissect any first-artifact synthesis claim past headline speed. Keep autoregressive token-by-token inference separate from external feedback: the discipline locks candidate bytes under a cryptographic hash before any external test-and-repair round trip, excluding catalog lookup, hidden reranking, and compiler retries while permitting deterministic builds. Separate delivery, AST structural novelty, and held-out utility so catalog retrieval is never misread as useless and separate pilots never blur into one verdict. Apply the first-artifact test with its forbidden-feedback boundary, matched-tier controls, and declared budgets. Our December 11, 2026 pilot cleared twelve unseen families on first-artifact commitment while four turns of dev feedback overfit `E7-10`, yet matched-tier runs, human-expert baselines, and outside replays remain open. <!-- E-7 B-10 --> Even when weights compress search, faster generation shifts your tightest bottleneck upstream toward specifying intent. A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention. <!-- spine -->
+Freeze the candidate before opening the judge. One reviewer can now establish when those bytes were committed; another can decide whether they solve a fresh problem well enough to use. Keeping those decisions separate gives a first artifact a fair test. <!-- spine --> Chapter 18 follows a spoken request through an equally important commitment boundary. <!-- spine -->
 
 ## Additional Resources {#sec-17-resources}
 
