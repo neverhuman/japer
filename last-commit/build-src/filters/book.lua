@@ -374,7 +374,7 @@ local function CodeBlock(cb)
     local opts = lines > 32 and "[breakable]" or ""
     return pandoc.RawBlock("latex",
       "\\begin{lccodebox}" .. opts .. "\n"
-      .. "\\begin{Verbatim}[fontsize=\\footnotesize]\n"
+      .. "\\begin{Verbatim}[fontsize=\\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={}]\n"
       .. cb.text .. "\n\\end{Verbatim}\n\\end{lccodebox}")
   end
   return nil
@@ -402,7 +402,7 @@ local function Header(h)
     end
     if n then
       local short = title:match("^([^:]+):") or title
-      local ltx = pandoc.write(pandoc.Pandoc({ pandoc.Plain(h.content) }), "latex"):gsub("%s+$", "")
+      local ltx = pandoc.write(pandoc.Pandoc({ pandoc.Plain(h.content) }), "latex"):gsub("%s+$", ""):gsub("%-%-", "–")
       local pre = ""
       if not MAINMATTER then
         pre = "\\mainmatter\n"
