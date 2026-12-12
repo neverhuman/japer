@@ -12,6 +12,6 @@ Fast rejection pays off inside one run long before human review. Without early g
 
 ### Human-First and Agent-First: Where They Agree and Split {#sec-6-1-3}
 
-Clear names, small files, deterministic tests, and named owners serve humans and agents alike. Their habits split at memory. You skip a retired helper because you remember last year's migration. A fresh worker treats every live file as an active template. I hold a blunt view of hand-written code: "100% of human developers are bad, myself included." <!-- spine --> Given tight checks, coding agents already beat hand-typed drafts on code compression, memory paths, and boundary discipline. Build agent-first, and human engineers gain clarity without tribal memory.
+Clear names, small files, deterministic tests, and named owners serve humans and agents alike. Their habits split at memory. You skip a retired helper because you remember last year's migration. A fresh worker treats every live file as an active template. Try handing that worker a smaller implementation. Can it show that the same callers still get the same results? That test is worth more than my opinion of either version. <!-- spine --> Build agent-first, and human engineers gain clarity without tribal memory.
 
 [^ch06-ch4-mem]: Chapter 4 explains how tool-enforced repository rules persist across stateless sessions.

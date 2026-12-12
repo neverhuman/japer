@@ -14,7 +14,7 @@ A *plan lint*{.def} is a deterministic static validator run on a workplan before
 
 Clean wiring confirms graph structure, never sound business semantics. As Johnson warned, "Many of the facts which lint needs may be impossible to discover" [@johnson1978]. <!-- L-55c --> Two parallel leaves fail PL003 if both edit `retry-policy.toml`, yet clear lint cleanly when one writes milliseconds and the other reads seconds. <!-- R-AD-04 illustrative --> Table 8-1 maps static catches against adjacent human blind spots. <!-- R-AD-04 spine -->
 
-Table: Table 8-1. Selected static plan-lint checks versus adjacent blind spots needing human review.
+Table: Table 8-1. Companion plan-lint rules versus adjacent blind spots needing human review.
 
 | Rule ID | Static check catches | Human blind spot |
 |------------|------------------------|------------------------|
@@ -23,10 +23,14 @@ Table: Table 8-1. Selected static plan-lint checks versus adjacent blind spots n
 | `PL003` | Overlapping writes | Shared hidden table |
 | `PL004` | Protected paths | Unprotected config |
 | `PL005` | Disallowed binary | Weak allowed check |
+| `PL006` | Missing parent integration leaf or dependency | Integration checks the wrong behavior |
 | `PL007` | Missing quote | Misread intent |
 | `PL008` | Open blockers | Unasked question |
 | `PL009` | Missing `on_base=fail` | Trivial assertion |
-| `PL010`–`PL011` | Token, task, path caps | Awkward inner cut |
+| `PL010` | Missing budget or exceeded cap | Work fits the cap but splits badly |
+| `PL011` | Invalid tier or absent rationale | Poor routing despite a rationale |
+| `PL012` | Advisory on scope, budget or starting tier | Expensive work may justify the tier |
+| `PL013` | Advisory on multiple outcomes | Coupled outcomes may belong together |
 
 <!-- R-AD-04 spine -->
 

@@ -329,6 +329,12 @@ end
 -- Chapters keep their book number in print; part dividers and front-matter chapters are unnumbered.
 local MAINMATTER = false
 local function Header(h)
+  local section = h.identifier:match("^sec%-(%d[%d%-]*)$")
+  if section and h.level > 1 then
+    h.content:insert(1, pandoc.Space())
+    h.content:insert(1, pandoc.Str((section:gsub("%-", "."))))
+    return h
+  end
   if h.level ~= 1 then return nil end
   local part_num = h.identifier:match("^part%-(%d+)$")
   local n = h.identifier:match("^ch%-(%d+)$")

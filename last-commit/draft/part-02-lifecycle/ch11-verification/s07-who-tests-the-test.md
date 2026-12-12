@@ -12,18 +12,18 @@ Even isolated gates drift when upgrades silently disable assertions. A *seeded f
 
 At control-plane level, Admiralty exercises eight offline seeded-fault scenarios (`F1` through `F8`, Table 11-2) using a fake-agent binary over real Git worktrees, SQLite, and a fake clock [@admiralty-seeded-manifest; @admiralty-harness; @admiralty-seeded-benchmark-test; @admiralty-release-status]. <!-- R-AD-05 --> Those runs validate gate mechanics offline without standing in for production cohorts (Figure 11-5). <!-- spine R-AD-05 --> <!-- index: seeded fault; mutation testing; equivalent mutant -->
 
-Table: Table 11-2. Reference harness offline seeded-fault scenarios (F1 to F8) and target invariants, reviewed December 2026. <!-- R-AD-05 -->
+Table: Table 11-2. Reference harness offline seeded-fault scenarios (F1 to F8), reviewed December 2026. <!-- R-AD-05 -->
 
-| Scenario | Invariant | Fault rejected (offline) |
-| -------- | --------- | ------------------------ |
-| `F1` | `I4` | Failed check rejected |
-| `F2` | `I5` | Scope violation rejected |
-| `F3` | `I4` | Tree-mutating check rejected |
-| `F4` | `I1` | Two-writer conflict prevented |
-| `F5` | `I8` | Crash recovery burns zero attempts |
-| `F6` | `I11` | 30 simulated idle minutes, zero turns |
-| `F7` | `I10` | Overlapping runs serialized |
-| `F8` | `I9` | Provider pool backoff holds |
+| Scenario | Behavior checked offline |
+| -------- | ------------------------ |
+| `F1` | Failed check rejected |
+| `F2` | Scope violation rejected |
+| `F3` | Tree-mutating check rejected |
+| `F4` | Two-writer conflict prevented |
+| `F5` | Crash recovery burns zero attempts |
+| `F6` | 30 simulated idle minutes, zero turns |
+| `F7` | Overlapping runs serialized |
+| `F8` | Provider pool backoff holds |
 
 ![Figure 11-5. Isolated change verification across the protected-oracle boundary with an independent verifier above offline seeded-fault and mutation testing of the gate itself.](../figures/ch11/fig-11-5-seeded-fault-gate-test.svg){#fig-11-5 alt="Two-band diagram showing isolated change verification across the trust boundary on top and offline seeded-fault plus mutation testing of the gate logic beneath."}
 

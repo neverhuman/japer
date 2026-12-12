@@ -15,7 +15,7 @@ Table: Table 10-1. Four distinct events commonly labeled "completed" across a fl
 
 ### The Process Exited {#sec-10-7-1}
 
-A zero exit code confirms only that a worker stopped without crashing, as Chapter 9 showed when a helper exited 0 on an untouched stub. <!-- R-AD-09 --> Admiralty's README draws the floor plainly, noting that finishing a process or passing a check subset does not establish accepted work [@admiralty-readme]. <!-- R-AD-02 -->
+A zero exit code confirms only that a worker stopped without crashing, as Chapter 9 showed when the helper returned success even though the stub was unchanged. <!-- R-AD-09 --> Admiralty's README draws the floor plainly, noting that finishing a process or passing a check subset does not establish accepted work [@admiralty-readme]. <!-- R-AD-02 -->
 
 ### The Checks Passed {#sec-10-7-2}
 

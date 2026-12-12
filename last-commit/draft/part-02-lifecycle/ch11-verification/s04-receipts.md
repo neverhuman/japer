@@ -4,11 +4,11 @@ Evidence rungs enforce nothing until the gate verifies that the exact pinned che
 
 ### What a Receipt Binds: Check, Revision, Result, Identity {#sec-11-4-1}
 
-Building on Chapter 2, a verification *receipt*{.def} cryptographically binds four fields (Figure 11-3, right): check identity and digest, exact target commit SHA, execution verdict with log hash and executed case count, and pinned verifier key. <!-- spine --> Drop the commit SHA on a webhook-expiry parser and yesterday's green log silently attaches to a broken force-push. <!-- illustrative --> Below is a compact nine-line receipt template: <!-- illustrative --> <!-- index: receipts; provenance -->
+Building on Chapter 2, a verification *receipt*{.def} cryptographically binds four fields (Figure 11-3, right): check identity and digest, exact target commit SHA, execution verdict with log hash and executed case count, and pinned verifier key. <!-- spine --> Drop the commit SHA on the W-17 warning service and yesterday's green log silently attaches to a broken force-push. <!-- illustrative --> Below is a compact nine-line receipt template: <!-- illustrative --> <!-- index: receipts; provenance -->
 
 ```yaml
 receipt_version: 1
-check_id: protected-oracle-webhook-expiry
+check_id: protected-oracle-w17
 check_digest: sha256:<pinned-check-hash>
 revision: <target-head-commit-sha>
 executed_cases: 14

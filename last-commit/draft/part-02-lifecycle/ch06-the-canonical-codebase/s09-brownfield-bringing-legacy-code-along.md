@@ -2,6 +2,8 @@
 
 Legacy code holds business decisions nobody wrote down, and a worker must learn them before editing a line.[^ch06-brownfield]
 
+For the first 30 days, choose one service and record a failing customer case before touching its layout. By day 60, run the auditor beside the existing build and follow one finding from report to repaired behavior. Promote that rule to a merge gate by day 90 only if a seeded regression trips it and an ordinary change can clear it. If it sends engineers chasing harmless files, keep it advisory and repair the rule. These are review dates a team can try.
+
 ### Legacy Code Is Undocumented Intent {#sec-6-9-1}
 
 Here legacy code means undocumented intent, behavior your business relies on whose rationale lives outside checkable files. Michael Feathers offered a companion definition in 2005, calling legacy code "code without tests" [@feathers2005, xvi]. <!-- L-42 --> A human maintainer can sometimes ask a veteran colleague what a quirk means, while an executing agent reads only the code, maps, and tests on disk. <!-- index: legacy code; Feathers, Michael C. -->

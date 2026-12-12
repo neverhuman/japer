@@ -2,9 +2,9 @@
 
 > **Thesis.** I believe a million-fold peak in leverage is reachable on searchable, machine-checkable work. <!-- T-10 --> <!-- index: Thesis; T-10 -->
 >
-> **Evidence today.** The bound is arithmetic, rungs two to four have partial evidence, and rungs five and six are projections. <!-- T-10 -->
+> **Evidence today.** The ladder models how the bottleneck moves. We have no observed million-fold outcome. <!-- T-10 -->
 >
-> **Test.** Leverage measured per rung under the multiplier rule, alongside experiments E-1 and E-7 (whose scoped public pilots live in Appendix C while full live production and human-expert arms remain open). <!-- T-10 E-1 E-7 -->
+> **Test.** Freeze one search workload, budget, hardware and time window. Compare candidates passing the same independent evaluator per human hour against a human-directed search. Count setup, evaluation and review on both arms. Report deployed changes surviving the observation window separately. A million evaluated candidates can still produce zero validated changes. <!-- T-10 E-1 E-7 -->
 
 Read Figure 3-3 as a **capability map**, not a fleet measurement. <!-- spine --> Each zero marks a tenfold bottleneck ceiling in the model. It also names the object you still inspect: characters at craft, diffs at assistance, task results at delegation, plans and merges at parallelism, and checks at self-verification. <!-- spine --> The top two rungs remain projections: evaluators at self-improvement, and objectives and taste at invention. <!-- spine --> Empirical workload data belongs on separate charts, like the E-1 pilot in Figure 3-5.
 

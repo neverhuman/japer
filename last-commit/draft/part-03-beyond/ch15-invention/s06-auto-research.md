@@ -2,6 +2,22 @@
 
 Swap single-patch candidates for bounded experiments, and an invention loop becomes automated research.
 
+Suppose a weekend traffic trace suggests that the cache is evicting hot entries too soon. Give the overnight search one decision to prepare for the morning reviewer. This illustrative work order fits beside the code under test.
+
+```yaml
+target: cache_eviction_policy
+objective: fewer_backend_reads
+constraints: [same_memory_cap, preserve_responses]
+compare: [current_policy, equal_budget_random_search]
+budget: {candidates_per_search: 64}
+selection: development_trace
+final_judge: sealed_replay_on_later_trace
+on_win: open_review_with_costs_and_witness
+on_loss: archive_card_and_keep_current_policy
+```
+
+At 08:00 the reviewer should be able to see a loss as easily as a win. If the later trace is opened to tune a candidate, retire it as a final judge and obtain fresh held-out traffic before making the claim.
+
 ### From Invention Loops to Research Loops {#sec-15-6-1}
 
 *Auto research*{.def} is an invention loop whose unit of generation, evaluation, selection, and archive logging is a bounded experiment. <!-- spine --> Real systems depend on coupled changes across components. Pairing an optimizer schedule with gradient clipping, or adjusting linked garbage-collector flags together, behaves differently from turning one knob alone. Each trial logs a hypothesis, code diff, trace, keep-or-reset verdict, and output metric. Chapter 13 covers the eval packs and trace logs sustaining that archive. Calling the loop research grants zero exemption from fixed budgets or random controls.

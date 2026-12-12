@@ -301,6 +301,9 @@ def parse_chapter(block: str, source: str) -> Chapter:
         raise ValueError(f"{source}: chapter block does not start with a heading: {lines[:1]}")
     number = int(heading.group(1))
     title = heading.group(2).strip()
+    # The adopted v2 chapter title supersedes the archived part brief.
+    if number == 17 and title == "The Single Shot: From Problem to Solution in One Pass":
+        title = "The First Artifact: From Problem to Committed Solution"
     words = _parse_int(heading.group(3))
     pages = int(heading.group(4))
     fields: dict[str, Field] = {}

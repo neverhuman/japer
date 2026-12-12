@@ -2,6 +2,16 @@
 
 Inside the sandbox, approvals, deterministic hooks, and isolated subagents decide which parsed tool calls execute, pause for a signer, or trip an immediate halt.
 
+Give each hook an event, a decision and a receipt. This specimen defines the controller’s behavior for one worker.
+
+| Event | Controller decision | Receipt or next state |
+| --- | --- | --- |
+| Worker opens a file for writing | Confine the open operation itself to its granted directory. Refuse a link that leads outside. | Record the work order and refusal before the worker continues. |
+| Notification call times out | Mark the effect unknown. Query the sink by the original idempotency key before deciding whether to retry. | Record the sink result or leave the order pending. |
+| Worker exits successfully | Run the independent check on its exact revision. An unchanged stub still fails. | Attach the verifier’s receipt before accepting the order. |
+
+In the W-17 companion, run `make witness`. Inspect the revision in the receipt. A supervisor that records only the worker’s exit status cannot answer the same question.
+
 ### Approval That Means Something {#sec-9-7-1}
 
 Repetitive approval dialogs train engineers to click past real hazards. Approvals stay meaningful when a distinct signer can refuse, the worker cannot mint its own grant or switch identities, and each request states one bounded action, target, and rationale. <!-- spine --> <!-- index: permissions; approval; authority grant -->

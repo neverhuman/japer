@@ -2,6 +2,19 @@
 
 Evaluating a replacement forge begins with pinned client compatibility and real switching economics, never feature checklists.
 
+Start with a shadow queue. It reads proposed changes and computes decisions alongside the existing forge. Its first useful finding is a disagreement: which tree did each system actually test?
+
+| Decision | Existing Git workflow | Additional control to trial |
+| --- | --- | --- |
+| Identify a change | Branch, commit and pull request | Work order bound to the candidate commit |
+| Admit it | Required checks and reviews | Receipt for the candidate on the proposed base |
+| Combine it | Existing merge queue | Speculative batch with exact combined revision |
+| Assign authority | Repository roles and branch rules | Worker proposes; distinct principal authorizes |
+| Promote it | Release or deployment approval | Witness binds artifact and configuration |
+| Recover | Revert and redeploy | Rehearsed rollback plus a persistent-state check |
+
+Replay an ordinary merge, a stale-base change and a failed batch. Give the new queue authority over one low-risk branch only when its decisions can be explained and the old route can take over. This comparison concerns the controls a team configures. It makes no throughput claim about either host.
+
 ### Parity as a Matrix: Surface by Client Version {#sec-12-12-1}
 
 A *compatibility matrix*{.def} crosses platform operations and error contracts against pinned client versions (`supported`, `partial`, `unsupported`, `unknown`, or intentionally different), keeping unsupported rows inside the denominator. Hyrum's Law warns that with enough users, "all observable behaviors of your system will be depended on by somebody" [@winters2020, ch. 1]. <!-- L-84 --> Because agents compose CLI, REST, and GraphQL calls from training habits, explicit `501` refusals with route hints beat silent divergence. <!-- spine --> Freeze 10 to 30 real operations per client version in Table 12-3, leaving cells empty until live parity tests run under E-5. <!-- illustrative E-5 --> <!-- index: compatibility matrix; Hyrum's Law; Winters, Titus; Wright, Hyrum -->

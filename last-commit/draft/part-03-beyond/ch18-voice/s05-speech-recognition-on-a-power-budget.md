@@ -20,7 +20,7 @@ Efficiency claims mislead when they shrink the metering box. <!-- index: power m
 
 ### Where the Power Goes: The Two Walls, Compute and Weight Fetch {#sec-18-5-3}
 
-Batched GPU transcription amortizes weight reads across queued clips, whereas single-stream live audio reloads weights on every frame. Following Williams, Waterman, and Patterson's Roofline intuition, live decoding hits two ceilings: compute throughput and weight-fetch bandwidth [@williams2009]. Figure 18-4 shows why cutting only one wall stalls gains when both bind. <!-- index: two walls -->
+Figure 18-4 shows why reducing arithmetic alone may leave response time unchanged. A live stream still pays to fetch the weights. Measure the delay the speaker experiences on the target device. <!-- spine -->
 
 ![Figure 18-4. Illustrative two-wall balance plotting compute and memory-fetch ceilings beside normalized step times.](../figures/ch18/fig-18-4-two-walls-balance.svg){#fig-18-4 alt="Two side-by-side panels illustrating compute and weight-fetch ceilings. The left panel plots conceptual arithmetic intensity horizontally against attainable step rate vertically, where a sloped dashed weight-fetch bandwidth ceiling meets a flat solid compute ceiling at a highlighted knee labeled balance point where both walls bind. The right panel shows four zero-based horizontal bar pairs comparing solid compute bars and hatched weight-fetch bars in normalized illustrative units: at the balanced baseline both equal 1.0, halving compute alone leaves weight fetch at 1.0, halving weight fetch alone leaves compute at 1.0, and cutting both lowers both bars to 0.5."}
 
@@ -32,7 +32,7 @@ Quantization trims weight-fetch traffic and integer compute together, short chun
 
 ### A Result, with Its Boundaries {#sec-18-5-5}
 
-Treat hardware efficiency as a compact floor anchor rather than the main software story. On one pinned desktop core (160 ms chunks), JSR live mode ran at 2.2× the throughput of Zipformer INT8 (1 of 12 public CPU baselines) using 57% of its core-register energy, while live accuracy stayed inconclusive (+0.09 [-0.12, +0.30] pp) and the final pass spent more energy than the comparator [@jsr-readme] [@yao2024-zipformer]. <!-- R-VX-01 R-VX-02 R-VX-03 --> On laptop silicon, Figure 18-5 summarizes how speech-gated sleep cuts idle CPU energy while costing slightly more during nonstop speech [@jsr-v5-release]. <!-- R-VX-04 --> Whole-device metering remains open under E-6. <!-- E-6 -->
+The reported medians in Figure 18-5 change sign with speech duty cycle. An always-listening cockpit has to pay for waking as well as listening. Record p95 wake latency and missed interruptions alongside energy before choosing the gate [@isr-readme]. <!-- E-6 -->
 
 ![Figure 18-5. Project-reported median process CPU energy change across three speech duty cycles on one laptop chip, November 30, 2026, five pairs per condition.](../figures/ch18/fig-18-5-energy-duty-cycle.svg){#fig-18-5 alt="A diverging horizontal bar chart anchored at zero percent showing median process CPU energy change relative to always-on mode across three speech duty cycles. Silence extends left to minus 60.0 percent in solid teal. Sparse speech extends left to minus 31.9 percent in solid dark gray. Dense continuous speech extends right to plus 5.85 percent in a diagonally hatched white bar labeled costs more. A footer notes Apple M4 Max app process CPU energy, n equals 5 counterbalanced pairs per condition, descriptive medians without statistical significance or whole-device claims, and 23.4 ms p95 added wake latency."}
 

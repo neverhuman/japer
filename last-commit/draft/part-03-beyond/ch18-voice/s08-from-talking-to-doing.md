@@ -2,6 +2,8 @@
 
 Spoken requests compile into the exact same typed contract and cross the exact same independent gate as typed requests, because vocal urgency signals priority without granting permission.
 
+Imagine saying “prepare the rollback,” then interrupting with “only for staging.” Save the work order as a draft with its environment unresolved until the correction arrives. Read back the target and the proposed action together. An approval applies to that revision alone. The next session can recover the agreed target, who approved it and whether execution started. A transcript by itself cannot tell a fresh worker whether it should resume, reconcile, or wait.
+
 ### Two Speeds: Fast Talk, Slow Work {#sec-18-8-1}
 
 Interactive dialogue runs on a sub-second clock while real engineering jobs take seconds or minutes. Split those two speeds deliberately with nested reasoning loops. Let the fast front loop acknowledge intent, confirm arguments, recall session memory, answer cached lookups, and handle barge-in immediately. Escalate builds, deep root-cause traces, migrations, and queue scans to asynchronous background workers with tracked task handles so the microphone returns to silence cleanly.

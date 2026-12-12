@@ -63,15 +63,31 @@ Table: Table P-1. Suggested reading paths by goal and role.
 
 | Reading path | Chapters |
 | ------------------------------ | --------------------------- |
-| Whole argument (seven chapters) | 1, 2, 3, 4, 10, 11, and 20 |
+| Control loop and its four pillars | 1, 3, 6, 9, 11, 12, 15 and 16 |
 | Engineer starting Monday | 2, 3, 6, 7, 8, 9, and 11 |
 | Platform lead | 2, 5, 6, 10, 11, 12, and 19 |
 | Engineering leader | 1, 3, 4, 10, 20, and 21 |
 | ML or research engineer | 2, 4, 13, 14, 15, and 17 |
 
-Each chapter separates core teaching prose from labeled boxes, so reading straight through preserves the full argument. Order `W-17` spans all 21 chapters inside `The Lab (constructed).` boxes to build inspectable artifacts, while Engine Room boxes examine architectural patterns from my reference stack, Thesis boxes isolate author bets with their falsifying tests, and utility boxes cover questions, arithmetic, failure files, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+Each chapter separates core teaching prose from labeled boxes, so reading straight through preserves the full argument. Order `W-17` spans all 21 chapters through the Lab boxes to build inspectable artifacts, while Engine Room boxes examine architectural patterns from my reference stack, Thesis boxes isolate author bets with their falsifying tests, and utility boxes cover questions, arithmetic, failure files, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
 
-**Companion Repository and Errata.** The companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendix E), the pre-registered public pilot harnesses and results ledger (`experiments/`, summarized in Appendix C), blank counting sheets and templates from Appendices A and B, and the live Gap Ledger and errata log.
+These decisions run on different clocks. A turn ends when the worker receives its tool result. A task ends when an independent check judges the candidate. A merge must answer for the combined revision. Release judgment extends through observation. Only then can the learning loop use the outcome to change a rule, or the innovation loop try a better way to meet the same deadline. Follow the evidence around those loops whenever the stages on the page look too orderly.
+
+**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/d644fab). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
+
+```sh
+mkdir book-companion && cd book-companion
+curl -fsSL -o book.tgz \
+  https://api.github.com/repositories/1252795807/tarball/d644fab
+tar -xzf book.tgz --strip-components=1
+cd last-commit/companion/w17-lab
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install pytest pyyaml
+make lint-plan witness drill
+```
+
+Start with the witness. Which revision passed? Which check judged it? Now open the drill and see what another team would need to rebuild it. To inspect the underlying studies, open `last-commit/experiments/RESULTS_SUMMARY.md` in that archive. Appendix B contains the blank templates. Appendix E follows the worked order.
 
 ## Eating Our Own Cooking: How This Manuscript Was Verified {#pref-p8}
 
@@ -81,7 +97,7 @@ Table: Table P-2. Verification summary for *The Last Commit*.
 
 | Control | How it operated on this manuscript |
 | ---------------------- | ------------------------------------------------------------ |
-| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, four appendices, and 101 figures |
+| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, five appendices, and 109 numbered figures |
 | Automated gates | Scripted checks for structure, budgets, bare percentages, citations, sanitization, and B&W-safe vector typography |
 | Human accountability | Author owns Chapters 1 and 21, every Thesis and My Advice box, primary-source sign-off, and print release |
 
@@ -91,7 +107,7 @@ This section is the single home for how claims, models, constructed examples, an
 
 **Six claim classes.** Every factual or analytical statement belongs to one of six classes: *Measured* claims carry a count, boundary, date, and named judge reproduced from primary data. *Project-reported* claims come from a project's own repository documentation and carry "the project reports" wording. *Reported* claims cite a third party whose method is unpublished. *Author thesis* claims appear inside `Thesis` boxes in first person alongside current evidence and the experiment that would overturn them, and never print as settled fact outside those boxes. *Projection* claims state explicit if-then assumptions. *Lab* statements belong exclusively to the constructed teaching case.
 
-**Teaching Lab (`[LAB]`) and Conceptual Models (`[MODEL]`).** Every `The Lab (constructed).` box walks order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
+**Teaching Lab (`[LAB]`) and Conceptual Models (`[MODEL]`).** The Lab follows order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
 
 **Open gates and legal boundary.** Where a live production cohort, multi-GPU training run, hardware power measurement, or third-party audit remains open, the chapter states that status in plain English and ties it to `GAP-01` through `GAP-20` (Appendix D) and its pre-registered protocol (Appendix C). Chapters 19 and 20 provide engineering governance tools rather than legal counsel, with the legal boundary stated once in Chapter 20, Section 20.6.
 
