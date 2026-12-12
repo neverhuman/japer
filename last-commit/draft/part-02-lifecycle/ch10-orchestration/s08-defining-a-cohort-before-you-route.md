@@ -1,20 +1,10 @@
 ## Defining a Cohort Before You Route {#sec-10-8}
 
-A completion count survives an audit only when you freeze the parent-order roster before the router dispatches the first worker.
+A completion count survives audit only when you freeze the parent-order roster before the router dispatches the first worker. Declare a *fixed cohort*{.def} before launch, pinning work class, UTC intake window, exclusions, routing policy, token cap, judge rule, and 14-day window (Appendix A). <!-- spine --> Admiralty's economics module freezes root orders and holds `savings_claim` false, noting "Even a comparable pair is not a causal experiment" [@admiralty-economics]. <!-- R-AD-12 --> Count each parent order once so splitting one task into ten leaves never inflates yield. <!-- spine --> <!-- index: fixed cohort; parent-order rule -->
 
-### Fix the Roster First {#sec-10-8-1}
+Log both your requested tier and the *served model*{.def} that answered, since hosted routers silently fall back during spikes or checkpoint swaps. Admiralty's release status states the evidentiary boundary directly: "Provider identity remains unknown unless independently observed" [@admiralty-release-status]. <!-- R-AD-22 --> Whenever logs record only requests, mark served identity `unknown`. <!-- index: served model; Provenance -->
 
-Declare a *fixed cohort*{.def} before launch. Pin your work class, UTC intake window, exclusions, routing policy, token cap, judge rule, and 14-day window (Appendix A). <!-- spine --> Admiralty's economics module freezes root orders and holds `savings_claim` false, noting "Even a comparable pair is not a causal experiment" [@admiralty-economics]. <!-- R-AD-12 --> Count each parent order once so splitting one task into ten leaves never inflates yield. <!-- spine --> <!-- index: fixed cohort; parent-order rule -->
-
-### Requested Model and Served Model {#sec-10-8-2}
-
-Log both your requested tier and the *served model*{.def} that answered, since hosted routers silently fall back during spikes or checkpoint swaps. Admiralty's release status draws the evidentiary boundary directly: "Provider identity remains unknown unless independently observed" [@admiralty-release-status]. <!-- R-AD-22 --> Whenever your logs capture only requests, mark served identity `unknown`. <!-- index: served model; Provenance -->
-
-### Declined, Escalated, Abandoned {#sec-10-8-3}
-
-Every order in the frozen roster must land in one explicit bucket so hard work never vanishes. Keep declined orders visible to expose intake filtering, and charge escalated orders to their first routed tier beside the failing check receipt. Hold abandoned or unjudged orders apart from failures. Leave shipped work `pending` until the 14-day window closes. <!-- spine -->
-
-### A Reporting Template {#sec-10-8-4}
+Every order in the frozen roster must land in one explicit bucket so hard work never vanishes. Keep declined orders visible to expose intake filtering, charge escalated orders to their first routed tier beside the failing receipt, hold abandoned or unjudged orders apart from failures, and leave shipped changes `pending` until the 14-day window closes. <!-- spine -->
 
 Figure 10-4 traces an illustrative 30-order cohort reconciled cleanly with Appendix A. <!-- illustrative --> In that shift, 38 routine bugfix orders arrive, 8 fall outside scope, and 30 enter the frozen roster before dispatch. <!-- illustrative --> Inside the roster, 3 are declined, 24 survive 14 days as validated outcomes, 2 revert or rework, 1 stays `pending`, and 0 remain unjudged, summing to 30 exact (Table 10-2). <!-- illustrative --> Print all five companions beside your count: coverage (30 of 38), declined orders (3), excluded risks (auth, billing), labor (14.5 hours), and later failures (2). <!-- illustrative --> <!-- index: Figure 10-4; Table 10-2; five companions -->
 

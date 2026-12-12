@@ -1,11 +1,5 @@
-## Whom You'll Work With {#sec-6-12}
+## Organizational Seams Around the Substrate {#sec-6-12}
 
-Standardizing a codebase reshapes daily handoffs with teams setting standards upstream and every worker or reviewer operating downstream.
+Standardizing the codebase reshapes daily handoffs both upstream among platform stewards and downstream across every autonomous workflow consuming the tree. Upstream, language owners maintain reference profiles and toolchain upgrades, architects guard service seams, and security teams own dependency and secret-scanning policy. Once an agent fleet works across your organization, one team's eccentric library stops staying local and bills every downstream worker with extra context reads and failed verification loops.
 
-### Upstream: Language and Framework Owners, Architects, Security {#sec-6-12-1}
-
-Language owners steward profiles and upgrades, architects hold service seams, and security owns dependency policy. Across an agent fleet, one team's odd library stops staying local and taxes every touching worker with recurring retries.
-
-### Downstream: Every Planner, Worker, and Verifier That Reads the Repository {#sec-6-12-2}
-
-Planners slice orders along owner-map seams, workers run test-map lanes, and verifiers inspect receipts. One order crossing two owners splits approvals and check lanes, so clean ownership boundaries produce clean plans.
+Downstream, every automated stage inherits the quality of those maps. Planners slice multi-file work orders cleanly along `agent/owner-map.json` boundaries, execution workers invoke `agent/test-map.json` lanes without guessing commands, and verifiers bind change receipts directly to pinned paths. Whenever a single work order crosses two owners without an explicit seam, approvals and verification lanes split immediately, which is why clean ownership boundaries in the plant produce clean plans upstream.

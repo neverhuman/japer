@@ -1,12 +1,6 @@
 ## Observing One Agent {#sec-9-10}
 
-Observability starts at the single run. Execution specifies what the harness writes at exit, while Chapter 13 curates traces into eval suites. <!-- spine -->
-
-### The Trace as the Unit of Evidence {#sec-9-10-1}
-
-An *execution trace*{.def} is the append-only record of one run linking manifest digest, active grant, tool calls, hook refusals, observed provider identity, declared stop, and check verdict. Never confuse a trace with the worker's final summary. Written after compaction, a summary skips retried errors, refused hooks, and host telemetry needed during audits. <!-- index: execution trace; observability -->
-
-### What to Record and What to Redact {#sec-9-10-2}
+Observability starts at the single run. Execution specifies what the harness writes at exit, while Chapter 13 curates traces into eval suites. <!-- spine --> An *execution trace*{.def} is the append-only record of one run linking manifest digest, active grant, tool calls, hook refusals, observed provider identity, declared stop, and check verdict. Never confuse a trace with the worker's final summary. Written after compaction, a summary skips retried errors, refused hooks, and host telemetry needed during audits. <!-- index: execution trace; observability -->
 
 Keep four trace blocks inspectable while redacting sensitive payloads at write time (Figure 9-5). Separate requested from observed provider identity before traces leave the runner: Admiralty's release rules mandate that "Provider identity remains unknown unless independently observed," exposing stripped gateway headers honestly [@admiralty-release-status]. <!-- R-AD-22 --> Redact credentials, one-time grants (retaining revoked grant IDs), and raw untrusted bodies at write time into typed length-and-hash markers so secrets never replicate across log stores. <!-- index: provider identity; redaction; Figure 9-5 -->
 

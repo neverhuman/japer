@@ -4,19 +4,15 @@ Putting stronger reasoning ahead of cheaper execution is a conditional engineeri
 
 > **Thesis.** I believe the strongest model belongs in the plan. Small models belong in the patch. <!-- T-03 -->
 >
-> **Evidence today.** A routing rule, a plan linter, and a controlled 12-order E-2 pilot (60 sealed runs) where strict scoring exposed a small-worker filename-key bug and post-hoc normalization recovered a +25.0 pp frontier-planner lift, while frontier planning plus mid execution led single-agent mid by +8.3 pp (spanning zero). <!-- T-03 B-04 E-2 -->
+> **Evidence today.** Pre-registered strict E-2 pilot (12 multi-file orders, 60 sealed runs): `frontier+mid` passed `10/12`, `single-agent mid` passed `9/12`, `frontier+small` passed `4/12`, and `small+small` passed `2/12`. <!-- T-03 B-04 E-2 --> Separately, post-hoc `.py` filename-key normalization recovered `18/24` small-worker misses and exposed a `+25.0 pp` frontier-planner lift on both worker tiers (`frontier+small` `10/12`, `small+small` `7/12`), showing why trace inspection precedes model upgrades. <!-- T-03 B-04 E-2 -->
 >
 > **Test.** E-2, pitting planner tiers against worker tiers beside a single-agent baseline at matched spend on unseen production parent orders. <!-- T-03 E-2 B-04 -->
 
 <!-- index: Thesis -->
 
-### Plan with the Frontier, Build with the Small {#sec-8-1-1}
+Each *tier*{.def} spans a capability and cost band across frontier, mid, small, or specialist local models. <!-- spine --> Under Principle 3, strongest-planner routing pays off conditionally. <!-- spine --> Point a frontier tier at cross-repository invariants, ambiguous contracts, and high-fan-out seams so cheaper workers finish bounded leaves behind automated checks. <!-- spine --> Frederick Brooks argued that conceptual integrity governs system quality, urging that architecture stay coherent and separate from implementation [@brooks1975, ch. 4, 42, 44]. <!-- L-55a --> Yet when strict repository canon already locks module seams (Principle 9), or a change touches one local file, a cheaper planner or single worker beats paying frontier overhead. <!-- spine --> That is also the standout empirical lesson of my 60-run E-2 pilot detailed in Section 8.11: before blaming small-model reasoning on `4/12` strict passes, inspect the raw traces, because 18 of 24 small-worker misses came from a single dropped `.py` key suffix rather than broken logic. <!-- E-2 -->
 
-Each *tier*{.def} spans a capability and cost band across frontier, mid, small, or your own models. <!-- spine --> Under Principle 3, strongest-planner routing pays off conditionally. <!-- spine --> Point the frontier tier at cross-repository invariants, ambiguous contracts, and high-fan-out seams so smaller models can finish bounded leaves behind automated checks. <!-- spine --> Frederick Brooks argued that conceptual integrity governs system quality, urging that architecture stay coherent and separate from implementation [@brooks1975, ch. 4, 42, 44]. <!-- L-55a --> Yet when strict repository canon already pins module seams (Principle 9), or a change touches one local file, a cheaper planner or single focused worker beats paying frontier overhead. <!-- spine --> Let task complexity and receipt data decide the routing split. <!-- T-03 -->
-
-### Why a Plan Error Multiplies {#sec-8-1-2}
-
-Suppose you rename a REST pagination cursor across twelve endpoint handlers. <!-- illustrative --> One worker misreading its leaf fails one check and reruns locally. When the planner writes the wrong cursor field into the shared contract, all twelve workers faithfully ship that defect in parallel, multiplying tokens, CI runs, and triage hours before a replan fixes the root. <!-- illustrative --> Figure 8-2 contrasts flat local rework against shared plan fan-out. <!-- illustrative -->
+Plan errors hurt because they multiply across parallel leaves. Rename a REST pagination cursor across twelve endpoint handlers. <!-- illustrative --> One worker misreading its leaf fails one check and reruns locally. When the planner writes the wrong cursor field into the shared contract, all twelve workers ship that defect in parallel, multiplying tokens, CI runs, and triage hours before a replan fixes the root. <!-- illustrative --> Figure 8-2 contrasts flat local rework against shared plan fan-out. <!-- illustrative -->
 
 ![Figure 8-2. [MODEL] Rework in leaf-cycles for one worker error versus one shared plan error across four leaf counts.](../figures/ch08/fig-08-2-plan-error-fanout.svg){#fig-8-2 alt="Two-part diagram and grouped bar chart on a zero baseline comparing local worker error with shared plan error at leaf counts 1, 7, 20, and 70. Local worker error stays at 1 leaf-cycle while shared plan error scales to 1, 7, 20, and 70 leaf-cycles."}
 
@@ -31,6 +27,4 @@ Suppose you rename a REST pagination cursor across twelve endpoint handlers. <!-
 
 <!-- index: Run the Numbers -->
 
-### What the Thesis Predicts, and What Would Refute It {#sec-8-1-3}
-
-Thesis T-03 predicts that pairing a stronger planner with a cheaper worker matches or beats spend-matched alternatives on integrated parent orders when decomposition complexity is high. <!-- T-03 --> Two empirical outcomes would refute it on a given workload: strong leaf pass rates beside failing integrated parent orders, or a weaker planner or single-agent arm winning parent outcomes at equal spend. <!-- T-03 E-2 B-04 -->
+This thesis makes a falsifiable prediction: pairing a stronger planner with a cheaper worker matches or beats spend-matched alternatives on integrated parent orders when decomposition complexity is high. <!-- T-03 --> Two outcomes refute it on any given workload: strong leaf pass rates beside failing integrated parent orders, or a weaker planner or single-agent arm winning parent outcomes at equal spend. <!-- T-03 E-2 B-04 -->

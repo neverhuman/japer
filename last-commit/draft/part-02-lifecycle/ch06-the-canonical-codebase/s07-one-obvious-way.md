@@ -1,20 +1,12 @@
 ## One Obvious Way {#sec-6-7}
 
-Keeping a second pattern out of a repository is harder than naming the first, because every leftover duplicate acts as a live template a fresh worker can copy.
+Keeping a second pattern out of a repository is harder than writing the first. Every leftover duplicate acts as a live template a fresh worker will imitate on its next task. Anchor each recurring concern in one canonical module an agent can copy mechanically. Duplicates drift once a bug fix patches one copy and leaves its twin behind. Exercise care before merging look-alike helpers that encode distinct domain rules. On W-17, internal job completion and customer file arrival govern separate contractual promises, so explicit names stop cleanup workers from collapsing them into one helper.
 
-### Canonical Patterns and Duplicate Behavior {#sec-6-7-1}
+A canon improves through a closed **failure-to-rule loop** that turns last week's review comments into next week's static checks. When a reviewer catches a recurring defect (an unowned directory, a swallowed sink timeout, or a hand-edited generated client), do not stop at a pull-request comment. Add a minimal failing fixture, encode the rule under a permanent ID with an `agent_fix` and `rerun_command`, and snapshot existing occurrences into the baseline. Every later session hits the boundary inside its own turn loop while active releases keep shipping.
 
-Anchor each recurring concern in one canonical file a worker can imitate. Duplicates drift once a fix updates half of them while leaving older copies intact. Exercise restraint when look-alike helpers represent distinct domain facts. On W-17, job finish and customer file arrival carry different contractual meanings, so explicit names stop a worker from collapsing them into one routine.
+Two controls keep variety from creeping back. A *ratchet*{.def} lets a defect count drop freely and fails any diff pushing it up. A *dated exception*{.def} records an approved deviation's human owner, scope, reason, bounding check, and expiry. Always record current behavior before deduplicating legacy helpers, and reserve exception files for humans so cleanup workers cannot grant themselves waivers. Table 6-3 pairs each answer with its stop signal. <!-- index: ratchet; dated exception -->
 
-### A Catalog of the Failures Agents Produce Most {#sec-6-7-2}
-
-Pair recurring agent mistakes in a failure catalog with the check blocking each or the exception permitting it, flagging oversized files and stale interface docs. Turning last week's review comments into automated catalog checks ensures every later session hits the same boundary instead of repeating settled errors.
-
-### Entropy Control: Ratchets, Deduplication, Exceptions That Expire {#sec-6-7-3}
-
-A *ratchet*{.def} lets a tracked defect count fall freely and fails any patch pushing it up. A *dated exception*{.def} records an approved deviation's owner, scope, reason, bounding check, and expiry. Deduplicate only after recording current behavior, and reserve exceptions for humans so cleanup workers cannot collapse distinct domain logic unchecked. Table 6-2 pairs each response with its stop signal. <!-- index: ratchet; dated exception -->
-
-Table: Table 6-2. Three answers to a source of variety, and the signal that says the answer was wrong.
+Table: Table 6-3. Three answers to a source of variety, and the signal that says the answer was wrong.
 
 | Answer | When it fits | What the canon requires | Stop signal |
 |------------|--------------|------------------------|-------------|

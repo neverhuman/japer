@@ -1,43 +1,40 @@
 ## What a Canonical Standard Is {#sec-6-4}
 
-Prose guidelines state preference, while a canon enforces what your repository will merge. In this book, *canon*{.def} means a normative, versioned, tool-enforced standard for how code in a repository is shaped. <!-- spine --> <!-- index: canon -->
+Style guides express preference, while a canon enforces what your repository will merge. Here *canon*{.def} means a normative, versioned, tool-enforced standard for how code in a repository is shaped. <!-- spine --> <!-- index: canon --> Tim Peters put the ethic cleanly in the Zen of Python: "There should be one-- and preferably only one --obvious way to do it." [@peters2004] <!-- L-39 --> Because a stateless worker infers convention strictly from files on disk, a canon pins one default and blocks rival shapes from entering the tree. <!-- index: Peters, Tim -->
 
-### One Obvious Way {#sec-6-4-1}
+RFC 2119 formalizes requirement levels without dictating repository layout.[^ch06-bcp14] On `SHOULD`, it notes that "there may exist valid reasons in particular circumstances to ignore a particular item" after weighing tradeoffs [@bradner1997, sec. 3]. <!-- L-40 --> Agents lack authority for silent tradeoffs. Inside a canonical codebase, `MUST` rules block automatically and overriding a `SHOULD` requires a dated, human-signed exception. <!-- index: RFC 2119; RFC 8174 -->
 
-Tim Peters captured the ethic in the Zen of Python: "There should be one-- and preferably only one --obvious way to do it." [@peters2004] <!-- L-39 --> That maxim leaned on shared human taste. Because a stateless worker infers convention strictly from neighboring files on disk, a canon pins one default and blocks rival patterns from entering the tree. <!-- index: Peters, Tim -->
-
-### Must, Should, May {#sec-6-4-2}
-
-RFC 2119 formalizes requirement levels without prescribing repository standards.[^ch06-bcp14] On SHOULD, it notes "there may exist valid reasons in particular circumstances to ignore a particular item" after weighing tradeoffs [@bradner1997, sec. 3]. <!-- L-40 --> Workers lack authority for that weighing, so overriding SHOULD requires a dated, human-signed exception. <!-- index: RFC 2119; RFC 8174 -->
-
-### Every Rule Is a Linter, a Test, or a Hook {#sec-6-4-3}
-
-A rule no tool runs is advice. Enforce each check locally first, then backstop it in CI outside the worker's write path. Figure 6-2 draws the line between rungs a worker can edit or bypass and gates enforced against it.
+Any rule no tool runs stays advice. Run each check locally first, then backstop it in CI strictly outside the worker's write path. Figure 6-2 maps the five rungs where a rule can live, separating rungs a worker can edit from gates enforced independently against its diff.
 
 ![Figure 6-2. Five places a rule can live, from a sentence in a document to the merge decision, marked by whether a worker can skip or edit each.](../figures/ch06/fig-06-2-where-a-rule-lives.svg){#fig-6-2 alt="A ladder of five rungs from a sentence in a document through an editor or linter warning, a local hook or test, a required CI check outside the worker's write path, and the merge decision, separating rungs a worker can skip or edit from gates enforced against it."}
 
-### Stable Rule Identifiers and Versions {#sec-6-4-4}
+Stable rule identifiers (`HLT-001` through `HLT-048` in Jankurai) and explicit version pins keep enforcement auditable across upgrades [@jankurai-github]. <!-- R-JK-01 --> A *conformance level*{.def} (`HL0`–`HL5`) tracks structural adoption, kept separate from deployment autonomy. <!-- R-JK-04 --> <!-- index: conformance level --> Core rules apply to any stack, while a *reference profile*{.def} wires one concrete stack as a full example. <!-- index: reference profile --> Jankurai (`https://github.com/neverhuman/jankurai`) ships three distinct version lines [@jankurai-github]: <!-- R-JK-01 -->
 
-Permanent rule IDs tie findings and exceptions across upgrades, while a version file pins the standard revision your tree claims. Grouping retries by rule ID exposes recurring friction. A *conformance level*{.def} tracks structural adoption of a canon's rules, distinct from autonomy. <!-- R-JK-04 --> <!-- index: conformance level -->
+- **Standard `0.9.0`** specifies ten `HL3` artifacts, five rule families across 48 rule IDs, levels `HL0`–`HL5`, and a closed five-value merge enum (Figure 6-3) [@jankurai-standard]. <!-- R-JK-01 R-JK-08 -->
+- **Auditor `v1.7.6`** is the Rust CLI (`jankurai-installer.sh`, `jankurai audit . --json --md --repair-queue-jsonl`, `jankurai diff-audit --base-ref origin/main`) with a default pass floor of 85 and a `91/100` self-ratchet on revision `fb97e59` [@jankurai-github]. The May 6, 2026 scan of 30 public repos ran on earlier auditor `v0.8.8` [@jankurai-paper; @jankurai-github]. <!-- R-JK-09 -->
+- **`repo-score.json` Schema `1.9.0`** pins the `HL3` JSON report contract consumed by CI gates and witnesses [@jankurai-github].
 
-### Core Versus Profile {#sec-6-4-5}
-
-Core rules apply on any stack, while a *reference profile*{.def} binds one concrete stack as a full example. <!-- index: reference profile --> Figure 6-3 summarizes Jankurai 0.9.0 [@jankurai-standard], which treats its reference stack as a profile so other stacks conform with equivalent evidence.[^ch06-rjk08] <!-- R-JK-01 R-JK-08 --> Match its quadrants against Table 6-1. <!-- index: Jankurai -->
+Separating those three versions prevents an auditor upgrade from masquerading as a code regression. Table 6-2 lists eleven core rules from Jankurai `v1.7.6`'s 48-rule catalog (`43` stable, `5` experimental) covering markers, maps, layers, security, and CI parity.[^ch06-rjk08] [@jankurai-github] <!-- R-JK-01 R-JK-08 --> <!-- index: Jankurai -->
 
 ![Figure 6-3. Jankurai standard 0.9.0 (May 12, 2026, reviewed December 10, 2026): core artifacts, rule families, closed decisions, and conformance levels.](../figures/ch06/fig-06-3-canon-on-one-page.svg){#fig-6-3 alt="Dated four-panel exhibit for Jankurai standard 0.9.0, published May 12, 2026 and reviewed December 10, 2026, summarizing ten required HL3 artifacts, five rule families across 48 stable rule IDs, the five-value closed decision set, and conformance levels HL0 to HL5."}
 
 <!-- R-JK-01 R-JK-02 R-JK-03 R-JK-04 R-JK-05 R-JK-06 R-JK-07 R-JK-16 R-JK-17 -->
 
-Table: Table 6-1. An entropy inventory pairs each variety source with its decision, count, and canonical remedy.
+Table: Table 6-2. Eleven core rules from the 48-rule Jankurai v1.7.6 catalog (HLT-001 through HLT-048) [@jankurai-github].
 
-| Source | What a worker must resolve | What to count in the repository | The canon's answer |
-|------------|----------------------------|--------------------------------|-------------|
-| Languages | Which toolchain and tests apply | Languages in a build or CI lane | One profile, each extra priced |
-| Frameworks | Which library does this job | Libraries doing one job | One approved choice, checked |
-| Patterns | Which shape to copy | Patterns per concern | One canonical example |
-| Layouts | Where a new file goes | Paths with no owner | The owner map |
-| Names | Which word means which thing | Terms with two meanings | One checked glossary |
-| Duplicated behavior | Which copy is right | Functions computing one result | Record current behavior, then merge or rename |
+| Rule ID | Catches | Lane | Severity | Repair boundary |
+|---------|---------|------|----------|-----------------|
+| `HLT-001-DEAD-MARKER` | Placeholder stubs and markers | `fast` | `high` | Scoped cleanup keeping intent |
+| `HLT-002-GENERATED-MUTATION` | Edits inside a generated zone | `contract` | `high` | Edit source and regenerate |
+| `HLT-003-OWNERLESS-PATH` | Path with zero declared owners | `fast` | `high` | Human update to owner map |
+| `HLT-004-UNMAPPED-PROOF` | Path missing a verification lane | `fast` | `high` | Route smallest test command |
+| `HLT-006-DIRECT-DB-WRONG-LAYER` | DB access from wrong layer | `db` | `high` | Move behind storage boundary |
+| `HLT-007-HANDWRITTEN-CONTRACT` | Hand-edited API contract drift | `contract` | `high` | Regenerate contract bindings |
+| `HLT-008-FALSE-GREEN-RISK` | Non-discriminating test checks | `fast` | `high` | Add behavior-checking assert |
+| `HLT-010-SECRET-SPRAWL` | Secret tokens in tracked files | `security` | `critical` | Human rotation and review |
+| `HLT-011-PROMPT-INJECTION` | Untrusted text in policy paths | `security` | `high` | Human trust-boundary review |
+| `HLT-012-OVERBROAD-AGENCY` | Worker grant exceeding scope | `security` | `high` | Human approval and narrowing |
+| `HLT-048-CANONICAL-CI-GAP` | CI lacking `ops/ci/*.sh` parity | `audit` | `medium` | Extract scripts, pin SHAs |
 
 [^ch06-bcp14]: RFC 2119 [@bradner1997] and RFC 8174 [@leiba2017] form BCP 14, restricting normative key-word meanings to uppercase.
-[^ch06-rjk08]: Per its mission document [@jankurai-mission], equivalent evidence covers owner routes, proof receipts, generated-zone checks, security and UX evidence, repair queues, and merge witnesses.
+[^ch06-rjk08]: Per its mission document [@jankurai-mission], equivalent evidence covers owner routes, verification receipts, generated-zone checks, security and UX evidence, repair queues, and merge witnesses.

@@ -1,22 +1,12 @@
 ## Languages as Proof-Cost Compression {#sec-6-6}
 
-Judge a language by the wrong programs it rejects before any test runs and what it charges each worker. That burden is *proof cost*{.def}, the expense of producing repository-local receipts showing a change passes checks, which static tooling compresses ahead of execution.[^ch06-lang-title] <!-- index: proof cost -->
+Judge a programming language by the wrong programs its toolchain rejects before a single test executes and by what each extra runtime bills your fleet. That recurring expense is *proof cost*{.def}, the total compute and attention spent generating repository-local evidence receipts that a change satisfies its checks, which strong static tooling compresses ahead of runtime execution.[^ch06-lang-title] <!-- index: proof cost -->
 
-### What a Compiler Rejects Before a Test Runs {#sec-6-6-1}
+Compile-time checks replace tests you would otherwise author, maintain, and wait on inside every agent retry loop. On W-17, event timestamps are stored in UTC while customer contractual deadlines resolve in customer-local IANA time zones. <!-- spine --> Distinct static wrapper types that refuse bare comparison catch a time-zone mix-up during compilation before any fixture or container starts. Weakening a compiler's checks leaves greppable type casts or lint suppressions that CI gates can count and cap directly. Price that early rejection honestly against compilation latency and team familiarity using measured retry rates rather than habit.
 
-Compile-time checks replace tests you would otherwise author and wait on inside every loop. On W-17, event timestamps live in UTC while customer deadlines live in local zones. <!-- spine --> Distinct static types refusing bare comparison catch zone bugs before any fixture runs. Weakening compiler rules leaves greppable casts or suppressions that gates can count directly. Price early rejection against build latency and hiring reach with numbers rather than habit.
+Every additional language added to a repository bills across five recurring lines: toolchain and compiler upgrades, dedicated CI lanes, expanded third-party dependency surfaces, extra pre-edit context tokens spent loading conventions, and measured model competence on your held-out verification suite. For greenfield repositories, I start on a single triad: one core language for business invariants, one surface language matched to user interfaces, and one primary data store. Any language beyond that triad must pay for its upkeep under the exception rules in Section 6.10.
 
-### Counting Languages: Toolchain, CI Lane, Security Surface, Context, Model Competence {#sec-6-6-2}
-
-Each added language bills per order across five lines: toolchain upgrades, extra CI lanes, dependency surface, pre-edit context load, and measured model competence on your held-out suite.
-
-### A Reference Profile: One Core, One Surface, One Store {#sec-6-6-3}
-
-I start greenfield repositories on one triad: one core language for invariants, one surface language matched to users, and one primary store. Price any language beyond that triad before admitting it, alongside Section 6.10's exceptions.
-
-### The Stack Rubric: Judgment, Not Measurement {#sec-6-6-4}
-
-Stack rankings compress tradeoffs into chosen weights, making them judgment rather than physics. Jankurai's planning notes call its stack rankings "synthesis scores, not laboratory measurements" [@jankurai-rubric-legacy]. <!-- R-JK-10 --> Publish your criteria and put agent retry cost directly inside the weights.
+Treat published language rankings with healthy skepticism. Any stack rubric compresses engineering tradeoffs into chosen weights, making it documented judgment rather than laboratory physics. Jankurai's own planning documents explicitly label its stack rankings "synthesis scores, not laboratory measurements" [@jankurai-rubric-legacy]. <!-- R-JK-10 --> If you adopt a scoring rubric for stack admission, publish the weights openly and place measured agent retry cost directly inside the formula.
 
 > **Run the Numbers.** [MODEL] Price one second language over a fleet-month. <!-- illustrative -->
 >

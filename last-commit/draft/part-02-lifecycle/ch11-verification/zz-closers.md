@@ -1,6 +1,6 @@
 ## Where the Human Stays {#sec-11-human}
 
-You own the verification frame: calibrating gates with seeded faults, auditing all six check dimensions, setting risk tiers, logging human samples, and retiring unmeetable controls openly. <!-- spine -->
+You own the verification frame: calibrating gates with seeded faults, auditing all six verification questions, setting risk tiers, logging human samples, and retiring unmeetable controls openly. <!-- spine -->
 
 ## Open Problems {#sec-11-open}
 
@@ -10,11 +10,11 @@ You own the verification frame: calibrating gates with seeded faults, auditing a
 
 ## Half-Life {#sec-11-halflife}
 
-**Durable.** Six-question check evaluation, the evidence hierarchy, four-field receipts, doer-judge separation, and seeded-fault gate calibration. **Perishable.** Specific static scanners, score floors, and dual-model heuristics.
+**Durable.** The six verification questions, the evidence hierarchy, four-field receipts, doer-judge separation, and seeded-fault gate calibration. **Perishable.** Specific static scanners, score floors, and dual-model heuristics.
 
 ## Conclusion {#sec-11-conclusion}
 
-A green status light loses its ability to fool you once you separate doer from judge like an independent fab metrology station and evaluate every check across all six verification dimensions rather than secrecy alone. You now have a verification gate pairing visible immutable property tests and withheld holdouts with four-field receipts locked to an exact head commit. Behind those receipts sit a closed five-value merge witness under hard caps, a six-mode false-green catalog, and seeded-fault calibration confirming the gate still rejects real defects. Pre-diff risk tiers, logged human sampling, and a deliberate comprehension budget direct human attention where judgment still lacks an automated check. Even a clean witness verifies only one candidate commit before merge queues, progressive release, live observation, and rollback begin. A change has earned its merge witness. Chapter 12 carries it into production and back.
+A green status light stops fooling you once you separate doer from judge like an independent fab metrology station. Judge every check across all six verification questions rather than secrecy alone. You now have an independent sensor pairing visible immutable property tests and withheld holdouts with four-field receipts locked to an exact head commit. Behind those receipts sit a closed five-value merge witness under hard caps and a six-mode false-green catalog. Seeded-fault calibration (`F1`–`F8` mapped to invariants `I1` through `I11`) confirms the gate still rejects real defects. <!-- R-AD-05 --> Pre-diff risk tiers, an explicit Go / No-Go criterion for witness-only merging, logged human sampling, and a deliberate comprehension budget keep human judgment where automation ends. Even a clean witness verifies only one candidate commit before merge queues, progressive release, live observation, and rollback begin. A change has earned its merge witness. Chapter 12 carries it into production and back.
 
 ## Additional Resources {#sec-11-resources}
 
@@ -23,4 +23,4 @@ A green status light loses its ability to fool you once you separate doer from j
 - Bacchelli and Bird (2013) [@bacchelli2013]: empirical study of human code review outcomes. <!-- L-75 -->
 - Naur (1985) [@naur1985]: programming framed as living theory building. <!-- L-77 -->
 - METR Q4 2026 update [@metr2026-q4]: performance gap on tasks lacking clear empirical feedback. <!-- X-06 -->
-- Jankurai standard mission doc [@jankurai-mission]: posture-versus-witness rule and closed decision enum. <!-- R-JK-03 -->
+- Jankurai standard mission doc and Admiralty seeded fault suite [@jankurai-mission; @admiralty-github]: posture-versus-witness rule, closed decision enum, and invariants `I1`–`I11`. <!-- R-JK-03 R-AD-05 -->

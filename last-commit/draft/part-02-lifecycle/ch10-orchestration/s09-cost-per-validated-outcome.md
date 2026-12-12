@@ -1,18 +1,10 @@
 ## Cost per Validated Outcome {#sec-10-9}
 
-Token rate cards price one model call, whereas *cost per validated outcome*{.def} prices durable, shipped software.
-
-### Tokens, Quota, Time, and Attention {#sec-10-9-1}
-
-Measure every validated parent order across four meters: model tokens, gate compute, calendar time, and human attention. Cutting token spend alone backfires fast. A cheap tier that saves pennies while costing you an hour of debugging raises unit cost. In wafer fabs, a cheaper chemical bath that drops yield raises cost per good die immediately. Divide total shift spend and attention strictly by validated outcomes. <!-- index: cost per validated outcome; Economics -->
-
-### Unknown Is Not Zero {#sec-10-9-2}
+Token rate cards price one model call, whereas *cost per validated outcome*{.def} prices durable, shipped software. Measure every validated parent order across four meters: model tokens, gate compute, calendar time, and human attention. Cutting token spend alone backfires fast. A cheap tier that saves pennies while costing an hour of debugging raises unit cost. In wafer fabs, a cheaper chemical bath that drops yield raises cost per good die immediately. Divide total shift spend and attention strictly by validated outcomes. <!-- index: cost per validated outcome; Economics -->
 
 Whenever telemetry drops a meter, print `unknown` beside the missing source instead of zero. Both Admiralty's economics module and Jeryu's scorecard enforce this rule when denominators hit zero or sources vanish [@admiralty-economics; @jeryu-scorecard]. <!-- R-AD-12 R-JY-07 --> On October 18, 2026, Admiralty's yield board covered one host with partial overnight attribution, and only 8 of 1,126 ledger rows carried tokens [@admiralty-history-readme; @admiralty-usage-csv]. <!-- R-AD-18 R-AD-20 --> Empty fields never mean zero cost. <!-- index: unknown is not zero -->
 
-### What the Ladder Buys: More Lanes for the Same Quota {#sec-10-9-3}
-
-Start-cheap routing turns fixed quota into wider parallel capacity. Clearing routine leaves on lower tiers frees quota for extra lanes, provided checks and 14-day survival hold steady. <!-- spine --> Run the Numbers shows the lane math from Admiralty's proxy rates, while Station 10 tracks order W-17. <!-- R-AD-19 spine -->
+Start-cheap routing turns fixed quota into wider parallel capacity. Clearing routine leaves on lower tiers frees quota for extra lanes, provided verification quality and 14-day survival hold steady. <!-- spine --> Run the Numbers walks through the lane math using Admiralty's proxy rates, while Station 10 tracks order W-17. <!-- R-AD-19 spine -->
 
 > **Run the Numbers.** Admiralty's October 17, 2026 playbook lists published credit proxies per million output tokens: cheapest hosted tier at 12.5, mid tier at 250 (20x), and top tier at 1,250 (100x) [@admiralty-playbook]. <!-- R-AD-19 --> The playbook notes the provider publishes no exact Pro-quota ratios and treats these rates as a routing proxy [@admiralty-playbook]. <!-- R-AD-19 -->
 >

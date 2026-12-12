@@ -1,40 +1,22 @@
 ## Undercurrents and Their Impact on the Codebase {#sec-6-13}
 
-Every undercurrent acts directly on the canon's maps, exceptions, and auditors, because workers read those control files before writing code. Table 6-3 summarizes all six before we unpack the three that bite hardest at the substrate: Accountability, Security, and Entropy. <!-- index: undercurrents -->
+Every cross-cutting undercurrent acts directly on the repository's maps, exceptions, and static auditors because workers read those control files before modifying source code. Table 6-4 summarizes all six controls before unpacking the three undercurrents that bite hardest at the substrate: Accountability, Security, and Entropy. <!-- index: undercurrents -->
 
-Table: Table 6-3. How the six undercurrents act on the canonical codebase.
+Table: Table 6-4. How the six undercurrents act on the canonical codebase.
 
 | Undercurrent | Stage pressure | Enforced control |
 |--------------|----------------------------------------------|----------------------------------------------------------------|
 | Accountability | Ownerless paths stall unattended work | One human-backed owner per path and per exception |
 | Security | Workers can rewrite maps or generated files | Keep maps, exceptions, and secrets outside worker write paths |
 | Provenance | Auditor upgrades shift scores with zero diffs | Pin rule IDs, canon version, and auditor version per check |
-| Observability | Failed runs stall without actionable errors | Emit rule ID, revision, file location, and ordered fixes |
-| Economics | Extra languages and stale maps tax every run | Price proof lanes and subtract map upkeep from net gain |
+| Observability | Failed runs stall without actionable errors | Emit 12-field JSON finding with location, fix, and rerun command |
+| Economics | Extra languages and stale maps tax every run | Price verification lanes and subtract map upkeep from net gain |
 | Entropy | Parallel workers amplify accidental variety | Track an entropy inventory and ratchet counts downward |
 
-### Accountability: An Owner for Every Path {#sec-6-13-1}
+**Accountability** turns vague ownership into a hard gate. The owner map resolves ordinary source directories, while dated exceptions expose the harder operational seam. Every exception must name one accountable human owner even when the fenced legacy module itself stays unowned, as with W-17's legacy queue client, and that individual answers strictly for maintaining the characterization fence until expiry. Two co-owners on one directory collapse into zero ownership the night an automated change triggers a pager alert. <!-- index: Accountability -->
 
-The owner map settles normal paths, while dated exceptions expose the harder seam. Every exception names one accountable human owner even when its fenced legacy module stays ownerless, as with W-17's legacy queue client, and that person answers strictly for keeping the fence intact. Two owners on one path equals zero accountability when an alert fires at midnight. <!-- index: Accountability -->
+**Security** treats governance files as a first-class trust boundary. Workers may inspect generated zones without hand-editing them, and secrets remain unreadable across every session (`HLT-010-SECRET-SPRAWL`) [@jankurai-github]. Control maps require the same lock: give an agent write permission to `agent/owner-map.json` and it can reassign approval to a permissive lane, or let it modify `agent/test-map.json` and it can reroute its diff around slow integration checks. Keep owner maps, test maps, CI definitions, and dated exceptions strictly outside every worker's write grant. <!-- index: Security -->
 
-### Security: Generated Zones and Secrets Kept Out of an Agent's Reach {#sec-6-13-2}
+**Entropy** is the quantity this chapter measures and ratchets downward. Asking how much structural variety a worker had to settle before writing its first line turns taste debates into engineering metrics. <!-- spine --> Tracking an entropy inventory across languages, patterns, layouts, and duplicate helpers while pinning CI ratchets guarantees that structural debt falls freely on routine commits and rises only through a dated, human-signed exception. <!-- index: Entropy -->
 
-Workers may read generated zones without hand-editing them, while secrets stay unreadable across every session. Governance maps form a hard security boundary too. Grant a worker write access to the owner map and it can self-approve its own edits, or let it modify the test map and it can route changes around verification. Lock maps, CI configs, and exception files strictly outside every worker's write path. <!-- index: Security -->
-
-### Provenance: Versioned Rules and Exceptions That Carry a Date {#sec-6-13-3}
-
-Log rule IDs, canon versions, exception dates, and the auditor's version on every decision so tool upgrades cannot masquerade as code regressions. <!-- index: Provenance -->
-
-### Observability: Findings That Name a Location and a Fix {#sec-6-13-4}
-
-Record rule ID, repository revision, location, and ordered fixes on every blocked change so both the active worker and the engineer debugging later can reproduce the finding identically. <!-- index: Observability -->
-
-### Economics: The Cost of Proof for Each Change {#sec-6-13-5}
-
-Size each validation lane to risk via the test map and count net savings strictly after subtracting map maintenance and extra-language overhead. <!-- B-05 --> <!-- index: Economics -->
-
-### Entropy: This Chapter's Subject, Measured {#sec-6-13-6}
-
-"How much variety did the agent have to resolve first?" <!-- spine --> An entropy inventory quantifies that starting friction across languages, patterns, layouts, and duplicated logic, while CI ratchets pin the direction so counts fall freely on ordinary commits and rise only under a dated, human-signed exception. <!-- index: Entropy -->
-
-> **Try It.** Pick one directory you know well and draft two short files: an owner map and a test map. Count the paths with no owner, the paths no test covers, and the languages you would have to explain to a worker. Add one dated exception for the worst path, listing an owner, scope, reason, check, and expiry. <!-- index: Try It -->
+> **Try It.** Pick one directory you know well and draft two short JSON files modeled on Section 6.5: `agent/owner-map.json` and `agent/test-map.json`. Count the paths with zero owners, the paths with no mapped verification command, and the languages you would have to explain to a stateless worker. Add one dated exception for the messiest path, recording its human owner, scope, reason, characterization check, and expiry date. <!-- index: Try It -->

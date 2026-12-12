@@ -1,23 +1,13 @@
-## Key Engineering Considerations for Verification {#sec-11-2}
+## Five Checks Before Trusting a Green Build {#sec-11-2}
 
-Five questions turn a vague green status dot into an auditable gate decision across independence, strength, sensitivity, scope, and comprehension.
+Five diagnostic checks turn a vague green status dot into an auditable gate decision across independence, evidence strength, calibration, risk scope, and team comprehension.
 
-### Who or What Judges This Change, and Could the Doer Have Influenced It? {#sec-11-2-1}
+First, verify who or what judged the change and whether the executing worker could have influenced it. Following Chapter 7, an automated check loses authority the instant a worker can read withheld holdouts, edit assertions, or author the sole judge. <!-- spine --> On a TLS rotation patch, lock the expiry harness outside worker permissions. <!-- illustrative -->
 
-Check independence before trusting a pass. Following Chapter 7, an automated check loses authority the moment the worker can read holdouts, alter assertions, or author the sole judge. <!-- spine --> On a TLS rotation patch, lock the expiry harness outside worker permissions. <!-- illustrative -->
+Second, classify the exact evidence behind every green icon: a worker claim, an exit code, an editable visible test, an independent check, or live production behavior. Grade every check across Chapter 7's six verification questions rather than lumping worker claims beside immutable property suites and withheld holdouts.
 
-### What Kind of Evidence Is Each Check: A Claim, an Exit Code, a Visible Test, a Hidden Test, or Production Behavior? {#sec-11-2-2}
+Third, test whether the gate itself catches a deliberate seeded fault. Assume any uncalibrated gate passes defects silently until an injected bug trips it. Admiralty ships eight offline seeded-fault scenarios (`F1` through `F8`) to verify harness gate logic before live deployment. <!-- R-AD-05 -->
 
-Grade every check across Chapter 7's six verification questions rather than lumping worker claims beside immutable property tests and hidden holdouts under one green icon.
+Fourth, assign pre-diff review tiers before anyone opens a patch. Route changes by touched paths, four-axis authority, and check strength so routine formatting runs behind sealed witnesses while trust-store or key-loading changes require mandatory human pre-merge review. <!-- illustrative GAP-03 -->
 
-### Would the Gate Catch a Seeded Fault? {#sec-11-2-3}
-
-Assume an uncalibrated gate lets defects through silently until a deliberate fault trips it. Admiralty ships eight offline seeded-fault scenarios (`F1` through `F8`) to test gate logic before live deployment. <!-- R-AD-05 -->
-
-### Which Classes of Change Still Need a Person to Read Them? {#sec-11-2-4}
-
-Assign review tier from touched paths, four-axis authority, and oracle strength before opening the diff. Routine formatting runs behind sealed checks, while trust-store or key-loading changes demand pre-merge human eyes. <!-- illustrative GAP-03 -->
-
-### What Is Lost When Nobody Reads the Code? {#sec-11-2-5}
-
-Skipping diff reads saves time today while deferring comprehension cost until an outage hits an unfamiliar module. Price that exposure visibly whenever you widen unattended merge classes. <!-- GAP-14 -->
+Fifth, price what your team loses when nobody reads the diff. Skipping code reading saves hours today while accumulating comprehension debt that comes due the night an unfamiliar module fails in production. <!-- GAP-14 -->

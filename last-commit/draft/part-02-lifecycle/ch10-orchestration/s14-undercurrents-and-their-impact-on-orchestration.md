@@ -13,28 +13,10 @@ Table: Table 10-3. How the six standing undercurrents govern fleet orchestration
 | Economics | Cheap tokens hiding rework and triage | Cost per validated outcome, unknown real |
 | Entropy | Overlapping paths and retry thrash | One writer per path and static plan lint |
 
-### Accountability: One Owner for the Fleet {#sec-10-14-1}
+**Accountability** keeps concurrency from diluting ownership. When teams treat the controller as shared plumbing, nobody halts a noisy shift before weak diffs flood verification. Assign one Owner to hold routing policy, spend caps, cohort freezes, and the global stop switch so every escalation and decline traces cleanly to named authority. <!-- spine --> <!-- index: Accountability -->
 
-Concurrency dilutes ownership fast when teams treat the controller as shared plumbing. Assign one engineer to own routing policy, spend caps, cohort freezes, and the global stop switch. Every escalation and decline traces back to that authority. Without single ownership, nobody halts a noisy shift before weak diffs flood verification. <!-- spine --> <!-- index: Accountability -->
+**Observability** makes the immutable event ledger the fleet's memory across restarts and schema edits. As the `05:00Z` collector jump on October 18, 2026 showed, unversioned metric changes mimic fleet breakthroughs unless schema tags and dictionary warnings travel with every report [@admiralty-history-readme; @admiralty-metric-dictionary]. <!-- R-AD-07 R-AD-17 --> Keep raw traces queryable so any analyst can recompute your count independently. <!-- index: Observability -->
 
-### Security: Many Agents, Many Credentials {#sec-10-14-2}
-
-Parallel workers multiply active credentials across checkouts and providers. Issue narrow per-lane grants and enforce provider limits in runtime guards rather than prose (Part IV builds the threat model). <!-- spine --> <!-- index: Security -->
-
-### Provenance: Requested Model and Served Model {#sec-10-14-3}
-
-Routing logs preserve auditability only when they separate requested tiers from observed served models. Marking unobserved provider identity `unknown` blocks silent vendor fallback drift. <!-- R-AD-22 spine --> <!-- index: Provenance -->
-
-### Observability: The Ledger as the Fleet's Memory {#sec-10-14-4}
-
-An immutable ledger is your fleet's memory across restarts and schema edits. As the 05:00Z jump on October 18, 2026 showed, unversioned metric edits mimic fleet breakthroughs unless schema tags and dictionary warnings stay attached [@admiralty-history-readme; @admiralty-metric-dictionary]. <!-- R-AD-07 R-AD-17 --> Keep raw traces queryable so any analyst can recompute your count. <!-- index: Observability -->
-
-### Economics: Cost per Validated Outcome {#sec-10-14-5}
-
-Fleet economics turns on yield rather than token discounts. Combine model spend, gate compute, calendar time, and triage against 14-day validated outcomes, printing `unknown` wherever telemetry drops out [@admiralty-economics]. <!-- R-AD-12 spine --> I judge routing ladders by whether wider capacity holds alongside verification quality and survival. <!-- spine --> <!-- index: Economics -->
-
-### Entropy: Duplicate Work and Thrash {#sec-10-14-6}
-
-Unchecked concurrency amplifies codebase variety into duplicate helpers and retry loops. Static plan lint, disjoint file ownership, and retry caps keep variety low for smaller tiers. <!-- spine --> <!-- index: Entropy -->
+**Economics** turns on durable yield rather than token discounts. Combine model spend, gate compute, calendar time, and human triage against 14-day validated outcomes, printing `unknown` wherever telemetry drops out [@admiralty-economics]. <!-- R-AD-12 spine --> I judge routing ladders by whether wider lane capacity holds alongside verification quality and production survival. <!-- spine --> <!-- index: Economics -->
 
 > **Try It.** For one working week, log every delegated task before launch: parent order, first tier tried, any objective escalation, who judged the result, and whether the shipped change held in production 14 days later. <!-- spine --> Report all four "completed" counts side by side, mark missing token or survival cells `unknown`, and note which check caught your first silent defect. <!-- spine --> <!-- index: Try It -->

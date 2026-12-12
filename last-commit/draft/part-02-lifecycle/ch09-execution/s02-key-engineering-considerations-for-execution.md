@@ -1,23 +1,13 @@
-## Key Engineering Considerations for Execution {#sec-9-2}
+## Five Checks Before Stepping Away {#sec-9-2}
 
 Settle five checks before leaving a worker unattended, because post-hoc logs miss unpinned inputs and in-flight side effects. <!-- index: Execution; engineering considerations -->
 
-### Which World Will the Worker See: Which Checkout, Baseline, and Tests? {#sec-9-2-1}
+First, pin the exact world the worker sees: checkout path, baseline commit, and visible tests. Change any single input on disk and the worker faces a different problem than the one you approved (Section 9.4). <!-- index: checkout -->
 
-Pin checkout path, baseline commit, and visible tests upfront rather than trusting live disk state. Change any single piece and the worker faces a different task than the one reviewed (Section 9.4). <!-- index: checkout -->
+Second, bound what the worker can reach and name the worst damage possible inside that fence. An authority grant defines reach, while blast radius names the worst misfire if untrusted input hijacks a tool call (Sections 9.5 through 9.7). <!-- spine --> <!-- index: blast radius -->
 
-### What Can the Worker Reach, and What Is the Worst It Can Do There? {#sec-9-2-2}
+Third, separate how the worker stops from how you confirm it told the truth. Treat worker exit status and local test runs as inner-loop hints, never acceptance. Pair every declared stop with an independent check outside the worker's write path (Section 9.8). <!-- spine --> <!-- index: truthful stop -->
 
-An authority grant bounds reach, while blast radius names the worst misfire inside that fence (Sections 9.5 through 9.7). <!-- spine --> <!-- index: blast radius -->
+Fourth, define crash recovery before the first kill signal lands. Mid-run process deaths shift the job to revoking dead credentials and reconciling partial edits or unconfirmed external effects before any retry launches (Section 9.9). <!-- spine --> <!-- index: recovery; GAP-04 -->
 
-### How Does the Worker Know It Is Done, and How Do You Know It Told the Truth? {#sec-9-2-3}
-
-Treat a worker's stop claim and local tests as inner-loop hints, never acceptance. Pair both with an independent verdict outside the worker's write path (Section 9.8). <!-- spine --> <!-- index: truthful stop -->
-
-### What Happens if the Process Dies Halfway? {#sec-9-2-4}
-
-Mid-run kills shift the job to reconciling partial edits and unconfirmed external calls before any retry launches (Section 9.9). <!-- spine --> <!-- index: recovery; GAP-04 -->
-
-### What Will You Be Able to Reconstruct Afterward? {#sec-9-2-5}
-
-Define the output bundle upfront: every run should emit a context manifest, an execution trace, and a handoff note (Section 9.10).
+Fifth, specify the exact evidence bundle written at exit. Every unattended run must emit a context manifest, an append-only execution trace, and a compact handoff note (Section 9.10).

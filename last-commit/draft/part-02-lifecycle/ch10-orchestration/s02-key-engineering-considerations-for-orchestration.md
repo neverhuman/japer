@@ -1,23 +1,13 @@
-## Key Engineering Considerations for Orchestration {#sec-10-2}
+## Five Controls Before Adding a Second Lane {#sec-10-2}
 
-Before launching a second concurrent lane, settle five operational choices separating a governed fleet from noisy terminals.
+Before launching a second concurrent lane, lock five operational controls that separate a governed fleet from noisy terminals.
 
-### Who Is the One Owner of This Fleet? {#sec-10-2-1}
+First, name one accountable fleet owner who holds routing policy, spend caps, cohort freezes, and the global stop switch. Single ownership ensures intervention never stalls when concurrent lanes collide overnight. <!-- index: fleet owner; Accountability -->
 
-Name one engineer who holds routing policy, spend caps, and the global stop switch so response never stalls when lanes collide overnight. <!-- index: fleet owner; Accountability -->
+Second, freeze your parent-order cohort before dispatching the first worker. Pin the incoming roster, exclusions, and judge rules up front, because post-hoc log filters turn hard failures into quiet omissions. <!-- index: fixed cohort -->
 
-### Was the Cohort Fixed Before Routing Began? {#sec-10-2-2}
+Third, define objective failure as the sole trigger for tier escalation. Bind every promotion up the routing ladder to a recorded check failure (broken test, compiler error, or rejected witness), never to impatience or bypassing a gate. <!-- index: escalation; objective failure -->
 
-Freeze your parent-order roster, exclusions, and judge rules before dispatching the first worker because post-hoc log filters turn hard failures into hidden omissions. <!-- index: fixed cohort -->
+Fourth, enforce which of the four meanings of "completed" every status board prints. Separate clean exits, green local tests, lead judgments, and changes surviving production so raw activity never poses as shipped value. <!-- index: four meanings of completed -->
 
-### What Counts as an Objective Failure That Justifies a Stronger Tier? {#sec-10-2-3}
-
-Bind every tier escalation to a recorded check failure such as a broken test, compiler error, or rejected witness, never to impatience or dodging a gate. <!-- index: escalation; objective failure -->
-
-### Which of the Four Meanings of "Completed" Does Each Report Use? {#sec-10-2-4}
-
-Require every status board to distinguish clean exits, green unit tests, lead passes, and changes surviving production so raw activity never poses as shipped value. <!-- index: four meanings of completed -->
-
-### What Does a Validated Outcome Cost, and Which Parts of That Cost Are Unknown? {#sec-10-2-5}
-
-Price tokens, compute, calendar time, and human attention per validated parent order, printing `unknown` beside every missing meter rather than zero. <!-- index: cost per validated outcome -->
+Fifth, track cost per validated outcome across tokens, gate compute, calendar time, and human attention, printing `unknown` beside every missing meter rather than zero. <!-- index: cost per validated outcome -->
