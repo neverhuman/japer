@@ -130,3 +130,5 @@ The repository can now reject wrong code quickly. Chapter 7 says what right mean
 ## V4 decision
 
 Cost one repair queue and inspect its false positives.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-01, L-39, L-40, L-42, L-43, R-JK-30, T-01.

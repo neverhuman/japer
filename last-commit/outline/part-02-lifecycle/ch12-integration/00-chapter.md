@@ -128,3 +128,5 @@ The change is in production and observed. Chapter 13 turns what happened into so
 ## V4 decision
 
 Compare two queue decisions on one base revision.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-03, L-03, L-79, L-80, L-81, L-82, L-83, L-84, R-JY-30.

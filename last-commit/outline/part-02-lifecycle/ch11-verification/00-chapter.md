@@ -121,3 +121,5 @@ A change has earned a witness. Chapter 12 carries it to production and back.
 ## V4 decision
 
 Inject a fault the worker cannot certify away.
+
+Cross-check these additional sources against the claims in this chapter before approval. L-71, L-72, L-73, L-74, L-75, L-76, L-77, R-AD-01, R-AD-04, R-AD-22, R-JK-01, R-JK-02, X-01, X-06.

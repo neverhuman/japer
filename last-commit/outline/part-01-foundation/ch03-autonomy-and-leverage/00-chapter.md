@@ -124,3 +124,5 @@ You can count. Chapter 4 asks why capable models still fail inside real reposito
 ## V4 decision
 
 Choose the denominator before buying fleet capacity.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-02, GAP-03, GAP-14, GAP-17, L-03, L-15, L-16, L-17, L-18.

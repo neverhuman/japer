@@ -129,3 +129,5 @@ Intent can now enter by voice. Part IV asks how to secure, own and staff what ha
 ## V4 decision
 
 Interrupt a command before it acquires authority.
+
+Cross-check these additional sources against the claims in this chapter before approval. L-05, L-07.

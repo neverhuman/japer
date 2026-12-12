@@ -126,3 +126,5 @@ A search can live in a loop or in the weights. Chapter 18 turns to the scarcest 
 ## V4 decision
 
 Separate time to first artifact from utility.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-13, L-05, T-10.

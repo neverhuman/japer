@@ -127,3 +127,5 @@ The system improves on work it was given. Part III turns to work nobody specifie
 ## V4 decision
 
 Price qualification and drift against repeated workload.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-07, L-100, L-101, L-102, L-95, L-96, L-97, L-98, L-99, R-AD-18, X-16.

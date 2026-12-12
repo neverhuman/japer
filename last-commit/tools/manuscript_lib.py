@@ -181,7 +181,7 @@ def find_chapter_dir(number: int) -> Path:
 
 def pack_inputs(ch: "ChapterSpec") -> list[Path]:
     """Every file an evidence pack is generated from. A change to any of them makes the pack stale."""
-    files = [DOCS / "05-evidence-ledger.md", DOCS / "02-spine.md", DOCS / "07-experiments.md", DOCS / "10-decisions.md",
+    files = [ROOT / "experiments" / "RESULTS_SUMMARY.md", DOCS / "05-evidence-ledger.md", DOCS / "02-spine.md", DOCS / "07-experiments.md", DOCS / "10-decisions.md",
              EVIDENCE / "ledger-additions.md", EVIDENCE / "reverification.md", EVIDENCE / "cohort-tally.md"]
     files += sorted(ch.outline_dir.glob("*.md"))
     files += sorted(EVIDENCE.glob("references*.yaml"))

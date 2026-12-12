@@ -8,7 +8,7 @@ source: "tips/13-part-4-security-ownership-and-what-comes-next.md"
 status: split
 ---
 
-# Part IV. Security, Ownership, and What Comes Next
+# Part IV. Authority and Ownership
 
 Split verbatim from `tips/13-part-4-security-ownership-and-what-comes-next.md`. This file is the part contract. It does not add teaching.
 

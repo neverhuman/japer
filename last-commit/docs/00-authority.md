@@ -4,7 +4,11 @@
 
 Read this file before any other file in the repository. An agent that starts in `tips/` and follows whichever document calls itself final will write the wrong book.
 
-## The book
+## V4 author review
+
+The approved V4 revision supersedes archived part names and page targets. Follow [the review contract](20-v4.md) and the V4 decision in each chapter brief. Keep the 21 chapter numbers and stable section identifiers.
+
+## Original planning assumptions
 
 The frozen book is four parts, 21 chapters, 124,900 words of chapter text, 368 body pages, and about 400 pages bound. The chapter titles, order, section order, and word ceilings are the ones in `tips/04-master-outline.md` and the four part briefs `tips/10-part-1-foundation-and-building-blocks.md` through `tips/13-part-4-security-ownership-and-what-comes-next.md`.
 
@@ -79,7 +83,3 @@ Confirmed by editing this file or `docs/10-decisions.md`, not by an agent mid-dr
 ## How a change is allowed
 
 Renaming a chapter, moving a section, or raising a word ceiling starts in `outline/00-book-map.md` and the chapter file together. A section file does not outgrow its ceiling by quiet addition. `tools/check_outline.py` is the test that the tree still matches the spine.
-
-## V4 author review
-
-The approved V4 revision supersedes archived part names and page targets. Follow [the review contract](20-v4.md) and the V4 decision in each chapter brief. Keep the 21 chapter numbers and stable section identifiers.

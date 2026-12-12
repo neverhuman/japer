@@ -116,3 +116,5 @@ You can judge an architecture. Part II builds one, starting beneath the lifecycl
 ## V4 decision
 
 Locate the interlock that survives a disobedient worker.
+
+Cross-check these additional sources against the claims in this chapter before approval. D-17, L-31, L-32, L-33, L-34, L-35.

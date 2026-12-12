@@ -83,7 +83,7 @@ def cite_line(id_: str, row: str, refs: list[dict], privates) -> str:
         line += f" (no key in evidence/references*.yaml for {', '.join(missing)}; ask the lead before citing it)"
     return line
 
-ID_RE = re.compile(r"\b((?:R-[A-Z]{2}|GAP|LAB|[TEABCDSXMLG])-\d{1,2}[a-z]?|G-[A-Z]{2})\b")
+ID_RE = re.compile(r"\b((?:R-[A-Z]{2}|GAP|LAB|[TEABCDSXMLG])-\d{1,3}[a-z]?|G-[A-Z]{2})\b")
 RANGE_RE = re.compile(r"\b(R-[A-Z]{2}|[A-Z]+)-(\d{1,2}) to (?:R-[A-Z]{2}-|[A-Z]+-)?(\d{1,2})\b")
 
 
@@ -118,7 +118,7 @@ def rows_for(text: str, id_: str) -> list[str]:
 def block_for(text: str, heading_prefix: str) -> str:
     lines = text.splitlines()
     for i, line in enumerate(lines):
-        if line.startswith(heading_prefix):
+        if re.match(re.escape(heading_prefix) + r"(?![\w-])", line):
             j = i + 1
             while j < len(lines) and not lines[j].startswith(("## ", "### ")):
                 j += 1
@@ -142,6 +142,7 @@ def pack(n: int) -> str:
     ledger = (DOCS / "05-evidence-ledger.md").read_text()
     spine = (DOCS / "02-spine.md").read_text()
     exps = (DOCS / "07-experiments.md").read_text()
+    outcomes = (ROOT / "experiments" / "RESULTS_SUMMARY.md").read_text()
     decisions = (DOCS / "10-decisions.md").read_text()
     additions = (EVIDENCE / "ledger-additions.md").read_text() if (EVIDENCE / "ledger-additions.md").exists() else ""
     rever = reverification()
@@ -219,6 +220,10 @@ def pack(n: int) -> str:
             found = rows_for(ledger, i)
             if i.startswith("A-"):
                 found += rows_for(decisions, i)
+        if not found:
+            # V4 adds one-line source locators outside the original tables.
+            found = [line for line in additions.splitlines()
+                     if line.startswith((f"- {i} — ", f"{i}. "))]
         out.append(f"### {i}")
         out.append("")
         corr = block_for(rever_text, f"### {i}")
@@ -242,6 +247,9 @@ def pack(n: int) -> str:
         cite = cite_line(i, found[0], refs, privates) if found else ""
         if cite:
             out += ["", cite]
+        result = rows_for(outcomes, i)
+        if result:
+            out += ["", "Historical outcome and limitations from `experiments/RESULTS_SUMMARY.md`.", "", *result]
         if i.startswith("S-") and found:
             # A scene rests on the entries its row names; their re-read governs the scene's wording.
             cells = [c.strip() for c in found[0].strip().strip("|").split("|")]

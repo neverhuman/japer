@@ -124,3 +124,5 @@ You have a linted workplan. Chapter 9 gives one leaf to one worker and leaves it
 ## V4 decision
 
 Reject a plan with a missing prerequisite.
+
+Cross-check these additional sources against the claims in this chapter before approval. L-55a, L-55b, L-55c, L-55d.

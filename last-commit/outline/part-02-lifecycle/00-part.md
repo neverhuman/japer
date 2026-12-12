@@ -8,7 +8,7 @@ source: "tips/11-part-2-the-lifecycle-in-depth.md"
 status: split
 ---
 
-# Part II. The Agentic Engineering Lifecycle in Depth
+# Part II. Building the Software Factory
 
 Split verbatim from `tips/11-part-2-the-lifecycle-in-depth.md`. This file is the part contract. It does not add teaching.
 

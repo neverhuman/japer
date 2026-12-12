@@ -129,3 +129,5 @@ You know what the asset is. Chapter 21 organizes people around it and closes the
 ## V4 decision
 
 Keep the evidence from all three regeneration attempts.
+
+Cross-check these additional sources against the claims in this chapter before approval. X-21.

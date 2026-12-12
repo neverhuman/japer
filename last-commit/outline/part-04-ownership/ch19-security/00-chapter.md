@@ -122,3 +122,5 @@ You can say who answered for each change. Chapter 20 asks what the firm owns.
 ## V4 decision
 
 Trace an untrusted label to a permission boundary.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-07, L-12, R-AD-22, R-JY-15.

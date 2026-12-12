@@ -121,3 +121,5 @@ You have evals and teachable episodes. Chapter 14 asks whether the lesson belong
 ## V4 decision
 
 Distinguish a measured difference from equivalence.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-07, L-08, L-87, L-88, L-90, L-91.

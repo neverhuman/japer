@@ -8,7 +8,7 @@ source: "tips/12-part-3-beyond-the-lifecycle.md"
 status: split
 ---
 
-# Part III. Beyond the Lifecycle: Invention and Voice
+# Part III. Improving the Factory
 
 Split verbatim from `tips/12-part-3-beyond-the-lifecycle.md`. This file is the part contract. It does not add teaching.
 

@@ -384,3 +384,12 @@ def test_v4_early_warning_is_a_closing_case_only():
         box = next(iter(parse_blocks("> **The Lab (constructed).** W-17 warns at 05:20.")))
         verifier.lab_facts(box, "W-17 warns at 05:20.")
         assert bool(verifier.checks["L14"].items) == (n == 1)
+
+
+def test_pack_heading_boundaries():
+    from evidence_pack import block_for, expand
+    text = "## Chapter 10\nTen\n## Chapter 1\nOne\n### G-AD: Admiralty\nGroup"
+    assert block_for(text, "## Chapter 1") == "## Chapter 1\nOne"
+    assert block_for(text, "### G-AD").endswith("Group")
+    assert not block_for("### L-68a\nVariant", "### L-68")
+    assert expand("L-101 L-68b") == ["L-101", "L-68b"]

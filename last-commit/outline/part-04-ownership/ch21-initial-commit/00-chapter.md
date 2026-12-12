@@ -118,3 +118,5 @@ The book ends here. The Gap Ledger continues on the companion site.
 ## V4 decision
 
 Replay the early warning and inspect the delivery receipt.
+
+Cross-check these additional sources against the claims in this chapter before approval. B-02, B-03, B-13, B-14, E-10, GAP-05, GAP-07, GAP-09, R-AD-18, R-JY-03, T-10.

@@ -8,7 +8,7 @@ source: "tips/10-part-1-foundation-and-building-blocks.md"
 status: split
 ---
 
-# Part I. Foundation and Building Blocks
+# Part I. The Engineering Problem
 
 Split verbatim from `tips/10-part-1-foundation-and-building-blocks.md`. This file is the part contract. It does not add teaching.
 

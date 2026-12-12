@@ -413,6 +413,8 @@ local function Header(h)
     if n then
       local short = title:match("^([^:]+):") or title
       local ltx = pandoc.write(pandoc.Pandoc({ pandoc.Plain(h.content) }), "latex"):gsub("%s+$", "")
+      -- The contents font has no TeX dash ligature. Preserve numeric ranges.
+      ltx = ltx:gsub("(%d)%-%-(%d)", "%1–%2")
       local pre = ""
       if not MAINMATTER then
         pre = "\\mainmatter\n"

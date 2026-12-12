@@ -482,10 +482,10 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
     )
 
     parts = [
-        ("PART I  ·  FOUNDATION", "Two meanings of commit, the six-stage lifecycle, leverage accounting, and architecture."),
-        ("PART II  ·  THE LIFECYCLE", "Canonical habitats, signed contracts, workplans, harnesses, verification, merge queues, and tuning."),
-        ("PART III  ·  FRONTIER", "Software search loops, inspectable discovery campaigns, first-artifact synthesis, and voice control."),
-        ("PART IV  ·  OWNERSHIP", "External containment, accountable humans, Dynamic IP regeneration drills, and the initial commit."),
+        ("PART I  ·  THE ENGINEERING PROBLEM", "Two meanings of commit, the six-stage lifecycle, leverage accounting, and architecture."),
+        ("PART II  ·  BUILDING THE SOFTWARE FACTORY", "Canonical repositories, signed contracts, workplans, harnesses, verification, merge queues, and tuning."),
+        ("PART III  ·  IMPROVING THE FACTORY", "Software search loops, inspectable discovery campaigns, first-artifact synthesis, and voice control."),
+        ("PART IV  ·  AUTHORITY AND OWNERSHIP", "External containment, accountable humans, Dynamic IP regeneration drills, and the initial commit."),
     ]
     py = box_y + 42.0
     for ptitle, pdesc in parts:
@@ -517,7 +517,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
         svg_text(
             lx + 14.0,
             ly + 35.0,
-            "Ships with the runnable W-17 Six O'Clock Export Service reference lab (pure Python stdlib,",
+            "Run the W-17 export lab. Break the plan, replay the missed warning and inspect the receipt.",
             size=9.5,
             fill=cfg["body_fg"],
             family=FONT_SERIF,
@@ -527,7 +527,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
         svg_text(
             lx + 14.0,
             ly + 48.5,
-            "static plan linter, fault-attribution gate, and lineage taint drill) plus pre-registered pilot suites.",
+            "Then compare a cache win, a tie and a faulty evaluator against the same budget.",
             size=9.5,
             fill=cfg["body_fg"],
             family=FONT_SERIF,

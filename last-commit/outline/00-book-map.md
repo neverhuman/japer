@@ -1,8 +1,8 @@
 # Book map
 
-The 21-chapter spine. Paths below are the files a drafter opens. Titles and ceilings come from the part briefs and match `tips/04-master-outline.md`. Section files are linked from each chapter file, not listed again here.
+The 21-chapter spine. Paths below are the files a drafter opens. V4 retains the original word ceilings and directory names. Section files are linked from each chapter file, not listed again here.
 
-Body: 124,900 words, 368 pages. Front matter 10, appendices 14, back matter 10. Bound book about 402 pages. Section budgets are the teaching core only. Openings, the Lab, boxes, and closers make up the rest of each ceiling. Do not inflate section budgets to close that gap.
+The body ceiling is 124,900 words. Page columns retain the original planning estimates. The V4 target is 440–460 pages including reader matter and the index. Section budgets are the teaching core only. Openings, the Lab, boxes, and closers make up the rest of each ceiling. Do not inflate section budgets to close that gap.
 
 `docs/00-authority.md` says which file wins when two of these disagree.
 
@@ -10,10 +10,10 @@ Body: 124,900 words, 368 pages. Front matter 10, appendices 14, back matter 10. 
 
 | Part | Directory | Chapters | Words | Pages |
 |---|---|---|---:|---:|
-| I. Foundation and Building Blocks | [part-01-foundation](part-01-foundation/00-part.md) | 1–5 | 29,800 | 88 |
-| II. The Lifecycle in Depth | [part-02-lifecycle](part-02-lifecycle/00-part.md) | 6–14 | 57,700 | 170 |
-| III. Beyond the Lifecycle | [part-03-beyond](part-03-beyond/00-part.md) | 15–18 | 22,400 | 66 |
-| IV. Security, Ownership, and What Comes Next | [part-04-ownership](part-04-ownership/00-part.md) | 19–21 | 15,000 | 44 |
+| I. The Engineering Problem | [part-01-foundation](part-01-foundation/00-part.md) | 1–5 | 29,800 | 88 |
+| II. Building the Software Factory | [part-02-lifecycle](part-02-lifecycle/00-part.md) | 6–14 | 57,700 | 170 |
+| III. Improving the Factory | [part-03-beyond](part-03-beyond/00-part.md) | 15–18 | 22,400 | 66 |
+| IV. Authority and Ownership | [part-04-ownership](part-04-ownership/00-part.md) | 19–21 | 15,000 | 44 |
 
 ## Chapters
 
