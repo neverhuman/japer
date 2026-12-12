@@ -1,11 +1,5 @@
 ## Admission {#sec-12-4}
 
-Every bad submission rejected at entry saves scarce exact-head runners for diffs that can merge.
+Every invalid submission rejected at entry preserves scarce exact-head runners for diffs that can merge. *Admission control*{.def} enforces forge rules checking identity, contract link, rate, diff size, and path ownership before granting gate capacity. Cheap code generation sits directly upstream of serialized runners, so verify credentials, active work-order references, target metadata, and required merge witnesses in milliseconds before allocating build slots. Return structured refusal codes so well-behaved callers pause or repair cleanly instead of hammering the endpoint, and apply explicit backpressure whenever queue headroom tightens. <!-- index: admission control; backpressure -->
 
-### Deciding What May Enter {#sec-12-4-1}
-
-*Admission control*{.def} enforces forge rules checking identity, contract link, rate, diff size, and path ownership before granting gate capacity. Cheap generation sits right upstream of serialized runners, so check valid credentials, active work-order links, target metadata, and required merge witnesses in milliseconds. Return structured refusal codes so callers pause or fix cleanly instead of hammering the queue, and apply backpressure when queue headroom fills. <!-- index: admission control; backpressure -->
-
-### Rate, Size and Ownership {#sec-12-4-2}
-
-Three levers hold steady flow. Per-identity rate caps bound submissions per hour, stopping a stuck retry loop from pushing 30 times in 10 minutes on attempt four with an explicit retry delay. <!-- illustrative --> Diff-size ceilings send sprawling edits back to Planning (exempting declared generated zones), and path ownership refuses diffs touching unowned files. <!-- index: rate limit -->
+Three operational levers hold steady flow under bursty fleets. First, per-identity rate caps bound submissions per hour, stopping a stuck retry loop on attempt four with an explicit retry-after delay rather than letting it push 30 times in 10 minutes. <!-- illustrative --> Second, diff-size ceilings send sprawling multi-concern patches back to Planning while exempting declared generated zones. Third, path-ownership checks refuse diffs touching unowned modules or protected contract directories before a single runner boots. When an admission check refuses a diff early, the fleet spends milliseconds on JSON feedback instead of wasting an entire build cycle on a doomed container. <!-- index: rate limit -->

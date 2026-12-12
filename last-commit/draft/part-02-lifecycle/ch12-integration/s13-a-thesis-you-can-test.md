@@ -1,31 +1,36 @@
 ## A Thesis You Can Test {#sec-12-13}
 
-Chapter 4 named three remedies. Here we state the second, the code platform, as a falsifiable bet. <!-- spine --> <!-- index: T-05; Thesis -->
+Chapter 4 named three architectural remedies. Here I state the second, the code platform, as a falsifiable engineering bet. <!-- spine --> <!-- index: T-05; Thesis -->
 
 > **Thesis.** I believe the incumbent code platforms were built for human-paced change, and an agent-native forge can replace them with full compatibility. <!-- T-05 -->
 >
-> **Evidence today.** Exact-head gating, non-approving agent tokens, one tested CLI client version over REST, and a completed 120-PR local merge-queue replay (E-10), balanced against protocol, release-hosting, mirroring, and identity gaps noted below. <!-- T-05 R-JY-04 R-JY-05 R-JY-06 R-JY-11 R-JY-13 R-JY-14 E-10 -->
+> **Evidence today.** Exact-head gating, non-approving agent tokens, one tested CLI client version over REST, compiled local CI with cache receipts, and a completed 120-PR local merge-queue replay, balanced against read-only GraphQL, `501` hosted releases, and unfinished mirroring noted below. <!-- T-05 R-JY-04 R-JY-05 R-JY-06 R-JY-11 R-JY-13 R-JY-14 E-10 -->
 >
-> **Test.** Live client-version parity matrices and migration rehearsal under E-5, plus one-day production forge telemetry under E-10 comparing incumbents against an agent-native forge. <!-- E-5 E-10 -->
+> **Test.** Live client-version parity matrices and migration rehearsal beside one-day production forge telemetry comparing incumbents against an agent-native forge. <!-- E-5 E-10 -->
 
-### What an Agent-Native Forge Should Do Better {#sec-12-13-1}
+Let me settle the positioning directly. **Jeryu** (`https://github.com/neverhuman/jeryu`, Apache-2.0 local-first Rust Git forge, with the hosted Jeryu forge as its live source of truth) is an **agent-native Git forge and GitHub replacement**, built on the sequence **forge now, change model next** [@jeryu-github]. Rather than rewriting Git object storage first, it replaces the human-paced control plane around Git with a dedicated warm-cache gate host, a speculative merge queue, a centrally pinned governed auditor, first-class agent accounts with scoped tokens and a single MCP endpoint, Flow/Yield/Scorecard pipeline views, and a compiled local CI runner backed by content-addressed cache receipts [@jeryu-github; @jeryu-scorecard]. Table 12-4 contrasts that architecture directly against legacy platforms. Because I built Jeryu, treat this comparison as a falsifiable bet awaiting live production receipts. <!-- spine R-JY-01 R-JY-02 --> <!-- index: Jeryu; Engine Room; My Advice -->
 
-This thesis turns on identity, exact-head integration, and queue mechanics under machine volume rather than raw Git storage speed. At reviewed 2026 snapshots, Jeryu enforces exact-head gating on `main`, scopes non-approving agent accounts, supports one pinned CLI version over REST, and exposes a small read-only GraphQL subset alongside a TypeScript web app [@jeryu-readme; @jeryu-graphql; @jeryu-agent-forge]. <!-- R-JY-01 R-JY-02 R-JY-05 R-JY-09 R-JY-11 R-JY-14 --> Because I built Jeryu, treat this thesis as an active engineering bet awaiting live fleet receipts. <!-- spine --> <!-- index: Jeryu; Engine Room -->
+Table: Table 12-4. Legacy Git forge (GitHub/GitLab) versus agent-native forge (Jeryu) across six control-loop surfaces. <!-- R-JY-01 R-JY-02 -->
 
-> **Engine Room.** Field Reference: Exact-Head Gating and Agent-First Forge Design (Jeryu, reviewed December 2026) [@jeryu-readme; @jeryu-graphql; @jeryu-scorecard]. <!-- R-JY-01 R-JY-02 R-JY-13 -->
+| Control-loop surface | Legacy Git forge (GitHub/GitLab) | Agent-native forge (Jeryu) |
+| ------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------- |
+| Merge authority | Branch-tip checks where `main` can merge stale bases | Exact-head provisional tree, `main` moves only green |
+| Queue mechanics | Eager client rebasing or bolt-on serial queues | Dedicated warm-cache gate host and speculative merge queue |
+| Auditor governance | Advisory CI scripts editable inside the PR branch | Centrally pinned governed auditor with cache receipts |
+| Agent identity | Shared bot PATs or human tokens blurring blast radius | Non-approving agent accounts, workcells, single MCP edge |
+| Delivery telemetry / scorecard | Merged-PR counts where missing metrics read zero | Event log, Flow/Yield/Scorecard, 14-day outcomes, `unknown` |
+| Rollback / release record | Git tags and expiring CI logs detached from config | Composite digest `D1`, signed provenance, cold `D0` switch |
+
+> **Engine Room.** Field Reference: Agent-Native Git Forge Architecture (Jeryu, reviewed December 2026, `https://github.com/neverhuman/jeryu`) [@jeryu-github; @jeryu-readme; @jeryu-graphql; @jeryu-scorecard]. <!-- R-JY-01 R-JY-02 R-JY-13 -->
 >
-> **What it is.** An Apache-2.0 local-first Git forge illustrating exact-head gated merges, dedicated non-approving agent principals, and explicit unknown-over-zero scorecards. <!-- R-JY-01 R-JY-02 R-JY-07 -->
+> **What it is.** An Apache-2.0 local-first Rust Git forge and GitHub replacement built on the hosted Jeryu forge, combining exact-head merges, sandboxed agent sessions, compiled CI runners, content-addressed cache receipts, codegraph MCP tools, and Delivery Scorecard views [@jeryu-github; @jeryu-scorecard]. <!-- R-JY-01 R-JY-02 R-JY-07 -->
 >
-> **Wins.** Enforces exact-head `main` advances, verifies published release installers, and supports one pinned CLI client over REST without pretending unsupported operations work [@jeryu-readme; @jeryu-scorecard]. <!-- R-JY-02 R-JY-05 R-JY-14 R-JY-16 -->
+> **Wins.** Enforces exact-head `main` advances, verifies cosign-signed release installers, exposes a GitHub-compatible REST edge for pinned `gh` clients, and surfaces explicit `unknown` cells instead of fake zeros [@jeryu-github; @jeryu-readme; @jeryu-scorecard]. <!-- R-JY-02 R-JY-05 R-JY-14 R-JY-16 -->
 >
-> **Gaps.** Open Edge: GraphQL remains read-only, hosted releases return `501`, downstream mirroring is unfinished, and Phase 0 still shares one service account [@jeryu-release; @jeryu-agent-forge; @jeryu-merge-queue]. <!-- R-JY-04 R-JY-05 R-JY-06 R-JY-09 R-JY-13 -->
+> **Gaps.** Open Edge: GraphQL stays read-only, hosted releases return `501`, outbound GitHub mirroring is unfinished, and legacy Phase 0 deployments retire shared service accounts in favor of per-agent scoped tokens [@jeryu-release; @jeryu-agent-forge; @jeryu-github]. <!-- R-JY-04 R-JY-05 R-JY-06 R-JY-09 R-JY-13 -->
 >
-> **Blocker.** Live client-version parity, hosted release storage, and per-agent account retirement remain open ahead of production forge replacement. <!-- B-06 B-03 -->
+> **Blocker.** Live multi-client compatibility matrices, hosted release storage, and production host-to-host queue telemetry remain open ahead of full cutover. <!-- B-06 B-03 -->
 >
-> **How it closes.** Complete live E-5 compatibility matrices and production E-10 queue comparisons, retire the shared service account, and track pinned revisions in the companion repository. <!-- E-5 E-10 B-03 -->
+> **How it closes.** Publish live client-version matrices and production queue comparisons against incumbents while tracking pinned split releases in the companion repository. <!-- E-5 E-10 B-03 -->
 
-### The Measurements That Would Show It {#sec-12-13-2}
-
-Two protocols settle T-05 cleanly. Experiment E-5 runs a frozen client-version parity matrix and live migration rehearsal, while Section 12.6's local E-10 replay awaits a live production-host comparison across rebases, wasted runs, queue wait, total integration time, and human review minutes. <!-- E-5 E-10 B-06 --> T-05 loses wherever an incumbent matches those numbers under equal exact-head rules, or where missing endpoints return `501`. <!-- E-5 E-10 --> Write your stop criteria before starting any 30-day pilot. <!-- illustrative --> <!-- index: E-5; E-10; B-06; My Advice -->
-
-> **My Advice.** As of December 2026, keep your incumbent platform until your own queue telemetry shows it is the bottleneck. <!-- spine --> I view current incumbent hosts as legacy platforms built around human-paced pull requests, and I expect fleet operators to evaluate agent-native forges once parity matrices exist. Skip switching on a tagline or feature list. Migrate only when a tested matrix for your pinned client versions covers every operation your team relies on.
+> **My Advice.** As of December 2026, stay on your incumbent forge until your own queue telemetry shows it is the bottleneck. <!-- spine --> Skip switching on a tagline. Launch a shadow-forge pilot the week any of four operational triggers bites: you need a centrally governed auditor at the merge gate that agents cannot edit, per-agent non-approving principals with tight revocation, a 14-day Delivery Scorecard refusing fake zeros, or speculative queue relief from rebase storms. <!-- spine --> Cut over only once a tested compatibility matrix covers every pinned client operation your team relies on.

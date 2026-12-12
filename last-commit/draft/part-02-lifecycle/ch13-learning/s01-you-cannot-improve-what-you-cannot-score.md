@@ -1,11 +1,5 @@
 ## You Cannot Improve What You Cannot Score {#sec-13-1}
 
-Agent systems improve reliably only when a versioned score measures whether a change beat its baseline across unchanged tasks.
+Agent systems improve reliably only when a versioned score measures whether a change beat its baseline across unchanged tasks. Spot-checking two prompts after a model swap tells you almost nothing about tomorrow's release. <!-- illustrative --> Workers sample stochastically, so rerunning yesterday's bug until green masks regressions across sibling paths. Appending one instruction shifts attention across the entire prompt prefix for every unrelated job sharing that harness. A versioned eval suite tied to executable contracts turns hunches into inspectable signals, while early prototypes with fluid interfaces stay lightly tested until their seams settle. <!-- spine --> <!-- index: Learning; eval suite; instrument panel -->
 
-### Evals as the Instrument Panel {#sec-13-1-1}
-
-Spot-checking two prompts after a model swap tells you almost nothing about tomorrow's release. <!-- illustrative --> Because workers sample stochastically, rerunning yesterday's bug until green masks regressions across sibling paths. Appending one instruction shifts attention inside the fixed window of every unrelated task sharing that harness. A versioned eval suite tied to contract clauses turns hunches into inspectable signals, though exploratory prototypes with shifting interfaces should stay lightly tested until seams settle. <!-- spine --> <!-- index: Learning; eval suite; instrument panel -->
-
-### What a Team Without Evals Is Doing {#sec-13-1-2}
-
-Skipping evals never stops optimization. You still optimize, aimed at the loudest recent outage. When a worker misses an idempotency header on a webhook retry, you append a header rule to the prompt, rerun that one ticket until green, and ship. Overnight, that extra prose crowds out timeout guidance inside queue consumers sharing the same prefix, trading one visible bug for silent regressions downstream.
+Skipping evals never stops optimization. You still optimize, aimed blindly at the loudest recent outage. Suppose a worker drops an idempotency header during a webhook retry. You append a header warning to the root prompt, rerun that single ticket until green, and ship. Overnight, that extra prose crowds out timeout rules inside queue consumers sharing the same prefix. Without a frozen regression suite, you trade one noisy bug for silent regressions across neighboring services. I refuse to promote any prompt, harness, or model edit that lacks a before-and-after score on unchanged tasks.

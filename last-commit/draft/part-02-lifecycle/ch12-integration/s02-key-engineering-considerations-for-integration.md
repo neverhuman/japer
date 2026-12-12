@@ -1,23 +1,9 @@
-## Key Engineering Considerations for Integration {#sec-12-2}
+## Five Control-Loop Tests for Any Integration Stack {#sec-12-2}
 
-Five structural questions expose weak integration seams before you compare platform vendors. Faster runners paired with stale checks, shared tokens, or unrehearsed rollback only ship defects faster. <!-- index: Integration, key considerations -->
+Before comparing forge vendors or writing runner scripts, I run five structural tests against the existing integration path. Faster runners paired with stale branch checks, shared credentials, or unrehearsed rollbacks ship broken software faster rather than safer. <!-- index: Integration, key considerations -->
 
-### Is What Merged Exactly What Was Gated? {#sec-12-2-1}
+First, is what merged *exactly* what passed the gate? Branch-tip status checks go stale the instant another commit advances `main`. At fleet concurrency, only testing the exact composite target tree stops silent semantic breaks between overlapping changes. Second, what breaks first when open pull requests grow tenfold? Human review queues saturate, rebase storms scale quadratically on shared bases, runners burn compute on discarded replays, and shared tokens widen every blast radius. Admission caps and speculative queues absorb that surge before it hits your main branch.
 
-Branch-tip checks go stale the instant another commit advances `main`. At fleet volume, testing the exact composite target tree stops silent semantic breaks.
+Third, does every agent act under its own revocable identity? Sharing one bot token flattens audit logs, breaks per-agent rate limits, turns a single stuck loop into a fleet-wide outage on revocation, and weakens self-approval bars. Fourth, how long is your observation window, and what halts rollout early? Match window length to real operating cycles exercising the edited path, guarded by pre-declared fail-closed holds and complete incident attribution.
 
-### What Breaks First as Open Changes Grow Tenfold? {#sec-12-2-2}
-
-Review queues saturate, rebase storms scale quadratically on shared bases, runners burn compute on discarded replays, and shared tokens merge blast radii. Admission limits and speculative queues absorb the surge.
-
-### Does Every Agent Act Under Its Own Identity? {#sec-12-2-3}
-
-One shared token flattens audit logs, breaks per-agent rate caps, turns one runaway worker into a fleet-wide revocation, and weakens self-approval bars.
-
-### How Long Is the Observation Window, and What Ends It Early? {#sec-12-2-4}
-
-Match window length to real operating cycles exercising the edited path, paired with pre-declared fail-closed hold triggers and complete incident attribution.
-
-### Could an Operator Who Did Not Build the Change Take It Back? {#sec-12-2-5}
-
-Cold recovery requires a pinned prior digest and standalone runbook an unfamiliar on-call engineer can execute at 03:00 UTC, separating binary rollback from persistent state. <!-- illustrative -->
+Fifth, could an operator who never touched the code take it back cold? Cold recovery demands a pinned prior digest and a standalone runbook an unfamiliar on-call engineer can execute at 03:00 UTC, separating binary rollback from persistent state. <!-- illustrative --> If your current host fails several of these tests, adding more coding agents will multiply incidents instead of output.

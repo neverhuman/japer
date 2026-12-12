@@ -1,11 +1,5 @@
-## Whom You'll Work With {#sec-12-14}
+## Control-Loop Handoffs: Gates, Fleets, and Recovery {#sec-12-14}
 
-At agent merge speed, immutable artifacts replace synchronous handoff meetings across every neighboring shift.
+At machine merge pace, immutable forge artifacts replace synchronous handoff meetings across every shift boundary. Upstream, verification owners supply pinned receipts and merge witnesses, escalating flaky suites straight back to Verification rather than weakening merge gates. Fleet operators tune admission quotas, per-agent rate limits, and workcell boundaries so bursty workers respect server queue headroom instead of saturating warm gate hosts. <!-- index: verifiers; fleet operator -->
 
-### Upstream: Verifiers, Fleet Operators {#sec-12-14-1}
-
-Verifiers deliver pinned receipts and merge witnesses, escalating flaky suites back to Verification instead of relaxing gates. Fleet operators tune admission quotas, per-agent rate caps, and workcell boundaries so bursty workers respect queue headroom. <!-- index: verifiers; fleet operator -->
-
-### Downstream: Operators, Customers, Incident Responders {#sec-12-14-2}
-
-Release operators activate builds, maintain fail-closed hold thresholds, and rehearse cold rollbacks. Incident responders read the deployed digest during spikes and revert cold to `D0`. <!-- illustrative --> They also feed closed incident tags back into the observation ledger so stalled attribution never masquerades as a validated pass. <!-- index: release operator; incident responder -->
+Downstream, release operators activate signed builds, maintain fail-closed progressive hold thresholds, and rehearse cold rollbacks before widening traffic. Incident responders join production alerts straight to the deployed composite digest `D1` and pull traffic back cold to `D0` when anomalies hit. <!-- illustrative --> They also feed closed incident tags back into the observation ledger so lagging ticket attribution keeps a release explicitly `pending` instead of inflating validated-outcome counts. <!-- index: release operator; incident responder -->

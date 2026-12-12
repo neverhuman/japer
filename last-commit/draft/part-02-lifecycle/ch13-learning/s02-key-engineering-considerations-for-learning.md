@@ -1,23 +1,7 @@
-## Key Engineering Considerations for Learning {#sec-13-2}
+## Five Gates Before You Trust an Eval Score {#sec-13-2}
 
-Five upfront questions lock properties you cannot reconstruct once traces leak or lose their provenance.
+Five upfront gates protect properties you cannot reconstruct once traces leak, lose provenance, or drift silently. First, which finished work orders may become eval cases, and who holds the hidden split? Strip tenant secrets before packaging completed work. Keep hidden-split custody outside every worker's credential scope so leaked fixtures never poison promotion metrics. <!-- index: Learning, engineering considerations; hidden split; evaluator ownership -->
 
-### Which Finished Work Can Become Eval Cases, and Who Holds the Hidden Split? {#sec-13-2-1}
+Second, is the difference you report larger than its uncertainty? Three green smoke checks say nothing about real variance. Compare candidate setups on identical frozen commits and inspect the paired uncertainty interval before declaring a win or equivalence. Third, where is the cheapest place a lesson can live? A recurring lint or schema slip belongs in a deterministic hook long before weight tuning. Start at the bottom of the tuning ladder and climb only when lower rungs stay red.
 
-Strip tenant data before packaging completed work, and place hidden-split custody outside every worker's credential scope so leaked cases never ruin promotion statistics.
-
-### Is the Difference You Are Reporting Larger than Its Uncertainty? {#sec-13-2-2}
-
-Three passing fixtures say nothing about variance. Compare setups on identical frozen tasks and inspect the uncertainty interval before calling a win or equivalence.
-
-### Where Is the Cheapest Place This Lesson Can Live? {#sec-13-2-3}
-
-A recurring syntax or lint slip belongs in a deterministic harness rule long before fine-tuning. Start at the bottom of the tuning ladder and climb only when lower rungs stay red.
-
-### Do You Have the Right to Learn from This Trace or Table? {#sec-13-2-4}
-
-Halt reuse whenever customer contracts forbid derivative artifacts. Unchecked rights taint downstream eval packs and checkpoints, forcing broad purges when consent expires.
-
-### Who Owns Each Evaluator? {#sec-13-2-5}
-
-Assign one named person per grader, never a team alias, because unowned evaluators drift quietly whenever contracts evolve. <!-- index: Learning, engineering considerations; hidden split; evaluator ownership -->
+Fourth, do you hold the legal right to learn from this trace or table? Halt ingestion whenever customer contracts forbid derivative artifacts. Unchecked rights taint downstream suites and checkpoints, forcing costly purges when consent expires. Fifth, who owns each evaluator? Assign one named engineer per grader, never a group alias, because unowned graders drift quietly whenever contracts evolve.

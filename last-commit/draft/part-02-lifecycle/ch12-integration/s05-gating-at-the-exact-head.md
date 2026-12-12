@@ -1,13 +1,7 @@
 ## Gating at the Exact Head {#sec-12-5}
 
-A passing check on a stale base authorizes nothing once concurrent commits advance your target branch.
+A passing check on a stale base authorizes nothing once concurrent commits advance your target branch. *Exact-head gating*{.def} runs every required check on the provisional commit formed by applying a candidate onto the exact current head of `main`, advancing `main` only if every check passes. Standard three-way Git merges check line overlap rather than program semantics. Change A can rename a fallback configuration key while change B reads the old key. Both pass isolated branch suites, merge cleanly with zero textual conflict, and break production on startup.
 
-### What Was Tested Is What Merges {#sec-12-5-1}
+Gating the combined target tree catches that semantic collision before `main` moves. Whenever `main` advances mid-run, prior branch receipts expire immediately and never carry across replayed trees. Graydon Hoare summarized the `bors` (2013) invariant in February 2014 as maintaining a repository "that always passes all the tests" [@hoare2014]. <!-- L-79 --> Keep two queue mechanics cleanly separate ahead of Section 12.6. **Eager branch refreshing** forces every open pull request to rebase and rerun CI each time `main` advances. **Serial queue processing** tests one server-ordered exact-head candidate at a time without asking clients to rebase. <!-- index: exact-head gating; bors; Hoare, Graydon -->
 
-*Exact-head gating*{.def} runs every required check on the provisional commit formed by applying a candidate onto the exact current head of `main`, advancing `main` only if every check passes. Three-way Git merge tests line overlap, never semantics. Change A can rename a fallback key while change B calls the old key, passing isolated branch suites and merging with zero text conflict while breaking production.
-
-Gating the combined tree catches that collision before `main` moves. Whenever `main` advances mid-run, prior receipts expire immediately and never carry across replayed trees. Graydon Hoare summarized the `bors` (2013) rule in February 2014 as keeping a repository "that always passes all the tests" [@hoare2014]. <!-- L-79 --> Keep two mechanics distinct ahead of Section 12.6. **Eager branch refreshing** forces every open PR to rebase and rerun CI whenever `main` moves. **Serial queue processing** tests one server-ordered exact-head candidate at a time. <!-- index: exact-head gating; bors; Hoare, Graydon -->
-
-### Dedicated Gate Capacity {#sec-12-5-2}
-
-Because integration throughput cannot beat test cycle time [@hoare2014], <!-- L-79 --> isolate warm-cache exact-head runners from bursty worker inner loops and run them under a centrally pinned auditor identity. Mixing exploratory retries into the merge pool inflates gate latency and widens the invalidation window. <!-- index: gate capacity -->
+Because integration throughput can never exceed gate cycle time [@hoare2014], <!-- L-79 --> dedicate isolated warm-cache gate hosts strictly to exact-head verification under a centrally pinned governed auditor. Mixing bursty exploratory worker retries into the merge runner pool inflates gate latency, thrashes build caches, and widens the invalidation window for every queued diff behind them. <!-- index: gate capacity -->

@@ -4,7 +4,7 @@ People own the evaluators, data and training rights, promotion verdicts, and ret
 
 ## Open Problems {#sec-14-open}
 
-- **GAP-11.** Whether a canon-tuned compact specialist outperforms a hosted tier on held-out repository families and later timestamps remains open until Experiment E-4 runs and publishes its full factorial matrix. <!-- GAP-11 E-4 B-09 -->
+- **GAP-11.** Whether a canon-tuned compact specialist outperforms a hosted tier on held-out repository families and later timestamps remains open until Experiment E-4 executes its full factorial matrix on multi-GPU hardware. <!-- GAP-11 E-4 B-09 -->
 - **GAP-12.** Trace licensing, revocation lineage, and checkpoint operational half-life remain open beyond initial lineage pilots. <!-- GAP-12 B-07 --> <!-- index: GAP-11; GAP-12; B-07; B-09; E-4 -->
 
 ## Half-Life {#sec-14-halflife}
@@ -13,7 +13,7 @@ People own the evaluators, data and training rights, promotion verdicts, and ret
 
 ## Conclusion {#sec-14-conclusion}
 
-You now hold a complete decision framework for coding-model specialization from pre-flight gates through bundle rollback and retirement. Exhaust context maps and harness fixes before touching weights. Treat the 30 to 100 billion range as an experimental bracket rather than a universal size floor, and qualify every candidate strictly on held-out receipts and unit economics. <!-- T-06 --> Curate tagged canonical snapshots alongside rights-cleared, receipt-joined trajectories sealed against unseen repository families and later timestamps. Climb from supervised baselines and adapters to reinforcement learning only behind read-only verifiable rewards. Promote full policy bundles through shadow and canary stages, monitor post-upgrade distribution drift like a calibrated fab recipe, and keep compensating shims ready to delete when stronger bases land. Until E-4 clears its amortized bar, Thesis T-06 stays open. <!-- T-06 E-4 --> Across Part II, your system learned to execute and improve work humans specified. Part III opens in Chapter 15, turning automated search loose on problems nobody has yet specified.
+You now hold a complete specialization blueprint and break-even architecture ready for the day your internal trajectory corpus reaches scale. Exhaust context maps and harness fixes before touching weights. Treat the 30 to 100 billion range as an experimental bracket rather than a universal size floor, qualifying every candidate strictly on held-out task receipts and amortized unit economics. <!-- T-06 --> Curate tagged canonical snapshots alongside rights-cleared, receipt-joined trajectories sealed against unseen repository families and later timestamps. Climb from supervised baselines and compact adapters to reinforcement tuning only behind read-only verifiable rewards. Promote atomic policy bundles through shadow and canary rings, watch post-upgrade drift like a calibrated wafer-fab recipe, and delete compensating shims once stronger base models arrive. Across Part II, your control loop learned to specify, plan, execute, verify, integrate, and improve software humans define. Part III opens in Chapter 15, turning bounded automated search loose on problems nobody has yet specified.
 
 ## Additional Resources {#sec-14-resources}
 

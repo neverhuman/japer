@@ -1,15 +1,7 @@
 ## Why a Canon Shrinks the Problem {#sec-14-4}
 
-Training on a sprawling polyglot tree teaches a compact model to hedge. A tool-enforced canon narrows the target distribution and drops label variance during optimization. <!-- index: canon; entropy; one obvious way; errors as labels -->
+Training on a sprawling polyglot tree teaches a compact model to hedge across incompatible conventions. A tool-enforced canon narrows the target distribution and cuts label variance during optimization. Tim Peters posted nineteen Python aphorisms on June 4, 1999, later codified as PEP 20 [@peters2004]. <!-- L-95 --> In post-training, "one obvious way" turns style consistency into variance reduction: instead of splitting gradient mass across three competing ORMs, a canon focuses updates on the exact idiom Chapter 6 audits. <!-- spine illustrative --> <!-- index: canon; entropy; one obvious way; errors as labels -->
 
-### One Obvious Way as a Training Signal {#sec-14-4-1}
+Reducing language and framework variety shrinks vocabulary fragmentation and build quirks together. In SWE-Spot (October 2026), Peng and colleagues studied repository-centric specialization on 4-billion-parameter models, offering directional evidence on narrow distributions while leaving larger canonical brackets untested [@peng2026-swespot]. <!-- X-12 --> Even inside a clean canon, tight repetition risks memorizing local filenames unless evaluation enforces strict family splits.
 
-Tim Peters posted nineteen Python aphorisms on June 4, 1999, later recorded as PEP 20 [@peters2004]. <!-- L-95 --> In post-training, one obvious way turns style discipline into variance reduction: instead of splitting gradient mass across three competing ORMs, a canon concentrates updates onto the exact idiom Chapter 6 enforces. <!-- spine illustrative -->
-
-### Fewer Languages, Fewer Patterns {#sec-14-4-2}
-
-Cutting languages shrinks vocabulary fragmentation and build quirks at once. In SWE-Spot (October 13, 2026), Peng and colleagues explored repository-centric specialization on 4-billion-parameter models, offering directional intuition while staying silent on larger canonical brackets [@peng2026-swespot]. <!-- X-12 --> Tight repetition still risks overfitting to surface filenames.
-
-### Errors That Teach as Labels {#sec-14-4-3}
-
-Deterministic linter diagnostics carrying a stable rule ID, file span, and expected idiom pair directly with accepted repair commits to produce dense error-to-fix training trajectories with zero manual relabeling.
+Deterministic linter diagnostics supply the cleanest supervision loop of all. Every static rule carrying a stable ID, file span, and expected idiom pairs directly with the accepted repair commit that cleared it, generating dense error-to-fix trajectories with zero manual relabeling.

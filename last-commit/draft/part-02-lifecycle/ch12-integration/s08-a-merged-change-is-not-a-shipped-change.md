@@ -1,10 +1,6 @@
 ## A Merged Change Is Not a Shipped Change {#sec-12-8}
 
-A green commit on `main` records repository history, while users run built bytes shaped by live configuration.
-
-### The Release as an Object {#sec-12-8-1}
-
-Merging writes a cheap Git commit, while activating a release commits your organization to live users. A *release record*{.def} is a durable object binding source revision, merge witness, human approval, built artifact, live configuration, deployed release digest, rollout plan, observation status, and rehearsed rollback target (Table 12-1). Bare Git tags and expiring CI logs never qualify. <!-- index: release record -->
+A green commit on `main` records repository history, while users run built bytes shaped by live configuration. Merging writes a cheap Git object, whereas activating a release commits your organization to live customers. A *release record*{.def} is a durable object binding source revision, merge witness, human approval, built artifact, live configuration, deployed release digest, rollout plan, observation status, and rehearsed rollback target (Table 12-1). Bare Git tags and expiring CI logs never meet this bar. <!-- index: release record -->
 
 Table: Table 12-1. Minimum fields of a release record from admission to recovery.
 
@@ -20,16 +16,10 @@ Table: Table 12-1. Minimum fields of a release record from admission to recovery
 | Observation status | Activation onward | Pending until window and attribution close |
 | Rollback target and receipt | Before exposure | Prior good digest and rehearsal check |
 
-### Signing and Provenance {#sec-12-8-2}
-
-Sign artifacts inside an isolated build host outside agent workspaces, and verify checksums and pinned signers fail-closed at deploy time. Never rebuild per environment, because drifting transitive dependencies produce bytes matching zero merge witnesses. <!-- index: signing; provenance -->
-
-### The Digest {#sec-12-8-3}
-
-Jez Humble and David Farley stated the build-once rule in 2010: "The binaries that get deployed into production should be exactly the same" across environments [@humble2010, 114]. <!-- L-82 --> Bind artifact and configuration hashes into one composite deployed release digest (`D1`, Figure 12-5) so a config tweak raising timeouts from 200 to 2,000 milliseconds in region B emits a distinct digest immediately. <!-- spine illustrative --> <!-- index: release digest; build once; Humble, Jez; Farley, David -->
+Sign built artifacts inside an isolated build host outside agent workspaces, and verify checksums plus pinned signers fail-closed at deploy time. Never rebuild separately per environment, because drifting transitive dependencies emit bytes backed by zero merge witnesses. Jez Humble and David Farley stated the build-once rule in 2010: "The binaries that get deployed into production should be exactly the same" across environments [@humble2010, 114]. <!-- L-82 --> Bind artifact and configuration hashes into one composite deployed release digest (`D1`, Figure 12-5) so a config edit raising timeouts from 200 to 2,000 milliseconds in region B immediately produces a new digest. <!-- spine illustrative --> Keeping this record compact ensures every deployment links unambiguously from admission to recovery: <!-- index: signing; provenance; release digest; build once; Humble, Jez; Farley, David -->
 
 ```yaml
-release_id: rel-w17-20260715-01
+release_id: rel-w17-20260722-01
 contract_id: W-17
 candidate_revision: <exact-head-commit-sha>
 merge_witness_id: wit-w17-002

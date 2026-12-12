@@ -1,23 +1,7 @@
-## Key Engineering Considerations for Specialization {#sec-14-2}
+## Five Pre-Flight Gates Before You Train {#sec-14-2}
 
-Five pre-flight gates block premature training, because weight updates amplify weak checks, murky rights, and unpriced vendor exits faster than they lift code quality. <!-- index: specialization, engineering considerations; promotion rule -->
+Five pre-flight gates block premature fine-tuning, because weight updates amplify weak checks, murky data rights, and unpriced vendor exits faster than they raise code quality. <!-- index: specialization, engineering considerations; promotion rule -->
 
-### Have Context and Harness Changes Been Exhausted First? {#sec-14-2-1}
+First, have context and harness fixes plateaued on your eval suite? Confirm that concise repo maps, retrieved examples, typed tool schemas, and deterministic hooks stopped moving scores before touching weights. Skipping this gate freezes harness bugs straight into checkpoint weights. Second, do you hold enough accepted, rights-cleared trajectories to train on? Training demands receipt-backed coding episodes rather than raw chat logs. Missing contractor or customer training rights halt ingestion immediately because tainted provenance voids downstream checkpoints. <!-- B-07 -->
 
-Confirm that concise maps, retrieved examples, typed tool schemas, and deterministic hooks have plateaued on your eval suite before touching weights. Skipping this gate bakes harness defects straight into checkpoint weights.
-
-### Is There Enough Accepted, Rights-Cleared Work to Train On? {#sec-14-2-2}
-
-Training requires receipt-backed, rights-cleared coding episodes rather than raw chat logs. Missing contractor or customer training rights halt ingestion immediately because muddled provenance voids downstream checkpoints. <!-- B-07 -->
-
-### Which Base Model, at What Size and License, Can the Team Run? {#sec-14-2-3}
-
-Match total weight memory, active per-token compute, effective context reach, and license terms to hardware you control rather than chasing a fixed parameter badge.
-
-### What Result, Fixed in Advance, Would Let the Model Take Traffic? {#sec-14-2-4}
-
-Register your acceptance bar, fault ceiling, and amortized cost floor before launching epoch one so noisy runs never get talked into production. <!-- E-4 B-09 -->
-
-### What Happens When the Base Model Is Withdrawn? {#sec-14-2-5}
-
-Archive pinned weight digests, exact license text, and base-agnostic training scripts so an upstream withdrawal never strands your pipeline.
+Third, which open-weight base fits your hardware and license boundary? Match total weight memory, active per-token compute, effective multi-file context, and license terms to GPUs you control instead of chasing a parameter badge. Fourth, what pre-registered bar authorizes live traffic? Lock acceptance floors, fault ceilings, and amortized unit-cost targets before epoch one so noisy runs never get talked into production. Fifth, what happens if the upstream base disappears? Archive pinned weight digests, exact license text, and base-agnostic training scripts so an upstream withdrawal never strands your pipeline.
