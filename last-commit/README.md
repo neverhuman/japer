@@ -1,5 +1,7 @@
 # *The Last Commit: Agentic Engineering from the First Agent to the Autonomous Fleet*
 
+**V3 review.** [Read the revised book and replay the new software campaign](v3-review/README.md). The downloads below archive the v2 release.
+
 **Author:** Jepson Taylor  
 **Edition:** **v2 Complete 21-Chapter Edition (`main` / `book/last-commit-v2`)**  
 **Format:** `7.00 × 10.00 in` Amazon KDP Paperback, Digital Color Vector PDF, Kindle / Apple Books EPUB3, and Standalone HTML5 Web Reader (**21/21 chapters** across 4 parts, 4 appendices, unified glossary, **101 vector diagrams**, executable `W-17` companion lab, and 11 pre-registered empirical protocols)
