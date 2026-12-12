@@ -14,3 +14,11 @@ The two strategy documents agree on whom the book serves and disagree on how muc
 | Establish the long-term reference | Preserve the narrower tested claims and the three-way distinction between lab, archived pilot and production evidence | Outside registration and powered E-1/E-3 studies, independent cases, five specialty readers, clearance of internal records |
 
 Recheck the public versions when preparing each edition. Preserve the older pin next to any historical finding. Refresh the companion when a new result changes a decision, recording the previous verdict, workload, judge and reproducible comparison. The fixed page-trim target and the four production efficacy gates remain open. Neither publication nor a passing build closes them.
+
+## Errata that still need a separate decision or pass
+
+The detailed review numbers its copy corrections 1–27. The chapter counts, section numbering, plan-lint coverage, undefined invariant codes, Lab wording, Chapter 17 self-reference, release listing pagination, post-hoc scoring, release identifier, witness check ID and cost direction were addressed in this proof. The release identifier now identifies the warning release independently of its incident date.
+
+The outstanding copy desk pass should check the contents dash and PDF text search for all tracked headings, standardize the three product-stage names and verification vocabulary, reconcile actor and fleet-role names, and consolidate citations and access dates without losing dated source pins. Confirm the primary source of the Chapter 15 secondary-account box or retire it. A named outside reviewer should evaluate whether removing the invariant codes in favor of the behaviors tested gives readers enough detail to reproduce the fault suite.
+
+For the bigger evidence claims, request a cleared fleet roster and queue-event export with a named owner. Agree on task units, independent judge, observation window and permitted fields before analyzing either. An author-owned deployment case, an outside replication and a larger public pilot answer different questions and should each have their own record. Until those records exist, the measured statements in the book stay attached to the sample that produced them.
