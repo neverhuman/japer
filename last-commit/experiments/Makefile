@@ -4,9 +4,9 @@
 
 PYTHON ?= /usr/bin/python3
 
-.PHONY: test test-common test-gap09 test-e01 test-e02 test-e03 test-e04 test-e05 test-e06 test-e07 test-e08 test-e09 test-e10
+.PHONY: test test-common test-gap09 test-e01 test-e02 test-e03 test-e04 test-e05 test-e06 test-e07 test-e08 test-e09 test-e10 test-p4
 
-test: test-common test-gap09 test-e01 test-e02 test-e03 test-e04 test-e05 test-e06 test-e07 test-e08 test-e09 test-e10
+test: test-common test-gap09 test-e01 test-e02 test-e03 test-e04 test-e05 test-e06 test-e07 test-e08 test-e09 test-e10 test-p4
 
 test-common:
 	$(PYTHON) -m pytest -q tests/
@@ -43,3 +43,6 @@ test-e09:
 
 test-e10:
 	$(PYTHON) -m pytest -q e10_merge_queue/
+
+test-p4:
+	$(PYTHON) -m pytest -q p4_software_campaigns/
