@@ -43,13 +43,32 @@ Table: Table A-2. Five companions required beside any completion claim.
 
 Compile every companion at the whole-order level (Chapter 3). Counting leaves as orders inflates the denominator and hides parent orders stalled on one failing leaf.
 
-**Worked five-companions example (illustrative).** Suppose a service team reports that agents completed 28 of 30 routine bugfix orders without hand-typed code between April 1 and April 14, 2026. Paired with all five companions, the auditable statement reads: **Coverage:** 30 of 38 arriving bugfix orders admitted to the frozen roster (8 out of scope). **Declined orders:** 3 of 30 declined before dispatch by the product owner for ambiguous specs. **Excluded risk classes:** authentication migrations and billing-ledger writes excluded by pre-routing rule. **Operating labor:** 14.5 human hours across contract writing, stop triage, and gate upkeep. **Later failures:** 2 reverts and 1 rework inside the 14-day observation window, leaving 24 of 30 validated, 1 pending, and 0 unjudged.
+**Worked five-companions cohort ledger (illustrative).** Suppose a service team's merge dashboard claims agents completed 27 of 27 dispatched routine bugfix orders without hand-typed code between April 1 and April 14, 2026. Pairing that claim with all five companions from one reconciled parent-order cohort ledger (Table A-3) exposes the whole job.
+
+Table: Table A-3. Reconciled illustrative parent-order cohort ledger for routine bugfixes (April 1 to April 14, 2026).
+
+| Cohort line item | Count | Share / basis | Rule enforced |
+| --------------------------------------- | ----- | ---------------------------- | --------------------------------------------- |
+| Arriving bugfix orders | 38 | Intake total | All arriving orders before filtering |
+| Excluded before intake (out of scope) | 8 | 8 of 38 arriving | Auth migrations and billing-ledger writes excluded by pre-routing rule |
+| **Frozen pre-routed cohort roster** | **30** | **30 of 38 covered (78.9%)** | **Fixed denominator for all dispositions** |
+| Declined before dispatch | 3 | 3 of 30 frozen | Turned away by product owner for ambiguous specs |
+| Validated after 14-day window | 24 | 24 of 30 frozen (80.0%) | Shipped, met contract, survived 14-day window |
+| Later failure: reverted (no rework) | 1 | 1 of 30 frozen (3.3%) | Counted once at parent-order level |
+| Later failure: reworked post-release | 1 | 1 of 30 frozen (3.3%) | Counted once at parent-order level |
+| Pending (14-day window open) | 1 | 1 of 30 frozen (3.3%) | Kept apart from validated until window closes |
+| Abandoned or unjudged | 0 | 0 of 30 frozen | Distinct from failures when non-zero |
+| **Reconciliation sum (frozen cohort)** | **30** | **3 + 24 + 1 + 1 + 1 + 0 = 30** | **Every frozen parent order carries one disposition** |
+
+Every rate in the report derives strictly from Table A-3: 27 of 30 frozen orders were dispatched (`30 - 3 = 27`), and all 27 passed checks and merged (`24 + 1 + 1 + 1 = 27`), which is why an unaudited dashboard showed 27 of 27. Once the 14-day observation window runs, 24 of 30 frozen orders are validated (80.0%, or 24 of 29 closed orders at 82.8%), 2 failed after release (1 reverted without rework and 1 reworked), 3 were declined at intake, and 1 stays pending.
+
+**Allocated operating labor and denominator rule.** The team logged 14.5 human hours across the cohort: 4.5 hours on contract writing and intake triage (including the 3 declined orders), 3.5 hours on stop triage and escalation review, 3.0 hours handling the 2 post-release failures, and 3.5 hours of allocated gate, harness, and fleet upkeep (`4.5 + 3.5 + 3.0 + 3.5 = 14.5` hours). Dividing total cohort attention by validated outcomes yields `14.5 / 24 = 0.60` human hours (36.25 minutes) per validated outcome. Declined orders, failed orders, pending orders, and allocated upkeep remain inside the attention denominator so expensive misses never disappear.
 
 ## A.3 Four Meanings of "Completed" {.unnumbered}
 
-Before quoting a dashboard count, name which event in Table A-3 it tracks, using Chapter 10's four definitions.
+Before quoting a dashboard count, name which event in Table A-4 it tracks, using Chapter 10's four definitions.
 
-Table: Table A-3. Four distinct events often labeled "completed".
+Table: Table A-4. Four distinct events often labeled "completed".
 
 | Meaning | Stage | Who judges and limit | Outcome? |
 | ------------------------- | ----------------- | ------------------------------------- | --------------------- |
@@ -62,9 +81,9 @@ Only row 4 enters the numerator of leverage or cost per validated outcome. Rows 
 
 ## A.4 Cohort Record (Blank) {.unnumbered}
 
-A completion count describes a cohort only when its order list existed before routing began (Chapter 10). Freeze Table A-4 before dispatch, then log one row per parent order in Table A-5.
+A completion count describes a cohort only when its order list existed before routing began (Chapter 10). Freeze Table A-5 before dispatch, then log one row per parent order in Table A-6.
 
-Table: Table A-4. Cohort record, part 1: pre-routing declaration (blank).
+Table: Table A-5. Cohort record, part 1: pre-routing declaration (blank).
 
 | Declaration field | What gets frozen before routing | Team entry |
 | -------------------------- | ----------------------------------------- | --------------------------------- |
@@ -78,9 +97,9 @@ Table: Table A-4. Cohort record, part 1: pre-routing declaration (blank).
 | Judge definition | Judge role, check ID, independent verifier, sample rule |  |
 | Observation window | Length (for example, 14 days), incident trace, and rule for declined, abandoned, and unjudged orders |  |
 
-> **Roster frozen here.** Do not add, drop, or reclassify orders in Table A-4 after routing the first order. Append all later observations in Table A-5 with UTC dates.
+> **Roster frozen here.** Do not add, drop, or reclassify orders in Table A-5 after routing the first order. Append all later observations in Table A-6 with UTC dates.
 
-Table: Table A-5. Cohort record, part 2: disposition log filled after routing (blank).
+Table: Table A-6. Cohort record, part 2: disposition log filled after routing (blank).
 
 | Order ID | Tier (req / srv) | Attempts & tokens | Escalation & judge | Disposition (UTC close) |
 | ----------- | ---------------- | ----------------- | ------------------ | ----------------------- |
@@ -93,14 +112,14 @@ Keep one row per parent order and add blank rows as needed. Under `Tier (req / s
 
 ## A.5 Leverage Worksheet {.unnumbered}
 
-Use Table A-6 to turn logged hours and an estimated serial floor into a ceiling and realized bound for one class and window (Chapter 3). Compute every entry per parent order, not per leaf.
+Use Table A-7 to turn logged hours and an estimated serial floor into a ceiling and realized bound for one class and window (Chapter 3). Compute every entry per parent order, not per leaf.
 
-Table: Table A-6. Whole-job leverage worksheet (blank).
+Table: Table A-7. Whole-job leverage worksheet (blank).
 
 | Step | Quantity | Formula or data source | Entry |
 | ------- | ---------------------- | ------------------------------------------------- | ---------------------- |
 | 1 | Baseline hours (*T*) | Mean whole-job human hours per validated order before agents, same class |  |
-| 2 | Total attention (*A*) | Window human hours divided by validated orders (stops, review, rework, operating labor) |  |
+| 2 | Total attention (*A*) | All cohort human hours (validated, declined, failed, pending, and allocated operating labor) divided by validated orders |  |
 | 3 | Observed leverage | `T / A`, or `(1 / A) / (1 / T)`. Mark `unknown` if any input is missing |  |
 | 4 | Serial fraction (*h*) | Estimated irreducible human hours per order divided by *T*, by attention kind |  |
 | 5 | Overhead share (*o*) | `(A - h * T) / T`, covering coordination, extra review, retries, and triage |  |
@@ -117,9 +136,9 @@ Check three caveats before interpreting the result.
 
 > **Notice: invalid examples only.** *Every sentence in the left column is an example of an invalid claim, not a claim made by this book. Every filled example in the right column is illustrative only.*
 
-Table A-7 maps five failure patterns to the rule or companion broken and pairs each reportable template with a concrete filled illustrative example.
+Table A-8 maps five failure patterns to the rule or companion broken and pairs each reportable template with a concrete filled illustrative example.
 
-Table: Table A-7. Invalid claim examples, broken rules, and valid templates with concrete illustrative examples.
+Table: Table A-8. Invalid claim examples, broken rules, and valid templates with concrete illustrative examples.
 
 | Invalid claim (example only) | Rule or companion broken | Valid template and concrete illustrative example |
 | ----------------------------- | ----------------------------- | -------------------------------------------------- |

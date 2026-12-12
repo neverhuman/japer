@@ -1,27 +1,38 @@
 ## Major Undercurrents Across the Lifecycle {#sec-2-8}
 
-Six concerns run beneath every stage and belong to none of them. <!-- spine --> An *undercurrent*{.def} is a concern that no single stage can settle, carried by one standing question that every stage must answer. A weakness that shows at several stages belongs to an undercurrent, so the place to look is the standing question nobody answered. Part IV takes up accountability, security, and provenance in depth. <!-- spine --> <!-- index: undercurrent -->
+Six concerns run beneath every stage and belong to none of them. <!-- spine --> An *undercurrent*{.def} is a concern that no single stage can settle, carried by one standing question that every stage must answer. Table 2-2 summarizes all six standing questions and measures, while the sections below focus deepest on the three that bite hardest across stage boundaries: Accountability, Economics, and Entropy. Part IV treats accountability, security, and provenance in depth. <!-- spine --> <!-- index: undercurrent -->
+
+Table: Table 2-2. Six lifecycle undercurrents, their standing questions, and what to count.
+
+| Undercurrent | Standing question | Operational count |
+| -------------- | ---------------------------------------------------------- | ------------------------------------------------ |
+| Accountability | Which person answers for this change? | Changes with one named accountable owner |
+| Security | What can this agent reach, and what can reach it? | Permissions granted versus permissions used |
+| Provenance | Where did every part come from, and what may we do with it? | Changes carrying a complete origin record |
+| Observability | Could someone else reconstruct and recover what happened? | Incidents reconstructed from records alone |
+| Economics | What did a validated outcome cost across all inputs? | Attention hours per validated outcome first |
+| Entropy | How much variety did the agent have to resolve first? | Competing conventions per concern |
 
 ### Accountability {#sec-2-8-1}
 
-Which person answers for this change? <!-- spine --> At Integration, a person keeps authority over release activation and the stop control. <!-- spine --> A stop control that nobody has tried is a stop control on paper, and you learn that during the incident that needs it. A worker's run ends before its change's window does, so the person who answers for the change has to be named before it ships. Count the changes that have a named person who answers for them. <!-- index: accountability; stop control -->
+Which person answers for this change? <!-- spine --> Accountability bites hardest at the boundary between fast execution and slow consequence. An agent finishes in seconds while the observation window runs for days. Name the accountable owner before merge, and verify that they hold live release activation and stop controls. <!-- spine --> A stop switch nobody has tested is a paper control. Track the share of shipped changes tied to a single accountable owner who can pull the release back. <!-- index: accountability; stop control -->
 
 ### Security {#sec-2-8-2}
 
-What can this agent reach, and what can reach it? <!-- spine --> At Execution, the first half of the question is about the worker's own reach, which should be scoped to its work order and withdrawn when the order ends. The second half runs the other way: any text a worker reads, such as a comment in a file you asked it to edit, can carry instructions. Count the permissions granted against the permissions used, because the difference is reach that nobody needed. <!-- index: security -->
+What can this agent reach, and what can reach it? <!-- spine --> Scope each worker's credentials strictly to its work order, withdraw them at exit, and assume any untrusted text the worker reads can carry injected instructions. Audit permissions granted against permissions used, since every unused privilege widens blast radius without adding output. <!-- index: security -->
 
 ### Provenance {#sec-2-8-3}
 
-Can we show where every part came from and what we may do with it? <!-- spine --> At Learning, a lesson drawn from data the team may not reuse has to be found and removed. That is possible only if the system recorded where the lesson came from. At Integration, a commit that records which worker and which session made it lets you trace a later defect to the run that wrote it. Count the changes that carry a complete origin record. <!-- index: provenance -->
+Can we show where every part came from and what we may do with it? <!-- spine --> Record worker identity, session ID, and input lineage on every commit and kept lesson so any tainted training snippet or disputed dependency can be traced and purged cleanly. <!-- index: provenance -->
 
 ### Observability {#sec-2-8-4}
 
-Could someone else reconstruct what happened and recover it? <!-- spine --> At Execution, the trace answers it, and a trace that lets someone else resume the work records what the worker saw, what it did, and why it stopped. A trace that holds only the final change leaves the next person to guess. The two timelines, later in this chapter, carry the question past the merge. Count the incidents someone else could reconstruct from the records alone. <!-- index: observability; trace -->
+Could someone else reconstruct what happened and recover it? <!-- spine --> A usable trace records what the worker saw, what it ran, and why it stopped, linking that history to the running release digest covered in the next section so an on-call engineer never guesses from a diff alone. <!-- index: observability; trace -->
 
 ### Economics: Attention, Time, Tokens, Compute, Energy {#sec-2-8-5}
 
-What did a validated outcome cost in attention, time, tokens, compute, and energy? <!-- spine --> Attention comes first, because a person's minutes are the scarcest input. Every stage spends them, from settling intent and reviewing a plan to reading a receipt and answering for a release. Cost is counted per validated outcome rather than per attempt, so a cheap attempt that fails and is retried costs every attempt, plus the attention you spent judging each one. Count attention per validated outcome first, then time, tokens, compute, and energy. <!-- index: economics; attention -->
+What did a validated outcome cost in attention, time, tokens, compute, and energy? <!-- spine --> Economics bites because human attention is your scarcest constraint, spent at every station from settling ambiguous clauses to triaging stops and verifying receipts. Always price cost per validated outcome rather than per attempt, because a cheap failing run that forces three retries and a senior review costs more than a pricier first-pass success. Log attention hours first, with time, tokens, compute, and energy recorded beside them. <!-- index: economics; attention -->
 
 ### Entropy {#sec-2-8-6}
 
-How much variety did the agent have to resolve first? <!-- spine --> The question measures *entropy*{.def}, the variety an agent must resolve before it can act. <!-- spine --> Human entropy is the part that comes from habit, preference, and history. <!-- spine --> The second HTTP client from Learning, earlier in this chapter, is how entropy grows, because every worker after it must choose between the two. Planning leaves that choice out of the work order, and Execution settles it by guessing. Count the competing conventions per concern. Chapter 6 develops entropy with the substrate. <!-- index: entropy; human entropy -->
+How much variety did the agent have to resolve first? <!-- spine --> *Entropy*{.def} is the variety an agent must resolve before it can act, and human entropy is the part arising from habit, preference, and history. <!-- spine --> Entropy bites across every stage because each undocumented convention forces fresh workers to guess, multiplying planning ambiguities and review rejections. Remember the second HTTP client from Learning: leaving both clients active turns a local preference into a permanent tax on every future run. Count competing conventions per concern and enforce one standard in the codebase (Chapter 6). <!-- index: entropy; human entropy -->

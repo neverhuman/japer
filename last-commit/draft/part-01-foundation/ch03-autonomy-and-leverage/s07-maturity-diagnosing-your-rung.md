@@ -12,11 +12,11 @@ The same team can delegate repairs to command examples and still handle changes 
 
 ### Why Skipping a Rung Fails {#sec-3-7-2}
 
-Suppose a team gives a planner a backlog of changes before any worker can deliver one change under an independent check [SCENE NEEDED]. The planner splits a migration across workers whose local tests all pass, yet none compares the migrated rows with the source. Before trusting a fleet plan, qualify one worker on a complete migration, including reconciliation. <!-- illustrative -->
+Suppose a team hands a multi-file backlog to a parallel planner before any single worker has cleared an independent check end to end. The planner fans a schema migration out across workers whose local unit tests all turn green, yet none compares migrated rows against the source table. Before scaling a fleet plan, qualify one worker on a complete migration including reconciliation. <!-- illustrative -->
 
-Writing about software-process maturity, Paulk and colleagues observed that "Skipping levels is counterproductive because each level forms a necessary foundation" [@paulk1993, 25]. <!-- L-18 --> They also allowed that an organization could profit from individual practices associated with a higher maturity level [@paulk1993, 25]. <!-- L-18 --> Trying a practice gives you evidence about that practice. Claiming a rung requires showing what a person can now leave to the system.
+Writing about software-process maturity, Paulk and colleagues observed that "Skipping levels is counterproductive because each level forms a necessary foundation" [@paulk1993, 25]. <!-- L-18 --> They also allowed that an organization can benefit from testing an individual practice from a higher level [@paulk1993, 25]. <!-- L-18 --> Piloting a higher-rung practice generates useful data, while claiming that rung requires showing which inspection duty your team safely handed over.
 
-> **Questions to Ask.** Before you answer "Which rung are you on?", ask: <!-- index: Questions to Ask -->
+> **Questions to Ask.** Before answering which rung your team occupies, ask: <!-- index: Questions to Ask -->
 >
 > - Which class of work, and which dates, does the answer cover?
 > - Does the numerator count validated outcomes or only activity?

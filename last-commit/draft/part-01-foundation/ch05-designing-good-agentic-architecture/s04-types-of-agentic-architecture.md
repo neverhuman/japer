@@ -12,11 +12,11 @@ In the pair, a person stays with a worker and steers as the work changes. Keep t
 
 ### Planner, Workers, Judge {#sec-5-4-2}
 
-A planner splits a contract into work orders, workers return changes for those orders, and a judge assesses what came back. These role names appear together in Wilson Lin's report on long-running coding work, where the judge decides whether another cycle runs [@lin2026-scaling] [DECISION: D-19]. <!-- L-35 --> In the arrangement here, the judge evaluates the change. A migration can split along modules if a protected suite still tests how the modules work together. Find out whether the workers can edit that suite before interpreting its verdict.
+A planner splits a contract into work orders, workers return changes for those orders, and a judge assesses what came back. These role names appear together in Wilson Lin's report on long-running coding work, where the judge decides whether another cycle runs [@lin2026-scaling]. <!-- L-35 --> In our arrangement, the judge evaluates the candidate revision directly, so a migration can fan out by module whenever a protected integration suite tests how those modules interact outside the workers' write scope.
 
 ### The Single-Controller Fleet {#sec-5-4-3}
 
-A *fleet*{.def} is many agents under one controller with shared state and a single accountable owner [DECISION: D-13]. <!-- spine --> For a documentation repair across services, the controller can record which service each worker has taken, which change came back, and which checks remain. A person needs a stop that reaches the whole assignment, including queued work. Chapter 10 follows a fleet's own records to count what its workers finished. <!-- index: fleet -->
+A *fleet*{.def} is many agents under one controller with shared state and a single accountable owner. <!-- spine --> Across multi-service documentation or refactor orders, the controller tracks which worker holds each slice, which receipts returned, and which checks stay open. One master stop switch halts active and queued work together. Chapter 10 counts what a fleet finishes from its own ledger. <!-- index: fleet -->
 
 ### The Software Factory, with and Without a Reader {#sec-5-4-4}
 

@@ -4,7 +4,7 @@ Melvin Conway argued that system design reflects communication within the organi
 
 ### The Agentic Engineer and the Platform Lead {#sec-5-8-1}
 
-An *agentic engineer*{.def} is an engineer whose main products are intent, plans, checks and decisions, and who answers for what ships. <!-- spine --> The platform lead maintains gate rules. When the change owner is missing, whose signature can authorize the release? <!-- index: agentic engineer -->
+The agentic engineer produces intent, plans, checks, and release decisions while answering for what ships, and the platform lead maintains the shared gates enforcing those contracts. <!-- spine --> Whenever a change owner is missing from the pipeline, settle upfront whose signature can authorize or block the release. <!-- index: agentic engineer -->
 
 ### Security, Product and Operations {#sec-5-8-2}
 

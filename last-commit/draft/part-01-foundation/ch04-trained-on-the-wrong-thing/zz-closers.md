@@ -4,7 +4,7 @@ Deciding which remedy to fund first stays with whoever answers for its budget. T
 
 ## Open Problems {#sec-4-open}
 
-The experiments proposed here have produced no controlled result on whether any of the three remedies raises agent success. <!-- E-3 E-4 --> GAP-10 asks whether canon conformance predicts success. E-3 compares matched work, but even a measurable gain must earn the cost of maintaining the standard (B-05). <!-- GAP-10 E-3 B-05 --> GAP-11 asks whether a canon-tuned small coder can match a hosted tier. E-4 could answer on its test set if the named baseline is hosted and the serving limits are held fixed (B-09). <!-- GAP-11 E-4 B-09 -->
+Controlled live production evidence on whether these three remedies lift validated outcomes remains open. <!-- E-3 E-4 --> GAP-10 asks whether canon conformance predicts agent success beyond language count: Appendix C reports a directional 36-run public pilot for E-3 whose confidence interval spans zero, leaving live migration cohorts and maintenance-cost payback open under B-05. <!-- GAP-10 E-3 B-05 --> GAP-11 asks whether a canon-tuned small coder beats hosted tiers at amortized cost: Appendix C verifies the drop-in training harness for E-4 while multi-GPU 30B to 100B training runs remain open under B-09. <!-- GAP-11 E-4 B-09 -->
 
 ## Half-Life {#sec-4-halflife}
 

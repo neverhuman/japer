@@ -4,7 +4,7 @@ The human stays at both ends of the lifecycle, stating intent and admitting the 
 
 ## Open Problems {#sec-2-open}
 
-The weakest joints are planning (GAP-01) and the quality of evidence (GAP-02). <!-- GAP-01 GAP-02 --> Plans still need the strongest model and a human review, and a plan error is the most expensive error. <!-- GAP-01 --> E-2, a matched crossing of planner and worker tiers, would close the first gap. <!-- E-2 --> Success is often self-reported, and passing checks do not always show the changed behavior. <!-- GAP-02 --> E-1, which labels acceptance independently on a set of tasks fixed in advance, would close the second. <!-- E-1 --> Neither experiment has been run. <!-- E-1 E-2 -->
+The weakest joints remain planning (GAP-01) and evidence quality (GAP-02). <!-- GAP-01 GAP-02 --> Complex plans still require frontier reasoning and human review because a plan defect taxes every downstream worker, and E-2's live matched-spend fleet evaluation remains open beyond its public pilot in Appendix C. <!-- GAP-01 E-2 --> Self-reported success and passing checks that miss behavioral defects stay open under GAP-02 until live production cohorts close E-1. <!-- GAP-02 E-1 -->
 
 ## Half-Life {#sec-2-halflife}
 
@@ -12,11 +12,11 @@ The weakest joints are planning (GAP-01) and the quality of evidence (GAP-02). <
 
 ## Conclusion {#sec-2-conclusion}
 
-You can now take a failed piece of agent work, at whatever scale it ran, and walk it down six products, from the contract to what the system kept, until you reach the first one that is missing or wrong. Walked that way, the opening's run points first at Intent, and the record's next step agrees: settle the missing contracts for the checkout and for permissions before retrying. <!-- R-AD-09 --> Every stage leaves a product a person can inspect, every failure has a first missing or wrong product, and the fix belongs where that product should have been. Contract W-17 now says what "once" means, and the Lab keeps that meaning for the rest of the book. You can locate a failure. Chapter 3 gives you the ruler: how to count what agents finish.
+You can now take any failed piece of agent work, at whatever scale it ran, and walk it down six inspectable products, from the contract to what the system kept, until you hit the first one that is missing or wrong. Walked that way, the opening refactor failure points straight to Intent and Verification: the dropped nullable field was never locked into a contract or checked by an independent consumer oracle, so swapping models or rewriting prompts could never prevent it. Every stage leaves an artifact a person can inspect, every failure has a first upstream gap, and the fix belongs at that station. Contract W-17 now pins down what "once" means, and the Lab carries that definition through the rest of the book. You can locate a failure. Chapter 3 gives you the ruler: how to count what agents finish.
 
 ## Additional Resources {#sec-2-resources}
 
-- Jeryu's README [@jeryu-readme]: a forge's problems at agent scale and its answer to each, in its own words [A-18].
+- Jeryu's README [@jeryu-readme]: a forge's problems at agent scale and its answer to each, in its own words.
 - Royce's 1970 paper [@royce1970]: the phase-by-phase lifecycle, with its author's own warning.
 - Böckeler's article [@bockeler2026]: guides and sensors for a coding agent, before it acts and after.
 - Forsgren, Humble, and Kim [@forsgren2018]: recovery as a delivery measure, from self-reported surveys.

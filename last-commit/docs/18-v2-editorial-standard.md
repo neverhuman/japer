@@ -43,4 +43,4 @@ Adopted December 12, 2026 (`book/last-commit-v2`) from `tips/v2/*.md` (`the_epic
 
 - One primary analytical job per graphic; remove redundant badges, nested zoom insets, raw 8-char SHA hashes, and Jaccard decimals from primary visual paths (move technical hashes to captions or companion logs).
 - Target secondary label size `8.5–9.0 pt` (floor `>= 8.0 pt`), stroke `>= 0.85 pt`, zero rasters, B&W-safe redundant encodings.
-- Separate **capability maps** (what the human still decides) from **empirical charts** (measured gains on specific workloads) so model exponents (`10×/100×/1,000×`) are never misread as fleet measurements.
+- Separate **capability maps** (what the human still decides) from **empirical charts** (measured outcomes on specific workloads) so order-of-magnitude model rungs are never misread as fleet measurements.

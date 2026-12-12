@@ -4,7 +4,7 @@ A choice of tool moves the point at which the team discovers it was wrong. Befor
 
 ### Which Choice Makes Wrong Code Cheapest to Reject? {#sec-5-5-1}
 
-To compare technologies, ask how cheaply each can reject wrong code. A type or schema can reject a malformed value before the program runs. A narrow tool can refuse a call while the worker is making it, whereas a gate has to wait for the worker to offer a complete change. A human reader can catch what all of those miss, spending attention on every inspection. I would compare alternatives in that order before ranking their features [AUTHOR: approve]. For your most recent purchase, put a finger on the first rejection it enabled that the team could previously obtain only by reading the work.
+Compare candidate technologies by asking how cheaply each one rejects wrong code. A static type or schema refuses malformed data before execution begins. A narrow tool blocks an unauthorized call while the worker is running, whereas a merge gate catches errors at submission and a human reviewer pays personal attention for everything that slips past. I rank engineering options in that exact order before looking at feature checklists. For your most recent tool purchase, point to the first class of defect it rejected automatically that previously required human code reading.
 
 ### Durable Versus Perishable, and Re-Evaluation Horizons {#sec-5-5-2}
 
@@ -21,15 +21,15 @@ Table: Table 5-1. What survives a change of tool at each layer of an agent syste
 | Architecture type | Location of control and judgment | The tools |
 | Model and price | The work it must qualify for | The model, prompts, and terms |
 
-> **My Advice.** Waiting has a case. A different kind of tool may change the outcome that a check must recognize. As of December 2026, I would write the contract, check, and trace now [AUTHOR: approve]. <!-- D-17 --> Those records let you try a replacement against the same outcome and see what changed. Set a review date for the runner. Reopen the contract sooner if the new tool changes what a successful result means to its recipient. <!-- index: My Advice -->
+> **My Advice.** Waiting has a strong case whenever fast-moving tools might shift what checks must enforce. As of December 2026, I still write the contract, protected check, and trace schema right away. <!-- D-17 --> Those durable records let you swap runners cleanly against the same acceptance bar on a scheduled review date, reopening the contract only if a new capability changes what customers expect. <!-- index: My Advice -->
 
 ### Build Versus Buy {#sec-5-5-3}
 
-Building gives a team direct control of the part that admits work, along with the duty to maintain it. Buying saves implementation work if the product exposes enough of the check for a reviewer to reproduce a refusal. Use a change you expect to fail for the demonstration, then ask how the team could recover evidence of that refusal after canceling the service. For the W-17 notification sink, ask the vendor to show what happens when delivery is uncertain and how the operator can reconcile the record before retrying.
+Building gives your team direct control over admission gates alongside ongoing maintenance, whereas buying saves engineering hours if the vendor exposes reproducible refusal evidence. Test any vendor with a change designed to fail, then confirm how you will export that refusal record if you cancel the service later. On order W-17's notification sink, require the vendor to demonstrate how uncertain deliveries are logged and reconciled before retrying.
 
 ### Cost: Total, Opportunity, per Validated Outcome {#sec-5-5-4}
 
-Count a *validated outcome*{.def} only for a change that reached production, met its contract, and was not reverted or reworked inside its observation window. <!-- index: validated outcome; observation window --> <!-- spine --> Cost the outcome with the work that preceded it, including abandoned attempts and attention spent judging them. List the things the team might otherwise have done with those hours, especially work that would remove a recurring expense from the next release. A cheaper candidate may occupy the person who could have fixed the check that keeps producing candidates.
+Price every architecture per validated outcome, charging abandoned attempts, gate upkeep, and human review minutes straight into the total. <!-- index: validated outcome; observation window --> <!-- spine --> Weigh opportunity cost beside direct spend. A cheaper tool that keeps senior engineers babysitting broken checks steals the hours needed to harden the oracle that prevents those failures.
 
 > **The Lab (constructed).** The team reviews the proposed design for W-17 against the twelve principles. <!-- lab --> The worker and judge share a test file, which lets the worker change the answer key. The proposed queue credential also permits more than reading. Neither row on the review sheet can close until there is a protected oracle and an enforced read-only grant. <!-- lab --> <!-- index: The Lab -->
 >

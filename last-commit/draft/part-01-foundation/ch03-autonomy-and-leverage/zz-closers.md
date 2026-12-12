@@ -4,7 +4,7 @@ As a person moves up the validation stack, the object they inspect changes. Peop
 
 ## Open Problems {#sec-3-open}
 
-Work with no oracle on judgment-heavy tasks remains GAP-03. <!-- GAP-03 --> A check the worker cannot edit would close it for the work that check covers. <!-- GAP-03 --> The span of supervision and comprehension debt, GAP-14, needs a team's own count of attention per validated outcome. <!-- GAP-14 --> Measuring leverage and cost per validated outcome, GAP-17, needs orders linked to measured tokens and human touch as specified in B-02. <!-- GAP-17 B-02 --> The fifth and sixth zeros remain projections, and the experiments E-1 and E-7 have yet to run. <!-- T-10 E-1 E-7 --> <!-- index: GAP-03; GAP-14; GAP-17 -->
+Work lacking an independent oracle on judgment-heavy tasks stays open under GAP-03 until protected checks cover that domain. <!-- GAP-03 --> Supervisory span and comprehension debt (GAP-14) require each team's own empirical log of attention per shipped outcome. <!-- GAP-14 --> Closing GAP-17 depends on B-02's order-level join between token spend and human review minutes. <!-- GAP-17 B-02 --> The top two ladder rungs remain projections, with Appendix C archiving scoped public pilots while live production cohorts for E-1 and the human-expert arm of E-7 stay open. <!-- T-10 E-1 E-7 --> <!-- index: GAP-03; GAP-14; GAP-17 -->
 
 ## Half-Life {#sec-3-halflife}
 
@@ -12,11 +12,11 @@ Work with no oracle on judgment-heavy tasks remains GAP-03. <!-- GAP-03 --> A ch
 
 ## Conclusion {#sec-3-conclusion}
 
-When a team asks for another worker, inspect the orders waiting for a decision. Pick one declared class and window, count validated outcomes against the hours of attention they consumed, and check that the baseline used the same judge. Report the five companions beside any completion claim. <!-- spine --> Mark a missing release record as unknown and name the record that would settle it. Then ask what still needs a person. If every worker is waiting for the same reviewer to accept the same kind of change, a shorter generation time could leave that queue untouched. The scorecard gives you a way to see whether a new worker changed the rate or increased the wait. You can count. Chapter 4 asks why capable models still fail inside real repositories.
+Before adding another coding worker to a slow delivery line, inspect the orders already queued for human judgment. Pick one declared work class and window, divide validated parent outcomes by total human attention hours, and verify that your baseline used the same judge. Pair every completion figure with all five companions, mark missing release records as unknown alongside the log that would fill them, and keep Day-0 pilot check passes separate from 14-day production outcomes. <!-- spine --> Then ask which serial step still holds *h* high: if every worker waits behind the same manual review gate, faster code generation leaves real delivery flat while growing your queue. You can now count the whole job and isolate the bottleneck capping your rung. Chapter 4 diagnoses why capable models still fail inside real repositories even when your contract and checks look sound.
 
 ## Additional Resources {#sec-3-resources}
 
-- Jeryu's scorecard [@jeryu-scorecard] explains pending changes [A-18].
+- Jeryu's scorecard [@jeryu-scorecard] explains pending changes and 14-day outcome attribution.
 - Amdahl's paper [@amdahl1967] locates the sequential limit.
 - Graicunas [@graicunas1937] examines supervisory attention.
 - Parasuraman, Sheridan, and Wickens [@parasuraman2000] grade automation by function.

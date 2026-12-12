@@ -2,15 +2,13 @@
 
 Can the team split the work, check its outcome and release it within the authority granted? A bottleneck at any one of those boundaries can cap the class.
 
-### Work That Will Not Parallelize; Work with No Oracle; Regulated Work {#sec-3-6-1}
+### Work That Will Not Parallelize, Work with No Oracle, and Regulated Work {#sec-3-6-1}
 
-In the constructed Lab, contract W-17 permits a single warning for the same export attempt, deadline revision and recipient [DECISION: D-21]. <!-- spine illustrative --> Parallel workers can calculate separate forecasts, but the final decision to issue that warning must account for what has already been sent. Otherwise each worker can find the alert eligible while neither has yet recorded the other's action. <!-- spine illustrative -->
+In order W-17, the contract permits one warning per export attempt, deadline revision, and subscribed recipient. <!-- spine illustrative --> Parallel workers can compute separate forecasts, yet the final send decision must serialize against the notification ledger so two workers never issue duplicate alerts simultaneously. <!-- spine illustrative -->
 
-Where a rule requires a named person to approve each change, release autonomy stops at that approval, whatever the checks say [COUNSEL].
+Where regulation or company policy demands a named human sign-off on each change, release autonomy stops at that signature regardless of green tests. Automate evidence preparation while keeping deployment blocked until the authorized signer approves.
 
-An oracle can also be missing. A test can confirm that an installation prints the documented message. It cannot settle a disagreement over whether the program should promise to preserve old behavior, if the owner has never decided what that promise means. Put the decision with the person authorized to make it. Other work, such as checking links and running the documented example, can proceed under its existing contract.
-
-For work with a required human approval, name both the decision and the person who can sign. A team may automate the preparation of that evidence while keeping the release blocked until its signer acts.
+Missing oracles cap autonomy the same way. A test can verify that an installer prints a documented message, yet it cannot settle whether a product should preserve deprecated behavior when the owner has never made that choice. Route policy decisions to the accountable owner while delegating the verifiable slices under their existing contract.
 
 ### Where Six Zeros Could Be Real {#sec-3-6-2}
 

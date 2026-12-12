@@ -4,7 +4,7 @@ People stay anchored at both boundaries of software engineering. You decide what
 
 ## Open Problems {#sec-1-open}
 
-**GAP-17.** Measuring leverage and cost per validated outcome. <!-- GAP-17 --> On this reference stack, closing GAP-17 requires joined records capturing tokens and human attention under B-02, alongside an independent acceptance baseline from E-1 [E-1] [EXPERIMENT NOT RUN]. <!-- GAP-17 B-02 E-1 --> Conflicting results across productivity studies of coding tools also remain open across differing tasks, tool generations, and cohorts until matched trials share baselines, denominators, and independent judges. <!-- GAP-17 --> <!-- index: GAP-17; productivity studies -->
+**GAP-17.** Measuring leverage and cost per validated outcome. <!-- GAP-17 --> On this reference stack, closing GAP-17 requires joined records linking tokens and human attention under B-02 alongside a live 14-day production baseline under E-1, whose Day-0 pilot is archived in Appendix C while live fleet cohorts remain open. <!-- GAP-17 B-02 E-1 --> Conflicting results across productivity studies of coding tools also remain open across differing tasks, tool generations, and cohorts until matched trials share baselines, denominators, and independent judges. <!-- GAP-17 --> <!-- index: GAP-17; productivity studies -->
 
 ## Half-Life {#sec-1-halflife}
 

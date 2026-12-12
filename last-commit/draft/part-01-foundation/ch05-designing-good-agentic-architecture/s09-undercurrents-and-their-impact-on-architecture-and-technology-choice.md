@@ -1,30 +1,41 @@
 ## Undercurrents and Their Impact on Architecture and Technology Choice {#sec-5-9}
 
-Each of the six undercurrents changes how a team should judge a proposed technology [DECISION: D-12]. <!-- spine --> For a team considering a code-review tool, each of the following questions sends the reviewer to a different piece of evidence about the same pending adoption.
+All six undercurrents shape how your team evaluates a tool or platform before signing a contract. <!-- spine --> Table 5-2 maps each concern to its adoption check, while the subsections below go deepest on the three that bite hardest in vendor and architecture decisions: Security, Economics, and Entropy.
+
+Table: Table 5-2. How each undercurrent constrains architecture and vendor adoption.
+
+| Undercurrent | Adoption check before approval |
+| -------------- | ------------------------------------------------------------ |
+| Accountability | Named engineer able to revoke the tool's grant and halt work |
+| Security | Least-privilege token scope verified inside your trust boundary |
+| Provenance | Clear data, model, and trace retention terms signed upfront |
+| Observability | End-to-end refusal traced from candidate revision to release |
+| Economics | Verified data export and migration cost priced before lock-in |
+| Entropy | Named legacy tool retired, or explicit selection rule enforced |
 
 ### Accountability: Who Signs a Choice That Is Expensive to Reverse {#sec-5-9-1}
 
-Who signs for the tool's reach and for continuing to use it after a trial? Put that person on the decision record so the next review starts with someone able to withdraw the grant. If the only available contact manages the vendor contract, find who can also disable the account and take responsibility for work in progress. <!-- index: accountability -->
+Name the engineer authorized to disable the tool's credential and own work in progress, never leaving adoption accountability solely with a vendor-contract manager. <!-- index: accountability -->
 
 ### Security: What a Vendor or Tool Can Reach {#sec-5-9-2}
 
-List the resources the tool can read or change and the services it can call. A reviewer with write access belongs inside the project's trust boundary. Compare its configured scope with what it needs to inspect a patch and return a review. <!-- index: security -->
+Security bites first because convenience integrations routinely ask for repository-wide write tokens. Audit every resource, secret, and external endpoint the tool can reach, placing any review agent holding write privileges strictly inside your trust boundary and cutting its configured scopes down to the minimum needed to inspect a candidate patch. <!-- index: security -->
 
 ### Provenance: License and Terms for Models, Tools and Data {#sec-5-9-3}
 
-Identify who supplied the model and the data used for the evaluation, then ask what terms apply to its inputs, outputs, and stored traces. If retention is unsettled, settle it with the owner before relying on an archive of reviews to explain a decision months later. <!-- index: provenance -->
+Confirm model provenance, evaluation data terms, and trace-retention rules with your owner before relying on vendor logs as long-term release evidence. <!-- index: provenance -->
 
 ### Observability: Whether You Can Trace Through the Tool {#sec-5-9-4}
 
-Choose a refusal in a trial run and follow it from the originating revision into the review tool and back to the release decision. A summary that says the check failed leaves your on-call reader looking for the exact input, rule, and result. <!-- index: observability -->
+During evaluation, trace one intentional refusal from the originating commit through the tool and back to your release record so on-call engineers never face opaque pass/fail badges. <!-- index: observability -->
 
 ### Economics: Total Cost, and the Cost of Leaving {#sec-5-9-5}
 
-Request an export during the trial so you can estimate the work needed to recover usable records and grants after ending the relationship. A low per-seat charge can still leave a team an expensive migration if the only copy of its acceptance history sits behind that account. <!-- index: economics -->
+Economics bites when low per-seat subscription pricing hides steep exit costs. Demand a live export during your trial to verify you can recover contracts, grants, and acceptance receipts in a portable format, pricing full migration labor before letting one vendor hold your sole verification history. <!-- index: economics -->
 
 ### Entropy: Every New Tool Is Variety an Agent Must Resolve {#sec-5-9-6}
 
-Name the old review path this tool would retire. Where both paths must coexist, explain which one decides the outcome for each class of work. Include the cost of maintaining that selection rule in the adoption decision, since the next worker will inherit any ambiguity its owner leaves behind. <!-- index: entropy -->
+Entropy bites every time a team adds a shiny tool without retiring its predecessor. Name the old workflow the new tool replaces, or codify an unambiguous selection rule at the repository boundary so future workers never waste context guessing which runner or gate governs their change. <!-- index: entropy -->
 
 > **Questions to Ask.** Before you approve the design of an agent system: <!-- index: Questions to Ask -->
 >

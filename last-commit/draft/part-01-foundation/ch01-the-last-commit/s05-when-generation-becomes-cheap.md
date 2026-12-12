@@ -10,7 +10,7 @@ Unverified patch stacks drain reviewer attention faster than one patch already s
 
 ### Rejection as the Scarce Resource {#sec-1-5-2}
 
-Fast generation makes accurate rejection scarce. Admitting one subtle production defect costs far more cleanup than discarding a dozen flawed drafts. A legacy planning companion for Jankurai, the reference coding standard, states the rule in five words, writing "The scarce resource is rejection" [@jankurai-language-history-legacy] [A-18]. <!-- R-JK-15 --> Repository checks earn their keep by stopping bad edits before human eyes ever spend time on them.
+Fast generation makes accurate rejection scarce. Admitting one subtle production defect costs far more cleanup than discarding a dozen flawed drafts. A planning companion for Jankurai, the reference coding standard, states the rule in five words, writing "The scarce resource is rejection" [@jankurai-language-history-legacy]. <!-- R-JK-15 --> Repository checks earn their keep by stopping bad edits before human eyes spend time on them.
 
 On order W-17, an agent can draft an alert handler in moments. Rejecting a candidate handler that drops alerts silently under network timeout, or pages operators twice on a rescheduled cutoff, takes reproducible evidence tied to the exact candidate revision. Fast creation without strict rejection turns a coding fleet into a defect multiplier. <!-- index: rejection; Jankurai; W-17 -->
 

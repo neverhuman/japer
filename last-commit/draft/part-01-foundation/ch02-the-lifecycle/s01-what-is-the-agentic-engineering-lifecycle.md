@@ -1,6 +1,6 @@
 ## What Is the Agentic Engineering Lifecycle? {#sec-2-1}
 
-The *agentic engineering lifecycle*{.def} has six stages: Intent, Planning, Execution, Verification, Integration, and Learning. <!-- spine --> It rests on a substrate, the canonical codebase, and six undercurrents run beneath it. <!-- spine --> Read Figure 2-1 left to right for the work, along its labeled lines for failed work, and down through its two bands. The *substrate*{.def} is the codebase the lifecycle runs on. <!-- spine --> A canonical codebase is one an agent can navigate and a tool can check. <!-- spine --> The bands borrow a device, and the word undercurrents, from Joe Reis and Matt Housley's *Fundamentals of Data Engineering* [@reis2022]. <!-- L-05 --> From Chapters 6 to 18, the same figure opens each chapter with that chapter's stage highlighted. <!-- spine --> <!-- index: agentic engineering lifecycle; substrate; Intent; Planning; Execution; Verification; Integration; Learning -->
+The *agentic engineering lifecycle*{.def} has six stages: Intent, Planning, Execution, Verification, Integration, and Learning. <!-- spine --> It rests on the canonical codebase substrate, with six undercurrents running beneath it. <!-- spine --> Read Figure 2-1 left to right for forward work, along its labeled loops for failed work, and down through its two bands. The bands borrow a visual structure and the term undercurrents from Joe Reis and Matt Housley's *Fundamentals of Data Engineering* [@reis2022]. <!-- L-05 --> From Chapters 6 to 18, the same figure opens each chapter with that chapter's stage highlighted. <!-- spine --> <!-- index: agentic engineering lifecycle; substrate; Intent; Planning; Execution; Verification; Integration; Learning -->
 
 ![Figure 2-1. The agentic engineering lifecycle, its substrate, its undercurrents, and its ways back.](../figures/ch02/fig-02-1-lifecycle.svg){#fig-2-1 alt="Six equal boxes in a row, Intent, Planning, Execution, Verification, Integration, and Learning, joined by solid forward arrows. A solid arrow runs above them from Learning back to Intent, labeled learning feeds the next intent. Below them, two dashed arrows leave Verification: one, labeled failed check, returns to Execution; the other, labeled impossible objective, returns to Intent. A dotted line leaves Integration and runs back beneath every stage, labeled an escaped defect reopens the stage that let it through. Beneath the stages a band reads substrate, the canonical codebase, and beneath that a band holds the six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy."}
 
@@ -31,10 +31,10 @@ Table: Table 2-1. Each stage asks one question and leaves a product a person can
 | Stage | Question | Product | Typical failure | Taught in |
 |--------------|------------------------------|--------------------------|--------------------------|---------|
 | Intent | What outcome, under what limits, on whose authority? | A contract | Ambiguity found after the work is done | 7 |
-| Planning | How is it divided so that each piece can be checked? | A workplan | Overlapping writers; a leaf with no check | 8 |
-| Execution | Did a worker with the right context do the piece and stop? | A change and a trace | Premature "done"; wrong world; no recovery | 9, 10 |
-| Verification | Is it correct, according to someone other than the doer? | Receipts and a decision | False green; a check the worker could edit | 11 |
-| Integration | Did it reach users, and can it be taken back? | A release and an observation record | Merged but not shipped; no way back | 12 |
+| Planning | How is it divided so that each piece can be checked? | A workplan | Overlapping writers, a leaf with no check | 8 |
+| Execution | Did a worker with the right context do the piece and stop? | A change and a trace | Premature "done," wrong world, no recovery | 9, 10 |
+| Verification | Is it correct, according to someone other than the doer? | Receipts and a decision | False green, a check the worker could edit | 11 |
+| Integration | Did it reach users, and can it be taken back? | A release and an observation record | Merged but not shipped, no way back | 12 |
 | Learning | What does the system keep from this? | Eval cases, traces, a better harness, canon, model, or solver | Lessons kept nowhere, or kept without rights | 13, 14 |
 
 <!-- spine -->

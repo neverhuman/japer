@@ -20,7 +20,7 @@ A *trust boundary*{.def} is a line no input crosses without a check, such as the
 
 ### The System of Record for Evidence {#sec-5-3-4}
 
-The term *forge*{.def} means the system of record for changes: where they are admitted, gated, merged, released and traced. <!-- spine --> Where a worker's summary might say all checks passed, the forge receipt names the check, its result, and the revision it examined. When those accounts differ, ask which one your release procedure reads. Keep the deciding receipt somewhere the worker cannot rewrite after the fact. <!-- index: forge -->
+The forge acts as your system of record for admitting, gating, merging, releasing, and tracing every change. <!-- spine --> Where a worker's chat summary claims all checks passed, the forge receipt binds the named check, its verdict, and the exact candidate revision it inspected. Whenever those two accounts conflict, your release procedure reads the immutable forge receipt rather than the worker's self-report. <!-- index: forge -->
 
 ### Reversible and Irreversible Decisions {#sec-5-3-5}
 

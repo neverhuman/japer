@@ -12,7 +12,7 @@ A CI team isolating runner tokens and a checkout team shipping tax rules meet ac
 
 Cross-team delivery breaks when handoffs stay in chat threads rather than blocking gates. Refuse execution on verbal priority. Bounce ambiguous terms like W-17's *once* back to Product for written sign-off rather than guessing defaults in code. Route any wider file, network, or tool request to Security before the first run instead of lending a personal token.
 
-Legal does not receive a conclusion from this book [COUNSEL]. Missing provenance or contested reuse rights hold release until counsel reviews the logged origin record. Evaluate ML team model swaps *inside* the live harness and independent verifier, since off-harness gains cannot certify production completion. <!-- spine --> Table 1-2 maps each partner's decision, artifact, and gate. <!-- index: product; security; legal; ML teams -->
+Legal boundaries belong to qualified counsel (see Section 20.6). Missing provenance or contested reuse rights hold release until counsel reviews the logged origin record. Evaluate ML team model swaps *inside* the live harness and independent verifier, since off-harness gains cannot certify production completion. <!-- spine --> Table 1-2 maps each partner's decision, artifact, and gate. <!-- index: product; security; legal; ML teams -->
 
 Table: Table 1-2. Partner functions around the agentic engineer, with primary decision, shared artifact, and operational gate. <!-- spine -->
 
