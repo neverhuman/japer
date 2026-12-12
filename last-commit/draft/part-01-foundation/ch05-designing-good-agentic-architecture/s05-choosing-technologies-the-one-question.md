@@ -1,14 +1,8 @@
 ## Choosing Technologies: The One Question {#sec-5-5}
 
-A choice of tool moves the point at which the team discovers it was wrong. Before comparing feature lists, walk a bad change through each option and find who pays to discover the error.
+Every tool decision shifts where your team discovers a mistake. Before comparing feature grids, walk one deliberately broken change through each option and ask **which choice makes wrong code cheapest to reject**. A static type or schema refuses malformed data before code runs. A narrow tool blocks an unauthorized call mid-session. A merge gate catches regressions at submission, while human review pays your scarcest attention for everything that slips past. I rank candidate tools in that exact order. For the last tool your team adopted, name the first defect class it blocked automatically that previously required a human reader.
 
-### Which Choice Makes Wrong Code Cheapest to Reject? {#sec-5-5-1}
-
-Compare candidate technologies by asking how cheaply each one rejects wrong code. A static type or schema refuses malformed data before execution begins. A narrow tool blocks an unauthorized call while the worker is running, whereas a merge gate catches errors at submission and a human reviewer pays personal attention for everything that slips past. I rank engineering options in that exact order before looking at feature checklists. For your most recent tool purchase, point to the first class of defect it rejected automatically that previously required human code reading.
-
-### Durable Versus Perishable, and Re-Evaluation Horizons {#sec-5-5-2}
-
-A *re-evaluation horizon*{.def} is the date you choose now for reviewing a decision again. Table 5-1 separates the enduring obligation in a layer from the particular product carrying it. Set a horizon for a model, its prompts, and its price together, because a price reduction only helps if the new combination still passes the check.
+Separate what endures from what rotates out by assigning a *re-evaluation horizon*{.def}, the calendar date you choose today to revisit a perishable layer. Table 5-1 divides each stack layer into what survives a vendor swap and what changes on schedule. Review models, prompts, and pricing together on that date, since a cheaper checkpoint helps only if the full bundle clears your protected check.
 
 Table: Table 5-1. What survives a change of tool at each layer of an agent system.
 
@@ -23,13 +17,7 @@ Table: Table 5-1. What survives a change of tool at each layer of an agent syste
 
 > **My Advice.** Waiting has a strong case whenever fast-moving tools might shift what checks must enforce. As of December 2026, I still write the contract, protected check, and trace schema right away. <!-- D-17 --> Those durable records let you swap runners cleanly against the same acceptance bar on a scheduled review date, reopening the contract only if a new capability changes what customers expect. <!-- index: My Advice -->
 
-### Build Versus Buy {#sec-5-5-3}
-
-Building gives your team direct control over admission gates alongside ongoing maintenance, whereas buying saves engineering hours if the vendor exposes reproducible refusal evidence. Test any vendor with a change designed to fail, then confirm how you will export that refusal record if you cancel the service later. On order W-17's notification sink, require the vendor to demonstrate how uncertain deliveries are logged and reconciled before retrying.
-
-### Cost: Total, Opportunity, per Validated Outcome {#sec-5-5-4}
-
-Price every architecture per validated outcome, charging abandoned attempts, gate upkeep, and human review minutes straight into the total. <!-- index: validated outcome; observation window --> <!-- spine --> Weigh opportunity cost beside direct spend. A cheaper tool that keeps senior engineers babysitting broken checks steals the hours needed to harden the oracle that prevents those failures.
+Apply the same refusal test to build-versus-buy and cost accounting. Building gives direct control over admission gates plus ongoing upkeep, while buying saves engineering hours whenever a vendor exposes verifiable, exportable refusal receipts. Test any vendor with an intentionally broken patch and verify how you export those logs if you leave. On order W-17's notification sink, require the vendor to show how unconfirmed deliveries are logged and reconciled before retrying. Price every option per validated outcome, folding abandoned attempts, gate upkeep, human review minutes, and opportunity cost into one honest total. <!-- index: validated outcome; observation window --> <!-- spine -->
 
 > **The Lab (constructed).** The team reviews the proposed design for W-17 against the twelve principles. <!-- lab --> The worker and judge share a test file, which lets the worker change the answer key. The proposed queue credential also permits more than reading. Neither row on the review sheet can close until there is a protected oracle and an enforced read-only grant. <!-- lab --> <!-- index: The Lab -->
 >

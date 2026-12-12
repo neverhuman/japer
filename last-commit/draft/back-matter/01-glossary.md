@@ -118,6 +118,8 @@ The six lifecycle stages (Intent, Planning, Execution, Verification, Integration
 
 **Oracle** (Ch 7). Whatever decides whether an outcome is correct. A protected oracle cannot be read or changed by the worker it judges.
 
+*Outcome leverage* (Ch 3). Validated production outcomes per hour of human attention against a stated baseline, bounded by the human-serial fraction *h*.
+
 *Plan lint* (Ch 8). Deterministic static verification run on a workplan before dispatch to enforce single-writer path ownership, acyclic dependencies, and declared checks.
 
 *Policy bundle* (Ch 14). The versioned unit promoted and rolled back together when updating a coding policy, spanning weights, tokenizer, templates, prompts, tool schemas, canon, routing, and checks.
@@ -142,13 +144,15 @@ The six lifecycle stages (Intent, Planning, Execution, Verification, Integration
 
 *Risk-tiered review* (Ch 11). A pre-diff classification by touched paths, authority, oracle coverage, and blast radius determining whether a change uses witness-only merge, sampled audit, or full human reading.
 
+*Screening leverage* (Ch 3). Candidate designs or patches evaluated by an automated oracle per hour of human attention, kept distinct from validated production *outcome leverage*.
+
 *Sealed split* (Ch 13). A held-out evaluation partition disjoint from every development family that stays unopened until a single pre-registered decision check executes.
 
 *Seeded fault* (Ch 11). A known defect injected offline into a candidate change, fixture, or harness run to verify that a verification gate rejects broken behavior.
 
 *Selection exposure* (Ch 13). Upward bias introduced when the same evaluation data used to choose or tune a setup is reused to report its performance.
 
-*Single-shot solver* (Ch 17). A trained model that emits an executable artifact from a specification in one forward pass, without retrieval, best-of-many selection, or verifier feedback prior to commitment.
+*Single-shot solver* (Ch 17). A trained model that commits its first executable artifact from a specification before task-specific external verifier feedback, retrieval, or iterative search, distinct from a single neural forward pass in an autoregressive model.
 
 *Stop-use* (Ch 20). An enforcement procedure triggered by grant revocation that halts training, serving, transfer, or distribution of an artifact and tainted descendants while invalidating stale receipts.
 

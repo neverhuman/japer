@@ -1,31 +1,19 @@
 ## Major Architecture Concepts {#sec-5-3}
 
-Where a check runs determines what its result can authorize. The same test command can help a worker catch an error during editing and help a forge decide what reaches the default branch. Only one invocation may have seen the revision admitted.
+Where a check runs determines what its verdict can authorize. The same test command can guide a worker during editing and gate merges on the forge. Only the run bound to the merge candidate certifies what reaches users.
 
-### Inner Loops and Outer Loops {#sec-5-3-1}
+Six structural concepts keep every agent topology coherent. First, separate the *inner loop*{.def} from the *outer loop*{.def}. The inner loop is one worker acting, checking, and repairing until it passes or hits its cap. The outer loop joins slices, verifies independently, releases, and feeds lessons into the next plan. Chapter 2's control loop spans both scales. Capping retries inside a worker prompt protects nothing if an outer controller restarts the task indefinitely without a parent budget.
 
-The *inner loop*{.def} is a worker's cycle of acting, checking, and repairing a piece until it passes or runs out of budget. The *outer loop*{.def} joins pieces, decides what to accept, and carries what was learned into the next plan. Chapter 2's lifecycle works at both scales. A retry limit in the worker's prompt applies only to that worker. If a controller can start the task again without limit, the outer loop can spend indefinitely.
-
-### Control Plane and Data Plane for Agents {#sec-5-3-2}
-
-The *control plane*{.def} sets and enforces the rules under which agents run, while the *data plane*{.def} is where the work those rules govern takes place. Trace a work order from the grant to a worker, then from the worker's result to the gate. Use one arrow for the grant that determines which calls the worker can make and another for the gate that determines whether the result is admissible. For both, the critical arrow on your diagram is the write path to the rule itself. Ask who holds that permission. <!-- index: control plane; data plane --> Figure 5-2 shows the grant traveling down and the evidence returning to the gate. <!-- spine -->
+Second, enforce a hard wall between the *control plane*{.def} (identity, grants, routing, protected oracles, merge gates, and accountable owners) and the *data plane*{.def} (workers, checkouts, tools, and editable code). Trace every work order across Figure 5-2. Grants, limits, and stop signals flow downward, traces and receipts flow upward, and zero write paths run from the data plane back into control-plane rules. <!-- spine --> <!-- index: control plane; data plane -->
 
 ![Figure 5-2. Control plane over data plane, with rules flowing down and evidence flowing up.](../figures/ch05/fig-05-2-control-data-planes.svg){#fig-5-2 alt="Two horizontal bands. The upper band, labeled control plane, holds five boxes: identity, grants, routing, the oracle, and the merge gate, with a box labeled accountable owner beside them. The lower band, labeled data plane, holds four boxes: workers, the checkout, their tools, and the bytes they change. Solid arrows run down, labeled grants, limits, and stop. Dotted arrows run up, labeled traces and receipts. No arrow from the data plane changes a rule."}
 
 <!-- spine -->
 
-### Trust Boundaries and Blast Radius {#sec-5-3-3}
+Third, guard every *trust boundary*{.def}, the line no untrusted input crosses without validation. An external issue or customer label can describe a request, never confer execution authority. Trace external text from arrival to tool dispatch and verify that every downstream layer preserves the boundary between untrusted data and signed authority grants.
 
-A *trust boundary*{.def} is a line no input crosses without a check, such as the place where an outside issue becomes a request for a change. The words in that issue carry the request but cannot supply authority to execute it. Follow an outside request from its arrival to the worker that sees it. Identify where its data ends and the instructions that grant authority begin. A label in the interface is only useful if the receiving component preserves that distinction.
+Fourth, treat the forge as the single system of record for evidence. <!-- spine --> Whenever a worker's chat summary claims all tests passed while the forge receipt reports a failed or stale revision, release policy reads the immutable forge receipt every time. <!-- index: forge -->
 
-### The System of Record for Evidence {#sec-5-3-4}
+Fifth, separate reversible doors from irreversible ones. A *one-way door*{.def} is a decision costly or impossible to unwind. Jeff Bezos distinguished irreversible Type 1 decisions ("consequential and irreversible or nearly irreversible") from reversible Type 2 decisions, warning that applying heavy review to two-way doors stalls useful iteration [@bezos2016]. <!-- L-32 --> Reverting a prompt file changes the next run cleanly, whereas sending a false alert to a customer cannot be unsent. Let workers move fast inside reversible grants while pinning human sign-off onto external effects and grant expansions.
 
-The forge acts as your system of record for admitting, gating, merging, releasing, and tracing every change. <!-- spine --> Where a worker's chat summary claims all checks passed, the forge receipt binds the named check, its verdict, and the exact candidate revision it inspected. Whenever those two accounts conflict, your release procedure reads the immutable forge receipt rather than the worker's self-report. <!-- index: forge -->
-
-### Reversible and Irreversible Decisions {#sec-5-3-5}
-
-A *one-way door*{.def} is a decision expensive or impossible to reverse. In his letter to shareholders, Jeff Bezos frames Type 1 decisions as one-way doors, "consequential and irreversible or nearly irreversible," and Type 2 decisions as doors that swing back [@bezos2016]. <!-- L-32 --> His warning is that treating reversible decisions like irreversible ones can slow useful experiments. <!-- L-32 --> Restoring a prompt from version control will change the next run, but it cannot take back a warning already sent to the wrong recipient. Have a person sign for the outside effect and for a change that widens the grant to produce it. Let a worker take reversible steps inside a grant that already covers them.
-
-### Brownfield Versus Greenfield {#sec-5-3-6}
-
-In a brownfield repository, the worker inherits an existing gate and release history. A passing check can hide an undocumented dependency. Recover a failure the gate stopped and ask which dependency it exercised. On a greenfield service, choose that first check before granting a worker merge authority. <!-- index: brownfield; greenfield -->
+Sixth, distinguish brownfield from greenfield codebases. In a brownfield tree, workers inherit existing release history and undocumented dependencies, so inspect a fault your gate caught and verify which dependency it exercised. In a greenfield service, lock down your first protected oracle before granting any worker merge authority. <!-- index: brownfield; greenfield -->

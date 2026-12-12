@@ -6,7 +6,7 @@ I have a love-and-hate relationship with software engineering. I love when engin
 
 Early in my career, we built a SQL database that would soon cross a billion rows. An ambitious engineer insisted on using a UUID instead of an integer for the primary key, defending it with a weak hypothetical we might someday need to handle. That single choice drove steep storage costs and painful throughput bottlenecks that a plain integer key would have prevented. Too often, teams engineer for a speculative future while starving the three to six months sitting right in front of them.
 
-I feel the same impatience toward religious stack debates. Arguing React versus Angular or Go versus Rust on personal preference wastes engineering hours. I would much rather hear a loud debate over the measurable KPIs and operational goals that tell us whether a language, database, or runtime serves the job. I also hold a blunt conviction about our craft: every human developer writes suboptimal code, myself included. Given clear goals and honest checks, coding agents can already find tighter code compression for identical output, faster execution paths, leaner memory and thread usage, and stronger security boundaries than hand-typed drafts.
+I feel the same impatience toward religious stack debates. Arguing React versus Angular or Go versus Rust on personal preference wastes engineering hours. I would much rather hear a loud debate over the measurable KPIs and operational goals that tell us whether a language, database, or runtime serves the job. I also hold a blunt personal engineering stance that shapes this entire manual: no human developer, myself included, consistently writes optimal code under deadline pressure. When given exact contracts and independent checks, coding agents can find tighter code compression for identical output, faster execution paths, leaner memory and thread usage, and stronger security boundaries than my own hand-typed drafts.
 
 Earlier in my career, I worked as a process control and fault detection engineer at Micron, where fewer than ten people governed tens of thousands of interacting controllers across a 20,000-wafer-per-month semiconductor fab through observability, hard limits, and clear accountability. Autonomous software systems are simpler than a semiconductor fab once you apply the same discipline. That realization pushed me to treat agentic coding not as clever prompting, but as an engineering control system. This book is the manual I wished existed when we crossed that line.
 
@@ -20,9 +20,9 @@ This book isn't a forecast of job losses or an industry manifesto. It states amb
 
 Code generation became cheap, so typing stopped being the main bottleneck. Specifying outcomes, verifying behavior without line-by-line reading, and answering for releases took its place. Here, *the last commit* marks a shift in authorship rather than the end of human responsibility, since a person still commits the organization to every production change.
 
-The discipline follows a six-stage lifecycle: Intent, Planning, Execution, Verification, Integration, and Learning. Intent turns a request into a bounded contract with acceptance checks, and Planning splits that contract into dependency-ordered work orders. Execution runs one worker, or a fleet, inside a constrained harness to return a change and a trace, while Verification applies an independent check to judge the outcome. Integration ships an accepted change with a rehearsed way back, and Learning retains evals, traces, sharper standards, or updated models for later cycles. Failed checks return to Execution, impossible objectives return to Intent, and escaped defects reopen whichever stage missed them. All six stages sit on one substrate, the canonical codebase, above six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy.
+The discipline runs as a closed industrial control loop across six stages: Intent, Planning, Execution, Verification, Integration, and Learning. Mapped to control-system roles, the canonical codebase is the *Plant*, the executable contract is the *Setpoint*, the harness and fleet controller form the *Controller*, protected oracles and the merge witness serve as the *Independent Sensor*, deterministic hooks and authority grants act as the *Interlock*, the forge is the *Actuator and Historian*, and evals plus bounded search form the *Outer Optimization Loop*. Intent turns a request into a bounded contract with acceptance checks, and Planning splits that contract into dependency-ordered work orders. Execution runs one worker, or a fleet, inside a constrained harness to return a change and a trace, while Verification applies an independent check to judge the outcome. Integration ships an accepted change with a rehearsed way back, and Learning retains evals, traces, sharper standards, or updated models for later cycles. Failed checks return to Execution, impossible objectives return to Intent, and escaped defects reopen whichever stage missed them. All six stages sit on one substrate, the canonical codebase, above six undercurrents: Accountability, Security, Provenance, Observability, Economics, and Entropy.
 
-Two theses anchor the argument. As an author hypothesis (T-10), a million-fold peak in *leverage* (validated outcomes per hour of human attention, against a baseline) is reachable on searchable, machine-checkable work. The central diagnosis (T-01) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound and charts the arc from first agent to autonomous fleet.
+Two theses anchor the argument. As an author hypothesis (T-10), a million-fold peak in *leverage* is reachable on searchable, machine-checkable work, where Chapter 3 strictly separates *screening leverage* (candidates evaluated per human attention hour) from *outcome leverage* (validated production changes per human attention hour) under Appendix A's multiplier template. The central diagnosis (T-01) holds that frontier coding models are trained on the wrong thing for autonomous engineering, pointing to three fixes: the code, the platform, and the weights. Chapter 3 pairs T-10 with its validation bound and charts the arc from first agent to autonomous fleet.
 
 One stance governs the book: verification first, meaning autonomy stops where independent checks stop. Two tests filter every chapter. Would an idea hold if every tool changed tomorrow? Can you count a whole job with it on your own team?
 
@@ -62,16 +62,40 @@ Table P-1 lists five reading paths by goal and role. Security and legal partners
 Table: Table P-1. Suggested reading paths by goal and role.
 
 | Reading path | Chapters |
-| ------------------------------ | --------------------------- |
-| Whole argument (seven chapters) | 1, 2, 3, 4, 10, 11, and 20 |
+| ------------------------------ | ---------------------------------- |
+| Whole argument (ten chapters) | 1, 2, 3, 4, 6, 9, 10, 11, 12, and 20 |
 | Engineer starting Monday | 2, 3, 6, 7, 8, 9, and 11 |
 | Platform lead | 2, 5, 6, 10, 11, 12, and 19 |
 | Engineering leader | 1, 3, 4, 10, 20, and 21 |
 | ML or research engineer | 2, 4, 13, 14, 15, and 17 |
 
-Each chapter separates core teaching prose from labeled boxes, so reading straight through preserves the full argument. Order `W-17` spans all 21 chapters inside `The Lab (constructed).` boxes to build inspectable artifacts, while Engine Room boxes examine architectural patterns from my reference stack, Thesis boxes isolate author bets with their falsifying tests, and utility boxes cover questions, arithmetic, failure files, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
+Each chapter separates core teaching prose from labeled boxes, so reading straight through preserves the full argument. Order `W-17` spans all 21 chapters inside *The Lab (constructed)* boxes to build inspectable artifacts, while Engine Room boxes examine architectural patterns from my reference stack, Thesis boxes isolate author bets with their falsifying tests, and utility boxes cover questions, arithmetic, failure files, advice, assets, and practice. Five fixed closers end each chapter: Where the Human Stays, Open Problems, Half-Life, Conclusion, and Additional Resources.
 
-**Companion Repository and Errata.** The companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendix E), the pre-registered public pilot harnesses and results ledger (`experiments/`, summarized in Appendix C), blank counting sheets and templates from Appendices A and B, and the live Gap Ledger and errata log.
+## Where Everything Lives: Reference Stack and Companion Lab {#pref-where}
+
+A verification-first manual should be easy to inspect and run on your own machine. Every mechanism taught in print maps to either an installable component of my public reference stack or a runnable file in this book's companion repository.
+
+- **Jankurai (canonical coding standard and static auditor):** `https://github.com/neverhuman/jankurai`. Three separate version lines govern this repository: the static auditor CLI (`v1.7.6`, default pass floor `85`), the written agent-native standard (`0.9.0`), and the machine-readable report schema (`1.9.0`). Install the auditor and run a full or diff-scoped audit locally:
+
+```bash
+curl --proto "=https" --tlsv1.2 -fsSL \
+  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh \
+  | bash -s -- --tag v1.7.6
+jankurai audit .
+jankurai diff-audit --base-ref origin/main
+```
+
+- **Admiralty (local-first fleet console and coordination harness):** `https://github.com/neverhuman/admiralty`. Published as a `v0.1.0` source preview pairing a Rust HTTP service, a SQLite event store, and a React/Vite console. Preview the console offline or check host diagnostics:
+
+```bash
+git clone https://github.com/neverhuman/admiralty.git
+cd admiralty
+pnpm demo
+cargo run -p admiralty-cli --locked -- doctor
+```
+
+- **Jeryu (agent-native local-first Rust Git forge):** `https://github.com/neverhuman/jeryu`. Apache-2.0 local-first Rust Git forge built for exact-head admission, governed auditing, and 14-day outcome scorecards. Note that downstream GitHub mirroring is marked not yet working in the portal README, so the hosted Jeryu forge remains the live source of truth and the GitHub mirror may lag active releases.
+- **Companion Lab and Experiments:** The book's companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendix E with `make test`, `make lint-plan`, `make witness`, and `make drill`), the pre-registered public pilot harnesses and results ledger (`experiments/`, summarized in Appendix C), copy-pasteable YAML and JSON schemas alongside blank counting worksheets from Appendices A and B, and the live Gap Ledger and errata log.
 
 ## Eating Our Own Cooking: How This Manuscript Was Verified {#pref-p8}
 
@@ -81,7 +105,7 @@ Table: Table P-2. Verification summary for *The Last Commit*.
 
 | Control | How it operated on this manuscript |
 | ---------------------- | ------------------------------------------------------------ |
-| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, four appendices, and 101 figures |
+| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, five appendices, and 109 numbered figures |
 | Automated gates | Scripted checks for structure, budgets, bare percentages, citations, sanitization, and B&W-safe vector typography |
 | Human accountability | Author owns Chapters 1 and 21, every Thesis and My Advice box, primary-source sign-off, and print release |
 
@@ -91,7 +115,7 @@ This section is the single home for how claims, models, constructed examples, an
 
 **Six claim classes.** Every factual or analytical statement belongs to one of six classes: *Measured* claims carry a count, boundary, date, and named judge reproduced from primary data. *Project-reported* claims come from a project's own repository documentation and carry "the project reports" wording. *Reported* claims cite a third party whose method is unpublished. *Author thesis* claims appear inside `Thesis` boxes in first person alongside current evidence and the experiment that would overturn them, and never print as settled fact outside those boxes. *Projection* claims state explicit if-then assumptions. *Lab* statements belong exclusively to the constructed teaching case.
 
-**Teaching Lab (`[LAB]`) and Conceptual Models (`[MODEL]`).** Every `The Lab (constructed).` box walks order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
+**Teaching Lab and Conceptual Models.** Every *The Lab* box walks order `W-17` in present tense with unnamed roles and illustrative numbers. The Lab demonstrates mechanics and inspectable artifacts rather than supplying evidence about any live fleet or tool. Likewise, conceptual frameworks such as the Six Zeros ladder (Chapter 3) and validation-bound curves are labeled as models and kept strictly separate from empirical pilot charts, so theoretical exponents are never mistaken for measured team averages.
 
 **Open gates and legal boundary.** Where a live production cohort, multi-GPU training run, hardware power measurement, or third-party audit remains open, the chapter states that status in plain English and ties it to `GAP-01` through `GAP-20` (Appendix D) and its pre-registered protocol (Appendix C). Chapters 19 and 20 provide engineering governance tools rather than legal counsel, with the legal boundary stated once in Chapter 20, Section 20.6.
 

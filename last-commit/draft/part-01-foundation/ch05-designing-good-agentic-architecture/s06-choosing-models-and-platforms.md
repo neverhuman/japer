@@ -1,22 +1,12 @@
 ## Choosing Models and Platforms {#sec-5-6}
 
-Choosing a model commits the team to a place where the work can run, while choosing a platform decides where its authority and history will live. They can have different useful lives even when the same purchase supplies both.
+Choosing a model picks where inference runs, while choosing a platform decides where authority, receipts, and history live. Those two decisions rarely share the same useful life even when one vendor bundles both.
 
-### A Portfolio by Tier: Hosted, Open-Weight, Your Own {#sec-5-6-1}
+Manage models as a portfolio across Chapter 4's four tiers: frontier, mid, small, and your own. <!-- index: model tier --> <!-- spine --> Hosted APIs, self-hosted open-weight checkpoints, and tuned internal specialists draw different data-residency boundaries. Any workload touching regulated tables that cannot leave your host rules out remote endpoints regardless of token price, so lock down data residency and required checks before comparing inference bills.
 
-Manage models as a portfolio across Chapter 4's tiers: frontier, mid, small, and your own. <!-- index: model tier --> <!-- spine --> Hosted APIs, self-hosted open-weight checkpoints, and tuned internal specialists impose distinct operational and data-residency boundaries. Any workload touching regulated tables that cannot leave your host rules out remote calls regardless of token pricing, so map data boundaries and required checks before choosing a tier.
+Of any forge, demand four non-negotiable guarantees: scoped per-agent accounts, exact-head gating bound to the merge revision, hard enforcement barring self-approval, and portable receipt export. GitHub documents that its cloud agent cannot approve or merge a pull request and bars the requester from approving it either [@github-agent-risks]. <!-- X-23 --> GitLab documents an agent workflow converting issues into merge requests [@gitlab-duo-agent-platform]. <!-- X-23 --> Turn vendor docs straight into an acceptance test: submit a pull request where author and approver collide and confirm the platform refuses it.
 
-### What to Demand of Any Forge {#sec-5-6-2}
-
-Demand scoped agent accounts, an immutable gate bound to the exact merge revision, and hard enforcement barring any worker from approving its own pull request, paired with full receipt export. GitHub documents that its cloud agent cannot approve or merge a pull request and bars the requester from approving it either [@github-agent-risks]. <!-- X-23 --> GitLab describes an agent workflow converting issues into merge requests [@gitlab-duo-agent-platform]. <!-- X-23 --> Turn vendor documentation straight into an acceptance test: submit a change where author and approver collide and verify that the platform blocks it.
-
-### Compatibility as a Matrix {#sec-5-6-3}
-
-Jeryu, the reference forge, illustrates why platform compatibility belongs in an explicit matrix rather than a marketing checklist. <!-- spine --> Its release documentation notes that authenticated hosted-release creation returns HTTP 501 because hosted release asset storage is not yet implemented [@jeryu-release]. <!-- R-JY-13 --> Put every API surface on a row and every client version on a column so partial support stays visible. Appendix C archives our local HTTP 501 probe and Git restore harness under E-5, while full live client compatibility matrices remain open (Chapter 12). <!-- A-04 E-5 -->
-
-### Open Standards and Lock-In {#sec-5-6-4}
-
-An open interface helps only for the state you can recover through it. Give someone outside the trial an exported contract, its checks, the revision's receipt and grant, and the release history. Can they reconstruct who authorized what? Price the recovery of each missing link before adopting the platform. <!-- index: portability; exit cost -->
+Treat platform compatibility as an explicit matrix rather than a marketing checkbox. On Jeryu, the reference forge, release docs state plainly that authenticated hosted-release creation returns HTTP 501 because hosted asset storage is not yet implemented [@jeryu-release]. <!-- spine R-JY-13 --> Put every API surface on a row and every pinned client version on a column so unsupported operations stay counted (Chapter 12). Verify exit portability before signing a long-term lock-in. Hand an engineer outside your pilot an exported contract, check suite, grant, receipt, and release history, then price every missing link they cannot reconstruct. <!-- index: portability; exit cost -->
 
 > **Run the Numbers.** Suppose a framework migration takes 240 engineer-hours. <!-- illustrative -->\ <!-- index: Run the Numbers -->
 > Review horizon: 52 weeks. <!-- illustrative -->\

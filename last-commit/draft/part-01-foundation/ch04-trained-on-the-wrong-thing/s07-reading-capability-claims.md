@@ -1,18 +1,10 @@
 ## Reading Capability Claims {#sec-4-7}
 
-A capability claim is easier to interpret when you know who supplied the tasks and who judged them. Record what was in the worker's view, which serving revision answered, the harness around it and the date. If one of those details is missing, carry the uncertainty into the routing decision.
+A capability claim means little until you know who supplied the tasks, which serving revision answered, what harness wrapped the model, and who judged completion. If any of those four details is missing, carry that uncertainty explicitly into your routing policy.
 
-### What a Benchmark Measures {#sec-4-7-1}
+Jimenez and colleagues built SWE-bench from issues and resolving patches in open-source Python repositories, counting an instance resolved when the candidate patch applies and its evaluation tests pass [@jimenez2024]. <!-- L-30 --> That tells you exactly what "resolved" measured in that harness. Whether a maintainer would merge the patch and whether the release held in production are separate questions the benchmark does not measure. Check whether a public benchmark even matches your work class, since self-contained bugfixes say little about changes requiring permission sign-off from an accountable owner. Check attempt policy too: a score achieved after repeated retries carries a completely different human and compute bill than a first-pass patch. Chapter 13 returns to evaluation design so you can separate durable signal from leaderboard noise. <!-- spine -->
 
-Jimenez and colleagues built SWE-bench from issues and their resolving changes in open-source Python repositories. <!-- L-30 --> The benchmark counts an instance as resolved when the proposed patch applies and all its evaluation tests pass [@jimenez2024]. <!-- L-30 --> That tells a reader exactly what “resolved” meant in this evaluation. Whether a maintainer would accept the change and what happens when a release contains it are different observations. If the benchmark does not collect them, its score leaves them open.
-
-A useful question for a team lead is whether the benchmark even contains the class of work under discussion. A collection of self-contained repairs offers limited evidence for a change requiring a permission decision from an absent owner. Also check the attempt policy, since a submission selected after repeated retries carries a different human and compute cost from a worker's first patch. Later learning chapters examine how public benchmark design shapes the claims an engineering team can carry home. <!-- spine -->
-
-### Your Own Work as the Benchmark That Counts {#sec-4-7-2}
-
-I judge any new model tier against our own replay suite before paying attention to public leaderboards. Choose accepted changes from work the team already routes, preserving the original request, the pre-repair checkout, the governing grant, and a protected check while blocking access to the historical solution. Record how the original decision was made so whoever scores the replay accepts valid alternate implementations rather than demanding identical syntax.
-
-Before the replay, write down which failure sign you expect and why. A wrong forecast is useful when the record tells you how it was wrong. If the worker respected a convention but lost its way after a restart, a stronger convention check would have addressed the wrong problem. Keep an independent set for future model changes. Repeatedly tuning the setup against every example you own leaves no fresh case for the next decision.
+I judge any new model tier on my own replay suite before trusting public leaderboards. Build that suite from accepted changes your team already routed, keeping the original request, pre-repair checkout, active grant, and protected check while blocking access to the historical patch. Record the acceptance criteria rather than requiring identical syntax so valid alternate implementations pass cleanly. Before running the replay, write down which failure class you expect and why. A wrong forecast teaches you fast: if the worker honored house conventions yet stalled after a crash, adding convention checks would fix the wrong layer. Keep a sealed holdout set untouched across tuning cycles so every future checkpoint faces fresh cases.
 
 > **Questions to Ask.** Before you give a model work:
 >

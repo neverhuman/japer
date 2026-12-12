@@ -1,8 +1,8 @@
-## Undercurrents and Their Impact on Architecture and Technology Choice {#sec-5-9}
+## Six Undercurrents Shaping Architecture and Vendor Choices {#sec-5-9}
 
-All six undercurrents shape how your team evaluates a tool or platform before signing a contract. <!-- spine --> Table 5-2 maps each concern to its adoption check, while the subsections below go deepest on the three that bite hardest in vendor and architecture decisions: Security, Economics, and Entropy.
+All six undercurrents constrain how your team evaluates a tool or platform before signing a contract. <!-- spine --> Table 5-3 maps each concern to its pre-approval check, while the paragraphs below target the three that bite hardest in vendor and architecture reviews: Security, Economics, and Entropy.
 
-Table: Table 5-2. How each undercurrent constrains architecture and vendor adoption.
+Table: Table 5-3. How each undercurrent constrains architecture and vendor adoption.
 
 | Undercurrent | Adoption check before approval |
 | -------------- | ------------------------------------------------------------ |
@@ -13,29 +13,13 @@ Table: Table 5-2. How each undercurrent constrains architecture and vendor adopt
 | Economics | Verified data export and migration cost priced before lock-in |
 | Entropy | Named legacy tool retired, or explicit selection rule enforced |
 
-### Accountability: Who Signs a Choice That Is Expensive to Reverse {#sec-5-9-1}
+**Security** bites first because convenience integrations routinely demand repository-wide write tokens. Audit every secret, file path, and network endpoint a tool can touch. Place any write-capable review agent inside your trust boundary, and cut token scopes down to the minimum needed to inspect a patch. <!-- index: security -->
 
-Name the engineer authorized to disable the tool's credential and own work in progress, never leaving adoption accountability solely with a vendor-contract manager. <!-- index: accountability -->
+**Economics** bites when modest per-seat pricing hides steep exit costs. Demand a live data export during your trial to verify that contracts, grants, and acceptance receipts round-trip cleanly into portable formats. Price full migration labor before letting one vendor hold your sole verification history. <!-- index: economics -->
 
-### Security: What a Vendor or Tool Can Reach {#sec-5-9-2}
+**Entropy** bites whenever a team bolts on a shiny new tool without retiring its predecessor. Name the legacy workflow the new tool replaces, or pin one explicit selection rule at the repository boundary. Fresh workers should never burn context guessing which runner governs their change. <!-- index: entropy -->
 
-Security bites first because convenience integrations routinely ask for repository-wide write tokens. Audit every resource, secret, and external endpoint the tool can reach, placing any review agent holding write privileges strictly inside your trust boundary and cutting its configured scopes down to the minimum needed to inspect a candidate patch. <!-- index: security -->
-
-### Provenance: License and Terms for Models, Tools and Data {#sec-5-9-3}
-
-Confirm model provenance, evaluation data terms, and trace-retention rules with your owner before relying on vendor logs as long-term release evidence. <!-- index: provenance -->
-
-### Observability: Whether You Can Trace Through the Tool {#sec-5-9-4}
-
-During evaluation, trace one intentional refusal from the originating commit through the tool and back to your release record so on-call engineers never face opaque pass/fail badges. <!-- index: observability -->
-
-### Economics: Total Cost, and the Cost of Leaving {#sec-5-9-5}
-
-Economics bites when low per-seat subscription pricing hides steep exit costs. Demand a live export during your trial to verify you can recover contracts, grants, and acceptance receipts in a portable format, pricing full migration labor before letting one vendor hold your sole verification history. <!-- index: economics -->
-
-### Entropy: Every New Tool Is Variety an Agent Must Resolve {#sec-5-9-6}
-
-Entropy bites every time a team adds a shiny tool without retiring its predecessor. Name the old workflow the new tool replaces, or codify an unambiguous selection rule at the repository boundary so future workers never waste context guessing which runner or gate governs their change. <!-- index: entropy -->
+**Accountability, Provenance, and Observability** lock down the remaining three adoption checks. Name the engineer authorized to revoke the tool's credential and own in-flight work rather than leaving ownership with a vendor-contract manager. Confirm model provenance, evaluation data rights, and trace-retention rules upfront. Then trace one intentional refusal end to end from candidate commit through release record before putting any vendor in the merge path. <!-- index: accountability; provenance; observability -->
 
 > **Questions to Ask.** Before you approve the design of an agent system: <!-- index: Questions to Ask -->
 >

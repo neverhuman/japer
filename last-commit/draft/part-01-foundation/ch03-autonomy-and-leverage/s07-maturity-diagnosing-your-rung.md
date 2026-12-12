@@ -1,20 +1,10 @@
 ## Maturity: Diagnosing Your Rung {#sec-3-7}
 
-Choose one class of work over a declared window. Ask its reviewer to produce the object they last signed off. If people inspect diffs for some orders and outcome records for others, start separate rows for those classes.
+Diagnose your team's rung on one declared class of work over one fixed window by asking reviewers to put the last artifact they approved on the table. When engineers inspect line diffs for billing migrations while trusting task receipts for routine validators, track those two classes on separate scorecard rows.
 
-### Assisting, Delegating, Manufacturing, Compounding {#sec-3-7-1}
+Four operational postures map cleanly onto the validation stack. Teams *assisting* an engineer still inspect every proposed diff. Teams *delegating* leave a single worker alone inside a harness and judge its task result. Teams *manufacturing* govern workplans, merges, and protected checks while parallel workers execute isolated leaves. Teams claiming *compounding* back it with before-and-after measurements showing how retained evals or canon rules cut attention cost net of maintenance. <!-- spine --> Read against the capability model, assisting aligns with the first zero, delegating with the second, manufacturing with the third and fourth, and compounding with the fifth. Because the zeros are model ceilings while your scorecard holds observed counts, an observed ratio far below your rung's ceiling is a diagnostic finding rather than a failure to hide.
 
-A team assisting a writer inspects the proposed diff. A team delegating a repair leaves the worker alone and judges its task result. Manufacturing puts a plan, merges and checks under human review while workers carry out its leaves. A claim of compounding asks for a measurement showing how the system improved and what the improvement cost. <!-- spine -->
-
-Read against the ladder, assisting is the first zero, delegating the second, manufacturing the third and fourth, and compounding the fifth. The zeros are the model's label for a rung, and the scorecard's count is what a team got, so a count far below the label is a finding to report.
-
-The same team can delegate repairs to command examples and still handle changes to compatibility policy by hand. That distinction determines which work can benefit from another worker and which work needs a clearer contract first.
-
-### Why Skipping a Rung Fails {#sec-3-7-2}
-
-Suppose a team hands a multi-file backlog to a parallel planner before any single worker has cleared an independent check end to end. The planner fans a schema migration out across workers whose local unit tests all turn green, yet none compares migrated rows against the source table. Before scaling a fleet plan, qualify one worker on a complete migration including reconciliation. <!-- illustrative -->
-
-Writing about software-process maturity, Paulk and colleagues observed that "Skipping levels is counterproductive because each level forms a necessary foundation" [@paulk1993, 25]. <!-- L-18 --> They also allowed that an organization can benefit from testing an individual practice from a higher level [@paulk1993, 25]. <!-- L-18 --> Piloting a higher-rung practice generates useful data, while claiming that rung requires showing which inspection duty your team safely handed over.
+Skipping a rung fails predictably. Handing a multi-file schema migration to a parallel fleet before a single worker has cleared an independent row-integrity check end to end distributes unverified patches across more branches. <!-- illustrative --> Writing about software-process maturity, Paulk and colleagues noted that "Skipping levels is counterproductive because each level forms a necessary foundation," while allowing teams to pilot an individual higher-level practice carefully [@paulk1993, 25]. <!-- L-18 --> Piloting parallel planning generates useful data, yet claiming that rung requires demonstrating which manual inspection step your team safely retired.
 
 > **Questions to Ask.** Before answering which rung your team occupies, ask: <!-- index: Questions to Ask -->
 >
@@ -26,9 +16,7 @@ Writing about software-process maturity, Paulk and colleagues observed that "Ski
 > - Which companions read unknown, and what would make each known?
 > - What does a person still inspect, and could a machine check it?
 
-### The Worksheet {#sec-3-7-3}
-
-The *autonomy scorecard*{.def} states one class of work over one window, cell by cell. Table 3-1 lists the cells. Write unknown beside a missing entry and name the record that could fill it. The final row asks what attention the work requires even if avoidable overhead disappears. The hours already spent belong in their own row. Appendix A holds a blank copy. <!-- index: autonomy scorecard -->
+The *autonomy scorecard*{.def} captures one declared work class and window cell by cell (Table 3-1, with a blank printable worksheet in Appendix A). Write `unknown` beside any missing cell and name the exact log or check required to fill it. Keep the bottom serial-floor row separate from observed attention hours so you never confuse avoidable overhead with irreducible human decisions. <!-- index: autonomy scorecard -->
 
 Table: Table 3-1. The autonomy scorecard for one class of work.
 

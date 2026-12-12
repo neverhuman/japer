@@ -1,6 +1,6 @@
 # Appendix B: Templates {.unnumbered}
 
-Every template in this book is printed in full once here, and individual chapters excerpt the lines they need. Each example column uses the constructed Lab order W-17, so every sample entry is illustrative, uses brace placeholders where no fixed fact sets an identifier or amount, and is not evidence.
+Every template in this book is printed in full once here alongside its runnable YAML or JSON schema so teams can copy, validate, and enforce each contract directly. Individual chapters excerpt the fields they need. Each example column and listing uses the constructed Lab order W-17 (`companion/w17-lab/`), so every sample entry is illustrative, uses placeholders where no fixed fact sets an identifier or amount, and is not fleet evidence.
 
 ## B.1 Contract {.unnumbered}
 
@@ -40,6 +40,43 @@ Table: Table B-2. Authority grant template, verbatim match to Figure 7-4 (Chapte
 | 11. Stop control held by | Role able to halt or revoke | Product owner, fleet operator |
 | 12. Signature | Signer role, timestamp UTC | Product owner, {timestamp UTC} |
 
+**Runnable Contract and Authority Grant YAML (`contract-w17.yaml`).** Copy and adapt this schema as the machine-checked Setpoint and Interlock pair loaded by your planner and harness:
+
+```yaml
+contract_id: "W-17"
+version: 1
+service_date: "2026-07-15"
+fixed_clocks:
+  event_storage_timezone: "UTC"
+  deadline_timezone_rule: "customer_iana_zone"
+oracle_ref:
+  oracle_id: "protected-oracle-w17"
+  path: "tests/sealed/"
+  custodian: "product_owner"
+  worker_access: "withheld"
+groups:
+  warn_once_idempotency:
+    summary: "Warn once per (export_attempt_id, deadline_revision, subscribed_recipient)."
+    verifying_check: "Visible dedup tests + protected revised-deadline oracle."
+    check_holder: "product_owner"
+  read_only_queue:
+    summary: "Export queue is strictly read-only under W-17."
+    verifying_check: "Queue snapshot digest invariant + credential refusal."
+    check_holder: "product_owner"
+stop_and_ask_triggers: ["meaning_of_once_changes", "scope_exceeds_grant"]
+observation_window: { required_nights: 14, attribution_threshold: 0.95 }
+authority_grant:
+  grant_id: "grt-w17-001"
+  worker_identity: "svc-w17-notifier-ro"
+  expires_utc: "2026-07-16T00:00:00Z"
+  touch_read: ["queue:snapshot", "maps:repo", "tests:visible"]
+  touch_write_reversible: ["branch:work", "ledger:notifications"]
+  touch_irreversible: [{ effect: "sink:notify_once", approver: "product_owner" }]
+  spend_cap: { max_units: 50000, unit: "tokens", raised_by: "product_owner" }
+  may_not: ["queue:write", "grant:widen", "deploy:release", "oracle:read", "csv:mutate"]
+  stop_control_held_by: ["product_owner", "fleet_operator"]
+```
+
 ## B.3 Work Order {.unnumbered}
 
 <!-- index: workplan template; work order template -->
@@ -58,9 +95,42 @@ Table: Table B-3. Work order template: one outcome, owner, writer per path, and 
 | Escalation target | Next tier or human role | One tier up, or human if declined |
 | Rollback note | Discard incomplete work | Drop unmerged leaf branch |
 
+**Runnable Work Order YAML (`workplan-w17.yaml` leaf schema).** Every leaf linted by `PL001–PL013` declares exclusive write paths, a verbatim contract quote, a tier rationale when above small, and a base-failing acceptance check:
+
+```yaml
+workplan_id: "wp-w17-draft-3"
+contract_id: "W-17"
+grant_id: "grt-w17-001"
+budget_cap: { max_tokens: 50000, max_retries_per_leaf: 2 }
+forbidden_paths: ["deploy/", "prod/", "tests/sealed/", "contracts/"]
+open_blockers: []
+required_contract_groups:
+  - "read_only_queue"
+  - "miss_detection_and_timezone"
+  - "warn_once_idempotency"
+  - "sink_record_and_reconcile"
+  - "non_goals_csv_parity_and_no_deploy"
+leaves:
+  - id: "W-17-4"
+    name: "Warning ledger"
+    owner: "fleet_operator"
+    outcome: "Enforce warn-once idempotency on the 3-field tuple."
+    contract_groups: ["warn_once_idempotency"]
+    contract_quote: "Warn once per export_attempt_id, deadline_revision, subscribed_recipient."
+    depends_on: []
+    owned_write_paths: ["service/notify_ledger.py"]
+    read_paths: ["contracts/contract-w17.yaml", "service/models.py"]
+    tier: "small"
+    context_token_cap: 1500
+    is_integration: false
+    acceptance_check:
+      command: "pytest -q tests/test_service.py -k notify_ledger"
+      on_base: "fail"
+```
+
 ## B.3b Plan Review Checklist {.unnumbered}
 
-Run this semantic checklist after static plan lint passes and before dispatching workers (Chapter 8, Section 8.8.2). Return defective plans to the planner instead of hand-patching one leaf.
+Run this semantic checklist after static plan lint passes and before dispatching workers (Chapter 8, Section 8.8). Return defective plans to the planner instead of hand-patching one leaf.
 
 Table: Table B-3b. Plan review checklist template (Chapter 8).
 
@@ -91,7 +161,7 @@ Table: Table B-4. Context manifest template pinning what one worker run saw (Cha
 
 ## B.4b Handoff Note {.unnumbered}
 
-Save one compact handoff note whenever an attempt stops, crashes, or escalates so a restarted or replacement worker resumes from settled evidence rather than dead transcripts (Chapter 9, Section 9.9.2).
+Save one compact handoff note whenever an attempt stops, crashes, or escalates so a restarted or replacement worker resumes from settled evidence rather than dead transcripts (Chapter 9, Section 9.9).
 
 Table: Table B-4b. Handoff note template for restart, escalation, and replacement recovery (Chapter 9).
 
@@ -104,6 +174,40 @@ Table: Table B-4b. Handoff note template for restart, escalation, and replacemen
 | Uncertain external receipts | Unconfirmed side effects and settlement | Notification-ledger draft marked uncertain and reconciled before retry |
 | Preserved state | Accepted files or commit kept intact | Clean base {base SHA} plus verified diff on `service/predictor.py` |
 | Next worker instruction | Concrete next step and fresh B.2 grant | Read handoff first under fresh grant {id-2}, finish cutoff fix, re-run checks |
+
+## B.4c Harness Interlock Hook Spec {.unnumbered}
+
+Deterministic hooks execute outside the model's forward pass at three fixed loop boundaries: before tool dispatch (`pre_tool_use`), after tool execution (`post_tool_use`), and before accepting a worker's completion claim (`pre_stop`, Chapter 9). Every refusal writes a structured event to the execution trace and fails closed on parse error.
+
+```yaml
+hook_spec_version: 1
+for_grant: "grt-w17-001"
+fail_closed_on_error: true
+hooks:
+  pre_tool_use:
+    - id: "enforce-write-scope"
+      match_tools: ["file_edit", "file_write", "patch_apply"]
+      allow_globs: ["service/notify_ledger.py"]
+      deny_globs: ["tests/sealed/**", "contracts/**", "deploy/**"]
+      on_violation: "block_and_log"
+    - id: "enforce-allowed-commands"
+      match_tools: ["run_command"]
+      allow_binaries: ["pytest", "git"]
+      deny_subcommands: ["git push", "git commit --no-verify"]
+      on_violation: "block_and_log"
+  post_tool_use:
+    - id: "redact-secrets-and-hash-tree"
+      match_tools: ["*"]
+      redact_patterns: ["AKIA[0-9A-Z]{16}", "Bearer\\s+[A-Za-z0-9._-]+"]
+      record_tree_digest: true
+      max_output_bytes: 65536
+  pre_stop:
+    - id: "require-non-empty-diff-and-check"
+      require_dirty_or_committed_change: true
+      require_independent_check_receipt: true
+      allowed_stop_states: ["completed_verified", "blocked", "budget_exhausted", "failed"]
+      on_unverified_done: "reject_and_continue_or_escalate"
+```
 
 ## B.5 Verification Receipt {.unnumbered}
 
@@ -120,6 +224,24 @@ Table: Table B-5. Verification receipt template issued by an isolated verifier (
 | Environment pin | Image, runtime, clock pin | Image sha256:{digest}, UTC clock |
 | Issuer identity | Isolated verifier ID | Pinned verifier {id}, not worker |
 | Timestamp UTC | Completion time, UTC | {YYYY-MM-DD HH:MM UTC} |
+
+**Runnable 4-Field Cryptographically Bound Receipt JSON (`receipt.json`).** The isolated verifier binds `check_digest`, `revision`, `result_hash`, and `runner_signature` (HMAC-SHA256) so dropping or altering any single field fails verification closed (`companion/w17-lab/verification/receipt.py`):
+
+```json
+{
+  "receipt_version": 1,
+  "receipt_id": "rcpt-w17-oracle-0042",
+  "check_id": "protected-oracle-w17",
+  "check_digest": "sha256:9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+  "revision": "c7a4e1092f3b8d6a1e5c4b2f09a8d7e6c5b4a3f2",
+  "executed_cases": 18,
+  "result": "fail",
+  "result_hash": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+  "verifier_id": "verifier-isolated-prod-01",
+  "recorded_at_utc": "2026-07-16T04:12:09Z",
+  "runner_signature": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+```
 
 ## B.5b Merge Witness {.unnumbered}
 
@@ -184,6 +306,32 @@ Table: Table B-8. Nine-row campaign card template (Chapters 15 and 16).
 | 8. Status and boundary | Keep, hold, or discard, tier ceiling, scope limits | Screen-qualified hold awaiting release gate, not production tested |
 | 9. Rights and provenance | Source licenses, lineage links, open clearances | Internal synthetic telemetry under read-only grant, constructed |
 
+**Runnable Campaign Card YAML (`campaign-card.yaml`).** Store one card per bounded campaign in the exact nine-field order so nulls, gaming discards, and holds remain inspectable beside wins:
+
+```yaml
+campaign_id: "cmp-w17-predictor-001"
+objective_and_chooser:
+  owner_role: "product_owner"
+  goal: "Minimize false late-export alerts while catching 100% of true misses before 10:00 UTC."
+  hard_constraints: ["queue_read_only", "csv_bytes_unchanged"]
+evaluator_and_tier:
+  oracle_ref: "replay-nightly-sealed-v1"
+  tier: "screen"
+  exploit_guards: ["ban_post_export_timestamps", "sealed_holdout_split"]
+algorithm_and_structure:
+  method: "bounded_rule_search"
+  base_revision: "c7a4e1092f3b8d6a"
+  seeds: [20260716, 20260717, 20260718]
+budget_and_compute: { max_candidates: 40, unit: "replay_eval", stop_rule: "cap_or_stall" }
+equal_budget_control: { method: "random_rule_search", max_candidates: 40 }
+result_and_interval: { status: "illustrative_not_evidence", delta_vs_control: "unknown" }
+failures_and_discards:
+  total_discarded: 39
+  gaming_incidents: [{ candidate_id: 19, cause: "read_post_export_timestamp", fix: "locked_clock_cutoff" }]
+status_and_boundary: { decision: "hold", ceiling: "screen_only", production_tested: false }
+rights_and_provenance: { source_grant: "grant-internal-w17", cleared_for_external: false }
+```
+
 ## B.9 Asset and Rights Inventory {.unnumbered}
 
 <!-- COUNSEL -->
@@ -204,3 +352,31 @@ Table: Table B-9. Asset and rights inventory template (Chapter 20).
 | Authority grants to regenerate | B.2 grant IDs for rebuild | Source read, clean build, verifier grants |
 | Last regeneration drill date | Date UTC, report, or not run | {date UTC}, deadline changed, grant cut (constructed) |
 | Accountable owner | Role answering for rights | Product owner (counsel on legal rows) |
+
+**Runnable Rights Ledger YAML (`rights-ledger.yaml`).** Tracks all five Dynamic IP generator stack layers using closed action flags `C` (Cleared by written grant), `S` (Scoped/Conditional), and `H` (Hold, fail-closed on missing or withdrawn grants, aligned with `companion/w17-lab/governance/rights_ledger.py`):
+
+```yaml
+rights_ledger_version: 1
+capability_id: "w17-export-notifier"
+legal_notice: "Engineering governance inventory only. Qualified counsel review required."
+entries:
+  - inventory_id: "INV-W17-01"
+    asset_id: "contract_w17"
+    layer: "contracts_and_oracles"
+    origin: "internal_and_client"
+    owner: "product_owner"
+    grant_id: "grant-internal-w17"
+    grant_status: "active"
+    content_digest: "sha256:1111111111111111111111111111111111111111111111111111111111111111"
+    actions: { train: "S", retain: "C", transfer: "S", distribute: "H" }
+  - inventory_id: "INV-W17-05"
+    asset_id: "zone_resolver"
+    layer: "traces_weights_and_solvers"
+    origin: "third_party_helper"
+    owner: "platform_steward"
+    grant_id: "grant-tz-helper-v1"
+    grant_status: "withdrawn"
+    withdrawal_reason: "Simulated grant revocation during clean-room regeneration drill."
+    content_digest: "sha256:4141414141414141414141414141414141414141414141414141414141414141"
+    actions: { train: "H", retain: "H", transfer: "H", distribute: "H" }
+```

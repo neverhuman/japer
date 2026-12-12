@@ -1,17 +1,38 @@
 ## A Reference Stack, with Its Gaps {#sec-5-7}
 
-Every production stack needs five durable architectural capabilities: a codebase canon, a scoped harness, an exact-revision forge, a sealed training pipeline, and a causal voice interface where hands-free intent enters. Figure 5-4 maps my own reference stack onto those five roles, grouping JSR, XSR, and ISR into the speech layer and printing each component's largest open edge beside its working pattern. <!-- spine -->
+Every production stack needs five durable architectural capabilities: a codebase auditor, a scoped harness controller, an exact-head forge, a sealed training pipeline, and a causal voice layer. Figure 5-4 maps my public reference stack onto those five layers, putting each component's largest open edge beside its working pattern [@jankurai-github; @admiralty-github; @jeryu-github]. <!-- spine -->
 
-![Figure 5-4. The reference stack, with each part's largest open item given the same space as its support (December 10, 2026; R-AD-01, R-JY-01, R-JY-02).](../figures/ch05/fig-05-4-reference-stack.svg){#fig-5-4 alt="Five rows give equal space to the supporting record and the largest open item for each role as of December 10, 2026. Jankurai, the canon, has a standard and a static audit. The inspected sources establish no controlled link between conformance and agent outcomes. Admiralty, the harness and fleet controller, has a source preview, plan lint and a routing playbook. General native execution remains unqualified, and the pass labels are the fleet's own. Jeryu, the forge, supports a tested client and checks the exact revision. Compatibility across surfaces and client versions remains open. DOPE, the data compiler, has a selection-exposed development-panel result whose interval includes zero. The work is on hold pending sealed downstream confirmation. JSR, XSR and ISR provide a speech record across six lanes. Whole-device power, acoustic end-to-end performance and the listening panel remain unmeasured in this record. Filled squares mark supported items, half-filled squares mark qualified items or proposals, and open circles mark gaps."}
+![Figure 5-4. The reference stack, with each part's largest open item given the same space as its support (December 10, 2026, R-AD-01, R-JY-01, R-JY-02).](../figures/ch05/fig-05-4-reference-stack.svg){#fig-5-4 alt="Five rows give equal space to the supporting record and the largest open item for each role as of December 10, 2026. Jankurai, the canon, has a standard and a static audit. The inspected sources establish no controlled link between conformance and agent outcomes. Admiralty, the harness and fleet controller, has a source preview, plan lint and a routing playbook. General native execution remains unqualified, and the pass labels are the fleet's own. Jeryu, the forge, supports a tested client and checks the exact revision. Compatibility across surfaces and client versions remains open. DOPE, the data compiler, has a selection-exposed development-panel result whose interval includes zero. The work is on hold pending sealed downstream confirmation. JSR, XSR and ISR provide a speech record across six lanes. Whole-device power, acoustic end-to-end performance and the listening panel remain unmeasured in this record. Filled squares mark supported items, half-filled squares mark qualified items or proposals, and open circles mark gaps."}
 
 <!-- spine R-AD-01 R-JY-01 R-JY-02 -->
 
-### A Standard, a Harness, a Forge, a Data Compiler, a Speech Spine {#sec-5-7-1}
+Table 5-2 records the live public URLs, reconciled versions, working patterns, and open edges across all five layers so you can inspect or install each public component directly. <!-- spine R-JK-01 R-JK-11 R-AD-01 R-JY-01 R-JY-13 -->
 
-Each system demonstrates one transferable architectural pattern you can replicate with any stack. Jankurai encodes repository conventions into static machine checks that narrow worker choices before execution. <!-- spine --> Admiralty separates planning, scoped authority grants, and fleet routing inside a single harness controller [@admiralty-readme]. <!-- spine R-AD-01 --> Jeryu enforces exact-revision admission gates and 14-day outcome scorecards at the forge boundary [@jeryu-readme]. <!-- spine R-JY-02 --> DOPE compiles privacy-constrained tabular datasets into compact training artifacts, while JSR, XSR, and ISR couple speech recognition, synthesis, and full-duplex execution into one causal log linking heard words to dispatched actions. <!-- spine -->
+Table: Table 5-2. Reference stack public URLs, reconciled versions, working patterns, and open edges. <!-- spine R-JK-01 R-JK-11 R-AD-01 R-JY-01 R-JY-13 -->
 
-**Open Edge.** Controlled public pilots and unit-tested harnesses exist in Appendix C, yet live production validation remains open across every layer: canon-to-outcome migration cohorts (E-3), qualified native fleet execution and independent pass sampling (GAP-05, E-1), full multi-client forge parity matrices (E-5), sealed private-panel confirmation for compiled data (E-8, where earlier development intervals spanned zero), and hardware acoustic power measurements (E-6b). <!-- spine E-3 E-5 E-8 E-6b A-04 -->
+| Component | Control role | Public URL and version | Working pattern | Open edge |
+| --------- | ------------ | ---------------------- | --------------- | --------- |
+| Jankurai | Plant canon | `https://github.com/neverhuman/jankurai` (`v1.7.6` auditor, `0.9.0` standard, `1.9.0` schema, floor `85`) | 48 static rules, owner/test maps, PR ratchet | Live canon-to-outcome cohort |
+| Admiralty | Controller | `https://github.com/neverhuman/admiralty` (`v0.1.0` preview, Rust, SQLite, React) | Plan lint, worktrees, merge train, offline fault suite | Native execution qualification, container runner |
+| Jeryu | Actuator forge | `https://github.com/neverhuman/jeryu` (Apache-2.0 Rust, hosted Jeryu forge authority) | Exact-head gate, governed auditor, 14-day scorecard | Hosted releases (HTTP 501), mirror, full client matrix |
+| DOPE | Data compiler | v3.0.0 tabular binary | Fit-only synthetic rows under 2 KiB | Sealed private panel, formal privacy |
+| JSR/XSR/ISR | Voice spine | Rust speech stack | Causal 6-lane log, barge-in tracking | Wall-plug power, acoustic loopback |
 
-### What Each Owns, and What None Does Yet {#sec-5-7-2}
+Install and inspect the three core public repositories locally:
 
-Because I helped build these five components, I read their open edges first and ask you to hold any vendor or internal stack to the exact same bar. An operational plan linter or grant controller does not certify unattended fleet execution. Place every missing qualification directly beside the production autonomy decision it blocks so your architecture sheet stays honest. <!-- index: qualification; reference stack -->
+```bash
+# 1. Jankurai static auditor (v1.7.6, default pass floor 85)
+curl --proto "=https" --tlsv1.2 -fsSL \
+  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh \
+  | bash -s -- --tag v1.7.6
+jankurai audit . && jankurai diff-audit --base-ref origin/main
+
+# 2. Admiralty local-first fleet console and doctor (v0.1.0 source preview)
+git clone https://github.com/neverhuman/admiralty.git && cd admiralty
+pnpm demo && cargo run -p admiralty-cli --locked -- doctor
+
+# 3. Jeryu local-first Rust forge (see portal README for hosted Jeryu forge authority)
+git clone https://github.com/neverhuman/jeryu.git
+```
+
+Because I helped build these components, I read their open edges first and ask you to hold every vendor or internal stack to the same bar. A working plan linter or grant controller never certifies unattended execution on its own. Print every missing qualification straight beside the autonomy decision it blocks so your architecture sheet stays honest. <!-- index: qualification; reference stack -->

@@ -1,28 +1,48 @@
 # Appendix C: Experiment Protocols {.unnumbered}
 
-These 10 protocols, plus the dated public readiness scan (`GAP-09`), extend the counting and gap overview in Chapter 3 and define the evidence required to test the book's open empirical claims and close its ranked blockers in Appendix D. Prior to execution on December 11, 2026, all protocols were pre-registered in the companion repository (`experiments/PREREGISTRATION.md`) with fixed denominators, frozen sealed test suites, deterministic seeds (`20261211`), and explicit disconfirming criteria. Eight controlled public pilots (`GAP-09`, `E-1`, `E-2`, `E-3`, `E-7`, `E-8`, `E-9`, `E-10`) and three unit-tested drop-in harnesses (`E-4`, `E-5`, `E-6`) are archived in companion `experiments/RESULTS_SUMMARY.md`.
+These 10 protocols, plus the dated public readiness scan (`GAP-09`), extend the counting and gap overview in Chapter 3 and define the evidence required to test the book's open empirical claims and close its ranked blockers in Appendix D. Prior to execution on December 11, 2026, all protocols were pre-registered in the companion repository (`experiments/PREREGISTRATION.md`) with fixed denominators, frozen sealed test suites, deterministic seeds (`20261211`), and explicit disconfirming criteria. Notice one strict methodological boundary: same-day registration by the authoring team organizes denominators and stop rules for exploratory pilots, yet production confirmation studies must be registered with an independent third party days ahead of execution.
 
-Controlled public pilots and local replays test mechanisms under fixed harnesses, yet they do not close live production fleet cohorts, multi-GPU 30B to 100B training runs, edge power-meter hardware measurements, human-expert fifth arms, or jurisdictional legal counsel reviews. In every protocol below, Day-0 task check passes stay strictly separated from production 14-day validated outcomes, and each open production, hardware, or external gate is stated in plain English beside its archived pilot summary.
+This appendix strictly separates **eight executed public pilots** (`GAP-09`, `E-1`, `E-2`, `E-3`, `E-7`, `E-8`, `E-9`, `E-10`) from **three unrun experiments whose drop-in harness code passed offline unit tests** (`E-4`, `E-5`, `E-6`). Unit tests on `E-4`, `E-5`, and `E-6` confirm that the experimental scripts parse inputs and enforce accounting guards, never that an empirical run took place. Never lump those three unrun harnesses with the eight executed pilots as "11 experiments." Full logs are archived in companion `experiments/RESULTS_SUMMARY.md`.
+
+Controlled public pilots and local replays test mechanisms under fixed harnesses, yet they do not close live production fleet cohorts, multi-GPU 30B to 100B training runs, edge power-meter hardware measurements, human-expert fifth arms, or jurisdictional legal counsel reviews. In every protocol below, Day-0 task check passes stay strictly separated from production 14-day validated outcomes, and each open production, hardware, or external gate is stated in plain English beside its archived status.
 
 ## Summary Index {.unnumbered}
 
-Table: Table C-1. Summary index of experiment protocols E-1 through E-10 and public scan GAP-09 (December 11, 2026).
+Table C-1 separates the eight executed public pilots from the three unrun experiments whose harness code has been unit-tested offline.
 
-| ID | Name | Unlocks | Ch. | Open gate and archived pilot status |
+Table: Table C-1. Summary index separating the eight executed public pilots from the three unit-tested unrun experiment harnesses (December 11, 2026).
+
+| ID | Name | Status class | Ch. | Archived status and open production gate |
 | -------- | -------------------------------- | ---------------- | ------ | ------------------------------------------------------------ |
-| GAP-09 | Public-repository readiness scan | GAP-09 | 6 | **Public scan complete.** 43/60 OSS repos score >= 8/10, 14/60 have `AGENTS.md` (Fig. 6-6). Enterprise private repos remain open. |
-| E-1 | The cheapest-tier cohort | T-04, B-01, B-02 | 3, 10 | **Open production gate** (awaiting multi-week live telemetry and 14-day survival). Day-0 retrospective pilot: 16/30 small first-pass to 30/30 Day-0 task check passes after mid escalation (Fig. 3-5). |
-| E-2 | Planner by worker, fleet vs. single | T-03, B-04 | 8, 10 | **Open production gate** (awaiting matched-spend fleet cohort). Public 60-run pilot: `fP-mW` 10/12, `fP-sW` 4/12 strict, 10/12 suffix-norm (Fig. 8-7). |
-| E-3 | Does the canon predict outcomes? | T-01, T-02, B-05 | 4, 6 | **Open production gate** (awaiting live migration cohort). Public 36-run pilot: 12/12 canon vs. 9/12 comparators, CI spans 0 (Fig. 6-7). |
-| E-4 | A canon-tuned coder | T-01, T-06, B-09 | 4, 14 | **Open compute gate** (awaiting multi-GPU training capacity). Verified drop-in training harness (21/21 unit tests). |
-| E-5 | The forge parity matrix | T-05, B-06 | 5, 12 | **Open production gate** (awaiting live client matrix and migration rehearsal). Local HTTP 501 probe and Git mirror/restore harness (16/16 tests). |
-| E-6 | Voice power and acoustic waterfall | T-08, B-11, B-12 | 18 | **Open hardware gate** (awaiting wall-plug power meter and acoustic loopback). Verified unit harness (26/26 tests, 7 fixtures). |
-| E-7 | The first-artifact test | T-07, T-10, B-10, B-13 | 16, 17 | **Open review gate** (awaiting fifth human-expert arm and third-party replay). 4-arm SHA-256 pilot: 12/12 single vs. 11/12 iter-4 (Fig. 17-5). |
-| E-8 | Compiled data confirmation | B-08 | 13 | **Open data gate** (awaiting sealed private panels and privacy audit). Open tabular pilot (12 cells): +0.0239 ROC-AUC and +0.0500 Macro-F1 vs. matched bytes (Fig. 13-7). |
-| E-9 | The regeneration drill | T-09, B-07 | 20 | **Open production and legal gate** (awaiting live capability drill and counsel review). 3-attempt W-17 drill: Attempt 1 FAIL, Attempt 2 audit catch, Attempt 3 PARTIAL HOLD and Closure #2 (Fig. 20-6). |
-| E-10 | One day on an incumbent platform | T-05, B-06 | 12 | **Open production gate** (awaiting live one-day forge telemetry). Local 120-PR Git replay: speculative K=4 p95 wait 0.01 min vs. serial 23.64 min (Fig. 12-4). |
+| GAP-09 | Public-repository readiness scan | Executed public pilot | 6 | 43/60 OSS repos score >= 8/10, 14/60 have `AGENTS.md` (Fig. 6-6). Enterprise private repos remain open. |
+| E-1 | The cheapest-tier cohort | Executed public pilot | 3, 10 | Day-0 retrospective pilot: 16/30 small first-pass to 30/30 Day-0 check passes after mid escalation (Fig. 3-5). Open production gate: multi-week live telemetry and 14-day survival. |
+| E-2 | Planner by worker, fleet vs. single | Executed public pilot | 8, 10 | Public 60-run pilot: strict `fP-mW` 10/12, `single-mid` 9/12, `fP-sW` 4/12, `sP-sW` 2/12 (post-hoc `.py` norm 10/12, Fig. 8-7). Open production gate: matched-spend fleet cohort. |
+| E-3 | Does the canon predict outcomes? | Executed public pilot | 4, 6 | Public 36-run pilot: 12/12 canon vs. 9/12 comparators, CI spans 0 (Fig. 6-7). Open production gate: 100–150 task migration cohort across repository families. |
+| E-7 | The first-artifact test | Executed public pilot | 16, 17 | 4-arm SHA-256 pilot: 12/12 frontier first-artifact vs. 11/12 iter-4 mid (tier confounded, Fig. 17-5). Open review gate: matched-tier arms, fifth human-expert arm, and third-party replay. |
+| E-8 | Compiled data confirmation | Executed public pilot | 13 | Open tabular pilot (12 cells): +0.0239 ROC-AUC and +0.0500 Macro-F1 vs. matched bytes (Fig. 13-7). Open data gate: sealed private panels and privacy audit. |
+| E-9 | The regeneration drill | Executed public pilot | 20 | 3-attempt W-17 drill: Attempt 1 FAIL, Attempt 2 audit catch, Attempt 3 PARTIAL HOLD and Closure #2 (Fig. 20-6). Open production and legal gate: live capability drill and counsel review. |
+| E-10 | One day on an incumbent platform | Executed public pilot | 12 | Local 120-PR Git replay: speculative K=4 pre-gate p95 wait 0.01 min vs. serial 23.64 min (Fig. 12-4). Open production gate: live one-day forge telemetry. |
+| E-4 | A canon-tuned coder | Unrun (unit-tested harness) | 4, 14 | **Zero empirical runs.** Drop-in training harness passed 21/21 offline unit tests. Open compute gate: multi-GPU 30B to 100B training capacity. |
+| E-5 | The forge parity matrix | Unrun (unit-tested harness) | 5, 12 | **Zero empirical runs.** Local HTTP 501 probe and Git mirror/restore harness passed 16/16 offline unit tests. Open production gate: live client matrix and migration rehearsal. |
+| E-6 | Voice power and acoustic waterfall | Unrun (unit-tested harness) | 18 | **Zero empirical runs.** Offline unit harness passed 26/26 unit tests across 7 fixtures. Open hardware gate: wall-plug power meter and physical acoustic loopback. |
 
-Recommended commissioning sequence for live production validation starts with E-1, followed by E-10, E-5, and E-9, then E-2 and E-3, while E-4, E-6, E-7, and E-8 wait on multi-GPU capacity, edge measurement hardware, independent external reviewers, or sealed private panels.
+## Statistical Power and Sample-Size Planning {.unnumbered}
+
+Exploratory pilots at `n = 12` paired tasks (`E-2`, `E-3`, `E-7`) can expose broken mechanics and trace bugs, yet they cannot reliably resolve moderate paired pass-rate gains. Under an exact two-sided McNemar test at alpha = 0.05, a 12-task paired study requires at least 6 discordant pairs all favoring one arm before reaching statistical significance. Table C-1b reports exact McNemar power across sample sizes for three discordant-pair effect regimes so production confirmations of `E-3` and `E-1` are sized to settle their questions cleanly.
+
+Table: Table C-1b. Exact two-sided McNemar statistical power (alpha = 0.05) by paired sample size across three true effect regimes.
+
+| Paired tasks | Power if arm wins 25/100, loses 0/100 | Power if arm wins 20/100, loses 5/100 | Power if arm wins 15/100, loses 5/100 |
+| -----------: | ------------------------------------: | ------------------------------------: | ------------------------------------: |
+| 12 | 0.05 | 0.01 | 0.00 |
+| 36 | 0.92 | 0.31 | 0.14 |
+| 60 | 1.00 | 0.58 | 0.31 |
+| 100 | 1.00 | 0.84 | 0.54 |
+| 150 | 1.00 | 0.96 | 0.75 |
+
+Even when an intervention wins on 25 of 100 paired tasks and loses on 0 of 100, a 12-task pilot has only 5 of 100 power (0.05). For a realistic production margin where a canon or routing rule wins 20 of 100 tasks and loses 5 of 100, confirming the gain requires **100 to 150 paired tasks** for **0.84 to 0.96 McNemar power** (84% to 96% power at n = 100 to 150), distributed across multiple independent repository families so no single codebase dominates the estimate.
+
+Recommended commissioning sequence for live production validation starts with `E-1` and `E-3` sized to 100 to 150 paired tasks with third-party advance registration, followed by `E-10`, `E-5`, and `E-9`, then `E-2`, while `E-4`, `E-6`, `E-7`, and `E-8` wait on multi-GPU capacity, edge measurement hardware, independent external reviewers, or sealed private panels.
 
 ## Protocol Cards {.unnumbered}
 
@@ -97,7 +117,7 @@ Table: Table C-6. Protocol card for E-4.
 | Measures | Validated outcomes across all four cells and cost per validated outcome with training cost amortized. |
 | Decision rule | Evaluate against Theses T-01 (Chapter 4) and T-06 (Chapter 14). A tuned checkpoint never inherits the prior policy's qualification. |
 | Unlocks | Theses T-01, T-06. Chapters 4, 14. Blocker B-09. Gap GAP-11. |
-| Harness summary | Drop-in GPU-ready harness verified by 21/21 unit tests covering license allowlist filtering, family-and-time split leakage alarms, 2×2 stop rules, and exact Chapter 14 break-even arithmetic (15,000 tasks/month at 3-month payback, 25,000 at 1.5-month payback). Fine-tuning 30B to 100B weights remains blocked on a single 24 GB GPU. See `experiments/RESULTS_SUMMARY.md`. |
+| Harness summary | **Unrun experiment (zero training runs).** Drop-in GPU-ready harness passed 21/21 offline unit tests covering license allowlist filtering, family-and-time split leakage alarms, 2×2 stop rules, and exact Chapter 14 break-even arithmetic (15,000 tasks/month at 3-month payback, 25,000 at 1.5-month payback). Fine-tuning 30B to 100B weights remains blocked on a single 24 GB GPU. See `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Open compute gate: 30B to 100B fine-tuning and 2×2 evaluation await multi-GPU training capacity. |
 
 ### C.5 E-5: The Forge Parity Matrix {.unnumbered}
@@ -112,7 +132,7 @@ Table: Table C-7. Protocol card for E-5.
 | Measures | Parity table by surface and client version, costliest missing operation implemented, unsupported journeys, and migration/restore outcomes. |
 | Decision rule | Evaluate against Thesis T-05 (Chapter 12) using pre-set criteria. Implementation language never proves compatibility, and unsupported journeys stay in the denominator. |
 | Unlocks | Thesis T-05. Chapters 5, 12. Blocker B-06. Gap GAP-08. |
-| Harness summary | Local parity and migration rehearsal harness verified by 16/16 unit tests. Executes a live local HTTP 501 fail-closed capability probe alongside bit-exact bare Git mirror, bundle, and restore SHA-256 checks. Live production client matrices and forge migration rehearsals remain open. See `experiments/RESULTS_SUMMARY.md`. |
+| Harness summary | **Unrun experiment (zero live client matrix runs).** Local parity and migration rehearsal harness passed 16/16 offline unit tests, exercising a local HTTP 501 fail-closed capability probe alongside bit-exact bare Git mirror, bundle, and restore SHA-256 checks. Live production client matrices and forge migration rehearsals remain open. See `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Open production gate: live forge client compatibility matrix and migration rehearsal await production execution. |
 
 ### C.6 E-6: Voice: Whole-Device Power and an Acoustic Waterfall {.unnumbered}
@@ -127,7 +147,7 @@ Table: Table C-8. Protocol card for E-6.
 | Measures | E-6a: paired whole-device power, accuracy, and latency. E-6b: median and tail latency per stage, plus action correctness. |
 | Decision rule | Evaluate against Thesis T-08 (Chapter 18). Joules per audio-second are not watts or whole-device power, and a software demo does not qualify an acoustic action loop. |
 | Unlocks | Thesis T-08. Chapter 18. Blockers B-11, B-12. Gap GAP-18. |
-| Harness summary | Hardware-ready drop-in harness verified by 26/26 unit tests across 7 fixtures. Enforces Joules-versus-Watts separation, CPU-register-versus-wall-plug distinction, and fail-closed rejection of unsplit barge-in latencies across six acoustic lanes. Live wall-plug power and hardware loopback measurements remain hardware-blocked. See `experiments/RESULTS_SUMMARY.md`. |
+| Harness summary | **Unrun experiment (zero hardware bench runs).** Hardware-ready drop-in harness passed 26/26 offline unit tests across 7 fixtures, enforcing Joules-versus-Watts separation, CPU-register-versus-wall-plug distinction, and fail-closed rejection of unsplit barge-in latencies across six acoustic lanes. Live wall-plug power and hardware loopback measurements remain hardware-blocked. See `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Open hardware gate: live wall-plug power meter and acoustic loopback measurements await bench hardware runs. |
 
 ### C.7 E-7: The First-Artifact Test {.unnumbered}
@@ -188,6 +208,29 @@ Table: Table C-12. Protocol card for E-10.
 | Unlocks | Thesis T-05. Chapter 12. Blocker B-06. Gap GAP-08. |
 | Pilot summary | A local Git replay of 120 pull requests (108 valid, 6 conflict, 6 test-fail) over an 8-hour Zipf(1.2) workload on 40 modules (Figure 12-4) merged 108/108 valid across all arms. Ungated rebase wasted 261/375 gates (69.6%, p95 wait 15.62 min). Serial exact-head cut waste to 0/114 yet raised p95 wait to 23.64 min via head-of-line blocking. Speculative batching (K = 4) hit 6/120 wasted gates and 0.01 min p95 wait. See `experiments/RESULTS_SUMMARY.md`. |
 | Open gate | Open production gate: live one-day production forge telemetry and human review time measurements remain open. |
+
+## C.11 October 18, 2026 Fleet Snapshot Forensics {.unnumbered}
+
+Chapter 10 uses the October 18, 2026 Admiralty public history export (`data/history/ledger/model_usage.csv` and `data/history/timeseries/history.csv`) to build the fleet controller and cohort accounting discipline without bogging the chapter down in row-level CSV reconciliation. Every granular boundary count behind Thesis `T-04` is preserved here so a second analyst can reproduce the tally directly (`B-02`).
+
+**Headline first-judgment tally and Wilson interval.** Across `1,126` event rows recorded between `02:50Z` and `17:22Z` on October 18, 2026 (five projects plus one fleet lead's own label), `351` task IDs carried a judged event (`pass`, `fail`, `loop`, `timeout`, or `escalated`). Of those `351` judged tasks, **`223`** (`63.5%`) were first judged on the cheapest hosted tier, where **`216 of 223`** passed (`96.86%`, rounded `96.9%`, **95% Wilson confidence interval `93.7%` to `98.5%`**), judged by the fleet's own leads. The remaining `7` of `223` read `5` fail and `2` escalated in file order (two tied rows at one timestamp can alternatively be tallied as `7` fail and `0` escalated, leaving `216 of 223` unchanged regardless of sort order). Five of those `7` non-passes later passed on the same tier, while `2` carry no recorded pass. By project (pass/total), the cheapest-tier rows break down as `61/61`, `47/47`, `39/41`, `33/36`, and `35/36`, plus `1/2` under a fleet lead's own label (not a sixth project). Note that the Wilson interval treats task labels as independent and reflects sampling variation only.
+
+**Tasks routed elsewhere, label granularity, and routing boundaries.** The other **`128 of 351`** judged tasks (`36.5%`) were first judged outside the cheapest tier: `78` on the mid tier (`77` passing) and `50` on other providers' models (`48` passing). Inspecting the `223` cheapest-tier task labels written by fleet leads exposes label-granularity and routing boundaries: **`31`** labels grouped more than one work item (all `31` passed) and **`192`** named single items (`185` passed). Looking upstream at routing, **`247`** distinct labels were first routed to the cheapest tier: `223` were first judged there, **`24`** were never judged before export close, and `0` of the `247` were first judged on another tier. Difficulty tags on the `223` judged rows read `31` simple, `49` medium, `4` hard, `10` other, and `129` untagged.
+
+**Token logging gaps and collector boundary at `05:00Z`.** Field completeness gaps prevent computing verified unit economics from this snapshot: token counts were populated on only **`4 of 683`** cheapest-tier event rows (`8 of 1,126` rows overall), and one of those `4` fields recorded a literal zero, leaving `3` non-zero cheapest-tier token rows. Across the full export, `327` rows carried no task ID and `306` carried no outcome. On the companion time-series export (`350` snapshots from `04:17Z` to `17:21Z`), the final dashboard snapshot (`2026-10-18T17:21:45Z`) read **`96.8`**. Values recorded prior to **`05:00Z`** sat artificially low (near `11` of `100` rather than above `90` of `100`) because the collector then counted a task's `started` event as its first event. Filtering out events before `05:00Z` and taking first judgments afterward yields **`145 of 149`** (`97.3%`), while taking whole-day first judgments occurring at or after `05:00Z` yields `144 of 148`, kept separate. Table C-13 reconciles every boundary count in one view.
+
+Table: Table C-13. Row-by-row forensic reconciliation of the October 18, 2026 Admiralty public fleet snapshot (`02:50Z` to `17:22Z`).
+
+| Forensic slice | Count / value | Share or interval | Boundary caveat |
+| --------------------------------------- | ------------------ | ---------------------- | ------------------------------------------------------------ |
+| Total exported event rows | 1,126 rows | 5 projects + 1 lead label | 327 rows lack task ID, 306 lack outcome |
+| Tasks with any judged event | 351 tasks | Denominator for tier mix | Self-assigned by fleet leads, not independent verifier |
+| First judged on cheapest hosted tier | 216 of 223 pass | 96.9% (95% CI 93.7%–98.5%) | 5 fail, 2 escalated in file order (223/351 = 63.5% of judged) |
+| First judged on other tiers | 128 of 351 tasks | 36.5% of judged tasks | 78 mid tier (77 pass), 50 other providers (48 pass) |
+| Grouped vs. single task labels | 31 grouped / 192 single | 31/31 and 185/192 pass | Multi-item labels bundle several work items into one row |
+| Routed to cheapest tier vs. unjudged | 247 routed (24 unjudged) | 223 judged, 24 unjudged | 0 of 247 first judged on another tier |
+| Cheapest-tier token logging coverage | 4 of 683 event rows | 8 of 1,126 overall | 1 of 4 rows is literal zero (3 non-zero token rows) |
+| Post-`05:00Z` collector-fixed window | 145 of 149 pass | 97.3% (144/148 alt cut) | Pre-`05:00Z` collector counted `started` events, final snapshot `96.8` |
 
 ## Pre-Registration and Reporting Rules {.unnumbered}
 

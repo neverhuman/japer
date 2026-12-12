@@ -1,15 +1,5 @@
-## Who's Involved with Designing an Agentic Architecture? {#sec-5-8}
+## Assigning Ownership for One-Way Doors {#sec-5-8}
 
-Melvin Conway argued that system design reflects communication within the organization that designs it [@conway1968]. <!-- L-33 --> For an agent that can request a broader grant, try the handoff. Can the operator reviewing the grant see the work order that explains why the worker needs it? Two teams can each approve their own record while neither sees what the combined permission allows. <!-- index: control plane; authority grants -->
+Melvin Conway observed that system architectures mirror the communication lines of the organizations building them [@conway1968]. <!-- L-33 --> Test that coupling on an agent requesting a wider permission grant: can the operator approving the grant inspect the exact work order explaining why the worker needs it? When two teams sign separate records in isolation, neither sees the combined authority they created. <!-- index: control plane; authority grants -->
 
-### The Agentic Engineer and the Platform Lead {#sec-5-8-1}
-
-The agentic engineer produces intent, plans, checks, and release decisions while answering for what ships, and the platform lead maintains the shared gates enforcing those contracts. <!-- spine --> Whenever a change owner is missing from the pipeline, settle upfront whose signature can authorize or block the release. <!-- index: agentic engineer -->
-
-### Security, Product and Operations {#sec-5-8-2}
-
-Product specifies the outcome, security reviews the grant, and operations needs a signal and a way back. For a worker requesting production access, bring the owner of the required effect and the signer for that grant to the same review.
-
-### The Accountable Owner of Each One-Way-Door Decision {#sec-5-8-3}
-
-Put a named signer on every decision that is expensive to reverse. Give the signer the case against the choice, its expected cost, and a date for revisiting the assumptions. A worker can prepare the analysis and record it alongside the request while the broader credential waits for its authorized signer.
+Every agentic architecture needs clear decision owners across five functions. The *agentic engineer* authors intent, plans, checks, and release decisions while answering for customer outcomes, and the *platform lead* maintains the shared harness, canon, and forge gates enforcing those boundaries. <!-- spine --> *Product* specifies contractual outcomes, *security* signs authority grants, and *operations* owns telemetry and rehearsed rollbacks. Whenever a worker requests wider production reach, bring the owner of the effect and the signer of the grant into the same review. Put one named human signer on every one-way-door decision alongside the case against it, its exit cost, and its re-evaluation date. A worker can assemble the analysis and draft the record while the wider credential waits on its authorized signer. <!-- index: agentic engineer -->
