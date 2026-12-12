@@ -23,8 +23,8 @@ Install and inspect the three core public repositories locally:
 ```bash
 # 1. Jankurai static auditor (v1.7.6, default pass floor 85)
 curl --proto "=https" --tlsv1.2 -fsSL \
-  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh \
-  | bash -s -- --tag v1.7.6
+  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh |
+  bash -s -- --tag v1.7.6
 jankurai audit . && jankurai diff-audit --base-ref origin/main
 
 # 2. Admiralty local-first fleet console and doctor (v0.1.0 source preview)

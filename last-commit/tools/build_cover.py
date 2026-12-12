@@ -614,7 +614,7 @@ def build_back_svg(concept_key: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--concept", choices=sorted(CONCEPTS.keys()), default="a")
-    ap.add_argument("--pages", type=int, default=517)
+    ap.add_argument("--pages", type=int, default=482)
     ap.add_argument("--all-concepts", action="store_true")
     ap.add_argument("--panels", action="store_true", help="Also emit standalone 7x10 front-7x10.pdf and back-7x10.pdf for digital full-book PDF")
     ap.add_argument("--brain-dir", type=Path, default=None)

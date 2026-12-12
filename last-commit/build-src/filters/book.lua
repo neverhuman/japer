@@ -61,6 +61,10 @@ local PROPER_TERMS = {
   ["goodhart's law"] = "Goodhart's law", ["conway's law"] = "Conway's law",
   ["karpathy"] = "Karpathy, Andrej", ["langchain"] = "LangChain",
   ["baitbench"] = "BaitBench", ["coral"] = "CORAL", ["terminal bench 2.0"] = "Terminal Bench 2.0",
+  ["mcnemar test"] = "McNemar test", ["mcnemar"] = "McNemar test", ["openhands"] = "OpenHands",
+  ["gap ledger"] = "Gap Ledger", ["swe-bench"] = "SWE-bench", ["kdp"] = "KDP",
+  ["gvisor"] = "gVisor", ["firecracker"] = "Firecracker", ["claude code"] = "Claude Code",
+  ["codex"] = "Codex", ["docker"] = "Docker", ["linux"] = "Linux",
 }
 
 local function normalize_index_term(raw)
@@ -69,8 +73,10 @@ local function normalize_index_term(raw)
   local lo = s:lower()
   if INDEX_DROP[lo] then return nil end
   if PROPER_TERMS[lo] then return PROPER_TERMS[lo] end
-  -- Keep explicit IDs (GAP-01, T-04, B-02, E-3, PL001, PB001, HLT-001, F1, I4) and "Surname, First" entries as-is.
-  if s:match("^[A-Z][A-Z0-9]*%-%d") or s:match("^P[LB]%d%d%d") or s:match("^[FI]%d%d?$") or s:find(",") then
+  -- Keep explicit IDs (GAP-01, T-04, B-02, E-3, PL001, PB001, HLT-001, F1, I4),
+  -- camelCase proper nouns (OpenHands, McNemar, GitButler), and "Surname, First" entries as-is.
+  if s:match("^[A-Z][A-Z0-9]*%-%d") or s:match("^P[LB]%d%d%d") or s:match("^[FI]%d%d?$")
+     or s:match("^[A-Z][a-z]+[A-Z]") or s:match(",%s+[A-Z]") then
     return s
   end
   -- Lowercase ordinary noun phrases whose first word is capitalized only by sentence position,
@@ -367,14 +373,25 @@ local function Table(tbl)
   return tbl
 end
 
+local function Code(el)
+  if not FORMAT_LATEX then return nil end
+  if not (el.text:find("/") or el.text:find("_")) then return nil end
+  local esc = latex_escape(el.text)
+    :gsub("://", "\1")
+    :gsub("/", "/\\allowbreak{}")
+    :gsub("\1", "://\\allowbreak{}")
+    :gsub("\\_", "\\_\\allowbreak{}")
+  return pandoc.RawInline("latex", "\\texttt{" .. esc .. "}")
+end
+
 local function CodeBlock(cb)
   if FORMAT_LATEX then
     local _, nl = cb.text:gsub("\n", "\n")
     local lines = nl + 1
-    local opts = lines > 32 and "[breakable]" or ""
+    local opts = lines > 14 and "[breakable]" or ""
     return pandoc.RawBlock("latex",
       "\\begin{lccodebox}" .. opts .. "\n"
-      .. "\\begin{Verbatim}[fontsize=\\footnotesize,breaklines=true,breakanywhere=true,breaksymbolleft={}]\n"
+      .. "\\begin{Verbatim}[fontsize=\\fontsize{9.2}{11.2}\\selectfont,breaklines=true,breakanywhere=true,breakafter=/,breaksymbolleft={},breaksymbolright={},breakanywheresymbolpre={},breakanywheresymbolpost={},breakbeforesymbolpre={},breakbeforesymbolpost={},breakaftersymbolpre={},breakaftersymbolpost={}]\n"
       .. cb.text .. "\n\\end{Verbatim}\n\\end{lccodebox}")
   end
   return nil
@@ -440,5 +457,5 @@ return {
   { Meta = Meta },
   { Inlines = Inlines },
   { RawInline = RawInline, RawBlock = RawBlock },
-  { BlockQuote = BlockQuote, Figure = Figure, Table = Table, CodeBlock = CodeBlock, Header = Header },
+  { BlockQuote = BlockQuote, Figure = Figure, Table = Table, Code = Code, CodeBlock = CodeBlock, Header = Header },
 }

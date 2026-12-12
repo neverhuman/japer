@@ -138,6 +138,11 @@
 
 % ---------------------------------------------------------------- code
 \usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,breakafter=/,
+  breaksymbolleft={},breaksymbolright={},
+  breakanywheresymbolpre={},breakanywheresymbolpost={},
+  breakbeforesymbolpre={},breakbeforesymbolpost={},
+  breakaftersymbolpre={},breakaftersymbolpost={}}
 
 % ---------------------------------------------------------------- boxes
 \usepackage[most]{tcolorbox}
@@ -156,7 +161,7 @@
 \newtcolorbox{lccodebox}[1][]{enhanced, sharp corners, boxrule=0pt, frame hidden, colback=boxbg,
   borderline west={1.5pt}{0pt}{gray1}, left=8pt, right=6pt, top=5pt, bottom=5pt,
   before skip=9pt plus 2pt, after skip=9pt plus 2pt,
-  fontupper=\ttfamily\footnotesize\setlength{\parskip}{0pt}\setlength{\parindent}{0pt}, #1}
+  fontupper=\ttfamily\fontsize{9.2}{11.2}\selectfont\setlength{\parskip}{0pt}\setlength{\parindent}{0pt}, #1}
 
 % ---------------------------------------------------------------- tokens and traces
 \newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}}}

@@ -9,7 +9,7 @@ A *compatibility matrix*{.def} crosses platform operations and error contracts a
 Table: Table 12-3. Tested compatibility matrix for the reference forge across pinned Git and REST CLI operations.
 
 | Surface and operation | Git (SSH/HTTPS) | Pinned `gh` CLI (REST) | Error contract and posture |
-| --------------------------------------- | --------------- | ---------------------- | ----------------------------------------------- |
+| ---------------------------------- | -------------------- | ---------------------- | ----------------------------------------------- |
 | Git push, fetch, and tag transport | Supported | Not applicable | Standard packfile exit codes |
 | Create and view PRs and status checks | Not applicable | Supported | REST JSON status and refusal codes |
 | Submit review and approval | Not applicable | Supported | Non-approving agent tokens return `403` |

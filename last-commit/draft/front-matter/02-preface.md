@@ -79,8 +79,8 @@ A verification-first manual should be easy to inspect and run on your own machin
 
 ```bash
 curl --proto "=https" --tlsv1.2 -fsSL \
-  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh \
-  | bash -s -- --tag v1.7.6
+  https://github.com/neverhuman/jankurai/releases/download/v1.7.6/jankurai-installer.sh |
+  bash -s -- --tag v1.7.6
 jankurai audit .
 jankurai diff-audit --base-ref origin/main
 ```
