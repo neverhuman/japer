@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Execution {#sec-9-13}
+## How Security, Observability, and Economics Bind the Controller {#sec-9-13}
 
 Every undercurrent acts at tool-call time and cannot be bolted on after exit. Table 9-4 summarizes all six controls before turning to the three undercurrents that bite hardest in Execution: Security, Observability, and Economics. <!-- spine --> <!-- index: undercurrents -->
 

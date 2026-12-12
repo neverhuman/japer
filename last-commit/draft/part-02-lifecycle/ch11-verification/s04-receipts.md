@@ -1,8 +1,8 @@
 ## Receipts {#sec-11-4}
 
-Evidence rungs enforce nothing until the gate confirms that the exact pinned check ran on the exact commit waiting to merge. Building on Chapter 2, a verification *receipt*{.def} cryptographically binds four fields (Figure 11-3, right). It links check identity and digest, exact target commit SHA, execution verdict with executed case count, and pinned verifier key. <!-- spine --> Drop the commit SHA on W-17's deadline checker and yesterday's green log silently attaches to a broken force-push. <!-- illustrative --> Below is a compact nine-line W-17 receipt matching `companion/w17-lab/verification/seeded_fault_gate.py`: <!-- illustrative --> <!-- index: receipts; provenance -->
+Evidence rungs enforce nothing until the gate confirms that the exact pinned check ran on the exact commit waiting to merge. Building on Chapter 2, a verification *receipt*{.def} cryptographically binds four fields (Figure 11-3, right). It links check identity and digest, exact target commit SHA, execution verdict with executed case count, and pinned verifier key. <!-- spine --> Drop the commit SHA on W-17's deadline checker and yesterday's green log silently attaches to a broken force-push. <!-- illustrative --> Listing 11-1 prints a compact nine-line W-17 receipt matching `companion/w17-lab/verification/seeded_fault_gate.py`. <!-- illustrative --> <!-- index: receipts; provenance -->
 
-```yaml
+```{.yaml #lst-11-1 caption="Listing 11-1. Four-Field Verification Receipt for W-17 Protected Oracle."}
 receipt_version: 1
 check_id: protected-oracle-w17
 check_digest: sha256:<pinned-check-hash>

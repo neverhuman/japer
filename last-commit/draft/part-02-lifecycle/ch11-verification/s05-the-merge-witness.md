@@ -6,9 +6,9 @@ Single receipts score narrow properties. At merge time, your controller needs on
 
 <!-- R-JK-03 R-JY-02 illustrative -->
 
-Jankurai eliminates prose approvals by locking every witness verdict to five closed states: `pass`, `review`, `block`, `ratchet_fail`, and `release_fail` [@jankurai-mission]. <!-- R-JK-03 --> An automated merge controller cannot parse "approved with minor nits," so every receipt bundle maps deterministically onto one finite state. Jeryu's forge design advances `main` strictly through a gated merge verifying required receipts at the exact target head on a dedicated gate host [@jeryu-readme]. <!-- R-JY-02 --> Below is a compact W-17 witness payload: <!-- illustrative -->
+Jankurai removes prose approvals by locking every witness verdict to five closed states: `pass`, `review`, `block`, `ratchet_fail`, and `release_fail` [@jankurai-mission]. <!-- R-JK-03 --> An automated merge controller cannot parse "approved with minor nits," so every receipt bundle maps deterministically onto one finite state. Jeryu's forge design advances `main` strictly through a gated merge verifying required receipts at the exact target head on a dedicated gate host [@jeryu-readme]. <!-- R-JY-02 --> Listing 11-2 shows a compact W-17 witness payload blocking a failed oracle receipt despite a 95 posture score. <!-- illustrative -->
 
-```json
+```{.json #lst-11-2 caption="Listing 11-2. Closed-Set Merge Witness Blocking a High-Posture Oracle Failure."}
 {
   "witness_id": "wit-w17-001",
   "target_revision": "<target-head-commit-sha>",

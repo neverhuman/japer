@@ -1,8 +1,8 @@
-## Undercurrents and Their Impact on Orchestration {#sec-10-14}
+## How Accountability, Observability, and Economics Govern the Fleet {#sec-10-14}
 
-All six standing undercurrents shape a running fleet, with Accountability, Observability, and Economics biting hardest at orchestration scale (Table 10-3). <!-- spine -->
+All six standing undercurrents shape a running fleet, with Accountability, Observability, and Economics biting hardest at orchestration scale (Table 10-4). <!-- spine -->
 
-Table: Table 10-3. How the six standing undercurrents govern fleet orchestration.
+Table: Table 10-4. How the six standing undercurrents govern fleet orchestration.
 
 | Undercurrent | Fleet pressure | Primary control |
 | ---------------- | ---------------------------------------- | ---------------------------------------- |

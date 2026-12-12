@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Integration {#sec-12-15}
+## How Security, Provenance, and Observability Anchor Integration {#sec-12-15}
 
 Every undercurrent binds directly onto concrete forge and release controls. Table 12-5 summarizes all six before I examine the three that bite hardest in Integration: Security, Provenance, and Observability. <!-- spine --> <!-- index: undercurrent; Accountability; Security; Provenance; Observability; Economics; Entropy -->
 
@@ -21,4 +21,4 @@ Table: Table 12-5. How the six undercurrents act on Integration.
 
 > **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what binary ran, under which configuration, on whose approval, and how to take it back cold after agent sessions vanish, feeding Chapter 20's inventory. <!-- index: Asset Note -->
 
-> **Try It.** Pin one client version your team relies on and list its ten core forge operations in a compatibility matrix, marking untested error contracts unknown. Then run `companion/w17-lab/integration/` to compute composite digest `D1`, step through the 14-night observation window, and rehearse rolling back cold to `D0`. <!-- illustrative --> <!-- index: Try It -->
+> **Try It.** Pin one client version your team relies on and list its ten core forge operations in a compatibility matrix, marking untested error contracts `unknown`. Then run `(cd companion/w17-lab && make forge-lab)` to replay 20 agent PRs across naive rebasing and speculative `K = 4` gating, compute composite digest `D1`, step through the 14-night observation window, and rehearse rolling back cold to `D0`. <!-- illustrative --> <!-- index: Try It -->

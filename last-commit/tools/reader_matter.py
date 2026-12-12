@@ -11,6 +11,7 @@ APPENDICES = (
     "appendix-c-experiment-protocols.md",
     "appendix-d-gap-ledger-and-blockers.md",
     "appendix-e-lab-dossier.md",
+    "appendix-f-catalogs-and-fault-suite.md",
 )
 
 

@@ -27,6 +27,6 @@ Table: Table 9-3. Single-worker isolation profiles compared by blast-radius ring
 >
 > **Gaps.** Isolation stops at `trusted_local` (Rings 1 to 2) without OCI or microVM containment, and native production coding execution remains unqualified (`native_execution_qualified: false`) [@admiralty-release-status]. <!-- R-AD-03 R-AD-10 R-AD-22 -->
 >
-> **Blocker.** Authority revocation under hard interruption, uncertain-effect settlement on resume, and forge service-account separation stay open ahead of live fleet promotion. <!-- B-03 R-JY-09 -->
+> **Blocker.** Authority revocation under hard interruption, uncertain-effect settlement on resume, and forge service-account separation await live qualification ahead of fleet promotion. <!-- B-03 R-JY-09 -->
 >
 > **How it closes.** Verify halted workers emit zero late effects, resumed tasks settle uncertain receipts, rollbacks preserve accepted state, and publish pinned receipts in the companion repository. <!-- B-03 GAP-04 GAP-05 --> <!-- index: Engine Room; Admiralty; B-03 -->

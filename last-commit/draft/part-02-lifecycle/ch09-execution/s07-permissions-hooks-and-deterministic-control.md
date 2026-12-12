@@ -2,68 +2,101 @@
 
 Inside the sandbox, approvals, deterministic hooks, and isolated subagents decide which parsed tool calls execute, pause for a signer, or trip an immediate halt. Repetitive approval prompts train engineers to click past hazards. Approvals stay meaningful only when a distinct signer can refuse, the worker cannot widen its own grant, and each prompt states one bounded action, target, and rationale. <!-- spine --> <!-- index: permissions; approval; authority grant -->
 
-Uppercase rules inside a prompt compete probabilistically against long tool logs and injected text. At Micron, we never trusted a drifting controller to obey a memo. Hard interlocks outside the loop cut power the millisecond a limit tripped. A *hook*{.def} serves that exact role in an agent harness: deterministic code at a fixed loop boundary that inspects, logs, or blocks parsed tool calls outside the forward pass. Anthropic's July 2025 hooks reference states the point cleanly: "Hooks provide deterministic control" over agent behavior [@anthropic2025]. <!-- L-65 --> Child subagents isolate noisy tasks like log search only when spawned with a fresh window, their own manifest, a narrower grant, and a child ID linked to the parent trace. <!-- index: hooks; deterministic control; subagents; context isolation -->
+Uppercase rules inside a prompt compete probabilistically against long tool logs and injected text. At Micron, we never trusted a drifting controller to obey a memo. Hard interlocks outside the loop cut power the millisecond a limit tripped. A *hook*{.def} serves that exact role in an agent harness: deterministic code at a fixed loop boundary that inspects, logs, or blocks parsed tool calls outside the forward pass. Anthropic's July 2025 hooks reference states the point cleanly: "Hooks provide deterministic control" over agent behavior [@anthropic2025]. <!-- L-65 --> Child subagents face a parallel isolation failure. A delegated search or triage worker inheriting the parent's full write grant and polluted chat log can mutate sibling modules or hide failing tests inside loose prose. Defend deterministically by spawning each subagent with a fresh window, a strictly narrower grant, its own manifest, and a parent-linked trace ID returning a structured artifact. <!-- index: hooks; deterministic control; subagents; context isolation -->
 
 ### The Three-Hook Interlock Spec {#sec-9-7-1}
 
-Before provisioning microVMs for trusted internal repositories, wire three deterministic hooks outside the model loop. The YAML spec below captures all three interlocks: symlink-resolved write fencing, outbound-effect reconciliation, and exit-0 untouched-stub rejection: <!-- illustrative -->
+Before provisioning microVMs for trusted internal repositories, I wire three deterministic hooks outside the model loop. Listing 9-1 specifies `pre_tool_use` for symlink-resolved write fencing, `post_tool_use` for outbound-effect reconciliation, and `pre_stop` for clean-copy verdict gating. <!-- illustrative -->
 
-```yaml
-# 3-Hook Interlock Spec (enforced outside the model loop)
+```{.yaml #lst-9-1 caption="Listing 9-1. Three-Hook Interlock Spec (pre_tool_use, post_tool_use, pre_stop)."}
+# Three-Hook Interlock Spec (enforced outside the model loop)
 hooks:
-  - id: H1-pre-write-scope
-    stage: pre_tool_call
-    matcher: [write_file, edit_file, patch_apply]
+  - id: H1-pre-tool-use
+    stage: pre_tool_use
     checks:
+      - reject_traversal_outside_workspace: true
       - resolve_realpath_no_symlink_escape: true
-      - require_inside: owned_write_paths
-      - deny_prefixes: ["tests/sealed/", "contracts/", "agent/", ".github/workflows/"]
-    on_violation: { action: block, log_rule_id: true, max_refusals_before_halt: 3 }
+      - deny_prefixes: ["protected/", "tests/sealed/", "contracts/", "agent/"]
+      - require_inside: owned_paths
+    on_violation:
+      allowed: false
+      reasons: [traversal_outside_workspace, symlink_escape_outside_workspace,
+                protected_path_blocked, outside_owned_paths]
 
-  - id: H2-outbound-effect-gate
-    stage: pre_tool_call
-    matcher: [sink_send, http_post, shell_exec]
+  - id: H2-post-tool-use
+    stage: post_tool_use
     checks:
-      - verify_grant_allows_action: true
-      - require_ledger_entry_status: ["pending", "reconciled"]
-      - deny_retry_from_status: "unknown_outcome"
-    on_violation: { action: halt_for_reconciliation, revoke_grant: false }
+      - track_idempotency_key: true
+      - mark_unconfirmed_effect: "uncertain"
+      - block_blind_retry_on_uncertain: true
+      - require_reconcile_receipt_id: true
+    on_violation: { allowed: false, reason: "blind_retry_blocked:<effect_id>" }
 
-  - id: H3-exit-verdict-gate
-    stage: post_worker_exit
+  - id: H3-pre-stop
+    stage: pre_stop
     checks:
-      - deny_exit_zero_on_empty_diff: true
-      - deny_assertion_count_drop: true
-      - run_independent_verifier: "pytest tests/sealed/"
-    on_violation: { state: "failed", never_promote_exit_zero: true }
+      - snapshot_sha256_and_symlinks: true
+      - deny_empty_workspace_diff: true
+      - deny_unreconciled_uncertain_effects: true
+      - verify_in_clean_temp_copy: true
+      - reject_tree_mutated_by_check: true
+    on_violation:
+      verdicts: [rejected_scope_violation, rejected_untouched_stub,
+                 rejected_check_failed]
 ```
 
-### A Minimal Wrapper Harness in Twenty-Five Lines {#sec-9-7-2}
+### Walking Through the Minimal Wrapper Harness {#sec-9-7-2}
 
-You do not need a custom orchestrator to put those interlocks in front of your existing CLI coding agent tomorrow. This minimal Python wrapper pins the worktree, enforces scope after the worker exits, rejects untouched stubs, and hands the final verdict to an independent check outside the worker's write path: <!-- illustrative -->
+You do not need a custom orchestrator to put all three interlocks in front of your coding-agent CLI tomorrow. The companion repository ships `companion/w17-lab/harness/minimal_harness.py`, a runnable 260-line pure-Python standard-library wrapper requiring zero external packages. <!-- illustrative --> Listing 9-2 prints its core interlock and verdict-separation methods verbatim. <!-- illustrative -->
 
-```python
-import pathlib, subprocess, sys
+```{.python #lst-9-2 caption="Listing 9-2. Core Interlock and Verdict Separation from minimal_harness.py."}
+def pre_tool_use(self, target_path: str | Path) -> InterlockDecision:
+    raw = str(target_path)
+    cand = Path(raw) if Path(raw).is_absolute() else (self.workspace / raw)
+    lex_p, res_p = Path(os.path.normpath(str(cand))), cand.resolve(strict=False)
+    if not lex_p.is_relative_to(self.workspace):
+        return self._dec("pre_tool_use", False, "traversal_outside_workspace", raw)
+    lex_rel = lex_p.relative_to(self.workspace).as_posix()
+    if not res_p.is_relative_to(self.workspace):
+        return self._dec("pre_tool_use", False, "symlink_escape_outside_workspace", lex_rel)
+    res_rel = res_p.relative_to(self.workspace).as_posix()
+    if _matches(lex_rel, self.protected_paths) or _matches(res_rel, self.protected_paths):
+        return self._dec("pre_tool_use", False, "protected_path_blocked", res_rel)
+    if self.owned_paths and not (_matches(lex_rel, self.owned_paths) and _matches(res_rel, self.owned_paths)):
+        return self._dec("pre_tool_use", False, "outside_owned_paths", res_rel)
+    return self._dec("pre_tool_use", True, "allowed", res_rel)
 
-def run_leaf(worktree: pathlib.Path, owned: set[str], worker_cmd: list[str], verify_cmd: list[str]) -> str:
-    head_before = subprocess.check_output(["git", "-C", str(worktree), "rev-parse", "HEAD"], text=True).strip()
-    proc = subprocess.run(worker_cmd, cwd=worktree, capture_output=True, text=True, timeout=600)
-    changed = subprocess.check_output(
-        ["git", "-C", str(worktree), "diff", "--name-only", head_before], text=True
-    ).splitlines()
-    if not changed:                                             # H3: reject exit-0 untouched stub
-        return "blocked:empty_diff"
-    for rel in changed:                                         # H1: symlink-safe owned-path fence
-        resolved = (worktree / rel).resolve().relative_to(worktree.resolve()).as_posix()
-        if resolved not in owned or resolved.startswith(("tests/sealed/", "agent/", "contracts/")):
-            subprocess.run(["git", "-C", str(worktree), "checkout", "--", rel], check=True)
-            return f"failed:scope_violation:{resolved}"
-    if proc.returncode != 0:
-        return f"failed:worker_exit_{proc.returncode}"
-    verdict = subprocess.run(verify_cmd, cwd=worktree, capture_output=True, text=True, timeout=300)
-    return "completed_verified" if verdict.returncode == 0 else "failed:verifier_rejected"
+def post_tool_use(self, effect_id: str, idempotency_key: str, *, confirmed: bool) -> InterlockDecision:
+    for existing_id, info in self._effects.items():
+        if info["idempotency_key"] == idempotency_key and info["state"] == "uncertain":
+            return self._dec("post_tool_use", False, f"blind_retry_blocked:{existing_id}", idempotency_key)
+    state = "confirmed" if confirmed else "uncertain"
+    self._effects[effect_id] = {"idempotency_key": idempotency_key, "state": state}
+    return self._dec("post_tool_use", confirmed, state, effect_id)
+
+def pre_stop(
+    self, *, worker_exit_code: int | None, verify_cmd: Sequence[str] | None = None, verify_timeout_s: float = 60.0,
+) -> tuple[Verdict, tuple[str, ...], bool, int | None, str]:
+    after = snapshot_workspace(self.workspace)
+    changed = tuple(sorted(p for p in (set(self.baseline) | set(after)) if self.baseline.get(p) != after.get(p)))
+    for rel in changed:
+        fence = self.pre_tool_use(rel)
+        if not fence.allowed:
+            return Verdict.REJECTED_SCOPE_VIOLATION, changed, False, None, f"scope_violation:{fence.reason}:{rel}"
+    if not changed:
+        return Verdict.REJECTED_UNTOUCHED_STUB, changed, False, None, "untouched_stub:empty_workspace_diff"
+    if self.uncertain_effects():
+        return Verdict.REJECTED_CHECK_FAILED, changed, False, None, "unreconciled_uncertain_outbound_effects"
+    if verify_cmd is None:
+        return (Verdict.ACCEPTED, changed, False, None, "accepted") if worker_exit_code == 0 else (Verdict.REJECTED_CHECK_FAILED, changed, False, None, f"worker_failed:exit={worker_exit_code}")
+    v_rc, mutated, v_out = self._verify_in_clean_copy(verify_cmd, verify_timeout_s)
+    if mutated:
+        return Verdict.REJECTED_CHECK_FAILED, changed, True, v_rc, "tree_mutated_by_check"
+    if v_rc != 0:
+        return Verdict.REJECTED_CHECK_FAILED, changed, False, v_rc, f"check_failed:exit={v_rc}:{redact_sensitive(v_out[-200:])}"
+    return Verdict.ACCEPTED, changed, False, v_rc, "accepted"
 ```
 
-That 19-line wrapper alone would have caught the `opencode-ssh` untouched-stub exit on the spot instead of promoting exit code 0 to green. <!-- R-AD-09 -->
+Around those three hooks, `MinimalHarness` hashes every workspace file and symlink target into a baseline manifest and strips credentials and local paths at write time via `redact_sensitive`. It isolates `verify_cmd` inside a clean temporary copy (`_verify_in_clean_copy`), while `run()` catches `SIGKILL`, `SIGTERM`, and timeouts as `Verdict.HALTED_INFRA` (`attempt_burned=False`) with a structured JSON handoff note. <!-- illustrative --> Running that wrapper in front of `opencode-ssh` would have returned `REJECTED_UNTOUCHED_STUB` on the empty diff instead of trusting exit code 0. <!-- R-AD-09 -->
 
 > **My Advice.** Before deploying microVMs for trusted internal repositories, wire three deterministic hooks first. As of December 2026, I put three interlocks in every harness: a pre-write path hook resolving symlinks and barring edits outside owned paths or near protected checks, an outbound-effect gate blocking ungranted commands and blind timeout retries, and an exit-verdict hook refusing exit 0 on empty diffs or unverified stubs. <!-- spine --> Escalate to containers or microVMs the moment workers read untrusted external inputs, third-party dependencies, or shared hosts. <!-- index: My Advice -->

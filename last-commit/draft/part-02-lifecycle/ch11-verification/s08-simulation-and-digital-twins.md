@@ -10,8 +10,8 @@ A digital twin still tests strictly the failure modes its builders modeled, plac
 >
 > **Wins.** Separates posture score from binary merge witness, rejects scope violations and tree-mutating checks offline, and checks workplan structure before spending worker tokens [@jankurai-mission; @admiralty-seeded-benchmark-test]. <!-- R-JK-03 R-AD-05 -->
 >
-> **Gaps.** Static auditing never executes running services, standard governance stays pre-1.0, and live-provider comparative runs stay open outside offline tests [@jankurai-jep-0001; @admiralty-release-status]. <!-- R-JK-11 R-JK-12 R-AD-05 R-AD-22 -->
+> **Gaps.** Static auditing never executes running services, standard governance sits pre-1.0, and live-provider comparative runs wait outside offline tests [@jankurai-jep-0001; @admiralty-release-status]. <!-- R-JK-11 R-JK-12 R-AD-05 R-AD-22 -->
 >
-> **Blocker.** Independent behavioral acceptance across live fleet cohorts stays open ahead of unattended release promotion. <!-- B-01 -->
+> **Blocker.** Independent behavioral acceptance across live fleet cohorts awaits production verification ahead of unattended release promotion. <!-- B-01 -->
 >
-> **How it closes.** Publish held-back live replay agreement rates under E-1, block progression on any editable oracle or false accept, transfer standard stewardship neutrally, and track pinned releases in the companion repository. <!-- B-01 E-1 --> <!-- index: Engine Room; Jankurai; Admiralty; B-01 -->
+> **How it closes.** Publish held-back live replay agreement rates, block progression on any editable oracle or false accept, transfer standard stewardship neutrally, and track pinned releases in the companion repository. <!-- B-01 E-1 --> <!-- index: Engine Room; Jankurai; Admiralty; B-01 -->

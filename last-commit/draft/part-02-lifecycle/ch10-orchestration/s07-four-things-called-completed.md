@@ -1,8 +1,8 @@
 ## Four Things Called "Completed" {#sec-10-7}
 
-Dashboards fold four separate operational events into one word, inflating apparent yield faster than engineering improves it. Generalizing Goodhart's law, Marilyn Strathern wrote, "When a measure becomes a target, it ceases to be a good measure" [@strathern1997, 308]. <!-- L-09 --> Donald Campbell sharpened the control warning: the more a quantitative metric steers operational decisions, the harder pressure distorts the process behind it [@campbell1979; @campbell2011, 34]. <!-- L-11 --> Table 10-1 separates each meaning of completed so every report keeps its real boundary. <!-- spine --> <!-- index: four meanings of completed; Table 10-1; Goodhart's law -->
+Dashboards fold four separate operational events into one word, inflating apparent yield faster than engineering improves it. Generalizing Goodhart's law, Marilyn Strathern wrote, "When a measure becomes a target, it ceases to be a good measure" [@strathern1997, 308]. <!-- L-09 --> Donald Campbell sharpened the control warning: the more a quantitative metric steers operational decisions, the harder pressure distorts the process behind it [@campbell1979; @campbell2011, 34]. <!-- L-11 --> Table 10-2 separates each meaning of completed so every report keeps its real boundary. <!-- spine --> <!-- index: four meanings of completed; Table 10-2; Goodhart's law -->
 
-Table: Table 10-1. Four distinct events commonly labeled "completed" across a fleet lifecycle. <!-- spine -->
+Table: Table 10-2. Four distinct events commonly labeled "completed" across a fleet lifecycle. <!-- spine -->
 
 | Meaning of completed | Lifecycle stage | Who judges and limit | Validated outcome? |
 | ---------------------- | -------------------- | ------------------------------------------ | ----------------------- |
