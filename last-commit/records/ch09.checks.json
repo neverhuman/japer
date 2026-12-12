@@ -1,0 +1,602 @@
+{
+  "chapter": 9,
+  "title": "Execution: Harnesses, Context, and Recovery",
+  "section": null,
+  "partial": false,
+  "words": 5143,
+  "ceiling": 6100,
+  "stats": {
+    "words": 5143,
+    "section_words": {
+      "9.1": 260,
+      "9.2": 201,
+      "9.3": 498,
+      "9.4": 366,
+      "9.5": 343,
+      "9.6": 282,
+      "9.7": 369,
+      "9.8": 313,
+      "9.9": 301,
+      "9.10": 145,
+      "9.11": 250,
+      "9.12": 107,
+      "9.13": 316
+    },
+    "style": {
+      "sentences": 196,
+      "mean_sentence": 19.3,
+      "short_share": 19.4,
+      "long_share": 8.2,
+      "median_paragraph": 60.5,
+      "median_paragraph_sentences": 3.0,
+      "you_per_1000": 4.0,
+      "i_per_1000": 0.8,
+      "we_per_1000": 0.3,
+      "question_share": 0.0,
+      "words_per_heading": 189,
+      "running_words": 3782,
+      "semicolons": 1,
+      "cross_references": 6
+    },
+    "boxes": {
+      "numbers": 1,
+      "engine": 1,
+      "advice": 1,
+      "failure": 1,
+      "lab": 1,
+      "asset": 1,
+      "questions": 1,
+      "tryit": 1
+    },
+    "figures": 5,
+    "closing_words": 242,
+    "tables": 4
+  },
+  "checks": {
+    "L01": {
+      "name": "Length",
+      "status": "pass",
+      "items": [
+        {
+          "level": "info",
+          "where": "chapter",
+          "msg": "5143 of 6100 words"
+        }
+      ]
+    },
+    "L02": {
+      "name": "Structure",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-9-2",
+          "msg": "heading 'Five Checks Before Stepping Away' strays from the brief's 'Key Engineering Considerations for Execution'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-12",
+          "msg": "heading 'Execution Handoffs Across Roles' strays from the brief's 'Whom You'll Work With'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-13",
+          "msg": "heading 'How Security, Observability, and Economics Bind the Controller' strays from the brief's 'Undercurrents and Their Impact on Execution'",
+          "text": ""
+        }
+      ]
+    },
+    "L03": {
+      "name": "Section budgets",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-9-1",
+          "msg": "260 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-2",
+          "msg": "201 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-6",
+          "msg": "282 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-8",
+          "msg": "313 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-9",
+          "msg": "301 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-10",
+          "msg": "145 words against a budget of 250 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-12",
+          "msg": "107 words against a budget of 200 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-13",
+          "msg": "316 words against a budget of 400 (under 80%)",
+          "text": ""
+        }
+      ]
+    },
+    "L04": {
+      "name": "Style measures",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "short_share = 19.4, target 22 to 32",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "you_per_1000 = 4.0, target 6 to 11",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "i_per_1000 = 0.8, target 1 to 4",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "words_per_heading = 189, target 200 to 450",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "6 cross-references in running text, target 2 to 5",
+          "text": ""
+        }
+      ]
+    },
+    "L05": {
+      "name": "Banned words",
+      "status": "pass",
+      "items": []
+    },
+    "L06": {
+      "name": "Mechanics",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 2)",
+          "msg": "comment is neither a trace list nor an index tag: the screen edition drops it",
+          "text": "Generated by tools/assemble.py from draft/part-02-lifecycle/ch09-execution/. Do not edit this file. Edit the atoms."
+        }
+      ]
+    },
+    "L07": {
+      "name": "Bare percentages",
+      "status": "pass",
+      "items": []
+    },
+    "L08": {
+      "name": "Multipliers",
+      "status": "pass",
+      "items": []
+    },
+    "L09": {
+      "name": "Traces",
+      "status": "pass",
+      "items": []
+    },
+    "L10": {
+      "name": "Ledger",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "chapter",
+          "msg": "records/ch09.evidence.md is missing; run tools/evidence_pack.py",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-1 (line 18)",
+          "msg": "traced ID 'L-69' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "ReAct formalized prompting a model to \"generate both reasoning traces and task-specific actions in an interleaved manner\" [@yao2023]. <!-- L-69 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-3 (line 42)",
+          "msg": "traced ID 'L-63' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Call that pattern *progressive disclosure*{.def}, traced to Xerox Star designers in 1982 as \"hiding complexity until it is needed\" [@smith1982, p. 262]. <!-- L-63 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-5 (line 88)",
+          "msg": "dagger entry X-18 is not re-verified and the sentence carries no [VERIFY]",
+          "text": "SWE-agent's interface study states the rule plainly: \"Actions should be simple and easy to understand for agents\" [@yang2024-sweagent]. <!-- X-18 --> <!-- index: action space; tools; agent-computer interface; SWE-agent; Yang, John -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-5 (line 90)",
+          "msg": "dagger entry X-18 is not re-verified and the sentence carries no [VERIFY]",
+          "text": "Outside harnesses split along the same boundary: SWE-agent and OpenHands focus on single-worker loops, whereas Gas Town (launched January 1, 2026) targets multi-agent workspaces [@yang2024-sweagent; @wang2024-openhands; @yegge2026-gastown]."
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-5 (line 92)",
+          "msg": "traced ID 'L-64' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Introduced by October 2024, \"computer use\" means acting \"by looking at a screen, moving a cursor, clicking buttons, and typing text\" [@anthropic2024]. <!-- L-64 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-5 (line 92)",
+          "msg": "traced ID 'L-64' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Reserve it strictly for legacy software lacking a CLI or API, isolate the session, and tag every screen action in the trace. <!-- L-64 --> <!-- index: computer use -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-7 (line 131)",
+          "msg": "traced ID 'L-65' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Anthropic's July 2025 hooks reference states the point cleanly: \"Hooks provide deterministic control\" over agent behavior [@anthropic2025]. <!-- L-65 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-8 (line 234)",
+          "msg": "traced ID 'L-66' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "That pattern traces at least to a 2013 Microsoft patent (published April 2015) maintaining orchestrations by \"replaying any previous state from a history of the execution of the orchestration\" [@abbas2015]. <!-- L-66 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-8 (line 234)",
+          "msg": "traced ID 'L-66' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Classify kill signals and timeouts as `HALTED_INFRA` with `attempt_burned: false` (as in `minimal_harness.py`), and block blind retries on `uncertain` effects until reconciliation settles them. <!-- L-66 --> <!-- index: durable execution; A"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-9 (line 248)",
+          "msg": "traced ID 'L-70' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Saltzer, Reed, and Clark observed in 1984 that a remote crash cannot be told apart from a lost acknowledgment, noting that \"the retried request is now a duplicate, which only the application can discover\" [@saltzer1984, p. 283]. <!-- L-70 -"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11 (line 274)",
+          "msg": "traced ID 'L-67' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "As Mitchell Hashimoto writes, \"engineer a solution such that the agent never makes that mistake again\" [@hashimoto2026]. <!-- L-67 --> <!-- index: fix the harness; harness engineering; Hashimoto, Mitchell -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11 (line 276)",
+          "msg": "traced ID 'L-68' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Tag temporary model shims with retirement evals so you strip them once newer models pass natively, honoring Philipp Schmid's January 2026 rule to \"build to delete\" while keeping durable governance permanent [@schmid2026]. <!-- L-68 --> <!--"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-resources (line 338)",
+          "msg": "traced ID 'L-70' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Saltzer, Reed, and Clark (1984) [@saltzer1984]: end-to-end duplicate detection under lost acknowledgments. <!-- L-70 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-resources (line 338)",
+          "msg": "traced ID 'L-63' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Smith et al. (1982) [@smith1982]: Xerox Star definition of progressive disclosure. <!-- L-63 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-resources (line 338)",
+          "msg": "traced ID 'L-69' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Yao et al. (2023) [@yao2023]: ReAct interleaved reasoning and action loops. <!-- L-69 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-resources (line 338)",
+          "msg": "dagger entry X-18 is not re-verified and the sentence carries no [VERIFY]",
+          "text": "Yang et al. (2024) [@yang2024-sweagent]: SWE-agent interface principles for compact tool sets. <!-- X-18 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-resources (line 338)",
+          "msg": "traced ID 'L-66' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Abbas, Krishnaprasad, and Dar (2015) [@abbas2015]: durable execution through replayed history. <!-- L-66 --> <!-- index: Additional Resources -->"
+        }
+      ]
+    },
+    "L11": {
+      "name": "Sanitization",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "references",
+          "msg": "@anthropic2024 prints a model or product name in its title: a dated exhibit only",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "references",
+          "msg": "@anthropic2025 prints a model or product name in its note: a dated exhibit only",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-1 (line 22)",
+          "msg": "domain in running text: 'github.com' (belongs in a note)",
+          "text": "Across this chapter and Chapter 10, **Admiralty** (`v0.1.0` source preview, `https://github.com/[account]/admiralty`) serves as my reference fleet control plane  .   Built in Rust, SQLite, and React/Vite, it drives external coding-agent CLI"
+        },
+        {
+          "level": "warn",
+          "where": "sec-9-resources (line 338)",
+          "msg": "domain in running text: 'github.com' (belongs in a note)",
+          "text": "- LangChain (2026)  : harness engineering gains on Terminal Bench 2.0 with frozen model weights.\n- Admiralty repository (`https://github.com/[account]/admiralty`), harness architecture, and release status  .  \n- Saltzer, Reed, and Clark (19"
+        }
+      ]
+    },
+    "L12": {
+      "name": "Protected phrases",
+      "status": "pass",
+      "items": []
+    },
+    "L13": {
+      "name": "Boxes",
+      "status": "pass",
+      "items": []
+    },
+    "L14": {
+      "name": "Lab facts",
+      "status": "pass",
+      "items": []
+    },
+    "L15": {
+      "name": "Figures",
+      "status": "pass",
+      "items": []
+    },
+    "L16": {
+      "name": "Closers",
+      "status": "pass",
+      "items": []
+    },
+    "L17": {
+      "name": "References",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4 tables, target 1 to 3",
+          "text": ""
+        }
+      ]
+    },
+    "L18": {
+      "name": "Headings",
+      "status": "pass",
+      "items": []
+    },
+    "L19": {
+      "name": "Quotations",
+      "status": "pass",
+      "items": []
+    },
+    "L20": {
+      "name": "Repetition",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "sec-9-1",
+          "msg": "eight-word run shared with Chapter 1: 'an agent is a model plus a harness'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 6: '0 reviewed december 2026 https github com [account]'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 7: 'turning to the three undercurrents that bite hardest'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: '0 1 0 reviewed december 2026 https github'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: '0 reviewed december 2026 https github com [account]'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: '1 0 reviewed december 2026 https github com'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11",
+          "msg": "eight-word run shared with Chapter 8: '2 12 to 6 12 33 3 pp'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: '2026 https github com [account] admiralty what it'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: 'admiralty 0 1 0 reviewed december 2026 https'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: 'december 2026 https github com [account] admiralty what'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11",
+          "msg": "eight-word run shared with Chapter 8: 'from 2 12 to 6 12 33 3'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: 'github com [account] admiralty what it is a'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: 'https github com [account] admiralty what it is'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11",
+          "msg": "eight-word run shared with Chapter 8: 'lifted small small from 2 12 to 6'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-6",
+          "msg": "eight-word run shared with Chapter 8: 'reviewed december 2026 https github com [account] admiralty'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11",
+          "msg": "eight-word run shared with Chapter 8: 'small from 2 12 to 6 12 33'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-11",
+          "msg": "eight-word run shared with Chapter 8: 'small small from 2 12 to 6 12'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-9-13",
+          "msg": "eight-word run shared with Chapter 8: 'to the three undercurrents that bite hardest in'",
+          "text": ""
+        }
+      ]
+    },
+    "L21": {
+      "name": "Trace agreement",
+      "status": "pass",
+      "items": []
+    },
+    "L22": {
+      "name": "Vibe patterns",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "colons in running text: 6.2 per 1,000 running words (above 3.0)",
+          "text": ""
+        }
+      ]
+    }
+  },
+  "tokens": [],
+  "summary": {
+    "pass": 13,
+    "warn": 7,
+    "fail": 2
+  }
+}

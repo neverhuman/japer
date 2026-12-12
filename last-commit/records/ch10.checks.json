@@ -1,0 +1,739 @@
+{
+  "chapter": 10,
+  "title": "Orchestration: Fleets, Routing, and the 97% Question",
+  "section": null,
+  "partial": false,
+  "words": 5489,
+  "ceiling": 7500,
+  "stats": {
+    "words": 5489,
+    "section_words": {
+      "10.1": 221,
+      "10.2": 179,
+      "10.3": 265,
+      "10.4": 374,
+      "10.5": 277,
+      "10.6": 667,
+      "10.7": 374,
+      "10.8": 376,
+      "10.9": 226,
+      "10.10": 248,
+      "10.11": 148,
+      "10.12": 193,
+      "10.13": 108,
+      "10.14": 265
+    },
+    "style": {
+      "sentences": 212,
+      "mean_sentence": 18.5,
+      "short_share": 22.2,
+      "long_share": 7.1,
+      "median_paragraph": 63,
+      "median_paragraph_sentences": 3,
+      "you_per_1000": 4.1,
+      "i_per_1000": 1.5,
+      "we_per_1000": 0.0,
+      "question_share": 0.5,
+      "words_per_heading": 206,
+      "running_words": 3923,
+      "semicolons": 0,
+      "cross_references": 5
+    },
+    "boxes": {
+      "engine": 1,
+      "advice": 1,
+      "thesis": 1,
+      "failure": 1,
+      "asset": 1,
+      "numbers": 1,
+      "lab": 1,
+      "questions": 1,
+      "tryit": 1
+    },
+    "figures": 4,
+    "closing_words": 271,
+    "tables": 4
+  },
+  "checks": {
+    "L01": {
+      "name": "Length",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "5489 words, under 80% of the ceiling of 7500",
+          "text": ""
+        },
+        {
+          "level": "info",
+          "where": "chapter",
+          "msg": "5489 of 7500 words"
+        }
+      ]
+    },
+    "L02": {
+      "name": "Structure",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-10-2",
+          "msg": "heading 'Five Controls Before Adding a Second Lane' strays from the brief's 'Key Engineering Considerations for Orchestration'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-13",
+          "msg": "heading 'Fleet Handoffs Across Roles' strays from the brief's 'Whom You'll Work With'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14",
+          "msg": "heading 'How Accountability, Observability, and Economics Govern the Fleet' strays from the brief's 'Undercurrents and Their Impact on Orchestration'",
+          "text": ""
+        }
+      ]
+    },
+    "L03": {
+      "name": "Section budgets",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-10-1",
+          "msg": "221 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-2",
+          "msg": "179 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3",
+          "msg": "265 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-5",
+          "msg": "277 words against a budget of 450 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6",
+          "msg": "667 words against a budget of 920 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9",
+          "msg": "226 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-10",
+          "msg": "248 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-11",
+          "msg": "148 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-12",
+          "msg": "193 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-13",
+          "msg": "108 words against a budget of 200 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14",
+          "msg": "265 words against a budget of 400 (under 80%)",
+          "text": ""
+        }
+      ]
+    },
+    "L04": {
+      "name": "Style measures",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "you_per_1000 = 4.1, target 6 to 11",
+          "text": ""
+        }
+      ]
+    },
+    "L05": {
+      "name": "Banned words",
+      "status": "pass",
+      "items": []
+    },
+    "L06": {
+      "name": "Mechanics",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 2)",
+          "msg": "comment is neither a trace list nor an index tag: the screen edition drops it",
+          "text": "Generated by tools/assemble.py from draft/part-02-lifecycle/ch10-orchestration/. Do not edit this file. Edit the atoms."
+        }
+      ]
+    },
+    "L07": {
+      "name": "Bare percentages",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 137)",
+          "msg": "unquantified rate 'nearly all': give the count and denominator, or narrow",
+          "text": "I believe nearly all well-planned coding tasks can be completed by the cheapest tier on a low token budget. <!-- T-04 -->"
+        }
+      ]
+    },
+    "L08": {
+      "name": "Multipliers",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 8)",
+          "msg": "multiplier '1,000x': state numerator, denominator, baseline, window, judge",
+          "text": "Software fleets need that same outer controller to reach the third zero on the Six Zeros ladder (1,000x in the model). <!-- spine --> <!-- index: Six Zeros; third zero; Execution -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "multiplier '100x': state numerator, denominator, baseline, window, judge",
+          "text": "The concrete systems lesson is stark: **prompt-prefix stability dominates fleet token cost by more than 100x over output verbosity**. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "multiplier in words 'orders of magnitude': state numerator, denominator, baseline, window, judge",
+          "text": "Injecting volatile timestamps, reordered tool schemas, or changing system prompts mid-session invalidates multi-million-token prefixes and burns orders of magnitude more quota than terse assistant replies can ever save. <!-- R-AD-18 R-AD-20"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 224)",
+          "msg": "multiplier '20x': state numerator, denominator, baseline, window, judge",
+          "text": "Admiralty's October 17, 2026 playbook lists published credit proxies per million output tokens: cheapest hosted tier at 12.5, mid tier at 250 (20x), and top tier at 1,250 (100x) [@admiralty-playbook]. <!-- R-AD-19 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 224)",
+          "msg": "multiplier '100x': state numerator, denominator, baseline, window, judge",
+          "text": "Admiralty's October 17, 2026 playbook lists published credit proxies per million output tokens: cheapest hosted tier at 12.5, mid tier at 250 (20x), and top tier at 1,250 (100x) [@admiralty-playbook]. <!-- R-AD-19 -->"
+        }
+      ]
+    },
+    "L09": {
+      "name": "Traces",
+      "status": "pass",
+      "items": []
+    },
+    "L10": {
+      "name": "Ledger",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "chapter",
+          "msg": "records/ch10.evidence.md is stale; run tools/evidence_pack.py",
+          "text": ""
+        }
+      ]
+    },
+    "L11": {
+      "name": "Sanitization",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 40)",
+          "msg": "domain in running text: 'github.com' (belongs in a note)",
+          "text": "Admiralty (`https://github.com/[account]/admiralty`) implements a clean four-level hierarchy with one name per role: **Owner -> Admiral -> Commodores -> task workers**  .   The human **Owner** signs contracts, sets policies, and holds the k"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-resources (line 316)",
+          "msg": "domain in running text: 'github.com' (belongs in a note)",
+          "text": "- Brooks (1975)  : *The Mythical Man-Month*, on pairwise intercommunication drag when adding parallel contributors to coupled software work.  \n- Simon (1971)  : \"Designing Organizations for an Information-Rich World,\" establishing attention"
+        }
+      ]
+    },
+    "L12": {
+      "name": "Protected phrases",
+      "status": "pass",
+      "items": []
+    },
+    "L13": {
+      "name": "Boxes",
+      "status": "pass",
+      "items": []
+    },
+    "L14": {
+      "name": "Lab facts",
+      "status": "pass",
+      "items": []
+    },
+    "L15": {
+      "name": "Figures",
+      "status": "pass",
+      "items": []
+    },
+    "L16": {
+      "name": "Closers",
+      "status": "pass",
+      "items": []
+    },
+    "L17": {
+      "name": "References",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4 tables, target 1 to 3",
+          "text": ""
+        }
+      ]
+    },
+    "L18": {
+      "name": "Headings",
+      "status": "pass",
+      "items": []
+    },
+    "L19": {
+      "name": "Quotations",
+      "status": "pass",
+      "items": []
+    },
+    "L20": {
+      "name": "Repetition",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "",
+          "msg": "eight-word run shared with Chapter 1: 'controllers across a 20 000 wafer per month'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-7",
+          "msg": "eight-word run shared with Chapter 2: 'a helper exited 0 on an untouched stub'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-6",
+          "msg": "eight-word run shared with Chapter 3: 'parser edge cases down to 1 of 6'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-3",
+          "msg": "eight-word run shared with Chapter 9: '0 source preview https github com [account] admiralty'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-3",
+          "msg": "eight-word run shared with Chapter 9: '1 0 source preview https github com [account]'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-5",
+          "msg": "eight-word run shared with Chapter 9: 'a handoff note carrying the last failing command'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-10-5",
+          "msg": "eight-word run shared with Chapter 9: 'changelog a handoff note carrying the last failing'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "eight-word run repeated inside the chapter: '98 345 908 of 12 248 967 566'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 218)",
+          "msg": "eight-word run repeated inside the chapter: 'tokens gate compute calendar time and human attention'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 222)",
+          "msg": "eight-word run repeated inside the chapter: '150 621 658 of 12 248 967 566'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 222)",
+          "msg": "eight-word run repeated inside the chapter: '12 150 621 658 of 12 248 967'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14 (line 287)",
+          "msg": "eight-word run repeated inside the chapter: 'policy spend caps cohort freezes and the global'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14 (line 287)",
+          "msg": "eight-word run repeated inside the chapter: 'routing policy spend caps cohort freezes and the'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14 (line 287)",
+          "msg": "eight-word run repeated inside the chapter: 'caps cohort freezes and the global stop switch'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14 (line 287)",
+          "msg": "eight-word run repeated inside the chapter: 'spend caps cohort freezes and the global stop'",
+          "text": ""
+        }
+      ]
+    },
+    "L21": {
+      "name": "Trace agreement",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 40)",
+          "msg": "number(s) 4 not in the cited entries (R-AD-01): recompute and record, retrace, or narrow",
+          "text": "Admiralty (`https://github.com/[account]/admiralty`) implements a clean four-level hierarchy with one name per role: **Owner -> Admiral -> Commodores -> task workers** [@admiralty-readme; @admiralty-github]. <!-- R-AD-01 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 42)",
+          "msg": "R-AD-14 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Standing orders instruct fleet leads to \"Never invent hashes\" and bar relaxing gate criteria. <!-- R-AD-14 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 44)",
+          "msg": "R-AD-03 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty enforces single-writer exclusivity with a SQLite partial unique index on active `(order_id, task_id)` attempts, mounts each worker in its own Git worktree (`adm/wo-<order>/t-<task>-a<n>`), and serializes concurrent orders whose `o"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 44)",
+          "msg": "R-AD-05 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty enforces single-writer exclusivity with a SQLite partial unique index on active `(order_id, task_id)` attempts, mounts each worker in its own Git worktree (`adm/wo-<order>/t-<task>-a<n>`), and serializes concurrent orders whose `o"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 46)",
+          "msg": "R-AD-04 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**What it is.** Single-controller fleet console (`Owner -> Admiral -> Commodores -> task workers`) pairing Rust and single-writer SQLite with typed orders, static plan lint, and tiered routing [@admiralty-github]. <!-- R-AD-01 R-AD-04 R-AD-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 46)",
+          "msg": "R-AD-03 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**Wins.** Isolated worktrees, SQLite single-writer leases, commit trailers, clean verification lanes, serialized merges, offline seeded-fault checks (`F1`–`F8`), and economics modules where unknown stays unknown [@admiralty-github]. <!-- R-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 46)",
+          "msg": "R-AD-05 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**Wins.** Isolated worktrees, SQLite single-writer leases, commit trailers, clean verification lanes, serialized merges, offline seeded-fault checks (`F1`–`F8`), and economics modules where unknown stays unknown [@admiralty-github]. <!-- R-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 46)",
+          "msg": "R-AD-10 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**Gaps.** Native coding execution stays unqualified at startup, isolation stops at `trusted_local` without containers, and October 2026 logs came from multiplexer lanes with self-reported passes and sparse tokens. <!-- R-AD-10 R-AD-18 R-AD-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-3 (line 46)",
+          "msg": "R-AD-22 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**Gaps.** Native coding execution stays unqualified at startup, isolation stops at `trusted_local` without containers, and October 2026 logs came from multiplexer lanes with self-reported passes and sparse tokens. <!-- R-AD-10 R-AD-18 R-AD-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-4 (line 64)",
+          "msg": "R-AD-05 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty's offline seeded-fault suite enforces zero model launches and zero Admiral LLM turns across 30 simulated idle minutes (`F6`) [@admiralty-seeded-manifest; @admiralty-github]. <!-- R-AD-05 S-10 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-4 (line 64)",
+          "msg": "S-10 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty's offline seeded-fault suite enforces zero model launches and zero Admiral LLM turns across 30 simulated idle minutes (`F6`) [@admiralty-seeded-manifest; @admiralty-github]. <!-- R-AD-05 S-10 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-5 (line 127)",
+          "msg": "R-AD-05 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "When a provider pool hits quota exhaustion, the controller applies bounded exponential backoff and suspends dispatch on that pool until the backoff clock expires instead of burning error loops (verified in Admiralty's `F8` backoff test) [@a"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-5 (line 129)",
+          "msg": "R-AD-16 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty requires every lane to pass a compact changelog, a handoff note carrying the last failing command and its output tail, and one usage line per attempt, instructing escalated models to read first [@admiralty-playbook]. <!-- R-AD-16 "
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-5 (line 131)",
+          "msg": "number(s) 30, 100 not in the cited entries (R-AD-06): recompute and record, retrace, or narrow",
+          "text": "Treat an internal 30 to 100 billion parameter coder as an experimental bracket evaluated on held-out receipts and amortized cost, not as an assumed floor. <!-- spine R-AD-06 --> <!-- index: My Advice -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 137)",
+          "msg": "number(s) 128 not in the cited entries (R-AD-18): recompute and record, retrace, or narrow",
+          "text": "In those hours, 128 of 351 judged tasks were first judged elsewhere, and tokens appeared on 4 of 683 cheapest-tier rows. <!-- R-AD-18 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 137)",
+          "msg": "number(s) 16, 30 not in the cited entries (E-1): recompute and record, retrace, or narrow",
+          "text": "My 30-task Day-0 pilot cleared 16 of 30 on the small tier and 30 of 30 after escalation (Appendix C). <!-- E-1 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 147)",
+          "msg": "number(s) 36.5, 128 not in the cited entries (R-AD-18): recompute and record, retrace, or narrow",
+          "text": "First, selection skewed the denominator: 128 of 351 judged tasks (36.5%) were routed elsewhere first (78 on the mid tier and 50 on other providers) rather than sent to the cheapest tier [@admiralty-usage-csv]. <!-- R-AD-18 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 149)",
+          "msg": "number(s) 6, 16, 30, 36.1, 53.3, 69.8 not in the cited entries (E-1): recompute and record, retrace, or narrow",
+          "text": "In my Day-0 routing pilot across 30 unseen Python tasks (6 per class), the small tier passed 16 of 30 checks on the first pass (`53.3%`, 95% Wilson interval `36.1%` to `69.8%`), ranging from 5 of 6 parser edge cases down to 1 of 6 data tran"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 149)",
+          "msg": "number(s) 30 not in the cited entries (E-1): recompute and record, retrace, or narrow",
+          "text": "Retrospective escalation recovered all 14 of 14 failures to reach 30 of 30 Day-0 passes (Appendix C). <!-- E-1 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 9 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "**Multi-day fleet telemetry and prompt-cache dominance.** Looking beyond one shift's pass labels reveals an even sharper cost driver inside the same anonymized Admiralty fleet archive spanning October 9 through 18, 2026 [@admiralty-history-"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 12.25, 264, 301, 12248967566 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Across `301` logged sessions over 6 active days (peaking at `264` sessions on October 18), workers consumed `12,248,967,566` (`12.25B`) total input tokens. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 0.8, 12.15, 98.35, 99.2, 98345908, 12150621658, 12248967566 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Of those, `12,150,621,658 of 12,248,967,566` (`12.15B`, `99.20%`) hit the prompt cache, leaving `98,345,908 of 12,248,967,566` (`98.35M`, `0.80%`) as uncached input. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 90, 94.64, 98.39, 100, 301 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Across `301 of 301` logged sessions, session-level prompt-cache hit rates reached a median of `98.39%` (p10 `94.64%`, p90 `100.00%`). <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 0.361, 13.5, 44.19, 13496798, 44190751, 12248967566 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Total output volume was `44,190,751 of 12,248,967,566` input tokens (`44.19M`, `0.361%` of input), accompanied by `13,496,798` (`13.50M`) reasoning tokens. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 151)",
+          "msg": "number(s) 99.9995, 276, 15501, 17034587, 6509166456 not in the cited entries (R-AD-17 R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Across 10 calendar days (`276 of 276` active hourly windows), hourly telemetry logged `15,501` messages totaling `6,509,166,456` input tokens (`99.9995%` cached) and `17,034,587` output tokens alongside `1,126` task-ledger rows and `350` mi"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 153)",
+          "msg": "number(s) 9 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Anonymized multi-day Admiralty fleet telemetry aggregates (October 9 through 18, 2026) [@admiralty-history-readme; @admiralty-usage-csv]. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "number(s) 100 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "The concrete systems lesson is stark: **prompt-prefix stability dominates fleet token cost by more than 100x over output verbosity**. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "number(s) 12.25, 44.19, 277, 301 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Input volume (`12.25B` tokens) exceeds output volume (`44.19M` tokens) by `277` to `1` across those `301` sessions. <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "number(s) 0.8, 98345908, 12248967566 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Keeping static root pointers, tool schemas, and contract headers byte-stable holds uncached input to `0.80%` (`98,345,908 of 12,248,967,566` tokens). <!-- R-AD-18 R-AD-20 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-6 (line 163)",
+          "msg": "number(s) 1000000 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Injecting volatile timestamps, reordered tool schemas, or changing system prompts mid-session invalidates multi-million-token prefixes and burns orders of magnitude more quota than terse assistant replies can ever save. <!-- R-AD-18 R-AD-20"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-7 (line 180)",
+          "msg": "R-AD-09 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "A zero exit code confirms only that a worker stopped without crashing, as Chapter 9 showed when a helper exited 0 on an untouched stub. <!-- R-AD-09 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-7 (line 180)",
+          "msg": "R-AD-02 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty's README draws the floor plainly, noting that finishing a process or passing a check subset does not establish accepted work [@admiralty-readme]. <!-- R-AD-02 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-7 (line 186)",
+          "msg": "R-JY-07 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Jeryu's scorecard marks a change successful only after 14 days with zero revert, rework, or traced incident, holding younger changes `pending` until window and incident attribution close [@jeryu-scorecard]. <!-- R-JY-07 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-7 (line 188)",
+          "msg": "number(s) 128 not in the cited entries (R-AD-17 R-AD-18 S-07): recompute and record, retrace, or narrow",
+          "text": "Reading the tile alone masked lead-judged passes, 128 of 351 tasks routed elsewhere first, and an early collector rule depressing pre-05:00Z numbers [@admiralty-history-readme; @admiralty-usage-csv]. <!-- R-AD-17 R-AD-18 S-07 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-8 (line 194)",
+          "msg": "R-AD-22 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty's release status states the evidentiary boundary directly: \"Provider identity remains unknown unless independently observed\" [@admiralty-release-status]. <!-- R-AD-22 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 220)",
+          "msg": "R-JY-07 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Both Admiralty's economics module and Jeryu's scorecard enforce this rule when denominators hit zero or sources vanish [@admiralty-economics; @jeryu-scorecard]. <!-- R-AD-12 R-JY-07 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 222)",
+          "msg": "number(s) 9, 12.25, 44.19, 99.2, 12150621658, 12248967566 not in the cited entries (R-AD-18 R-AD-20): recompute and record, retrace, or narrow",
+          "text": "Pair lower-tier entry with prefix stability: Section 10.6's 9-day telemetry (`12.25B` input versus `44.19M` output, `99.20%` cached across `12,150,621,658 of 12,248,967,566` input tokens) shows why immutable prompt headers govern spend far "
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-9 (line 224)",
+          "msg": "number(s) 17 not in the cited entries (R-AD-19): recompute and record, retrace, or narrow",
+          "text": "Admiralty's October 17, 2026 playbook lists published credit proxies per million output tokens: cheapest hosted tier at 12.5, mid tier at 250 (20x), and top tier at 1,250 (100x) [@admiralty-playbook]. <!-- R-AD-19 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-10 (line 236)",
+          "msg": "number(s) 10, 12, 55.2, 83.3, 95, 95.3 not in the cited entries (E-2): recompute and record, retrace, or narrow",
+          "text": "In my 12-order planner-worker pilot, frontier planning with mid-tier workers cleared 10 of 12 orders (83.3%, 95% Wilson interval 55.2% to 95.3%) (Appendix C). <!-- E-2 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-10 (line 236)",
+          "msg": "number(s) 2, 10, 12, 16.7 not in the cited entries (E-2): recompute and record, retrace, or narrow",
+          "text": "Small planning with small workers fell to 2 of 12 strict passes (16.7%) and dropped schema keys on 10 of 12 runs before normalization (Appendix C). <!-- E-2 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-11 (line 244)",
+          "msg": "R-JY-06 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Jeryu's merge-queue design recorded that stall on September 18, 2026: \"Nobody wrote new code in those cycles\" [@jeryu-merge-queue]. <!-- R-JY-06 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-11 (line 246)",
+          "msg": "R-AD-05 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Pair hard per-order token ceilings with idle-silence tests such as Admiralty's 30-minute zero-launch check [@admiralty-seeded-manifest]. <!-- R-AD-05 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-12 (line 250)",
+          "msg": "R-AD-22 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Keep requested and observed served models separate, printing missing telemetry as `unknown` [@admiralty-release-status; @admiralty-economics]. <!-- R-AD-12 R-AD-22 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-14 (line 291)",
+          "msg": "number(s) 14 not in the cited entries (R-AD-12): recompute and record, retrace, or narrow",
+          "text": "Combine model spend, gate compute, calendar time, and human triage against 14-day validated outcomes, printing `unknown` wherever telemetry drops out [@admiralty-economics]. <!-- R-AD-12 spine -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-open (line 301)",
+          "msg": "B-04 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**GAP-01.** Plans still rely on strong models and human review, while production matched-spend comparisons stay open under experiment E-2. <!-- GAP-01 E-2 B-04 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-open (line 301)",
+          "msg": "R-AD-10 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**GAP-05.** Separate harness parts exist, yet no composed, qualified production path runs general native coding end to end. <!-- GAP-05 R-AD-10 B-03 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-open (line 301)",
+          "msg": "B-03 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "**GAP-05.** Separate harness parts exist, yet no composed, qualified production path runs general native coding end to end. <!-- GAP-05 R-AD-10 B-03 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-10-resources (line 316)",
+          "msg": "R-JY-07 is not in this chapter's evidence pack, the drafter's work order",
+          "text": "Admiralty context governor, economics module, and Jeryu scorecard [@admiralty-context-governor; @admiralty-economics; @jeryu-scorecard]: reference designs for wake caps, fixed cohorts, and `unknown`-preserving outcome accounting. <!-- R-AD-"
+        }
+      ]
+    },
+    "L22": {
+      "name": "Vibe patterns",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "colons in running text: 5.5 per 1,000 running words (above 3.0)",
+          "text": ""
+        }
+      ]
+    }
+  },
+  "tokens": [],
+  "summary": {
+    "warn": 11,
+    "pass": 9,
+    "fail": 2
+  }
+}

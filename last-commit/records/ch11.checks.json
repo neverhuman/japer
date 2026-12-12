@@ -1,0 +1,658 @@
+{
+  "chapter": 11,
+  "title": "Verification: Who Tests the Test?",
+  "section": null,
+  "partial": false,
+  "words": 4969,
+  "ceiling": 6800,
+  "stats": {
+    "words": 4969,
+    "section_words": {
+      "11.1": 253,
+      "11.2": 240,
+      "11.3": 289,
+      "11.4": 194,
+      "11.5": 230,
+      "11.6": 404,
+      "11.7": 580,
+      "11.8": 165,
+      "11.9": 295,
+      "11.10": 458,
+      "11.11": 177,
+      "11.12": 111,
+      "11.13": 296
+    },
+    "style": {
+      "sentences": 190,
+      "mean_sentence": 18.8,
+      "short_share": 20.5,
+      "long_share": 7.9,
+      "median_paragraph": 65,
+      "median_paragraph_sentences": 3,
+      "you_per_1000": 3.1,
+      "i_per_1000": 0.0,
+      "we_per_1000": 0.0,
+      "question_share": 0.0,
+      "words_per_heading": 199,
+      "running_words": 3576,
+      "semicolons": 1,
+      "cross_references": 9
+    },
+    "boxes": {
+      "numbers": 1,
+      "failure": 1,
+      "lab": 1,
+      "engine": 1,
+      "questions": 1,
+      "asset": 1,
+      "tryit": 1
+    },
+    "figures": 5,
+    "closing_words": 250,
+    "tables": 4
+  },
+  "checks": {
+    "L01": {
+      "name": "Length",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4969 words, under 80% of the ceiling of 6800",
+          "text": ""
+        },
+        {
+          "level": "info",
+          "where": "chapter",
+          "msg": "4969 of 6800 words"
+        }
+      ]
+    },
+    "L02": {
+      "name": "Structure",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-11-2",
+          "msg": "heading 'Five Checks Before Trusting a Green Build' strays from the brief's 'Key Engineering Considerations for Verification'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-12",
+          "msg": "heading 'Verification Handoffs Across Roles' strays from the brief's 'Whom You'll Work With'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-13",
+          "msg": "heading 'How Security, Provenance, and Observability Hold the Gate' strays from the brief's 'Undercurrents and Their Impact on Verification'",
+          "text": ""
+        }
+      ]
+    },
+    "L03": {
+      "name": "Section budgets",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-11-1",
+          "msg": "253 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-3",
+          "msg": "289 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-4",
+          "msg": "194 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-5",
+          "msg": "230 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-7",
+          "msg": "580 words against a budget of 800 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-8",
+          "msg": "165 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-9",
+          "msg": "295 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-11",
+          "msg": "177 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-12",
+          "msg": "111 words against a budget of 200 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-13",
+          "msg": "296 words against a budget of 400 (under 80%)",
+          "text": ""
+        }
+      ]
+    },
+    "L04": {
+      "name": "Style measures",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "short_share = 20.5, target 22 to 32",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "you_per_1000 = 3.1, target 6 to 11",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "i_per_1000 = 0.0, target 1 to 4",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "words_per_heading = 199, target 200 to 450",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "9 cross-references in running text, target 2 to 5",
+          "text": ""
+        }
+      ]
+    },
+    "L05": {
+      "name": "Banned words",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-11-3 (line 44)",
+          "msg": "'solved' is not used about any system; confirm the subject",
+          "text": "Weak signals and strong ones share the same green icon. Ranking checks purely by whether a test file is hidden misleads as badly as trusting raw exit codes. Clinical medicine solved that ranking problem in 1979, when the Canadian Task Force"
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-7 (line 134)",
+          "msg": "'guarantee' is not used about any system; confirm the subject",
+          "text": "At control-plane level, Admiralty exercises eight deterministic offline seeded-fault scenarios (  through  ) using an offline fake-agent binary over real Git worktrees, SQLite, and a simulated clock ( )  .   Table 11-2 maps every fault scen"
+        }
+      ]
+    },
+    "L06": {
+      "name": "Mechanics",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 2)",
+          "msg": "comment is neither a trace list nor an index tag: the screen edition drops it",
+          "text": "Generated by tools/assemble.py from draft/part-02-lifecycle/ch11-verification/. Do not edit this file. Edit the atoms."
+        }
+      ]
+    },
+    "L07": {
+      "name": "Bare percentages",
+      "status": "pass",
+      "items": []
+    },
+    "L08": {
+      "name": "Multipliers",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 8)",
+          "msg": "multiplier '10,000x': state numerator, denominator, baseline, window, judge",
+          "text": "Reaching the fourth zero on the leverage ladder (10,000x, where human eyes stop inspecting every diff) runs straight through Verification (Figure 11-1). <!-- spine -->"
+        }
+      ]
+    },
+    "L09": {
+      "name": "Traces",
+      "status": "pass",
+      "items": []
+    },
+    "L10": {
+      "name": "Ledger",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "chapter",
+          "msg": "records/ch11.evidence.md is missing; run tools/evidence_pack.py",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-1 (line 26)",
+          "msg": "traced ID 'L-75' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Studying human code review inside CodeFlow, Alberto Bacchelli and Christian Bird found that \"reviews are less about defects than expected\" [@bacchelli2013, 712], noting in their limitations that secondary outcomes rely on participant report"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-3 (line 44)",
+          "msg": "traced ID 'L-74' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Clinical medicine solved that ranking problem in 1979, when the Canadian Task Force on the Periodic Health Examination ruled that evidence be \"graded according to the quality of the evidence obtained\" [@ctfphe1979, 1195]. <!-- L-74 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-7 (line 132)",
+          "msg": "traced ID 'L-72' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "At program level, *mutation testing*{.def} builds copies that \"differ from P only in the occurrence of simple errors\" [@demillo1978, 36]. <!-- L-72 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-7 (line 132)",
+          "msg": "traced ID 'L-72' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Surviving copies split into real blind spots or an *equivalent mutant*{.def} whose observable behavior matches the original on all inputs [@demillo1978, 36]. <!-- L-72 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-7 (line 153)",
+          "msg": "traced ID 'L-76' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "In 1986, John Knight and Nancy Leveson tested whether \"programs that have been developed independently will fail independently\" [@knight1986, 96] and rejected that hypothesis: separate teams still failed together on subtle specification edg"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-8 (line 163)",
+          "msg": "traced ID 'L-73' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Borrowing from aerospace, Edward Glaessgen and David Stargel described a simulation built \"to mirror the life of its corresponding flying twin\" on April 23, 2012 [@glaessgen2012, 7]. <!-- L-73 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-8 (line 163)",
+          "msg": "traced ID 'L-73' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "In software delivery, a *digital twin*{.def} is a pre-production simulation mimicking dependencies, clocks, or load to score candidate behavior before release. <!-- L-73 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-11 (line 228)",
+          "msg": "traced ID 'L-71' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Jason Gorman framed *comprehension debt*{.def} on September 30, 2025, as what accumulates \"When teams produce code faster than they can understand it,\" priced in the extra time required to change unfamiliar code safely [@gorman2025]. <!-- L"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-11 (line 230)",
+          "msg": "traced ID 'L-77' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "In May 1985, Peter Naur argued that programming builds living theory inside engineers' minds, warning that \"A dead program may continue to be used for execution in a computer\" and cannot have lost theory reconstructed from docs alone [@naur"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-resources (line 283)",
+          "msg": "traced ID 'L-72' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "DeMillo, Lipton, and Sayward (1978) [@demillo1978]: mutation testing and equivalent mutants. <!-- L-72 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-resources (line 283)",
+          "msg": "traced ID 'L-76' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Knight and Leveson (1986) [@knight1986]: correlated failures across independently written implementations. <!-- L-76 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-resources (line 283)",
+          "msg": "traced ID 'L-75' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Bacchelli and Bird (2013) [@bacchelli2013]: empirical study of human code review outcomes. <!-- L-75 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-resources (line 283)",
+          "msg": "traced ID 'L-77' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Naur (1985) [@naur1985]: programming framed as living theory building. <!-- L-77 -->"
+        }
+      ]
+    },
+    "L11": {
+      "name": "Sanitization",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "references",
+          "msg": "@metr2026-q4 prints a model or product name in its note: a dated exhibit only",
+          "text": ""
+        }
+      ]
+    },
+    "L12": {
+      "name": "Protected phrases",
+      "status": "pass",
+      "items": []
+    },
+    "L13": {
+      "name": "Boxes",
+      "status": "pass",
+      "items": []
+    },
+    "L14": {
+      "name": "Lab facts",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-11-7 (line 155)",
+          "msg": "identifiers not in the fixed tuple: ['seeded_fault_gate']",
+          "text": ""
+        }
+      ]
+    },
+    "L15": {
+      "name": "Figures",
+      "status": "pass",
+      "items": []
+    },
+    "L16": {
+      "name": "Closers",
+      "status": "pass",
+      "items": []
+    },
+    "L17": {
+      "name": "References",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4 tables, target 1 to 3",
+          "text": ""
+        }
+      ]
+    },
+    "L18": {
+      "name": "Headings",
+      "status": "pass",
+      "items": []
+    },
+    "L19": {
+      "name": "Quotations",
+      "status": "pass",
+      "items": []
+    },
+    "L20": {
+      "name": "Repetition",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "sec-11-8",
+          "msg": "eight-word run shared with Chapter 6: 'and track pinned releases in the companion repository'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-8",
+          "msg": "eight-word run shared with Chapter 6: 'jankurai standard 0 9 0 auditor v1 7'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-8",
+          "msg": "eight-word run shared with Chapter 6: 'standard 0 9 0 auditor v1 7 6'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-3",
+          "msg": "eight-word run shared with Chapter 7: 'a hidden test encoding the wrong business rule'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 7: 'turning to the three undercurrents that bite hardest'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-8",
+          "msg": "eight-word run shared with Chapter 8: 'and track pinned releases in the companion repository'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'to the three undercurrents that bite hardest in'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 8: 'turning to the three undercurrents that bite hardest'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: '4 summarizes all six controls before turning to'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'to the three undercurrents that bite hardest in'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-11-13",
+          "msg": "eight-word run shared with Chapter 9: 'turning to the three undercurrents that bite hardest'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-6 (line 109)",
+          "msg": "eight-word run repeated inside the chapter: 'green subsets leave executed and accepted work unestablished'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-6 (line 109)",
+          "msg": "eight-word run repeated inside the chapter: 'or green subsets leave executed and accepted work'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-6 (line 109)",
+          "msg": "eight-word run repeated inside the chapter: 'exits or green subsets leave executed and accepted'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-6 (line 109)",
+          "msg": "eight-word run repeated inside the chapter: 'that clean exits or green subsets leave executed'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-6 (line 109)",
+          "msg": "eight-word run repeated inside the chapter: 'clean exits or green subsets leave executed and'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-7 (line 155)",
+          "msg": "eight-word run repeated inside the chapter: 'companion w17 lab verification seeded fault gate py'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-10 (line 209)",
+          "msg": "eight-word run repeated inside the chapter: 'lab tests test fault conformance f1 f8 py'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-10 (line 209)",
+          "msg": "eight-word run repeated inside the chapter: 'companion w17 lab tests test fault conformance f1'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-10 (line 209)",
+          "msg": "eight-word run repeated inside the chapter: 'w17 lab tests test fault conformance f1 f8'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-11-10 (line 209)",
+          "msg": "eight-word run repeated inside the chapter: 'in companion w17 lab tests test fault conformance'",
+          "text": ""
+        }
+      ]
+    },
+    "L21": {
+      "name": "Trace agreement",
+      "status": "pass",
+      "items": []
+    },
+    "L22": {
+      "name": "Vibe patterns",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "colons in running text: 6.0 per 1,000 running words (above 3.0)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "illustrative traces: 4.0 per 1,000 running words (above 3.0)",
+          "text": ""
+        }
+      ]
+    }
+  },
+  "tokens": [],
+  "summary": {
+    "warn": 11,
+    "pass": 9,
+    "fail": 2
+  }
+}

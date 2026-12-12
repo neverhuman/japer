@@ -381,12 +381,13 @@ end
 
 local function Code(el)
   if not FORMAT_LATEX then return nil end
-  if not (el.text:find("/") or el.text:find("_")) then return nil end
+  if not (el.text:find("/") or el.text:find("_") or el.text:find("%+")) then return nil end
   local esc = latex_escape(el.text)
     :gsub("://", "\1")
     :gsub("/", "/\\allowbreak{}")
     :gsub("\1", "://\\allowbreak{}")
     :gsub("\\_", "\\_\\allowbreak{}")
+    :gsub("%+", "+\\allowbreak{}")
   return pandoc.RawInline("latex", "\\texttt{" .. esc .. "}")
 end
 

@@ -1,0 +1,469 @@
+{
+  "chapter": 8,
+  "title": "Planning: Workplans and Why the Strongest Model Belongs in the Plan",
+  "section": null,
+  "partial": false,
+  "words": 4865,
+  "ceiling": 6100,
+  "stats": {
+    "words": 4865,
+    "section_words": {
+      "8.1": 316,
+      "8.2": 218,
+      "8.3": 229,
+      "8.4": 200,
+      "8.5": 286,
+      "8.6": 317,
+      "8.7": 394,
+      "8.8": 188,
+      "8.9": 286,
+      "8.10": 263,
+      "8.11": 274,
+      "8.12": 124,
+      "8.13": 307
+    },
+    "style": {
+      "sentences": 195,
+      "mean_sentence": 18.2,
+      "short_share": 28.2,
+      "long_share": 11.8,
+      "median_paragraph": 51.5,
+      "median_paragraph_sentences": 3.0,
+      "you_per_1000": 4.0,
+      "i_per_1000": 0.6,
+      "we_per_1000": 0.0,
+      "question_share": 0.5,
+      "words_per_heading": 197,
+      "running_words": 3543,
+      "semicolons": 0,
+      "cross_references": 5
+    },
+    "boxes": {
+      "thesis": 1,
+      "numbers": 1,
+      "asset": 1,
+      "advice": 1,
+      "engine": 1,
+      "questions": 1,
+      "lab": 1,
+      "tryit": 1
+    },
+    "figures": 7,
+    "closing_words": 309,
+    "tables": 3
+  },
+  "checks": {
+    "L01": {
+      "name": "Length",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4865 words, under 80% of the ceiling of 6100",
+          "text": ""
+        },
+        {
+          "level": "info",
+          "where": "chapter",
+          "msg": "4865 of 6100 words"
+        }
+      ]
+    },
+    "L02": {
+      "name": "Structure",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-8-2",
+          "msg": "heading 'Five Upfront Checks Before Dispatching a Plan' strays from the brief's 'Key Engineering Considerations for Planning'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-12",
+          "msg": "heading 'Planning Handoffs Across Roles' strays from the brief's 'Whom You'll Work With'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-13",
+          "msg": "heading 'Control-Loop Constraints on Planning' strays from the brief's 'Undercurrents and Their Impact on Planning'",
+          "text": ""
+        }
+      ]
+    },
+    "L03": {
+      "name": "Section budgets",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-8-2",
+          "msg": "218 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-3",
+          "msg": "229 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-4",
+          "msg": "200 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-5",
+          "msg": "286 words against a budget of 420 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-6",
+          "msg": "317 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-8",
+          "msg": "188 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-10",
+          "msg": "263 words against a budget of 400 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-12",
+          "msg": "124 words against a budget of 200 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-13",
+          "msg": "307 words against a budget of 400 (under 80%)",
+          "text": ""
+        }
+      ]
+    },
+    "L04": {
+      "name": "Style measures",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "median_paragraph = 51.5, target 60 to 110",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "you_per_1000 = 4.0, target 6 to 11",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "i_per_1000 = 0.6, target 1 to 4",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "words_per_heading = 197, target 200 to 450",
+          "text": ""
+        }
+      ]
+    },
+    "L05": {
+      "name": "Banned words",
+      "status": "pass",
+      "items": []
+    },
+    "L06": {
+      "name": "Mechanics",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 2)",
+          "msg": "comment is neither a trace list nor an index tag: the screen edition drops it",
+          "text": "Generated by tools/assemble.py from draft/part-02-lifecycle/ch08-planning/. Do not edit this file. Edit the atoms."
+        }
+      ]
+    },
+    "L07": {
+      "name": "Bare percentages",
+      "status": "pass",
+      "items": []
+    },
+    "L08": {
+      "name": "Multipliers",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 8)",
+          "msg": "multiplier '1,000x': state numerator, denominator, baseline, window, judge",
+          "text": "At the 1,000x Parallelism rung, your daily leverage shifts off reading diffs onto scrutinizing the task graph. <!-- spine -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-8-8 (line 176)",
+          "msg": "multiplier '1,000x': state numerator, denominator, baseline, window, judge",
+          "text": "At the 1,000x rung, the validation stack lifts your highest-leverage review from code diffs to task graphs. <!-- spine -->"
+        }
+      ]
+    },
+    "L09": {
+      "name": "Traces",
+      "status": "pass",
+      "items": []
+    },
+    "L10": {
+      "name": "Ledger",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "chapter",
+          "msg": "records/ch08.evidence.md is missing; run tools/evidence_pack.py",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-1 (line 28)",
+          "msg": "traced ID 'L-55a' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Frederick Brooks argued that conceptual integrity governs system quality, urging that architecture stay coherent and separate from implementation [@brooks1975, ch. 4, 42, 44]. <!-- L-55a -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-3 (line 69)",
+          "msg": "traced ID 'L-55b' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Drawing leaf borders revisits David Parnas's classic analysis of modular decomposition [@parnas1972, 1054, 1058]. <!-- L-55b -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-3 (line 69)",
+          "msg": "traced ID 'L-55b' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Parnas singled out \"design decisions which must be made before the work on independent modules can begin\" [@parnas1972, 1054]. <!-- L-55b -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-5 (line 97)",
+          "msg": "traced ID 'L-55b' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Following Parnas's boundary, freeze public data shapes, error semantics, and side-effect limits while leaving local helpers and control flow to the assigned worker [@parnas1972, 1054]. <!-- L-55b -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-7 (line 121)",
+          "msg": "traced ID 'L-55c' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Borrowing the name from Stephen Johnson's 1978 C checker [@johnson1978], <!-- L-55c --> Admiralty's validator \"Runs deterministic static plan validation (PL001–PL013) with zero I/O\" [@admiralty-harness-lint]. <!-- R-AD-04 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-7 (line 127)",
+          "msg": "traced ID 'L-55c' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "As Johnson warned, \"Many of the facts which lint needs may be impossible to discover\" [@johnson1978]. <!-- L-55c -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-8 (line 176)",
+          "msg": "traced ID 'L-55d' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Michael Fagan built formal design inspections around four roles and five ordered steps [@fagan1976, 190, 193, 200–201], <!-- L-55d --> stating the core economics plainly: errors belong \"found and fixed as close to their place of origin as p"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-8 (line 176)",
+          "msg": "traced ID 'L-55d' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Michael Fagan built formal design inspections around four roles and five ordered steps [@fagan1976, 190, 193, 200–201], <!-- L-55d --> stating the core economics plainly: errors belong \"found and fixed as close to their place of origin as p"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-8 (line 178)",
+          "msg": "traced ID 'L-55d' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Borrow Fagan's three buckets of missing, wrong, and extra requirements as a fast reading lens [@fagan1976, 194]. <!-- L-55d -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-8 (line 192)",
+          "msg": "traced ID 'L-55d' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Enforce Fagan's firm exit criteria [@fagan1976, 201], <!-- L-55d --> re-lint every revision, and re-review whenever cross-leaf interfaces or authority bounds move."
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-10 (line 218)",
+          "msg": "traced ID 'L-55a' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Brooks noted that sequentially constrained tasks resist partitioning and lose conceptual integrity when split across uncoordinated actors [@brooks1975, ch. 2, 17; ch. 4, 42]. <!-- L-55a -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-10 (line 220)",
+          "msg": "traced ID 'L-55b' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Similarly, when one cross-cutting shift touches dozens of call sites together (converting a synchronous helper to async), Parnas's modularity criterion warns against premature cuts [@parnas1972, 1058]. <!-- L-55b -->"
+        }
+      ]
+    },
+    "L11": {
+      "name": "Sanitization",
+      "status": "pass",
+      "items": []
+    },
+    "L12": {
+      "name": "Protected phrases",
+      "status": "pass",
+      "items": []
+    },
+    "L13": {
+      "name": "Boxes",
+      "status": "pass",
+      "items": []
+    },
+    "L14": {
+      "name": "Lab facts",
+      "status": "pass",
+      "items": []
+    },
+    "L15": {
+      "name": "Figures",
+      "status": "pass",
+      "items": []
+    },
+    "L16": {
+      "name": "Closers",
+      "status": "pass",
+      "items": []
+    },
+    "L17": {
+      "name": "References",
+      "status": "pass",
+      "items": []
+    },
+    "L18": {
+      "name": "Headings",
+      "status": "pass",
+      "items": []
+    },
+    "L19": {
+      "name": "Quotations",
+      "status": "pass",
+      "items": []
+    },
+    "L20": {
+      "name": "Repetition",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "sec-8-4",
+          "msg": "eight-word run shared with Chapter 2: 'a work order is the smallest unit of'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-4",
+          "msg": "eight-word run shared with Chapter 2: 'is the smallest unit of delegated work one'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-4",
+          "msg": "eight-word run shared with Chapter 2: 'order is the smallest unit of delegated work'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-4",
+          "msg": "eight-word run shared with Chapter 2: 'work order is the smallest unit of delegated'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-7",
+          "msg": "eight-word run shared with Chapter 6: '0 reviewed december 2026 https github com [account]'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-7",
+          "msg": "eight-word run shared with Chapter 6: 'and track pinned releases in the companion repository'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'all six controls before turning to the three'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'before turning to the three undercurrents that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'controls before turning to the three undercurrents that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'six controls before turning to the three undercurrents'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'summarizes all six controls before turning to the'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-8-13",
+          "msg": "eight-word run shared with Chapter 7: 'turning to the three undercurrents that bite hardest'",
+          "text": ""
+        }
+      ]
+    },
+    "L21": {
+      "name": "Trace agreement",
+      "status": "pass",
+      "items": []
+    },
+    "L22": {
+      "name": "Vibe patterns",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "colons in running text: 5.2 per 1,000 running words (above 3.0)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "illustrative traces: 3.2 per 1,000 running words (above 3.0)",
+          "text": ""
+        }
+      ]
+    }
+  },
+  "tokens": [],
+  "summary": {
+    "warn": 7,
+    "pass": 13,
+    "fail": 2
+  }
+}

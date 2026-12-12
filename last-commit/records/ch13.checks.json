@@ -1,0 +1,494 @@
+{
+  "chapter": 13,
+  "title": "Learning: Evals, Traces, and Data",
+  "section": null,
+  "partial": false,
+  "words": 4180,
+  "ceiling": 6100,
+  "stats": {
+    "words": 4180,
+    "section_words": {
+      "13.1": 189,
+      "13.2": 198,
+      "13.3": 235,
+      "13.4": 235,
+      "13.5": 462,
+      "13.6": 137,
+      "13.7": 184,
+      "13.8": 192,
+      "13.9": 272,
+      "13.10": 265,
+      "13.11": 150,
+      "13.12": 114,
+      "13.13": 318
+    },
+    "style": {
+      "sentences": 179,
+      "mean_sentence": 17.6,
+      "short_share": 26.8,
+      "long_share": 5.6,
+      "median_paragraph": 62.0,
+      "median_paragraph_sentences": 4.0,
+      "you_per_1000": 9.2,
+      "i_per_1000": 1.6,
+      "we_per_1000": 0.0,
+      "question_share": 3.9,
+      "words_per_heading": 158,
+      "running_words": 3155,
+      "semicolons": 0,
+      "cross_references": 5
+    },
+    "boxes": {
+      "numbers": 1,
+      "failure": 1,
+      "questions": 1,
+      "engine": 1,
+      "lab": 1,
+      "asset": 1,
+      "tryit": 1
+    },
+    "figures": 7,
+    "closing_words": 238,
+    "tables": 2
+  },
+  "checks": {
+    "L01": {
+      "name": "Length",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "4180 words, under 80% of the ceiling of 6100",
+          "text": ""
+        },
+        {
+          "level": "info",
+          "where": "chapter",
+          "msg": "4180 of 6100 words"
+        }
+      ]
+    },
+    "L02": {
+      "name": "Structure",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-13-2",
+          "msg": "heading 'Five Gates Before You Trust an Eval Score' strays from the brief's 'Key Engineering Considerations for Learning'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-10",
+          "msg": "heading 'Learning Across Data Firewalls' strays from the brief's 'Data That Cannot Move'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-12",
+          "msg": "heading 'Custody and Ownership Across the Learning Loop' strays from the brief's 'Whom You'll Work With'",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-13",
+          "msg": "heading 'How Security, Provenance, and Observability Guard the Outer Loop' strays from the brief's 'Undercurrents and Their Impact on Learning'",
+          "text": ""
+        }
+      ]
+    },
+    "L03": {
+      "name": "Section budgets",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-13-1",
+          "msg": "189 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-2",
+          "msg": "198 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-3",
+          "msg": "235 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-4",
+          "msg": "235 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-6",
+          "msg": "137 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-7",
+          "msg": "184 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-8",
+          "msg": "192 words against a budget of 350 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-9",
+          "msg": "272 words against a budget of 500 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-10",
+          "msg": "265 words against a budget of 500 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-11",
+          "msg": "150 words against a budget of 300 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-12",
+          "msg": "114 words against a budget of 200 (under 80%)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-13",
+          "msg": "318 words against a budget of 400 (under 80%)",
+          "text": ""
+        }
+      ]
+    },
+    "L04": {
+      "name": "Style measures",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "words_per_heading = 158, target 200 to 450",
+          "text": ""
+        }
+      ]
+    },
+    "L05": {
+      "name": "Banned words",
+      "status": "pass",
+      "items": []
+    },
+    "L06": {
+      "name": "Mechanics",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "opening (line 2)",
+          "msg": "comment is neither a trace list nor an index tag: the screen edition drops it",
+          "text": "Generated by tools/assemble.py from draft/part-02-lifecycle/ch13-learning/. Do not edit this file. Edit the atoms."
+        }
+      ]
+    },
+    "L07": {
+      "name": "Bare percentages",
+      "status": "pass",
+      "items": []
+    },
+    "L08": {
+      "name": "Multipliers",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-13-5-2 (line 74)",
+          "msg": "multiplier '0.80 ×': state numerator, denominator, baseline, window, judge",
+          "text": "[MODEL] Sample size to detect a 5 percentage-point lift from 0.80 to 0.85 at alpha = 0.05 (`z = 1.960`) and power = 0.80 (`z = 0.842`, sum squared = 7.849): <!-- illustrative --> - Unpaired variance: `0.80 × 0.20 + 0.85 × 0.15 = 0.2875`, re"
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-5-2 (line 74)",
+          "msg": "multiplier '0.85 ×': state numerator, denominator, baseline, window, judge",
+          "text": "[MODEL] Sample size to detect a 5 percentage-point lift from 0.80 to 0.85 at alpha = 0.05 (`z = 1.960`) and power = 0.80 (`z = 0.842`, sum squared = 7.849): <!-- illustrative --> - Unpaired variance: `0.80 × 0.20 + 0.85 × 0.15 = 0.2875`, re"
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-5-2 (line 79)",
+          "msg": "multiplier '4x': state numerator, denominator, baseline, window, judge",
+          "text": "**What happened.** On selection-exposed development splits at 4x sampling, DOPE v3 posted a +10.8 point lead over ARF whose 95% interval crossed zero (−3.5 to +29.5) [@dope-readme; @dope-status]. <!-- R-DP-03 R-DP-07 -->"
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-7 (line 93)",
+          "msg": "multiplier in words 'doubling': state numerator, denominator, baseline, window, judge",
+          "text": "In November 2026, METR combined `TH1.1` and `TH2` to report 50% time horizons doubling roughly every 3.61 months (95% interval 2.08 to 4.94 months, or 110 days) while flagging weaker judgment on tasks lacking clear empirical feedback [@metr"
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-10 (line 154)",
+          "msg": "multiplier '4x': state numerator, denominator, baseline, window, judge",
+          "text": "Following Esteban, Hyland, and Rätsch's (2017) \"Train on Synthetic, Test on Real\" protocol [@esteban2017], the split-before-fitting open tabular pilot (`experiments/e08_compiled_data/`, 12 paired cells across 6 public regimes and 2 evaluato"
+        },
+        {
+          "level": "warn",
+          "where": "sec-13-10 (line 154)",
+          "msg": "multiplier '4x': state numerator, denominator, baseline, window, judge",
+          "text": "Against full real training data, compiled 4x posted −0.0008 ROC-AUC (95% confidence interval [−0.0032, +0.0022]) and −0.0074 Macro-F1 (95% confidence interval [−0.0155, +0.0016]). <!-- E-8 -->"
+        }
+      ]
+    },
+    "L09": {
+      "name": "Traces",
+      "status": "pass",
+      "items": []
+    },
+    "L10": {
+      "name": "Ledger",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "chapter",
+          "msg": "records/ch13.evidence.md is missing; run tools/evidence_pack.py",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-4 (line 40)",
+          "msg": "traced ID 'L-87' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "A *grader*{.def} is executable, model-based, or human scoring logic that turns an agent output or trace into a pass-fail verdict or numeric score [@grace2026]. <!-- L-87 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-4 (line 40)",
+          "msg": "traced ID 'L-87' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Grace and colleagues wrote in January 2026 that \"Agent evaluations typically combine three types of graders: code-based, model-based, and human\" [@grace2026]. <!-- L-87 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-4 (line 50)",
+          "msg": "traced ID 'L-88' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Zheng and colleagues documented position, verbosity, self-enhancement, and reasoning biases across \"LLM-as-a-judge\" setups [@zheng2023]. <!-- L-88 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-4 (line 50)",
+          "msg": "traced ID 'L-88' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Replace vague five-point scales with binary checks, pin judge model snapshots, swap pairwise answer slots, and calibrate monthly against 20 blind human-labeled diffs. <!-- L-88 illustrative -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-5-1 (line 60)",
+          "msg": "traced ID 'L-89' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "The 42 ties cancel, leaving 8 discordant pairs (6 versus 2) for McNemar's test (`p = 0.289`, Newcombe paired 95% interval −3.8 to +20.0 pp) [@mcnemar1947]. <!-- L-89 illustrative -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-5-1 (line 62)",
+          "msg": "traced ID 'L-90' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "*Selection exposure*{.def} is the upward bias entering any score when data used to pick or tune a setup also reports its performance [@cawley2010]. <!-- L-90 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-5-1 (line 62)",
+          "msg": "traced ID 'L-90' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Cawley and Talbot showed that reusing selection-touched data leaves test records \"no longer statistically pure\" [@cawley2010]. <!-- L-90 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-7 (line 93)",
+          "msg": "traced ID 'L-91' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Following Kwa and colleagues (2025), a 50% time horizon estimates typical human duration for tasks a model finishes half the time [@kwa2025]. <!-- L-91 -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-7 (line 93)",
+          "msg": "traced ID 'L-91' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "That is a 1-of-2 coin flip rather than production reliability [@kwa2025]. <!-- L-91 illustrative -->"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-7 (line 99)",
+          "msg": "traced ID 'L-91' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Before acting on any public benchmark headline: - How is success defined, and at what reliability bar (a 50% time horizon or production acceptance)? <!-- L-91 --> - Which task suites were merged, and are top models already saturating the ol"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-10 (line 154)",
+          "msg": "traced ID 'L-92' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Following Esteban, Hyland, and Rätsch's (2017) \"Train on Synthetic, Test on Real\" protocol [@esteban2017], the split-before-fitting open tabular pilot (`experiments/e08_compiled_data/`, 12 paired cells across 6 public regimes and 2 evaluato"
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-10 (line 156)",
+          "msg": "traced ID 'L-93' is not in the ledger, spine, experiments, decisions, cards or additions",
+          "text": "Small byte caps are not formal differential privacy, which Dwork and colleagues define as requiring \"that neighboring datasets lead to very similar distributions on transcripts\" [@dwork2017; @dwork2006a]. <!-- L-93 -->"
+        }
+      ]
+    },
+    "L11": {
+      "name": "Sanitization",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "references",
+          "msg": "@metr2026-q4 prints a model or product name in its note: a dated exhibit only",
+          "text": ""
+        }
+      ]
+    },
+    "L12": {
+      "name": "Protected phrases",
+      "status": "pass",
+      "items": []
+    },
+    "L13": {
+      "name": "Boxes",
+      "status": "pass",
+      "items": []
+    },
+    "L14": {
+      "name": "Lab facts",
+      "status": "pass",
+      "items": []
+    },
+    "L15": {
+      "name": "Figures",
+      "status": "pass",
+      "items": []
+    },
+    "L16": {
+      "name": "Closers",
+      "status": "pass",
+      "items": []
+    },
+    "L17": {
+      "name": "References",
+      "status": "pass",
+      "items": []
+    },
+    "L18": {
+      "name": "Headings",
+      "status": "pass",
+      "items": []
+    },
+    "L19": {
+      "name": "Quotations",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "sec-13-10 (line 156)",
+          "msg": "second quotation from source @dope-roadmap; one per source",
+          "text": "\"no formal differential privacy mechanism and not HIPAA de-identification\""
+        }
+      ]
+    },
+    "L20": {
+      "name": "Repetition",
+      "status": "fail",
+      "items": [
+        {
+          "level": "fail",
+          "where": "sec-13-7",
+          "msg": "eight-word run shared with Chapter 1: '50 time horizons doubling roughly every 3 61'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-7",
+          "msg": "eight-word run shared with Chapter 1: 'time horizons doubling roughly every 3 61 months'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-10",
+          "msg": "eight-word run shared with Chapter 7: 'attempt id deadline revision and subscribed recipient while'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-10",
+          "msg": "eight-word run shared with Chapter 11: '0 reviewed december 2026 what it is a'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-13",
+          "msg": "eight-word run shared with Chapter 12: 'all six before i examine the three that'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-13",
+          "msg": "eight-word run shared with Chapter 12: 'before i examine the three that bite hardest'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-13",
+          "msg": "eight-word run shared with Chapter 12: 'i examine the three that bite hardest in'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-13",
+          "msg": "eight-word run shared with Chapter 12: 'six before i examine the three that bite'",
+          "text": ""
+        },
+        {
+          "level": "fail",
+          "where": "sec-13-13",
+          "msg": "eight-word run shared with Chapter 12: 'summarizes all six before i examine the three'",
+          "text": ""
+        }
+      ]
+    },
+    "L21": {
+      "name": "Trace agreement",
+      "status": "pass",
+      "items": []
+    },
+    "L22": {
+      "name": "Vibe patterns",
+      "status": "warn",
+      "items": [
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "colons in running text: 4.2 per 1,000 running words (above 3.0)",
+          "text": ""
+        },
+        {
+          "level": "warn",
+          "where": "chapter",
+          "msg": "illustrative traces: 3.8 per 1,000 running words (above 3.0)",
+          "text": ""
+        }
+      ]
+    }
+  },
+  "tokens": [],
+  "summary": {
+    "warn": 9,
+    "pass": 11,
+    "fail": 2
+  }
+}

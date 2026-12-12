@@ -4,7 +4,7 @@ A posture score tells you where a repository stands today, while a decision witn
 
 ![Figure 6-5. Score and decision side by side, with the score's floor and a capped finding feeding the decision, and run-time behavior beneath both.](../figures/ch06/fig-06-5-score-and-decision.svg){#fig-6-5 alt="Two columns above a horizontal band showing score posture on the left with a ratchet floor and change-level witness decision on the right fed by both the floor and hard caps, over a base band noting that runtime behavior requires a separate behavioral check."}
 
-Jankurai sums ten weighted structural dimensions totaling 100 points (`14+14+14+14+12+8+8+8+4+4`) to compute `raw_score`, then clamps `score = min(raw_score, active_caps)` across hard rule caps spanning `60` to `84` (Table 6-4; complete 48-rule catalog in Appendix F, Section F.1) [@jankurai-github]. <!-- R-JK-01 R-JK-03 -->
+Jankurai sums ten weighted structural dimensions totaling 100 points (`14 + 14 + 14 + 14 + 12 + 8 + 8 + 8 + 4 + 4`) to compute `raw_score`, then clamps `score = min(raw_score, active_caps)` across hard rule caps spanning `60` to `84` (Table 6-4; complete 48-rule catalog in Appendix F, Section F.1) [@jankurai-github]. <!-- R-JK-01 R-JK-03 -->
 
 Table: Table 6-4. Jankurai 10-dimension 100-point scoring weights and representative hard-cap ceilings (caps range 60–84; full 48-rule catalog in Appendix F, Section F.1) [@jankurai-github].
 
@@ -22,7 +22,7 @@ Table: Table 6-4. Jankurai 10-dimension 100-point scoring weights and representa
 | Build speed signals | 4 | No CI audit lane (82); missing UX QA (84) |
 | **Total weighted sum** | **100** | **Final `score = min(raw_score, active_caps)`** |
 
-Watch one worked score calculation show why hard caps beat averages. Suppose your repository scores `13+13+10+14+11+7+7+7+3+4 = 89` across the ten dimensions (above the `85` pass floor), yet omits a single setup and validation command (`no one-command setup or validation`, cap `70`). <!-- R-JK-03 --> Clamping `min(89, 70)` drops final posture to `70` and blocks merge. <!-- R-JK-03 --> Commit one canonical `make verify` command and verification routing climbs `10` to `12`, `raw_score` reaches `91`, the `70` cap clears, and posture jumps to `91` (`+21` points). <!-- R-JK-03 -->
+Watch one worked score calculation show why hard caps beat averages. Suppose your repository scores `13 + 13 + 10 + 14 + 11 + 7 + 7 + 7 + 3 + 4 = 89` across the ten dimensions (above the `85` pass floor), yet omits a single setup and validation command (`no one-command setup or validation`, cap `70`). <!-- R-JK-03 --> Clamping `min(89, 70)` drops final posture to `70` and blocks merge. <!-- R-JK-03 --> Commit one canonical `make verify` command and verification routing climbs `10` to `12`, `raw_score` reaches `91`, the `70` cap clears, and posture jumps to `91` (`+21` points). <!-- R-JK-03 -->
 
 Figure 6-6 details my 60-repository public readiness scan across ten structural checks and six languages, where Rust scored lowest (`3/10`, `30.0%`) because library crates omit `Cargo.lock` and keep long cohesive modules. <!-- GAP-09 --> A raw score always measures conformance to one profile rather than universal quality, and static tools never run your service. A worker can pass every static check inside a mapped billing file while rounding fractional cents downward, which is why Chapter 11 adds independent behavioral sensors. <!-- illustrative -->
 
