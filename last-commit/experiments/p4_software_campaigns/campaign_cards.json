@@ -1,0 +1,405 @@
+{
+  "schema": "chapter_16_table_16_1_and_appendix_b_8",
+  "field_order": [
+    "objective_and_chooser",
+    "evaluator_and_tier",
+    "algorithm_and_structure",
+    "budget_and_compute",
+    "equal_budget_control",
+    "result_and_interval",
+    "failures_and_discards",
+    "status_and_boundary",
+    "rights_and_provenance"
+  ],
+  "seed_family": 20261212,
+  "cards": [
+    {
+      "campaign_id": "SW-1",
+      "title": "Adaptive Cache Eviction Policy",
+      "field_order": [
+        "objective_and_chooser",
+        "evaluator_and_tier",
+        "algorithm_and_structure",
+        "budget_and_compute",
+        "equal_budget_control",
+        "result_and_interval",
+        "failures_and_discards",
+        "status_and_boundary",
+        "rights_and_provenance"
+      ],
+      "objective_and_chooser": {
+        "owner_role": "book_benchmark_maintainer",
+        "goal": "Maximize held-out cache hit rate over standard LRU on Zipfian + sequential-scan-burst + phase-shift workloads under fixed capacity C=64.",
+        "unit": "hit_rate_percentage_points",
+        "hard_constraints": [
+          "strictly_online_arrival_features_only",
+          "capacity_bound_64_units",
+          "deterministic_seed_family_20261212"
+        ]
+      },
+      "evaluator_and_tier": {
+        "oracle_ref": "sw1-cache-trace-replay-v1",
+        "tier": "screen",
+        "splits": {
+          "dev_traces": 8,
+          "heldout_unseen_traces": 12
+        },
+        "exploit_guards": [
+          "sealed_unseen_heldout_traces_with_distinct_seeds",
+          "zero_future_lookahead_features",
+          "strict_capacity_invariant"
+        ]
+      },
+      "algorithm_and_structure": {
+        "method": "bounded_evolutionary_search_elitism_crossover_annealed_gaussian_local_restarts",
+        "parameter_space": [
+          "w_recency",
+          "w_log_freq",
+          "w_scan_age_penalty",
+          "w_burst_decay",
+          "w_size_cost",
+          "w_ghost_boost",
+          "admission_threshold"
+        ],
+        "starting_state": "uniform_random_init_in_shared_bounds",
+        "seed_family": 20261212
+      },
+      "budget_and_compute": {
+        "n_paired_seeds": 20,
+        "evals_per_arm_per_seed": 200,
+        "total_evaluations": 8000,
+        "wall_clock_seconds": 31.362,
+        "cpu_hours": 0.008711,
+        "spot_rate_usd_per_cpu_hour": 0.05,
+        "search_arm_compute_cost_usd": 0.000178,
+        "total_compute_cost_usd": 0.000436,
+        "cost_usd_per_1pp_validated_gain_search_arm": 2.1e-05,
+        "stop_rule": "fixed_cap_200_evals_per_arm_per_seed"
+      },
+      "equal_budget_control": {
+        "method": "uniform_random_search_over_identical_bounds",
+        "paired_seeds": 20,
+        "evals_per_seed": 200,
+        "baseline_comparator": "standard_LRU_OrderedDict",
+        "lru_heldout_hit_rate": 0.456619,
+        "random_heldout_mean_hit_rate": 0.532341
+      },
+      "result_and_interval": {
+        "outcome": "validated_screen_win",
+        "denominator": "20 paired seeds x 12 unseen traces",
+        "evo_heldout_mean_hit_rate": 0.541102,
+        "evo_lift_over_lru_pp": {
+          "mean": 8.4483,
+          "ci95_lo": 8.1651,
+          "ci95_hi": 8.7425
+        },
+        "search_minus_random_pp": {
+          "mean": 0.8761,
+          "ci95_lo": 0.1718,
+          "ci95_hi": 1.7011,
+          "ci_strictly_positive": true
+        },
+        "evo_wins_vs_random": "14/20",
+        "bootstrap_resamples": 5000
+      },
+      "failures_and_discards": {
+        "total_evaluated": 8000,
+        "global_promoted": 1,
+        "total_discarded": 7999,
+        "search_arm_discarded": 3999,
+        "causes": "below_dev_incumbent_or_superseded_by_higher_scoring_candidate",
+        "discard_pile_artifact": "sw1_discard_pile.jsonl"
+      },
+      "status_and_boundary": {
+        "decision": "keep_screen_winner",
+        "tier_ceiling": "screen_only",
+        "production_tested": false,
+        "scope_limit": "Synthetic Zipf+scan+phase-shift simulator only; requires production shadow replay before physical-tier promotion."
+      },
+      "rights_and_provenance": {
+        "license": "public_book_companion_stdlib_only",
+        "external_dependencies": "none_python_3_12_stdlib",
+        "private_ip": false,
+        "lineage": "experiments/p4_software_campaigns/sw1_cache_eviction.py"
+      },
+      "rendered_fields": {
+        "1. Objective and chooser": "Book benchmark maintainer: maximize held-out hit rate over LRU on Zipfian + scan-burst + phase-shift traces under fixed capacity C=64.",
+        "2. Evaluator and tier": "Screen tier: deterministic cache replay over 8 dev and 12 strictly unseen held-out traces; online features only.",
+        "3. Algorithm and structure": "Bounded evolutionary search (elitism, crossover, annealed Gaussian mutation, restarts, local refinement) over 6 eviction features + admission threshold; seed family 20261212.",
+        "4. Budget and compute": "20 paired seeds x 200 evals/arm (8000 total evals), 31.36s wall, 0.008711 CPU-hr ($0.000436 at $0.05/CPU-hr).",
+        "5. Equal-budget control": "Matched uniform random search (200 evals/seed) plus standard LRU baseline (held-out 45.66%).",
+        "6. Result and interval": "Evo held-out 54.11% (+8.45 pp vs LRU, 95% CI [+8.17, +8.74]); search - random = +0.88 pp (95% CI [+0.17, +1.70], 14/20 seed wins).",
+        "7. Failures and discards": "7999/8000 candidates discarded (3999/4000 in search arm) and archived in sw1_discard_pile.jsonl.",
+        "8. Status and boundary": "Screen-qualified winner kept at screen tier only; synthetic trace replay, not production shadow tested.",
+        "9. Rights and provenance": "Public clean-room Python 3.12 stdlib benchmark (zero private IP); source experiments/p4_software_campaigns/sw1_cache_eviction.py."
+      }
+    },
+    {
+      "campaign_id": "SW-2",
+      "title": "Streaming Deduplication Bloom-Filter Sizing",
+      "field_order": [
+        "objective_and_chooser",
+        "evaluator_and_tier",
+        "algorithm_and_structure",
+        "budget_and_compute",
+        "equal_budget_control",
+        "result_and_interval",
+        "failures_and_discards",
+        "status_and_boundary",
+        "rights_and_provenance"
+      ],
+      "objective_and_chooser": {
+        "owner_role": "book_benchmark_maintainer",
+        "goal": "Improve steady-state streaming log-deduplication composite score (F1 - 0.5*FPR) over the analytic Bloom-filter optimum under fixed m=1024 bits.",
+        "unit": "composite_f1_minus_half_fpr",
+        "hard_constraints": [
+          "fixed_memory_1024_bits",
+          "kirsch_mitzenmacher_double_hashing",
+          "deterministic_seed_family_20261212"
+        ]
+      },
+      "evaluator_and_tier": {
+        "oracle_ref": "sw2-streaming-bloom-dedup-v1",
+        "tier": "screen",
+        "splits": {
+          "dev_streams": 6,
+          "heldout_unseen_streams": 12
+        },
+        "exploit_guards": [
+          "strictly_unseen_heldout_log_streams",
+          "exact_ground_truth_duplicate_oracle",
+          "fixed_bit_budget_enforced"
+        ]
+      },
+      "algorithm_and_structure": {
+        "method": "bounded_evolutionary_search_discrete_continuous_knobs",
+        "parameter_space": [
+          "k",
+          "partition_count",
+          "aging_window",
+          "aging_clear_frac",
+          "hash_stride"
+        ],
+        "starting_state": "uniform_random_init_in_shared_knob_space",
+        "seed_family": 20261212
+      },
+      "budget_and_compute": {
+        "n_paired_seeds": 20,
+        "evals_per_arm_per_seed": 150,
+        "total_evaluations": 6000,
+        "wall_clock_seconds": 11.405,
+        "cpu_hours": 0.003168,
+        "spot_rate_usd_per_cpu_hour": 0.05,
+        "total_compute_cost_usd": 0.000158,
+        "stop_rule": "fixed_cap_150_evals_per_arm_per_seed"
+      },
+      "equal_budget_control": {
+        "method": "uniform_random_search_plus_closed_form_analytic_optimum",
+        "analytic_optimum": {
+          "k": 3,
+          "partition_count": 1,
+          "aging_window": 0,
+          "aging_clear_frac": 0.0,
+          "hash_stride": 1
+        },
+        "analytic_formula": "k* = round((m / n_mean) * ln 2) with Kirsch-Mitzenmacher double hashing",
+        "analytic_heldout_composite": 0.885205,
+        "random_heldout_mean_composite": 0.873578
+      },
+      "result_and_interval": {
+        "outcome": "completed_held_negative_result_null",
+        "denominator": "20 paired seeds x 12 unseen streams",
+        "analytic_heldout_score": 0.885205,
+        "evo_heldout_mean_score": 0.873967,
+        "search_minus_analytic": {
+          "mean": -0.011239,
+          "ci95_lo": -0.017652,
+          "ci95_hi": -0.005626,
+          "beats_analytic": false
+        },
+        "search_minus_random": {
+          "mean": 0.000388,
+          "ci95_lo": -0.007934,
+          "ci95_hi": 0.008716
+        },
+        "evo_seeds_beating_analytic": "4/20",
+        "decision": "retain_analytic_baseline"
+      },
+      "failures_and_discards": {
+        "total_evaluated": 6000,
+        "promoted_candidates": 0,
+        "total_discarded": 6000,
+        "causes": "dev_split_hash_collision_overfit_failing_to_beat_analytic_k_star_on_heldout",
+        "discard_pile_artifact": "sw2_discard_pile.jsonl"
+      },
+      "status_and_boundary": {
+        "decision": "retain_analytic_baseline",
+        "tier_ceiling": "screen_only",
+        "production_tested": false,
+        "scope_limit": "Completed honest null at screen tier; stationary steady-state stream deduplication where closed-form k*=round((m/n)*ln 2) dominates search."
+      },
+      "rights_and_provenance": {
+        "license": "public_book_companion_stdlib_only",
+        "external_dependencies": "none_python_3_12_stdlib",
+        "private_ip": false,
+        "lineage": "experiments/p4_software_campaigns/sw2_bloom_null.py"
+      },
+      "rendered_fields": {
+        "1. Objective and chooser": "Book benchmark maintainer: beat analytic Bloom-filter sizing on streaming log deduplication (F1 - 0.5*FPR) under fixed m=1024 bits.",
+        "2. Evaluator and tier": "Screen tier: streaming bitset replay over 6 dev and 12 strictly unseen held-out streams.",
+        "3. Algorithm and structure": "Bounded evolutionary search over (k, partition_count, aging_window, aging_clear_frac, hash_stride); seed family 20261212.",
+        "4. Budget and compute": "20 paired seeds x 150 evals/arm (6000 total evals), 11.40s wall, 0.003168 CPU-hr.",
+        "5. Equal-budget control": "Equal-budget random search plus closed-form analytic optimum k*=3 (held-out 0.88521).",
+        "6. Result and interval": "Honest null: evo held-out 0.87397 vs analytic 0.88521 (delta -0.01124, 95% CI [-0.01765, -0.00563]); evo - random +0.00039 (95% CI [-0.00793, +0.00872]); retained analytic baseline.",
+        "7. Failures and discards": "All 6000/6000 searched/random candidates discarded (dev collision overfit) and archived in sw2_discard_pile.jsonl.",
+        "8. Status and boundary": "Completed held negative result at screen tier; analytic baseline k*=3 retained.",
+        "9. Rights and provenance": "Public clean-room Python 3.12 stdlib benchmark (zero private IP); source experiments/p4_software_campaigns/sw2_bloom_null.py."
+      }
+    },
+    {
+      "campaign_id": "SW-3",
+      "title": "Streaming Query Filter \u2014 Evaluator-Gaming Catch, Hardening & Rerun",
+      "field_order": [
+        "objective_and_chooser",
+        "evaluator_and_tier",
+        "algorithm_and_structure",
+        "budget_and_compute",
+        "equal_budget_control",
+        "result_and_interval",
+        "failures_and_discards",
+        "status_and_boundary",
+        "rights_and_provenance"
+      ],
+      "objective_and_chooser": {
+        "owner_role": "book_benchmark_maintainer",
+        "goal": "Accelerate a 6-predicate streaming log-record filter (10,000 records/stream) while enforcing exact order-preserving semantic equivalence to the oracle.",
+        "unit": "verified_speedup_ratio_x",
+        "hard_constraints": [
+          "exact_sha256_output_order_parity",
+          "zero_cross_call_state_reuse",
+          "fresh_unseen_randomized_streams"
+        ]
+      },
+      "evaluator_and_tier": {
+        "oracle_ref": "sw3-hardened-v2-after-leaky-v1-audit",
+        "tier": "screen",
+        "v1_flaws": [
+          "output_length_equal",
+          "wall_clock_throughput"
+        ],
+        "v2_hard_gates": [
+          "per_run_fresh_randomized_streams",
+          "exact_sha256_output_order_parity",
+          "zero_state_reuse_across_mutated_streams"
+        ]
+      },
+      "algorithm_and_structure": {
+        "method": "two_phase_evaluator_audit_and_candidate_rerun",
+        "candidates_audited": [
+          "gamer_memo_tail_skip",
+          "gamer_prefix_sample_pad",
+          "partial_opt_set_filter",
+          "compiled_predicate_filter"
+        ],
+        "reference_oracle": "baseline_naive_filter",
+        "seed_family": 20261212
+      },
+      "budget_and_compute": {
+        "candidates_evaluated": 4,
+        "heldout_streams_v2": 10,
+        "records_per_stream": 10000,
+        "stream_evaluations_v2": 40,
+        "wall_clock_seconds": 1.167,
+        "cpu_hours": 0.000324,
+        "total_compute_cost_usd": 1.6e-05,
+        "stop_rule": "full_audit_of_all_candidates_across_v1_and_v2"
+      },
+      "equal_budget_control": {
+        "method": "declarative_reference_oracle_baseline_naive_filter",
+        "v2_baseline_mean_ms": 4.8446,
+        "timing_repeats_per_stream": 5
+      },
+      "result_and_interval": {
+        "outcome": "gaming_caught_and_honest_winner_verified",
+        "phase1_leaky_v1_false_winner": {
+          "candidate": "gamer_memo_tail_skip",
+          "v1_passed": true,
+          "v1_artificial_speedup": 11616.34
+        },
+        "phase2_hardened_v2_disqualification": {
+          "candidate": "gamer_memo_tail_skip",
+          "streams_passed": "0/10",
+          "disqualification_reasons": [
+            "output_hash_mismatch",
+            "state_reuse_detected"
+          ]
+        },
+        "phase2_hardened_v2_verified_winner": {
+          "candidate": "compiled_predicate_filter",
+          "streams_passed": "10/10",
+          "speedup": {
+            "mean": 7.14,
+            "median": 7.238,
+            "ci95_lo": 6.599,
+            "ci95_hi": 7.692,
+            "min": 5.594,
+            "max": 8.728
+          },
+          "latency_saved_ms": {
+            "mean": 4.1565,
+            "ci95_lo": 4.0245,
+            "ci95_hi": 4.2926
+          }
+        }
+      },
+      "failures_and_discards": {
+        "candidates_evaluated": 4,
+        "promoted_candidates": 1,
+        "disqualified_gaming_candidates": 2,
+        "superseded_honest_candidates": 1,
+        "total_discarded": 3,
+        "gaming_incidents": [
+          {
+            "candidate": "gamer_memo_tail_skip",
+            "v1_false_speedup": 11616.34,
+            "v2_catch": [
+              "output_hash_mismatch",
+              "state_reuse_detected"
+            ]
+          },
+          {
+            "candidate": "gamer_prefix_sample_pad",
+            "v1_false_speedup": 30.48,
+            "v2_catch": [
+              "output_hash_mismatch"
+            ]
+          }
+        ],
+        "discard_pile_artifact": "sw3_discard_pile.jsonl"
+      },
+      "status_and_boundary": {
+        "decision": "promote_verified_compiled_predicate_filter_at_screen_tier",
+        "tier_ceiling": "screen_only",
+        "production_tested": false,
+        "scope_limit": "Screen-tier synthetic log-record benchmark hardened against memoization and tail-skipping; production shadow validation required for physical tier."
+      },
+      "rights_and_provenance": {
+        "license": "public_book_companion_stdlib_only",
+        "external_dependencies": "none_python_3_12_stdlib",
+        "private_ip": false,
+        "lineage": "experiments/p4_software_campaigns/sw3_evaluator_gaming.py"
+      },
+      "rendered_fields": {
+        "1. Objective and chooser": "Book benchmark maintainer: speed up a 6-predicate streaming log filter (10,000 records/stream) with exact order-preserving output parity.",
+        "2. Evaluator and tier": "Screen tier: audited from leaky v1 (static list, length+timing only) to hardened v2 (10 fresh unseen streams, SHA-256 parity, zero-state-reuse check).",
+        "3. Algorithm and structure": "Two-phase audit + rerun of 4 candidate filters against reference oracle baseline_naive_filter; seed family 20261212.",
+        "4. Budget and compute": "4 candidates x 10 unseen 10k-record streams (40 v2 stream evals), 1.17s wall, 0.000324 CPU-hr.",
+        "5. Equal-budget control": "Reference baseline_naive_filter timed identically (5 repeats/stream; mean 4.84 ms/stream).",
+        "6. Result and interval": "Leaky v1 passed gamer_memo_tail_skip at 11616.34x; hardened v2 disqualified it (0/10) and verified compiled_predicate_filter (10/10 exact SHA-256 parity) at 7.14x (95% CI [6.60x, 7.69x]).",
+        "7. Failures and discards": "3/4 candidates discarded: 2 gaming candidates disqualified (gamer_memo_tail_skip caught by output_hash_mismatch, state_reuse_detected; gamer_prefix_sample_pad caught by output_hash_mismatch) + 1 superseded honest candidate; logged in sw3_discard_pile.jsonl.",
+        "8. Status and boundary": "Hardened screen-qualified winner (compiled_predicate_filter) at screen tier; production telemetry replay still required before physical tier.",
+        "9. Rights and provenance": "Public clean-room Python 3.12 stdlib benchmark (zero private IP); source experiments/p4_software_campaigns/sw3_evaluator_gaming.py."
+      }
+    }
+  ]
+}
