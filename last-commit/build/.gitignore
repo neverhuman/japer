@@ -1,5 +1,6 @@
-# Intermediate files of the typeset build. The PDF and HTML editions are kept.
+# Intermediate files of the typeset build. The PDF, EPUB and HTML editions are kept.
 *
 !.gitignore
 !*.pdf
+!*.epub
 !*.html
