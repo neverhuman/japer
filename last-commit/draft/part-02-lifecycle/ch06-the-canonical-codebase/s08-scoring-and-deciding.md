@@ -2,9 +2,7 @@
 
 A posture score tells you where a repository stands today, and a decision witness settles whether one change may merge.
 
-Start with one repository and ask what the score actually saw. The 60-repository scan (companion file `experiments/gap09_public_scan/results.jsonl`) gave `pallets/click` eight points out of ten. Its eight passes covered lockfile, CI, test directory, single-command entry, lint or formatting, type discipline, documentation and test ratio. The two misses concerned bounded file size and a security or ownership file. Even the documentation pass needs a second look: the matching file was a contributor guide. A worker asking which test protects a billing change still needs a specific answer. These ten binary checks belong to the book’s readiness scan. A score from the published auditor uses a different rubric. <!-- GAP-09 -->
-
-A repair queue has to tell the next worker where to start and how to demonstrate a fix. Here is a teaching record for the W-17 linter, written in the shape of the [published repair-queue schema](https://github.com/neverhuman/jankurai-audit/blob/b9d5e05d34b87c491941f309d42b0099b32d32ff/schemas/repair-queue.schema.json). The three required fields fit on a card. The reason is optional and earns its space.
+A repair queue has to tell the next worker where to start and how to demonstrate a fix. Here is a teaching record for the W-17 linter, written in the shape of the [published repair-queue schema](https://api.github.com/repositories/1235920841/contents/schemas/repair-queue.schema.json?ref=b9d5e05d34b87c491941f309d42b0099b32d32ff). The three required fields fit on a card. The reason is optional and earns its space.
 
 ```json
 {
@@ -15,7 +13,7 @@ A repair queue has to tell the next worker where to start and how to demonstrate
 }
 ```
 
-Run the command from the lab directory after repairing the dependency. A clean graph earns admission to execution. The separate export witness still has to show that the customer gets the promised behavior. The W-17 rule and example values here belong to the lab.
+Run the command from the lab directory after repairing the dependency. A clean graph earns admission to execution. The separate export witness still has to show that the customer gets the promised behavior. These are lab values.
 
 ### Score Is Posture, Witness Is Decision {#sec-6-8-1}
 
@@ -35,9 +33,7 @@ Look closely at Panel B of Figure 6-6 for a warning against blind scoring. Rust 
 
 Static auditors read files without executing your service, so compliant diffs still break runtime behavior. If a worker edits a billing handler and drops fractional cents inside a short, mapped module with green lint, every static rule passes while payouts drift. <!-- illustrative --> Chapter 11 builds the behavioral checks that test the running system.
 
-The standard and the executable have their own version histories. Figure 6-3 describes the May 2026 standard. The [public auditor release](https://github.com/neverhuman/jankurai-audit/tree/b9d5e05d34b87c491941f309d42b0099b32d32ff) identifies version 1.7.6 and a default score floor of 85. Its linked rule catalog specifies the rules for that build. An organization can choose a different floor; a point lost in either policy still needs a named repair.
-
-> **Engine Room.** Field Reference: Static Canonical Auditing in Practice (Jankurai standard 0.9.0). <!-- R-JK-01 R-JK-11 -->
+> **Engine Room.** Field Reference: Static Canonical Auditing in Practice (Jankurai standard 0.9.0, reviewed December 2026). <!-- R-JK-01 R-JK-11 -->
 >
 > **What it is.** A universal pattern for machine-checked repository standards: versioned rule IDs, owner and test maps, generated-zone checks, and closed merge decisions evaluated without executing the codebase. <!-- R-JK-01 R-JK-11 --> Its reference stack (Rust, TypeScript, React, Vite, PostgreSQL, exception-only Python) is one profile, not core [@jankurai-mission]. <!-- R-JK-08 -->
 >

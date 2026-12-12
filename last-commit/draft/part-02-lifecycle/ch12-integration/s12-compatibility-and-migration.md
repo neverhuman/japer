@@ -2,10 +2,10 @@
 
 Evaluating a replacement forge begins with pinned client compatibility and real switching economics, never feature checklists.
 
-Start with a shadow queue. It reads proposed changes and computes decisions alongside the existing forge. Its first useful finding is a disagreement: which tree did each system actually test?
+Start with a shadow queue. It reads proposed changes and computes decisions alongside the existing forge. Its first useful finding is a disagreement: which tree did each system test?
 
 | Decision | Existing Git workflow | Additional control to trial |
-| --- | --- | --- |
+| -------- | -------- | -------- |
 | Identify a change | Branch, commit and pull request | Work order bound to the candidate commit |
 | Admit it | Required checks and reviews | Receipt for the candidate on the proposed base |
 | Combine it | Existing merge queue | Speculative batch with exact combined revision |

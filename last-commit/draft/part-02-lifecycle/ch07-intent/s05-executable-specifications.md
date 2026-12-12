@@ -18,7 +18,7 @@ Compare a typical vague prompt against an executable YAML contract for W-17. The
 Now read the executable contract that locks all five forecasting bounds, the deduplication tuple, byte parity, and runtime authority into machine-enforced checks:
 
 ```yaml
-# GOOD: Executable YAML Contract (machine-checked & credential-enforced)
+# GOOD: A contract the controller can check
 contract_id: W-17
 forecast_contract:
   min_lead_time_minutes: 30        # actionable window before 06:00 cutoff
@@ -28,7 +28,8 @@ forecast_contract:
   evaluation_split: temporal_forward_replay
 outcomes:
   - lateness_judge: customer_arrival_utc > deadline_utc
-  - warn_once_key: [export_attempt_id, deadline_revision, subscribed_recipient]
+  - warn_once_key:
+      [export_attempt_id, deadline_revision, subscribed_recipient]
 non_goals:
   - legacy_csv_bytes: bit_for_bit_unchanged
 authority_grant:

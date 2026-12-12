@@ -4,7 +4,7 @@ Putting stronger reasoning ahead of cheaper execution is a conditional engineeri
 
 > **Thesis.** I believe the strongest model belongs in the plan. Small models belong in the patch. <!-- T-03 -->
 >
-> **Evidence today.** On the registered endpoint, frontier planning with a mid-tier worker passed 10 of 12 orders. A single mid-tier agent passed 9. The paired difference was +8.3 percentage points, with a 95% interval from −15.8 to +32.7. This sample leaves the routing decision open. <!-- T-03 B-04 E-2 -->
+> **Evidence today.** On the registered endpoint, frontier planning with a mid-tier worker passed 10 of 12 orders. <!-- E-2 --> A single mid-tier agent passed 9. <!-- E-2 --> The paired difference was +8.3 percentage points, with a 95% interval from −15.8 to +32.7. <!-- E-2 --> This sample leaves the routing decision open. <!-- T-03 B-04 E-2 -->
 >
 > **Test.** E-2, pitting planner tiers against worker tiers beside a single-agent baseline at matched spend on unseen production parent orders. <!-- T-03 E-2 B-04 -->
 

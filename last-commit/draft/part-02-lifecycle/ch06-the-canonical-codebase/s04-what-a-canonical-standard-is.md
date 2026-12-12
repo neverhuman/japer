@@ -20,6 +20,8 @@ A rule no tool runs is advice. Enforce each check locally first, then backstop i
 
 Permanent rule IDs tie findings and exceptions across upgrades, while a version file pins the standard revision your tree claims. Grouping retries by rule ID exposes recurring friction. A *conformance level*{.def} tracks structural adoption of a canon's rules, distinct from autonomy. <!-- R-JK-04 --> <!-- index: conformance level -->
 
+The standard and the executable have their own version histories. Figure 6-3 describes the May 2026 standard. <!-- R-JK-01 --> The [public auditor release](https://api.github.com/repositories/1235920841/releases/tags/v1.7.6) identifies version 1.7.6 and a default score floor of 85. <!-- R-JK-01 --> Its linked rule catalog specifies the rules for that build. An organization can choose a different floor; a point lost in either policy still needs a named repair.
+
 ### Core Versus Profile {#sec-6-4-5}
 
 Core rules apply on any stack, while a *reference profile*{.def} binds one concrete stack as a full example. <!-- index: reference profile --> Figure 6-3 summarizes Jankurai 0.9.0 [@jankurai-standard], which treats its reference stack as a profile so other stacks conform with equivalent evidence.[^ch06-rjk08] <!-- R-JK-01 R-JK-08 --> Match its quadrants against Table 6-1. <!-- index: Jankurai -->

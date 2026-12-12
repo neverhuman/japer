@@ -16,7 +16,7 @@ on_win: open_review_with_costs_and_witness
 on_loss: archive_card_and_keep_current_policy
 ```
 
-At 08:00 the reviewer should be able to see a loss as easily as a win. If the later trace is opened to tune a candidate, retire it as a final judge and obtain fresh held-out traffic before making the claim.
+At 08:00 the reviewer should be able to see a loss as easily as a win. <!-- illustrative --> If the later trace is opened to tune a candidate, retire it as a final judge and obtain fresh held-out traffic before making the claim.
 
 ### From Invention Loops to Research Loops {#sec-15-6-1}
 
