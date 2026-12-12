@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw Figure 17-6: First-artifact commitment pilot (E-7).
+"""Draw Figure 17-5: First-artifact commitment pilot (E-7).
 
 Chapter 17 (The First Artifact: From Problem to Committed Solution, Section
 17.6) de-cluttered pure-vector two-panel empirical figure built strictly with
@@ -16,7 +16,7 @@ results.jsonl (verified against commit_ledger.jsonl):
      (+65.4 pp [+48.5, +81.3], p = 0.0005).
   2. Plots the two Generative-vs-Generative paired held-out utility contrasts
      on one clean full-width -4 to +4 pp linear axis (zero inset clutter).
-  3. Spotlights the E7-10 (stream watermark) visible-dev overfitting loss as a
+  3. Spotlights the E7-10 (stream watermark) cross-arm loss as a
      crisp mini-bar comparison against the +10% pass gate: First-artifact
      +17.5% (PASS) and Best-of-4 +16.7% (PASS) vs. Iter-4 +9.3% (FAIL < +10%).
 
@@ -94,13 +94,13 @@ B_X_MAX = 4.0
 B_TICKS: tuple[int, ...] = (-4, -2, 0, 2, 4)
 
 CAPTION = (
-    "Figure 17-6. Four-arm E-7 first-artifact commitment pilot across 12 unseen "
+    "Figure 17-5. Four-arm E-7 first-artifact commitment pilot across 12 unseen "
     "Python algorithmic families (48 pre-eval committed evaluations, December 11, "
     "2026): Panel A separates generative first-artifact arms (frontier vs. mid tier "
     "paired with strategy) from closed-catalog retrieval while displaying joint pass "
     "rates alongside held-out utility and AST novelty; Panel B removes nested scales "
     "to compare generative utility contrasts directly on a -4 to +4 pp axis and "
-    "spotlight the E7-10 visible-dev overfitting failure (+17.5% vs. +9.3% against "
+    "spotlight the E7-10 cross-arm failure (+17.5% vs. +9.3% against "
     "the +10% gate). Automated 4-arm pilot only; human-expert arm stays open."
 )
 
@@ -131,20 +131,20 @@ ALT = (
     "for family E7-10 (stream watermark) plots held-out utility against a bold dashed plus 10 "
     "percent pass gate: First-artifact reaches plus 17.5 percent (PASS) and Best-of-4 reaches "
     "plus 16.7 percent (PASS), whereas Iter-4 drops to plus 9.3 percent (FAIL below plus 10 "
-    "percent after visible-dev overfitting). A subtle italic footer notes 48 of 48 pre-eval "
+    "percent for the iterative arm). A subtle italic footer notes 48 of 48 pre-eval "
     "SHA-256 commits verified with 0 errors and that the 5th human-expert arm remains pending."
 )
 
-SPEC = """# Figure 17-6: {title}
+SPEC = """# Figure 17-5: {title}
 
 - **Figure ID:** {fig_id} (`figures/ch17/{slug}.svg`)
 - **Title:** {title}
-- **Kind:** De-cluttered two-panel empirical chart (Panel A grouped horizontal bars separating generative first-artifact arms from closed-catalog retrieval with separate held-out utility and AST novelty readouts; Panel B clean -4 to +4 pp generative utility contrasts without nested inset plus a visual E7-10 overfitting spotlight against the +10% pass gate)
+- **Kind:** De-cluttered two-panel empirical chart (Panel A grouped horizontal bars separating generative first-artifact arms from closed-catalog retrieval with separate held-out utility and AST novelty readouts; Panel B clean -4 to +4 pp generative utility contrasts without nested inset plus a visual E7-10 threshold comparison against the +10% pass gate)
 - **Section:** 17.6 The First-Artifact Test (Chapter 17: The First Artifact: From Problem to Committed Solution)
-- **Purpose:** Present the December 11, 2026 automated 4-arm E-7 first-artifact commitment pilot cleanly without a nested zoom inset or heavy cryptographic banners, separating closed-catalog retrieval from generative first-artifact arms, disclosing tier-vs-strategy pairing, separating held-out utility from AST novelty, and making the `E7-10` visible-dev overfitting failure visually immediate.
-- **Data:** Verified directly from `experiments/e07_first_artifact/summary.json`, `results.jsonl`, and `commit_ledger.jsonl` (`48/48` pre-eval SHA-256 commits verified, `0` errors; `n = 12` unseen Python algorithmic families x 4 arms). Generative arms: `single_shot` (`frontier`, 1x, zero feedback) `12/12` = `100.0%` (`[75.8%, 100.0%]`, mean held-out utility `+65.4%`, median AST `0.955`); `best_of_4` (`mid`, 4x static) `12/12` = `100.0%` (`[75.8%, 100.0%]`, utility `+66.4%`, AST `0.951`); `iterative_loop_4` (`mid`, 4 turns dev feedback) `11/12` = `91.7%` (`[64.6%, 98.5%]`, utility `+65.4%`, AST `0.951`). Closed-catalog baseline: `catalog_retrieval` `0/12` joint (`12/12` delivered, `+0.0%` utility, AST `0.000`). Paired held-out utility contrasts (5,000-resample bootstrap 95% CIs): `First-artifact minus Catalog` `+65.4 pp [+48.5, +81.3]` (`p = 0.0005`); `First-artifact minus Best-of-4` `-1.06 pp [-2.81, +0.07]`; `First-artifact minus Iter-4` `-0.07 pp [-2.42, +2.24]`. Overfitting spotlight (`E7-10`, stream watermark): held-out utility `+17.5%` (First-artifact, PASS), `+16.7%` (Best-of-4, PASS), vs. `+9.3%` (Iter-4, FAIL `< +10%`). Automated 4-arm pilot only; 5th human-expert arm and third-party replay stay open.
-- **Elements:** Opaque white `{w:.1f} x {h:.1f} pt` (`5.10 x {h_in:.2f} in`) backdrop; calm header with `10.6 pt` bold title `First-artifact commitment pilot`, muted tinted badge `4-ARM PILOT (N = 12)`, `8.2 pt` subtitle, and `1.00 pt` ink rule. **Panel A:** inverted `A` badge, `8.7 pt` bold title, single-row legend, zero-based `0%` to `100%` horizontal bars split cleanly by a dashed separator between `Generative first-artifact arms (tier & strategy paired)` and `Catalog baseline (0 novelty by design)`, capped 95% Wilson CI whiskers beneath each bar, and right readouts showing `Joint [95% CI]` beside separate `Util` and `AST` values. **Panel B:** divider, inverted `B` badge, `8.7 pt` bold title `Generative utility contrasts & E7-10 overfitting spotlight`, one-line baseline strip reporting the `+65.4 pp` catalog gap separately, clean full-width `-4` to `+4 pp` linear forest strip (zero nested inset!) plotting the two generative contrasts crossing `0 pp` with tier-pairing note, and a prominent bordered `E7-10` mini-bar chart (`0%` to `+20%` with a bold dashed `+10%` pass threshold) visually contrasting `+17.5%` and `+16.7%` PASS against `+9.3%` FAIL. Quiet two-line italic footer logs the `48/48` pre-eval SHA-256 verification and open human-expert arm. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (secondary labels `8.1-8.6 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
-- **The one thing to see:** First-artifact commitment clears 12/12 families (+65.4 pp over catalog retrieval), matches 4x sampling and 4-turn iteration within ~1 pp on held-out utility, and avoids the E7-10 visible-dev overfitting loss that drops the iterative loop below the +10% pass threshold (+17.5% vs. +9.3%).
+- **Purpose:** Present the December 11, 2026 automated 4-arm E-7 first-artifact commitment pilot cleanly without a nested zoom inset or heavy cryptographic banners, separating closed-catalog retrieval from generative first-artifact arms, disclosing tier-vs-strategy pairing, separating held-out utility from AST novelty, and making the `E7-10` cross-arm failure visually immediate.
+- **Data:** Verified directly from `experiments/e07_first_artifact/summary.json`, `results.jsonl`, and `commit_ledger.jsonl` (`48/48` pre-eval SHA-256 commits verified, `0` errors; `n = 12` unseen Python algorithmic families x 4 arms). Generative arms: `single_shot` (`frontier`, 1x, zero feedback) `12/12` = `100.0%` (`[75.8%, 100.0%]`, mean held-out utility `+65.4%`, median AST `0.955`); `best_of_4` (`mid`, 4x static) `12/12` = `100.0%` (`[75.8%, 100.0%]`, utility `+66.4%`, AST `0.951`); `iterative_loop_4` (`mid`, 4 turns dev feedback) `11/12` = `91.7%` (`[64.6%, 98.5%]`, utility `+65.4%`, AST `0.951`). Closed-catalog baseline: `catalog_retrieval` `0/12` joint (`12/12` delivered, `+0.0%` utility, AST `0.000`). Paired held-out utility contrasts (5,000-resample bootstrap 95% CIs): `First-artifact minus Catalog` `+65.4 pp [+48.5, +81.3]` (`p = 0.0005`); `First-artifact minus Best-of-4` `-1.06 pp [-2.81, +0.07]`; `First-artifact minus Iter-4` `-0.07 pp [-2.42, +2.24]`. Threshold comparison (`E7-10`, stream watermark): held-out utility `+17.5%` (First-artifact, PASS), `+16.7%` (Best-of-4, PASS), vs. `+9.3%` (Iter-4, FAIL `< +10%`). Automated 4-arm pilot only; 5th human-expert arm and third-party replay stay open.
+- **Elements:** Opaque white `{w:.1f} x {h:.1f} pt` (`5.10 x {h_in:.2f} in`) backdrop; calm header with `10.6 pt` bold title `First-artifact commitment pilot`, muted tinted badge `4-ARM PILOT (N = 12)`, `8.2 pt` subtitle, and `1.00 pt` ink rule. **Panel A:** inverted `A` badge, `8.7 pt` bold title, single-row legend, zero-based `0%` to `100%` horizontal bars split cleanly by a dashed separator between `Generative first-artifact arms (tier & strategy paired)` and `Catalog baseline (0 novelty by design)`, capped 95% Wilson CI whiskers beneath each bar, and right readouts showing `Joint [95% CI]` beside separate `Util` and `AST` values. **Panel B:** divider, inverted `B` badge, `8.7 pt` bold title `Generative utility contrasts & E7-10 threshold comparison`, one-line baseline strip reporting the `+65.4 pp` catalog gap separately, clean full-width `-4` to `+4 pp` linear forest strip (zero nested inset!) plotting the two generative contrasts crossing `0 pp` with tier-pairing note, and a prominent bordered `E7-10` mini-bar chart (`0%` to `+20%` with a bold dashed `+10%` pass threshold) visually contrasting `+17.5%` and `+16.7%` PASS against `+9.3%` FAIL. Quiet two-line italic footer logs the `48/48` pre-eval SHA-256 verification and open human-expert arm. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (secondary labels `8.1-8.6 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
+- **The one thing to see:** First-artifact commitment clears 12/12 families (+65.4 pp over catalog retrieval), matches 4x sampling and 4-turn iteration within ~1 pp on held-out utility, and avoids the E7-10 cross-arm loss that drops the iterative loop below the +10% pass threshold (+17.5% vs. +9.3%).
 - **Caption:** {caption}
 - **Alt text:** {alt}
 - **Source:** `tools/figures/ch17_first_artifact_pilot.py`. Do not redraw or relabel; change the generator.
@@ -416,7 +416,7 @@ def draw(summary: dict[str, Any], rows: list[dict[str, Any]]) -> tuple[str, floa
         text(
             mx + 18.0,
             253.2,
-            "Generative utility contrasts (no inset) & E7-10 overfitting loss",
+            "Generative utility contrasts (no inset) & E7-10 gate miss",
             size=8.6,
             weight="bold",
             fill=INK,
@@ -483,7 +483,7 @@ def draw(summary: dict[str, Any], rows: list[dict[str, Any]]) -> tuple[str, floa
         cy = cy_b[idx]
 
         body.append(line(px0_b, cy, px1_b, cy, stroke=GRAY_LIGHT, sw=0.85, dash="1.5,2.6"))
-        sub_s = "frontier vs. mid · CI spans 0" if ckind == "best4" else "frontier vs. mid · 1 dev overfit"
+        sub_s = "frontier vs. mid · CI spans 0" if ckind == "best4" else "frontier vs. mid · 1 missed gate"
         body.append(text(mx + 1.0, cy - 1.0, clabel, size=8.2, fill=INK, anchor="start"))
         body.append(text(mx + 1.0, cy + 9.2, sub_s, size=8.0, fill=GRAY_DARK, anchor="start"))
 
@@ -528,7 +528,7 @@ def draw(summary: dict[str, Any], rows: list[dict[str, Any]]) -> tuple[str, floa
             ov_y + 14.2,
             [
                 ("E7-10 (stream watermark): ", "bold"),
-                ("visible-dev overfitting drops Iter-4 below the +10% held-out gate", "normal"),
+                ("Iter-4 falls below the +10% held-out gate", "normal"),
             ],
             size=8.2,
         )

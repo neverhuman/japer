@@ -1,6 +1,6 @@
 # *The Last Commit: Agentic Engineering from the First Agent to the Autonomous Fleet*
 
-**V4 author review** · [Download the current edition](v4-review/README.md) · [Read the feedback report](docs/22-v4-disposition.md) · [Archived V3](v3-review/README.md)
+**v5.0.0 author review** · [Read or download the book](v5.0.0-review/README.md) · [Developmental audit](audit-v5/Audit.md) · [Release policy and route to v10](docs/23-editions.md) · [Archived V4](v4-review/README.md) · [Archived V3](v3-review/README.md)
 
 ## V2 archive
 

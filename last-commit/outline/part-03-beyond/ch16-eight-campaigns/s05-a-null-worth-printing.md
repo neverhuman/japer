@@ -75,7 +75,11 @@ The next section may assume this section's job, and no measured claim beyond the
 - [ ] No concept is retaught if another section owns it.
 - [ ] The handoff says what the next section may assume.
 
-## Teaching draft
+## V5 substitution
+
+Use the cache tie and renamed-key comparison in R-EZ-31. Retain the frozen budget. The original example below remains on hold.
+
+## Historical teaching draft
 
 The feature-search row is the chapter's model of a held negative result. R-OT-06, a dagger: 356 candidate formulas on a synthetic file. The test intervals for ROC-AUC cross zero. There were two validation reversals. The decision was to keep the original baseline. The file reports a negative result. The figures were not recomputed for this edition. The campaign file was read as a document when it was supplied. That is the whole result this draft will use.
 

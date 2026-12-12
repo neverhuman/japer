@@ -4,18 +4,14 @@ A *held negative result*{.def} records why the incumbent survived a search. Dist
 
 ### A Stream Without a Second Visit {#sec-16-5-1}
 
-In the companion, run `python3 trials.py` in `cache-campaign` and read the null row. <!-- illustrative --> Predict the result on paper before opening the program. Which request would be the first hit?
-
-1. **Objective and chooser.** The operator wants fewer backend reads.
-2. **Evaluator and tier.** A separate queue implementation counts misses on synthetic traffic.
-3. **Algorithm.** Refresh recently used keys in a selected priority set.
-4. **Budget.** Six sets per arm, each scored on the same 2,000 development requests. <!-- illustrative -->
-5. **Control.** Random key order with the same prefix sizes. Ordinary LRU supplies a fixed reference.
-6. **Result.** Both winners and the reference miss all 2,000 held-out requests. <!-- illustrative -->
-7. **Discards.** Five alternatives per arm lose the tie-break on set size. <!-- illustrative -->
-8. **Status.** Keep the incumbent. Every key appears once.
-9. **Rights.** The script constructs the streams locally.
+Run `trials.py` in the cache directory and predict the first hit on a stream of unique keys. Every policy misses all 2,000 requests because no key ever returns. <!-- illustrative --> Keeping the incumbent saves you the cost of maintaining a rule that cannot help this workload. Archive the tie alongside the winning campaigns to avoid the *file drawer problem*{.def}, the bias introduced when flat results disappear [@rosenthal1979]. <!-- spine -->
 
 ### Why the Baseline Was Kept {#sec-16-5-2}
 
-Keeping the incumbent baseline saves engineering time immediately because adopting a noisy winner adds maintenance debt for unsupported lift. <!-- spine --> Suppressing flat runs creates the *file drawer problem*{.def}, named by Robert Rosenthal in 1979 (after Theodore Sterling's 1959 journal-bias study), where buried nulls distort every downstream decision [@rosenthal1979]. <!-- spine --> Separate three distinct states on every ledger: a completed null, a literal zero score, and an uncleared blank slot. <!-- illustrative --> If your organization rewards only wins, recording a tie feels slow. <!-- illustrative --> Skip that card, and another engineer will spend the same compute next quarter rediscovering the exact same dead end. <!-- illustrative --> <!-- index: held negative result; file drawer problem -->
+Freeze the winning rule from the opening, then rename every key by adding 64 modulo 128. <!-- R-EZ-31 --> The permutation preserves the entire pattern of repeat visits, while the fixed priority list still names yesterday’s hot keys. Run `audit-v5/campaign.py` and look for the reversal in Figure 16-4. <!-- R-EZ-31 -->
+
+![Figure 16-4. Mean reads saved against LRU per synthetic window. Renaming the hot keys reverses the advantage.](../figures/ch16/fig-16-4-two-tracks-single-shot.svg){#fig-16-4 alt="Across 500 paired windows of 2,000 requests, a fixed priority list saves 9.484 reads on average for hot keys 0 through 7 and costs 66.584 extra reads for keys 64 through 71."}
+
+With the original names, the winner beats LRU in 490 of 500 windows. <!-- R-EZ-31 --> After renaming it loses all 500, even though LRU makes exactly the same number of reads in every matched pair. <!-- R-EZ-31 --> Rename the priority list along with the traffic and the advantage returns.
+
+Divide 9.484 by the sum of 9.484 and 66.584. <!-- R-EZ-31 --> At roughly one shifted window in eight the expected savings disappear under this mixture, even before maintenance. <!-- R-EZ-31 --> Keep LRU until a refresh rule detects the change using only past traffic and pays for false alarms on fresh windows. Write the condition for taking an optimization out before you put it in. <!-- index: cache withdrawal; distribution shift -->

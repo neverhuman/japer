@@ -1,7 +1,6 @@
 """Check packaged reader navigation, editable chapters and proof text."""
 from html.parser import HTMLParser
 import io
-from pathlib import Path
 import posixpath
 import re
 import subprocess
@@ -9,9 +8,9 @@ from urllib.parse import unquote, urlsplit
 from zipfile import ZipFile
 from xml.etree import ElementTree as ET
 
-ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'v4-review'
-BOOK = OUT / 'The-Last-Commit'
+from edition import BOOK_NAME, EDITION, EXPORTS, OUT, ROOT, VERSION
+
+BOOK = OUT / f'{BOOK_NAME}.pdf'
 
 
 class Links(HTMLParser):
@@ -55,13 +54,15 @@ def clean(text):
 def word(data):
     with ZipFile(data) as z:
         assert z.testzip() is None
-        clean(''.join(ET.fromstring(z.read('word/document.xml')).itertext()))
+        text = ''.join(ET.fromstring(z.read('word/document.xml')).itertext())
+        clean(text)
+        assert EDITION in text
 
 
 def manuscript():
     import json
     import yaml
-    source = (ROOT / 'build/v4.md').read_text()
+    source = (ROOT / 'build/release.md').read_text()
     for kind, count in [('Figure', 109), ('Table', 91)]:
         labels = re.findall(r'^(?:!\[|Table: )' + kind + r' ([PABCDE0-9]+-\d+)\.', source, re.M)
         assert len(labels) == len(set(labels)) == count
@@ -84,8 +85,18 @@ def manuscript():
 
 
 def verify():
+    if not __debug__:
+        raise RuntimeError('Review verification requires Python assertions enabled')
     targets = manuscript()
+    manifest = (OUT / 'SHA256SUMS').read_text().splitlines()
+    assert sorted(line.split('  ', 1)[1] for line in manifest) == sorted(EXPORTS)
     subprocess.run(['sha256sum', '-c', 'SHA256SUMS'], cwd=OUT, check=True)
+    with ZipFile(OUT / f'{EDITION}-Companion.zip') as z:
+        assert z.testzip() is None
+        assert z.read('VERSION').decode().strip() == VERSION
+        for path in ['audit-v5/rehearsal.py', 'audit-v5/campaign.py', 'companion/w17-lab/Makefile']:
+            assert z.read(path) == (ROOT / path).read_bytes()
+    assert EDITION in BOOK.with_suffix('.html').read_text()
     html = Links()
     html.feed(BOOK.with_suffix('.html').read_text())
     assert len(html.alts) == 109 and all(html.alts)
@@ -100,19 +111,21 @@ def verify():
                 clean(''.join(ET.fromstring(data).itertext()))
                 pages[name] = Links()
                 pages[name].feed(data.decode())
+        assert any(EDITION.encode() in z.read(name) for name in pages)
         ids = set().union(*(parser.ids for parser in pages.values()))
         assert targets <= ids, targets - ids
         assert sorted(html.alts) == sorted(alt for page in pages.values() for alt in page.alts)
         navigation(pages, z.namelist())
     word(BOOK.with_suffix('.docx'))
-    with ZipFile(OUT / 'Chapters.zip') as z:
+    with ZipFile(OUT / f'{EDITION}-Chapters.zip') as z:
         assert sorted(name[:4] for name in z.namelist()) == [f'ch{i:02}' for i in range(1, 22)]
         for name in z.namelist():
             word(io.BytesIO(z.read(name)))
     for pdf in OUT.glob('*.pdf'):
         text = subprocess.check_output(['pdftotext', pdf, '-'], text=True)
         clean(text)
-        if pdf.name != 'Cover.pdf':
+        assert EDITION in text, pdf.name
+        if not pdf.name.endswith('-Cover.pdf'):
             assert '30–100B' in '\f'.join(text.split('\f')[:18]), pdf.name
             assert '30--100B' not in text, pdf.name
             assert any('rel-w17-warning-v1' in page and 'observation_status' in page

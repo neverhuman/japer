@@ -1,6 +1,20 @@
 # Preface {.unnumbered}
 
-**Author review edition · V4.** The export service is a constructed lab. Treat the private campaigns, voice release accounts and first-artifact pilot as reported observations pending source review and independent replication. Legal passages await counsel. The companion distinguishes local checks from production evidence.
+**Author review edition · {{EDITION}}.** The export service is a constructed lab. Treat the private campaigns, voice release accounts and first-artifact pilot as reported observations pending source review and independent replication. Legal passages await counsel. The companion distinguishes local checks from production evidence.
+
+**Run the export yourself.** Unpack the Companion ZIP supplied with this edition. From its root, run the following commands with Python 3.11 or later and a system time zone database. The first exercise takes the service through two mornings, a duplicate request and a revoked permission. Then the search exercise tests what happens when yesterday’s most popular keys become cold.
+
+```sh
+python3 audit-v5/rehearsal.py
+python3 audit-v5/campaign.py
+cd companion/w17-lab
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install pytest pyyaml
+make lint-plan witness drill
+```
+
+Open the witness. Which revision passed? Now inspect the drill. What would another team need to rebuild the service? The archive includes the original study records in `experiments/RESULTS_SUMMARY.md`. Some studies supply score records without every submitted program. Appendix C describes their limits. Appendix E is your operating exercise.
 
 ## How This Book Came to Be {#pref-p1}
 
@@ -75,31 +89,15 @@ Each chapter separates core teaching prose from labeled boxes, so reading straig
 
 These decisions run on different clocks. A turn ends when the worker receives its tool result. A task ends when an independent check judges the candidate. A merge must answer for the combined revision. Release judgment extends through observation. Only then can the learning loop use the outcome to change a rule, or the innovation loop try a better way to meet the same deadline. Follow the evidence around those loops whenever the stages on the page look too orderly.
 
-**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/66c3f37). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
-
-```sh
-mkdir book-companion && cd book-companion
-curl -fsSL -o book.tgz \
-  https://api.github.com/repositories/1252795807/tarball/66c3f37
-tar -xzf book.tgz --strip-components=1
-cd last-commit/companion/w17-lab
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install pytest pyyaml
-make lint-plan witness drill
-```
-
-Start with the witness. Which revision passed? Which check judged it? Now open the drill and see what another team would need to rebuild it. To inspect the underlying studies, open `last-commit/experiments/RESULTS_SUMMARY.md` in that archive. Appendix B contains the blank templates. Appendix E follows the worked order.
-
 ## Eating Our Own Cooking: How This Manuscript Was Verified {#pref-p8}
 
-A manual on agentic control loops should pass the discipline it teaches. We verified this manuscript with role separation: separate passes planned budgets, pinned sources, drafted against frozen contracts, audited continuity, and ran blind verification in clean contexts. No drafter verified its own unit. Scripted checks enforced structure, budgets, citations, sanitization, and vector figures, while I kept sole accountability for Chapters 1 and 21, every Thesis and My Advice box, and final print release (Table P-2).
+The tests in Table P-2 check different properties of the manuscript. A reference can resolve to the right page and still support a narrower claim than the sentence makes. Source review, independent replication and author approval remain separate decisions.
 
 Table: Table P-2. Verification summary for *The Last Commit*.
 
 | Control | How it operated on this manuscript |
 | ---------------------- | ------------------------------------------------------------ |
-| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, five appendices, and 109 numbered figures |
+| Role separation | Separate planning, drafting and continuity checks across 21 chapters, five appendices, and 109 numbered figures |
 | Automated gates | Scripted checks for structure, budgets, bare percentages, citations, sanitization, and B&W-safe vector typography |
 | Human accountability | Author owns Chapters 1 and 21, every Thesis and My Advice box, primary-source sign-off, and print release |
 

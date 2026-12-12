@@ -1,5 +1,7 @@
-Walk into a Monday morning engineering review after a team rolls out coding agents across its main service. The velocity slide celebrates three times as many merged pull requests as the previous month. <!-- illustrative --> Two slides later, operations reports that customer incidents and senior-engineer review queues have both doubled over the same weeks. <!-- illustrative --> Raw code output surged while real delivery fell behind, because nobody counted the whole job.
+All twenty-seven orders passed and merged. <!-- illustrative --> Would you take the last reviewer off the shift? <!-- illustrative -->
 
-Every claim about how much faster agents made your team is a fraction, whether or not anyone wrote it as one. Ask three questions before trusting any speedup slide: what the numerator counts, whose hours sit in the denominator, and what baseline it compares against. A number that cannot answer those three questions cannot be audited, and a number nobody can audit cannot guide engineering investment.
+Open Table A-3 in Appendix A before you answer. Thirty-eight orders arrived. <!-- illustrative --> Eight were outside the authorized class. Three more were declined. Of the twenty-seven that merged, one needed rework, one was reverted and one still had time left on the observation clock. <!-- illustrative -->
 
-Ask for the rejected orders before you sign the capacity purchase. Count the hours spent getting them moving again. <!-- illustrative -->
+That leaves twenty-four validated deliveries from thirty eligible orders. <!-- illustrative --> The team spent 14.5 human hours, including upkeep and the cost of failures. <!-- illustrative --> Each validated delivery took 36.25 minutes of attention. <!-- illustrative --> Can you tell how many went through without anyone editing code? The ledger lacks the event you need. <!-- illustrative -->
+
+Keep separate columns for human code changes, line review, clarification, release approval and rescue. A team can automate every line of programming while an operator still saves the customer’s night. Ask for both records before you sign the next capacity purchase. <!-- illustrative -->

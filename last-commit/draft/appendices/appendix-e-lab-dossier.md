@@ -27,6 +27,8 @@ Table: Table E-1. Fixed facts and standing boundaries for constructed Lab order 
 | Order | The order is **W-17**. |
 | Setting | A company runs a nightly export service. Each customer has a contractual delivery deadline. |
 | Opening (local) | On the service date, July 15, 2026, the export job turns green at 05:58. The file reaches the customer at 06:07. The contract said 06:00, America/New_York. Both clocks are honest. |
+| Useful lead | A confirmed warning must precede cutoff by at least 30 minutes. For a 06:00 cutoff, 05:30 qualifies and 05:30:01 fails. A late warning still goes out. |
+| Second shift | On July 15, 2027, a 05:20 warning precedes an authorized intervention. The supplied 05:52 receipt establishes arrival. The untreated delivery time is unknown. |
 | Opening (UTC) | Warning decision at queue entry 09:40, job green 09:58, deadline 10:00, customer arrival 10:07. |
 | Meaning of "once" | "Once" means once per tuple of `export_attempt_id`, `deadline_revision`, and `subscribed_recipient`. A revision is a real change to the export's deadline. A new forecast, a model release, a configuration change, a replayed spoken request, or a queue poll does not reset the tuple. |
 | Clocks and zones | Event times are stored in UTC. The contractual deadline is stated in the customer's zone. |
@@ -90,4 +92,21 @@ Chapters 11, 18, 20, and 21 carry the book's three recurring Lab set pieces, eac
 2. **The interruption (Chapter 18).** The operator interrupts a read-back. The record shows what was heard, what was said, and what was left unspoken, and confirms that nothing touched the queue.
 3. **The second team (Chapters 20 and 21).** A team that did not build the service regenerates it after a requirement changes and a grant is withdrawn, then makes the initial commit of the next system.
 
-**Executable companion reference lab (`companion/w17-lab/`).** Alongside this printed dossier, the companion repository ships a runnable Python reference implementation of the Six O'Clock Export Service (`companion/w17-lab/`, verified by 65 passing automated tests including a strict fault-attribution gate and negative control). It implements `contract-w17.yaml`, `workplan-w17.yaml` with the `PL001–PL013` static plan linter, the deterministic export service with `zone_resolver` isolated behind `grant-tz-helper-v1`, the execution harness and secret-redacting trace log, the 4-field HMAC receipt and closed 5-value merge witness with a 5-mutant seeded-fault gate, the release digest and 14-night observation and rollback simulator, and the hash-chained accountability ledger, 5-layer rights ledger, and lineage taint propagator. Readers can run `make test`, `make lint-plan`, `make witness`, and `make drill` locally. The executable lab remains a constructed teaching artifact and never supplies production fleet evidence.
+**Executable companion reference lab (`companion/w17-lab/`).** Alongside this printed dossier, the companion repository ships a runnable Python reference implementation of the Six O'Clock Export Service (`companion/w17-lab/`, with a regression suite including a strict fault-attribution gate and negative control). It implements `contract-w17.yaml`, `workplan-w17.yaml` with the `PL001–PL013` static plan linter, the deterministic export service with `zone_resolver` isolated behind `grant-tz-helper-v1`, the execution harness and secret-redacting trace log, the 4-field HMAC receipt and closed 5-value merge witness with a 5-mutant seeded-fault gate, the release digest and 14-night observation and rollback simulator, and the hash-chained accountability ledger, 5-layer rights ledger, and lineage taint propagator. Readers can run `make test`, `make lint-plan`, `make witness`, and `make drill` locally. The executable lab remains a constructed teaching artifact and never supplies production fleet evidence.
+
+
+## E.6 Commissioning the assistant {#app-e-6}
+
+Start with a typed request, one worker and an empty ledger. Add voice after the interrupted request behaves correctly. Give the next shift only the contract, event log and approved procedures. Ask them to reconstruct every effect.
+
+**The record.** Keep a parent order, owner, contract revision, budget and clock. Each proposal names its base revision, input digest and intended effect. Each decision records the actor, grant, observation time and reason. Each external effect carries a stable request key. Link the receipt to the deployed artifact and configuration. Preserve unknowns.
+
+**The rehearsal.** Run `python3 audit-v5/rehearsal.py` from the archive root. The service processes both July mornings. The simulated sink confirms immediately. The exercise checks the lead separately and reads the customer receipt afterward. It also pairs a timely warning with a late arrival, and a late warning with an early arrival. Either requirement can fail on its own.
+
+**The interruptions.** A stale confirmation must fail after correction. A read request made under a revoked grant must fail again. A new authorized read can proceed once. The console demonstrates these decisions in memory. For a durable controller, test a restart after dispatch but before acknowledgment. Reconcile with the receiver before retrying. If the outcome cannot be established, hold for review.
+
+**The change.** In the lab directory run `python factory.py`. Restore the missing dependency and compare the ownership map. Exhaust the review budget. Move the base while a verdict is waiting. Each time, identify which proposal can still advance and what evidence it needs.
+
+**The invention.** From the archive root, run `python3 audit-v5/campaign.py`. Decide when to withdraw the winning policy before reading the renamed-key results. A learner may propose a new policy. It cannot change its own acceptance test or approve its own promotion.
+
+**The handoff.** In a separate exercise, cancel a running worker and check that its late result cannot ship. Change a deadline and check the new warning key. Remove an observation and make sure the missing night stays unknown. Rehearse rollback with a second operator. An unauthorized effect, a lost order or a silent duplicate blocks wider delegation. These are commissioning requirements for the integrated system. Passing the local examples leaves live qualification open.

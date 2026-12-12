@@ -451,7 +451,10 @@ local function join_sections(blocks)
   local out, i = pandoc.List(), 1
   while i <= #blocks do
     local h, body = blocks[i], blocks[i + 1]
-    if h.t == "Header" and h.level == 3 and h.identifier:match("^sec%-%d")
+    local closing = h.t == "Header" and h.level == 2 and
+      (h.identifier:match("^sec%-%d+%-human$") or h.identifier:match("^sec%-%d+%-open$")
+       or h.identifier:match("^sec%-%d+%-halflife$") or h.identifier:match("^sec%-%d+%-conclusion$"))
+    if h.t == "Header" and (closing or h.level == 3) and h.identifier:match("^sec%-%d")
       and body and body.t == "Para" and #pandoc.utils.stringify(h.content) <= 85 then
       local label = pandoc.Inlines(h.content)
       if not pandoc.utils.stringify(label):match("[.?!]$") then label:insert(pandoc.Str(".")) end

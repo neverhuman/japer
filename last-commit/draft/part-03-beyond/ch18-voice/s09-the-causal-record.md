@@ -17,3 +17,11 @@ Following Chapter 12's identity rule, two timelines intersect whenever speech tr
 Call-center logs keep only `heard` and `said`, leaving agent decisions opaque. Walking backward from `did` through split `said`, `thought`, `known`, `heard`, and the deployed release digest separates a silent config drift from a misheard identifier [@haber1991].
 
 > **Asset Note.** Spoken words vanish unless captured beside what the system recalled, left unspoken, and dispatched. Joining the six-lane causal log to the deployed release digest turns live dialogue into auditable intent provenance that the organization retains after the call ends. <!-- spine --> <!-- index: Provenance; Asset Note -->
+
+### What Survives the Conversation? {#sec-18-9-4}
+
+Remember the operator’s preferred report format. Save the queue snapshot with a timestamp. Preserve the record of the interrupted turn. Keep permission in a separate service that can revoke it while the assistant is speaking. A perfectly recalled approval can be dangerously out of date.
+
+Run the correction test in `audit-v5/rehearsal.py`. <!-- R-JK-31 --> It cancels a pending status read, refuses a queue change and checks the grant again on a fresh request. Once a confirmation has been consumed, a replay cannot use it a second time. The exercise serializes typed turns in memory. <!-- R-JK-31 illustrative -->
+
+Now crash the real controller between dispatch and acknowledgment. If the receiver already acted, stopping playback cannot undo the effect. Look up the original request key before retrying. If the receiver cannot establish what happened, show the uncertainty and hold the action for review. Appendix E gives the next shift a test for that boundary. <!-- illustrative -->

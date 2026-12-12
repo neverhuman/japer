@@ -18,10 +18,8 @@ You cannot stitch emission speed from one pilot onto utility from another (GAP-1
 2. **Evaluator and tier.** Sealed Python verifier behind a SHA-256 pre-commit hash wall, Tier 1 screen. <!-- E-7 -->
 3. **Algorithm.** Frontier first-artifact commitment versus mid best-of-4, mid 4-turn iterative repair, and catalog retrieval. <!-- E-7 -->
 4. **Budget.** Exactly 48 locked evaluations across 12 unseen Python algorithmic families (seed 20261211). <!-- E-7 -->
-5. **Equal-budget control.** Catalog lookup (12 of 12 delivered, 0 of 12 novel), best-of-4 (12 of 12 joint, +66.4 pp margin), and iterative-4 (11 of 12 joint, +65.4 pp margin). <!-- E-7 -->
+5. **Comparison arms.** Catalog lookup (12 of 12 delivered, 0 of 12 novel), best-of-4 (12 of 12 joint, +66.4 pp margin), and iterative-4 (11 of 12 joint, +65.4 pp margin). <!-- E-7 -->
 6. **Result.** Frontier first-artifact passed 12 of 12 jointly (mean margin +65.4 pp, median AST distance 0.955), noting the frontier-versus-mid tier mix directly. <!-- E-7 -->
-7. **Discards.** Iterative-4 overfit visible dev checks on task `E7-10` (stream watermark), dropping held-out margin from +17.5 pp to +9.3 pp and failing the gate. <!-- E-7 -->
-8. **Status.** Publicly replayable 4-arm automated pilot, with the fifth human-expert arm and outside replication open (Chapter 17). <!-- E-7 B-10 -->
+7. **Discards.** On the stream watermark task, the first submission cleared the utility gate and the iterative arm missed it. Model tier also differed. <!-- R-EZ-32 -->
+8. **Status.** The ledger lets you recompute counts for the four arms. Re-executing all submissions requires the original programs or a verified reconstruction. The human comparison and outside replication remain open. <!-- R-EZ-32 B-10 -->
 9. **Rights.** MIT-licensed fixtures in the open companion repository. <!-- E-7 --> <!-- index: outcome-selected atlas; first-artifact test; E-7; GAP-19 -->
-
-![Figure 16-4. Selecting on the outcome changes the apparent win rate in this constructed example.](../figures/ch16/fig-16-4-two-tracks-single-shot.svg){#fig-16-4 alt="Constructed example. Among 1,649 tasks, 353 wins and 247 close losses appear in the gallery. The remaining 1,049 losses disappear from view."}

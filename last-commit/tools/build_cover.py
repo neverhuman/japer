@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from edition import EDITION
 import base64
 import io
 import math
@@ -542,7 +543,7 @@ def render_back_panel(ox: float, oy: float, trim_w: float, trim_h: float, bleed:
 
     # Author note on left of barcode
     bio_y = bar_y + 12.0
-    el.append(svg_text(lx, bio_y, "ABOUT THE AUTHOR", size=8.6, fill=cfg["eyebrow_fg"], family=FONT_SANS, weight="bold", letter_spacing=0.5))
+    el.append(svg_text(lx, bio_y, f"ABOUT THE AUTHOR    /    {EDITION}", size=8.6, fill=cfg["eyebrow_fg"], family=FONT_SANS, weight="bold", letter_spacing=0.5))
     bio_lines = [
         "Jepson Taylor is an engineer and systems builder",
         "focused on autonomous coding fleets and Dynamic IP.",

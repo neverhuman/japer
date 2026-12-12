@@ -1,4 +1,8 @@
-# Four exercises for the V4 review
+# The Last Commit · reader exercises
+
+Check VERSION at the archive root. Start there with the preface commands. The rehearsal compares two mornings at the export station. The cache campaign replaces audit-v5/traffic.csv with fresh deterministic results. Compare the output with audit-v5/results.txt. For a lost acknowledgement after an interruption, follow [the recovery exercise](recovery/README.md). It uses two local SQLite databases and a simulated mailbox.
+
+## Four factory exercises
 
 From this directory, use Python 3.11+, PyYAML, pytest and the IANA time-zone database. No live agent, credentials or network required.
 
@@ -11,7 +15,7 @@ Run `(cd w17-lab && python3 -m pytest -q)` and `python3 -m pytest -q cache-campa
 
 ## Rechecking the static audit
 
-The separate, optional audit needs Jankurai 1.7.6. From last-commit run the commands below. The scratch directory must be new. Copy only source files into the fixture so an earlier run cannot change the comparison.
+The separate, optional audit needs Jankurai 1.7.6. From a Git checkout of the book, in last-commit, run the commands below. The scratch directory must be new. Copy only source files into the fixture so an earlier run cannot change the comparison.
 
 ```sh
 mkdir -p build

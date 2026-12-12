@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from manuscript_lib import ROOT, assemble_text, atom_paths, load_chapter, split_front_matter  # noqa: E402
 
+from edition import EDITION
 from reader_matter import part_opener, reader_matter  # noqa: E402
 
 PART_STARTS = {1: 1, 6: 2, 15: 3, 19: 4}
@@ -72,7 +73,7 @@ def joined_markdown(name: str, chapters: list[int], include_matter: bool = False
     parts.extend(after)
     BUILD.mkdir(exist_ok=True)
     out = BUILD / f"{name}.md"
-    out.write_text("\n\n".join(parts) + "\n")
+    out.write_text("\n\n".join(parts).replace("{{EDITION}}", EDITION) + "\n")
     return out
 
 

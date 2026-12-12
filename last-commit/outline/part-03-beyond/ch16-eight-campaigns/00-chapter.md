@@ -47,7 +47,7 @@ The evidence chapter of Part III. Real campaigns, including the ones that did no
 - Never compute a combined success rate across campaigns.
 - Screen is not physical. The evolved hand-tool design and the fluid-screen result are computational; neither has been built or tested. Say so in field 8 and in the prose (R-OT-04, R-OT-05).
 - Print the two-lane result whole: one lane beat equal-budget random search on eight of eight seeds; the repaired original lane did not beat random (R-OT-05).
-- The feature-search campaign is a null: 356 candidate formulas, intervals that cross zero, the baseline kept (R-OT-06). It is the chapter's model of a held negative result.
+- The original feature-search case remains on hold. Teach a unique-key tie and a paired synthetic workload instead (R-EZ-31).
 - The data compiler's status is HOLD under its own pre-registered bar (R-DP-09). The recognizer's live mode was released by owner override after missing registered gates (R-VX-11). Print both facts plainly.
 - Every entry here is carried from supplied files and marked †. The author confirms each campaign's current status (A-20) and clears private material (A-08, A-21) before a card is printed. An uncleared card is printed blank with its status.
 - Project names appear only with the author's permission (A-18).
