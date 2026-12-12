@@ -37,6 +37,6 @@ def reader_matter(root: Path) -> tuple[list[str], list[str]]:
     back = draft / "back-matter"
     after.append(unnumbered_part((back / "01-glossary.md").read_text()))
     shell = (back / "02-back-matter-shell.md").read_text()
-    colophon = shell[shell.index("# Colophon"):]
-    after.append(unnumbered_part(colophon) + "\n\n" + r"\printindex")
+    tail = shell[shell.index("# About the Author"):] if "# About the Author" in shell else shell[shell.index("# Colophon"):]
+    after.append(unnumbered_part(tail) + "\n\n" + r"\printindex")
     return [unnumbered_part(preface)], after
