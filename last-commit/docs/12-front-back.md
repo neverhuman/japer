@@ -45,7 +45,13 @@ Appendix E, The Lab Dossier, about 2 pages. Generated from the chapter records. 
 
 ## Back matter
 
-The glossary is about 3 pages, from the spine's definitions plus terms tagged in chapters. Each entry names its home chapter. Notes are about 3 pages, by chapter, primary sources first, with revision and date read for repository facts. The index is about 4 pages. A professional indexer reviews it. The stages, the undercurrents, gap IDs, thesis IDs, box titles, and spine terms are index terms. The about-the-author note and the colophon are `[AUTHOR]` and must agree with P.8.
+The glossary is concise (about 2–3 pages, unified A–Z), from the spine's definitions plus terms tagged in chapters. Each entry names its home chapter. Notes are by chapter, primary sources first. The print index includes explicit locators for blank Appendix A/B/D forms (autonomy scorecard, whole-job counting sheet, contract, authority grant, workplan, merge witness, campaign card, regeneration dossier, and Gap Ledger) and resets running headers to `Index`. *About the Author* renders ahead of the Colophon and aligns with the Preface's Micron fab background.
+
+## v2 Preface & Companion Boundary
+
+- **Preface *Eating Our Own Cooking*:** Keep the manuscript-verification note concise (half the v1 table length) so it demonstrates discipline without reading like an AI disclaimer.
+- **Preface *How to Read Claims in This Book*:** Serve as the single bold home for claim classes, Lab construction rules, and open-gate terminology so body chapters breathe with calm authority.
+- **Companion repo (`companion/w17-lab/` and `experiments/`):** House pinned commit SHAs, `B-01`–`B-13` internal status trackers, full DOPE tables, and live experiment scripts outside the book's prose flow.
 
 ## Companion, outside the print book
 

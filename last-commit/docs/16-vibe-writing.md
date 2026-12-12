@@ -50,5 +50,7 @@ The checker cannot see these. The chapter review can.
 - A paragraph that repeats an adjacent table or figure is cut.
 - Replacing "agent" with "junior contractor" or "microservice" has to break the paragraph. If it does not, the paragraph is not about this system.
 - A citation from an earlier practice says what changes when an agent does the work.
+- **Anti-compliance-bot test (v2):** If a paragraph spends more words explaining why an example is illustrative, why a number is not production evidence, or why a passage is not legal advice than teaching the engineering mechanism, cut the hedge and rely on the Preface rule.
+- **Anti-commit-log opening test (v2):** Never open a chapter on a raw repository revision SHA, internal README line, or pre-1.0 version string; lead with the operational failure, decision tension, or empirical surprise.
 
-When the source runs out, narrow the statement, attribute the interpretation, or keep the existing gap token.
+When the source runs out, narrow the statement, attribute the interpretation, or state the open experiment in plain English.

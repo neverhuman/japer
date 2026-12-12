@@ -1,6 +1,6 @@
 ---
 chapter: 17
-title: "The Single Shot: From Problem to Solution in One Pass"
+title: "The First Artifact: From Problem to Committed Solution"
 part: "part-03-beyond"
 words_ceiling: 4800
 pages: 14

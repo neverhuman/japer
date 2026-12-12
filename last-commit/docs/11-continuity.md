@@ -70,4 +70,10 @@ Two tracks run in every chapter. The teaching track is general. The evidence tra
 
 ## Words that stay stable
 
-Use the terms in `docs/03-style.md`. Stage names are Intent, Planning, Execution, Verification, Integration, and Learning. Do not rename Planning. Do not print a tenfold gain per ladder rung as a measurement. The exponents are a labeled model in Chapters 3 and 21.
+Use the terms in `docs/03-style.md` and `docs/18-v2-editorial-standard.md`. Stage names are Intent, Planning, Execution, Verification, Integration, and Learning. Do not rename Planning. Do not print a tenfold gain per ladder rung as a measurement; separate capability maps from empirical workload charts in Chapter 3.
+
+## v2 Three-Thread Continuity and Single-Home Rules
+
+- **Three distinct case threads:** (1) `W-17` teaching lab with a complete forecast contract and causal operational closure at Station 21; (2) observed delivery investigations (`GAP-09`, `E-1`, `E-2`, `E-3`, `E-10`) proving transfer on ordinary repos and CI; (3) flagship inspectable discovery campaigns (`E-7`, 356-formula null, cleared fluid screen) keeping non-software detours brief.
+- **Single-home `opencode-ssh` rule:** Tell the unborn-HEAD / exit-0-on-stub story once in full in Chapter 9; use at most a single callback sentence in other chapters, and never reuse it as a Chapter 14 Failure File.
+- **Single-home definitions and disclaimers:** Define `validated outcome`, `canon`, `harness`, and `forge` once in their home chapters plus the Glossary. State epistemological rules once in the Preface (*How to Read Claims in This Book*) and legal scope once in Chapter 20 (§20.6).

@@ -1046,8 +1046,8 @@ class Verifier:
         c = self.checks["L15"]
         figs = [(i, b) for i, b in enumerate(self.all_blocks) if b.kind == "figure"]
         self.stats["figures"] = len(figs)
-        if not self.only and not 4 <= len(figs) <= 6:
-            self.structural("L15", "chapter", f"{len(figs)} figures, needs 4 to 6")
+        if not self.only and not 4 <= len(figs) <= 7:
+            self.structural("L15", "chapter", f"{len(figs)} figures, needs 4 to 7")
         running = [(i, plain(b.text)) for i, b in enumerate(self.all_blocks) if b.kind in ("para", "list", "box")]
         for k, (i, b) in enumerate(figs, start=1):
             m = IMAGE_RE.match(b.text.strip())

@@ -15,9 +15,10 @@ Extracted from the 10 December 2026 book bible (`tips/01-book-bible.md`, section
 | **The thesis** | Leverage is bounded by the cost of validation. Every tenfold gain comes from moving the human one level up the validation stack. The tenfold step is a model until it is measured. See `docs/02-spine.md`. |
 | **The diagnosis** | Models, codebases and platforms were all shaped for human hands. There is one diagnosis and three remedies: reshape the code, rebuild the platform, retrain the model. |
 | **The one stance** | Verification first. Autonomy is granted only as far as independent checks can carry it. |
-| **The promise** | After this book you can place any agent failure on the lifecycle, count a whole job, name your rung on the ladder, and name the one bottleneck between you and the next tenfold gain. |
-| **Shape** | Four parts, 21 chapters. Part II follows the lifecycle in order. |
-| **Length** | 124,900 words in the chapters; 368 body pages; about 400 pages bound. |
+| **The promise** | Learn to build an engineering system that can produce, check, deliver, and improve software—and know when that system deserves more autonomy. After this book you can place any agent failure on the lifecycle, count a whole job, name your rung on the ladder, and name the one bottleneck between you and the next gain. |
+| **Positioning (v2)** | For senior engineers, staff engineers, and engineering leaders who already use coding agents daily, *The Last Commit* is the definitive engineering manual for moving from personal AI coding habits to verifiable, autonomous software delivery—treating agentic coding as an industrial process control system rather than prompt craft. |
+| **Shape** | Four parts, 21 chapters (Chapter 17 titled *The First Artifact: From Problem to Committed Solution*). Part II follows the lifecycle in order. |
+| **Length** | Target ~105,000–115,000 crisp chapter words (~410–440 bound 7×10 pages; ceiling 124,900 words). |
 | **Model** | *Fundamentals of Data Engineering* (Reis and Housley, 2022) for teaching technique, format and flow. The ideas, the evidence and the voice are this book's own. |
 | **What only this book has** | A count method for "100%", a ranked Gap Ledger, a reference stack shown with its failures, ten bold theses each printed with its evidence and its test, eight real invention campaigns with their nulls, and Dynamic IP. |
 

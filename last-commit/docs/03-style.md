@@ -8,9 +8,15 @@ Where this file and a chapter file disagree about the wording of a specific clai
 
 ## Voice
 
-A senior engineer explaining the work to a peer across a table. Plain words, complete sentences, no performance. The author has built these systems and says what worked, what did not, and what is still unknown. The reader is addressed as "you" and is assumed to be competent and busy. Opinions are stated as opinions and dated. Numbers arrive with their limits attached. The tone is conversational, unhurried, and specific.
+A battle-tested process-control engineer explaining systems to a peer across a whiteboard—bold, crisp, operational, and allergic to hype (see `docs/18-v2-editorial-standard.md`). Plain words, complete sentences, no performance, and no defensive compliance-bot hedging. The author has governed semiconductor fabs and shipped production data platforms; he states what worked, what broke, and what experiment settles an open claim without hiding behind repetitive boilerplate. The reader is addressed as "you" and is assumed to be competent and busy. Opinions are stated as opinions and dated. Numbers arrive with their limits attached cleanly.
 
 Profound, in this book, means a mechanism, a count, and a named judge. It does not mean a superlative.
+
+## v2 Bestseller Anti-Patterns (Banned Alongside Hype/Filler)
+
+- **Commit-log chapter openings:** Never open a chapter with a 12-char Git SHA or internal README citation; open with an operational clash, real war story, or sharp decision question.
+- **Compliance-bot repetition:** State epistemological rules once in the Preface (*How to Read Claims in This Book*) and once in Chapter 20 (§20.6). Do not pepper every page with *"illustrative, not fleet data"*, *"constructed; not evidence"*, or raw `[EXPERIMENT NOT RUN]` brackets.
+- **Pre-1.0 bug-tracker Engine Room boxes:** Lead with the universal architectural pattern demonstrated, followed by a concise 2-sentence *Open Edge* note; move Git SHAs and internal blocker matrices to the companion repo.
 
 ## Measurable targets
 

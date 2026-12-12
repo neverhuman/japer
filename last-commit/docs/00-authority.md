@@ -19,6 +19,7 @@ The working files are:
 | One section's assignment | the section file linked from that chapter |
 | The door | `AGENTS.md` |
 | Conduct, and the sentences that have gone wider than their source | `docs/15-agent-conduct.md`, `docs/16-vibe-writing.md` |
+| **v2 Fab-Control Bestseller Standard (adopted Dec 12, 2026)** | **`docs/18-v2-editorial-standard.md`** |
 
 `tips/` is an archive. Cite it. Do not edit it. Do not treat a file there as a current instruction unless this file says that file is the spine.
 
@@ -29,9 +30,10 @@ Highest first:
 1. This file, on what the book is and which package is the spine.
 2. `docs/10-decisions.md`, on an open decision. It keeps the IDs in `tips/30-open-decisions-and-experiments.md` and records every dropped row from `tips/14-OPEN-DECISIONS.md`.
 3. `docs/05-evidence-ledger.md`, on a fact. It is a copy of `tips/07-evidence-ledger.md`. Rules for using it are in `docs/05-evidence-rules.md`. The copy wins if the two differ.
-4. The chapter file, on how that chapter may word a sensitive claim.
-5. The section file, on what that section teaches and how long it is.
-6. `docs/03-style.md`, then `docs/04-format.md`. They were extracted from `tips/02-style-guide.md` and `tips/03-format-spec.md`.
+4. **`docs/18-v2-editorial-standard.md`**, on v2 voice, Preface-once epistemology, opening hooks, anti-bloat trimming, 6-question verification, accurate action taxonomy, statistical equivalence, and de-cluttered figure design (superseding defensive v1 hedging conventions where they hurt reader flow).
+5. The chapter file, on how that chapter may word a sensitive claim.
+6. The section file, on what that section teaches and how long it is.
+7. `docs/03-style.md`, then `docs/04-format.md`. They were extracted from `tips/02-style-guide.md` and `tips/03-format-spec.md`.
 
 A gap's home chapters are the ones in the spine's gap table. A chapter closer names every gap whose home list includes that chapter. The chapter file may word the line. It may not omit a home the table lists.
 

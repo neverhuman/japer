@@ -37,7 +37,7 @@ Draft tier: S is the strongest model, C is the cheapest capable model. Blocking 
 | 14 | Specialization: Training the 30–100B Coder on Canonical Code | 6,100 | 18 | S | A-05 | Model card; promotion record | [ch14](part-02-lifecycle/ch14-specialization/00-chapter.md) |
 | 15 | Invention: Search, Auto Research, and the Eureka Machine | 6,100 | 18 | S | A-09 | Search record | [ch15](part-03-beyond/ch15-invention/00-chapter.md) |
 | 16 | Field Notes: Eight Invention Campaigns and What They Taught | 5,400 | 16 | S | A-08, A-09, A-20, A-21 | Campaign card W-17 | [ch16](part-03-beyond/ch16-eight-campaigns/00-chapter.md) |
-| 17 | The Single Shot: From Problem to Solution in One Pass | 4,800 | 14 | S | A-07 | First-artifact test record | [ch17](part-03-beyond/ch17-the-single-shot/00-chapter.md) |
+| 17 | The First Artifact: From Problem to Committed Solution | 4,800 | 14 | S | A-07 | First-artifact test record | [ch17](part-03-beyond/ch17-the-single-shot/00-chapter.md) |
 | 18 | Voice: Speech, Attention, and Real-Time Agents | 6,100 | 18 | S | A-02, A-03, A-16 | One turn of the record; waterfall | [ch18](part-03-beyond/ch18-voice/00-chapter.md) |
 | 19 | Security, Accountability, and Responsibility | 4,800 | 14 | C | counsel | Threat model; ledger entry | [ch19](part-04-ownership/ch19-security/00-chapter.md) |
 | 20 | Dynamic IP: Owning the Generator | 6,100 | 18 | S | A-06, counsel | Asset inventory; drill report | [ch20](part-04-ownership/ch20-dynamic-ip/00-chapter.md) |

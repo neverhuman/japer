@@ -75,11 +75,11 @@
   \addcontentsline{toc}{part}{#1: #2}%
   \markboth{#1: #2}{#1: #2}%
   \vspace*{1.05in}%
-  {\spacedsans\small\color{accent}\MakeUppercase{#1}\par}%
+  \noindent{\spacedsans\small\color{accent}\MakeUppercase{#1}\par}%
   \nobreak\vskip 0.18in%
-  {\sffamily\bfseries\fontsize{25}{30}\selectfont\raggedright #2\par}%
+  \noindent{\sffamily\bfseries\fontsize{25}{30}\selectfont\raggedright #2\par}%
   \nobreak\vskip 0.20in%
-  {\color{accent}\rule{1.05in}{1.3pt}\par}%
+  \noindent{\color{accent}\rule{1.05in}{1.3pt}\par}%
   \nobreak\vskip 0.40in%
 }
 

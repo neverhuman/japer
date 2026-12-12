@@ -77,4 +77,12 @@ Use the resolution column in ledger section 7. Do not reopen these by picking th
 
 ## What this pass must not produce
 
-A result for E-1 through E-10. A scene. A legal conclusion. A training curve. A campaign clearance. A pinned forge snapshot newer than the ledger's table. An older unadopted cohort count from the archive: 397 valid groups, 46 unjudged groups, a jsonl path in place of the cited CSV, or a 449-row proposal.
+A fabricated result, an invented personal scene, an unreviewed legal conclusion, or an older unadopted cohort count from the archive (397 valid groups, 46 unjudged groups, a jsonl path in place of the cited CSV, or a 449-row proposal).
+
+## v2 Statistical and Technical Honesty Rules (Adopted Dec 12, 2026)
+
+- **Equivalence vs. non-significance (Lakens 2017):** A 95% confidence interval spanning zero does not prove equivalence ("parity"). State an explicit pre-registered equivalence or noninferiority margin, or report *"no detected difference within the observed interval."*
+- **Day-0 task passes vs. validated outcomes:** Never label Day-0 benchmark passes (such as E-1's 30-task pilot) as *validated outcomes*; reserve *validated outcomes* strictly for changes that shipped and survived a declared post-release observation window.
+- **Reconciled cohort arithmetic:** Every worked cohort ledger must sum cleanly to its frozen roster (`declined + validated + reverted/reworked + pending + unjudged = roster`).
+- **Strict vs. post-hoc diagnostics:** Separate pre-registered primary outcomes from post-hoc forensic recoveries (such as E-2's `.py` key normalization) in both prose and figures.
+- **First-artifact vs. single forward pass:** Never equate one autoregressive API response with a single neural forward pass; define the protocol as first-artifact commitment prior to task-specific external feedback, and separate utility from structural novelty.

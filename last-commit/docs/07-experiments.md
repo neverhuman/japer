@@ -42,3 +42,6 @@ These limits are in the fieldbook protocols. They bind any future run. They are 
 - Separate live and final speech passes. Joules per source-audio second are not watts and are not whole-device power (EX09).
 - A polished voice demonstration does not establish a qualified action loop (EX10).
 - A failed regeneration drill is a result, with a closure list. A calendar milestone is not a capability gate (EX11). The fieldbook's Chapter 24 is not a chapter of this book.
+- Pre-registered public pilots and local replays live in `experiments/RESULTS_SUMMARY.md` and report Day-0 or local-replay receipts honestly without relabeling them as live 14-day production validated outcomes (EX12).
+- Never claim statistical parity solely because a confidence interval crosses zero; declare an explicit equivalence/noninferiority bound (Lakens 2017) or report no detected difference within the observed interval (EX13).
+- Separate utility from structural novelty in first-artifact protocols and disclose model-tier versus generation-strategy pairings explicitly (EX14).
