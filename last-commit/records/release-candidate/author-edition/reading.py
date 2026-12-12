@@ -48,11 +48,17 @@ def build():
     text = tex.read_text()
     if text.count(r"\printindex") != 1:
         raise ValueError("Missing index")
-    before, chapter = text.split(r"\label{ch-15}", 1)
-    chapter, after = chapter.split(r"\label{ch-16}", 1)
-    marker = r"\lctoken{EXPERIMENT NOT RUN}"
-    chapter = chapter.replace(marker, r"\mbox{" + marker + "}")
-    text = before + r"\label{ch-15}" + chapter + r"\label{ch-16}" + after
+    # Keep review labels legible where a column or page break could split one.
+    for first, following, marker in (
+        (15, 16, r"\lctoken{EXPERIMENT NOT RUN}"),
+        (20, 21, r"\lctoken{VERIFY}"),
+    ):
+        start = rf"\label{{ch-{first}}}"
+        end = rf"\label{{ch-{following}}}"
+        before, chapter = text.split(start, 1)
+        chapter, after = chapter.split(end, 1)
+        chapter = chapter.replace(marker, r"\mbox{" + marker + "}")
+        text = before + start + chapter + end + after
     tex.write_text(text.replace(r"\printindex", r"\cleardoublepage\markboth{Index}{Index}\printindex"))
     run(
         ["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error", "author-edition.tex"],
