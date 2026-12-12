@@ -11,9 +11,9 @@ Compare a typical vague prompt against the runnable YAML contract in `companion/
  break the existing CSV export."
 ```
 
-Now read the executable contract drawn directly from `companion/w17-lab/contracts/contract-w17.yaml`, locking fixed clocks, the sealed oracle reference, all five obligation groups, stop triggers, the 14-night observation window, and the signed authority grant into machine-checked YAML: <!-- illustrative -->
+Now read Listing 7-1, drawn directly from `companion/w17-lab/contracts/contract-w17.yaml`, locking fixed clocks, the sealed oracle reference, all five obligation groups, stop triggers, the 14-night observation window, and the signed authority grant into machine-checked YAML: <!-- illustrative -->
 
-```yaml
+```{#lst-7-1 .yaml caption="Listing 7-1. Executable Contract (contract-w17.yaml)."}
 # GOOD: Executable Contract (companion/w17-lab/contracts/contract-w17.yaml)
 contract_id: W-17
 version: 1

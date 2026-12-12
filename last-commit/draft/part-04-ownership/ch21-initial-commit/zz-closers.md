@@ -4,7 +4,7 @@ People decide what the organization is for, care for its staff, retain release a
 
 ## Open Problems {#sec-21-open}
 
-GAP-14 tracks reviewer attention against comprehension debt and an unbuilt early-career curriculum. <!-- GAP-14 --> GAP-15 records the architectural boundary in Jeryu reserving release approval and deployment activation for people. <!-- R-JY-03 GAP-15 --> GAP-17 leaves net leverage and unit cost per validated outcome open until live production E-1 cohorts close. <!-- GAP-17 B-02 E-1 --> GAP-20 keeps live production regeneration drills and three-jurisdiction counsel sign-off open. <!-- GAP-20 E-9 --> Section 21.5 and Appendix D catalog all twenty open production, hardware, and legal rows beside Appendix C's public pilots. <!-- E-1 E-10 spine --> <!-- index: GAP-14, GAP-15, GAP-17, GAP-20, B-02, B-07, E-9 -->
+GAP-14 tracks reviewer attention against comprehension debt and an unbuilt early-career curriculum. <!-- GAP-14 --> GAP-15 records the architectural boundary in Jeryu reserving release approval and deployment activation for people. <!-- R-JY-03 GAP-15 --> GAP-17 leaves net leverage and unit cost per validated outcome open until live production E-1 cohorts close. <!-- GAP-17 B-02 E-1 --> GAP-20 keeps live production regeneration drills and three-jurisdiction counsel sign-off open. <!-- GAP-20 E-9 --> Section 21.5 and Appendix D catalog all twenty open production, hardware, and legal rows beside Appendix C's public pilots. <!-- E-1 E-10 spine --> <!-- index: GAP-14; GAP-15; GAP-17; GAP-20; B-02; B-07; E-9 -->
 
 ## Half-Life {#sec-21-halflife}
 

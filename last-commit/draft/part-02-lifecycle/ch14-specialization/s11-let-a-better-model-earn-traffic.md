@@ -1,8 +1,8 @@
 ## Let a Better Model Earn Traffic {#sec-14-11}
 
-Clearing offline checks unlocks live shadow trials rather than an instant cutover. Models earn production traffic incrementally through receipts and atomic bundle rollback. Define the *policy bundle*{.def} as the indivisible unit promoted and rolled back together: weights, tokenizer, chat template, prompts, retrieval configuration, tool schemas, canon tag, routing rules, budgets, and checks. A new checkpoint never inherits prior qualification, so pin the full bundle beside rollback target `D_prev`: <!-- R-AD-09 --> <!-- index: policy bundle; shadow traffic; canary release; model rollback -->
+Clearing offline checks unlocks live shadow trials rather than an instant cutover. Models earn production traffic incrementally through receipts and atomic bundle rollback. Define the *policy bundle*{.def} as the indivisible unit promoted and rolled back together: weights, tokenizer, chat template, prompts, retrieval configuration, tool schemas, canon tag, routing rules, budgets, and checks. A new checkpoint never inherits prior qualification, so pin the full bundle beside rollback target `D_prev` (Listing 14-1): <!-- R-AD-09 --> <!-- index: policy bundle; shadow traffic; canary release; model rollback -->
 
-```yaml
+```{#lst-14-1 .yaml caption="Listing 14-1. Atomic Policy Bundle Manifest (policy-bundle.yaml)."}
 bundle_id: pb-w17-specialist-20260810
 base_weights_digest: sha256:<base-40b-weights-hash>
 adapter_digest: sha256:<canon-lora-adapter-hash>

@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Learning {#sec-13-13}
+## How Security, Provenance, and Observability Guard the Outer Loop {#sec-13-13}
 
 Every undercurrent maps onto concrete controls across your eval suites, traces, and training splits. Table 13-2 summarizes all six before I examine the three that bite hardest in Learning: Security, Provenance, and Observability. <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy; data poisoning -->
 

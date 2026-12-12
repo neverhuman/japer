@@ -18,5 +18,5 @@ Table: Table 20-2. Perishable index of primary IP baselines awaiting counsel rev
 | US | Patents | USPTO 90 FR 54636-54637 | Nov 2025 | Pending |
 | UK | Patents | *Thaler v Comptroller* `[2023] UKSC 49` | Dec 2023 | Pending |
 | EPO (non-EU) | Patents | Board of Appeal `J 8/20` | Dec 2021 / Jul 2022 | Pending |
-| EU | Copyright | Directive 2009/24/EC | Apr 2009 | Pending counsel review |
+| EU | Copyright | Directive 2009/24/EC | Apr 2009 | Pending |
 | WTO | Undisclosed info | TRIPS Art. 39 | Apr 1994 | Treaty floor |

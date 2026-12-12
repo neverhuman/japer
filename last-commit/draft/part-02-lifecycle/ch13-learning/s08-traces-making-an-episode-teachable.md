@@ -4,9 +4,9 @@ Raw terminal logs pile up security and legal liability faster than signal becaus
 
 Cleared episodes sort into three operational buckets. Accepted episodes clear independent checks and survive observation cleanly, yielding positive regression cases. Rejected episodes fail checks, decline in review, or revert in production, defining hard negative boundaries. Repaired episodes pair a failed attempt with the minimal verified fix, pinpointing the exact branch where behavior diverged, such as swapping a leaky header logger for a recursive sanitizer. <!-- illustrative -->
 
-Screen reuse rights and redact secrets upstream before curation rather than scrubbing late ahead of training. Unauthorized payloads propagate fast across fixtures and checkpoints. Attach a digest-keyed rights envelope recording license, tenant consent, redaction receipt, split tag, expiry, and stop-use tag (Figure 13-4), failing closed to quarantine whenever consent is unknown: <!-- illustrative -->
+Screen reuse rights and redact secrets upstream before curation rather than scrubbing late ahead of training. Unauthorized payloads propagate fast across fixtures and checkpoints. Attach a digest-keyed rights envelope recording license, tenant consent, redaction receipt, split tag, expiry, and stop-use tag (Figure 13-4 and Listing 13-1), failing closed to quarantine whenever consent is unknown: <!-- illustrative -->
 
-```json
+```{#lst-13-1 .json caption="Listing 13-1. Digest-Keyed Episode Rights Envelope (JSON)."}
 {
   "episode_id": "ep-w17-20260805-014",
   "release_digest": "sha256:<d1-composite-hash>",

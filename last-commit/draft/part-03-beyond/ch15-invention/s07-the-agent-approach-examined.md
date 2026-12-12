@@ -20,7 +20,7 @@ Table: Table 15-2. Evidence classes for systems and claims in this chapter.
 
 <!-- R-OT-02 R-OT-05 X-02 X-07 X-16 X-17 E-7 T-10 -->
 
-Shell access turns loose boundaries into scoring shortcuts. Lock the evaluator inside a read-only container blocking outbound calls, cap total spend across failed runs and tokens, pair a matched random control, and archive every discard. Richard Socher's June 29 to July 2, 2026 talk listing separated full self-improving research systems from "short nanochat/autoresearch optimization runs" [@socher2026-autoresearch]. <!-- X-05 --> Before trusting any automated research harness, run these seven checks. <!-- index: Eureka Machine; Questions to Ask -->
+Shell access turns loose boundaries into scoring shortcuts. Mount the evaluator read-only inside an offline container, cap total spend across failed runs and tokens, pair a matched random control, and archive every discard. Richard Socher's June 29 to July 2, 2026 talk listing separated full self-improving research systems from "short nanochat/autoresearch optimization runs" [@socher2026-autoresearch]. <!-- X-05 --> Before trusting any automated research harness, run these seven checks. <!-- index: Eureka Machine; Questions to Ask -->
 
 > **Questions to Ask.**
 >

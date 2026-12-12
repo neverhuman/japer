@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Intent {#sec-7-11}
+## How Accountability, Security, and Economics Govern the Setpoint {#sec-7-11}
 
 Every undercurrent writes a concrete field onto the contract while it is still in draft. Table 7-2 summarizes all six controls before turning to the three undercurrents that bite hardest at Intent: Accountability, Security, and Economics.
 

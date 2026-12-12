@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Specialization {#sec-14-14}
+## How Provenance, Observability, and Economics Bound Weight Tuning {#sec-14-14}
 
 Every undercurrent binds straight onto the weight binary, because fine-tuning freezes code idioms, license duties, and fixed capital inside a file no diff viewer can inspect. Table 14-3 summarizes all six before I examine the three that bite hardest in Specialization: Provenance, Observability, and Economics. <!-- spine --> <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy -->
 

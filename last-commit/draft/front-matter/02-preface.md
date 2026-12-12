@@ -53,7 +53,7 @@ Every chapter targets a capability you can apply at work immediately. After read
 
 ## Navigating This Book {#pref-p7}
 
-Twenty-one chapters span four parts, plus five appendices covering scorecards, templates, experiments, the Gap Ledger, and the Lab Dossier. *Fundamentals of Data Engineering* (Reis and Housley, 2022) inspired the lifecycle backbone and undercurrents, while the ideas, evidence, and voice remain this book's own.
+Twenty-one chapters span four parts, plus six appendices (`A` through `F`) covering scorecards, templates, experiments, the Gap Ledger, the Lab Dossier, and Appendix F (*Reference Catalogs and Fault Conformance Suite*, housing all 48 Jankurai rules, the full `PL001`–`PL013` and `PB001`–`PB004` plan-lint catalogs, and the runnable `F1`–`F8` / `I1`–`I11` fault suite). *Fundamentals of Data Engineering* (Reis and Housley, 2022) inspired the lifecycle backbone and undercurrents, while the ideas, evidence, and voice remain this book's own.
 
 Part I (Chapters 1 to 5) sets out definitions, the lifecycle, whole-job counting, the diagnosis, and 12 principles. Part II (Chapters 6 to 14) is the heart of the book. It opens on the canonical codebase substrate (Chapter 6) and walks each stage in order, with two chapters each on Execution and Learning. Part III (Chapters 15 to 18) adds invention loops, single-shot solvers, and voice without adding stages. Part IV (Chapters 19 to 21) closes on security, Dynamic IP, and organizational adoption.
 
@@ -95,7 +95,9 @@ cargo run -p admiralty-cli --locked -- doctor
 ```
 
 - **Jeryu (agent-native local-first Rust Git forge):** `https://github.com/neverhuman/jeryu`. Apache-2.0 local-first Rust Git forge built for exact-head admission, governed auditing, and 14-day outcome scorecards. Note that downstream GitHub mirroring is marked not yet working in the portal README, so the hosted Jeryu forge remains the live source of truth and the GitHub mirror may lag active releases.
-- **Companion Lab and Experiments:** The book's companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendix E with `make test`, `make lint-plan`, `make witness`, and `make drill`), the pre-registered public pilot harnesses and results ledger (`experiments/`, summarized in Appendix C), copy-pasteable YAML and JSON schemas alongside blank counting worksheets from Appendices A and B, and the live Gap Ledger and errata log.
+- **Companion Lab and Experiments:** The book's companion repository publishes the runnable Python reference lab for order `W-17` (`companion/w17-lab/`, documented in Appendices E and F with `make test`, `make lint-plan`, `make witness`, `make drill`, and `(cd companion/w17-lab && make conformance && make forge-lab)` for the runnable `F1`–`F8` / `I1`–`I11` fault conformance suite and exact-head forge lab), the pre-registered public pilot harnesses and Pillar D software-first campaigns (`experiments/`, summarized in Appendix C and replayable via `python3 experiments/p4_software_campaigns/run_all.py`), Appendix F's complete reference catalogs (all 48 Jankurai rules and the full `PL001`–`PL013` and `PB001`–`PB004` plan-lint catalogs), copy-pasteable YAML and JSON schemas alongside blank counting worksheets from Appendices A and B, and the live Gap Ledger and errata log.
+
+**Quarterly Living-Layer Refresh Schedule.** *The Last Commit* separates its durable control-loop core in print from its perishable operational layer (pinned tool versions, model-tier pricing, public scan baselines, and Gap Ledger row closures). The companion repository refreshes that living layer quarterly during the first business week of January, April, July, and October, publishing updated release tags, pre-registered evidence receipts, and cleared outside case studies alongside the external technical review kit in `docs/19-external-review-kit.md`.
 
 ## Eating Our Own Cooking: How This Manuscript Was Verified {#pref-p8}
 
@@ -105,7 +107,7 @@ Table: Table P-2. Verification summary for *The Last Commit*.
 
 | Control | How it operated on this manuscript |
 | ---------------------- | ------------------------------------------------------------ |
-| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, five appendices, and 109 numbered figures |
+| Role separation | Independent planning, drafting, continuity auditing, and blind verification across 21 chapters, six appendices (`A` through `F`, including Appendix F, *Reference Catalogs and Fault Conformance Suite*, covering all 48 Jankurai rules, full `PL001`–`PL013` / `PB001`–`PB004` plan-lint catalogs, and the runnable `F1`–`F8` / `I1`–`I11` fault suite), and 109 numbered figures |
 | Automated gates | Scripted checks for structure, budgets, bare percentages, citations, sanitization, and B&W-safe vector typography |
 | Human accountability | Author owns Chapters 1 and 21, every Thesis and My Advice box, primary-source sign-off, and print release |
 
