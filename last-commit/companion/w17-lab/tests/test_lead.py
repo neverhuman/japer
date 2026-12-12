@@ -22,3 +22,17 @@ def test_station(year, minute, receipt, expected):
     if expected:
         assert actionable(pred, snapshot, f"{date}T09:30:00Z")
         assert not actionable(pred, snapshot, f"{date}T09:30:01Z")
+
+
+@pytest.mark.parametrize("finish,late,seconds", [
+    ("09:50:59.999", False, 0), ("09:51:00", False, 0),
+    ("09:51:00.001", True, 1), ("09:51:01", True, 1),
+    ("09:51:01.001", True, 2),
+])
+def test_fractional_deadline(finish, late, seconds):
+    job = ExportJob("W-17", "A", "operator", "2026-07-15", "06:00",
+                    "America/New_York", 1, "2026-07-15T09:20:00Z",
+                    f"2026-07-15T{finish}Z", 540)
+    result = DeliveryPredictor().predict(job)
+    assert result.will_miss is late
+    assert result.lateness_seconds == seconds

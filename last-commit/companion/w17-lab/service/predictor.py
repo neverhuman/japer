@@ -30,10 +30,13 @@ class DeliveryPredictor:
         predicted_job_green_utc = parse_utc(job.estimated_job_green_utc)
         predicted_arrival_utc = predicted_job_green_utc + timedelta(seconds=job.estimated_transfer_seconds)
 
-        delta_seconds = int((predicted_arrival_utc - deadline_utc).total_seconds())
-        # Contract W-17 ruling: arrival squarely on the deadline (delta == 0) is on time.
-        will_miss = delta_seconds > 0
-        lateness_seconds = max(0, delta_seconds)
+        # Decide at timestamp precision. The integer payload reports started
+        # seconds of lateness so even a subsecond miss remains visible.
+        delta = predicted_arrival_utc - deadline_utc
+        will_miss = predicted_arrival_utc > deadline_utc
+        lateness_seconds = 0
+        if will_miss:
+            lateness_seconds = delta // timedelta(seconds=1) + int(bool(delta.microseconds))
 
         return PredictionResult(
             export_attempt_id=job.export_attempt_id,
