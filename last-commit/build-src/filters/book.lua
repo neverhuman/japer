@@ -234,10 +234,16 @@ local function RawInline(el)
   if idx then
     if FORMAT_LATEX then
       local out = {}
-      for term in idx:gmatch("[^;]+") do
-        local norm = normalize_index_term(term)
-        if norm then
-          out[#out + 1] = "\\index{" .. index_term(norm) .. "}"
+      for chunk in idx:gmatch("[^;]+") do
+        local _, ncommas = chunk:gsub(",", "")
+        if ncommas >= 2 then
+          for term in chunk:gmatch("[^,]+") do
+            local norm = normalize_index_term(term)
+            if norm then out[#out + 1] = "\\index{" .. index_term(norm) .. "}" end
+          end
+        else
+          local norm = normalize_index_term(chunk)
+          if norm then out[#out + 1] = "\\index{" .. index_term(norm) .. "}" end
         end
       end
       if #out == 0 then return {} end
@@ -385,14 +391,28 @@ local function Code(el)
 end
 
 local function CodeBlock(cb)
+  local cap = cb.attributes["caption"]
+  local id = cb.identifier or ""
   if FORMAT_LATEX then
     local _, nl = cb.text:gsub("\n", "\n")
     local lines = nl + 1
     local opts = lines > 14 and "[breakable]" or ""
+    local header = ""
+    if cap and #cap > 0 then
+      local lbl = (#id > 0) and ("\\phantomsection\\label{" .. id .. "}") or ""
+      header = lbl .. "{\\sffamily\\bfseries\\footnotesize\\color{ink}" .. latex_escape(cap) .. "}\\par\\vspace{0.35em}\n"
+    end
     return pandoc.RawBlock("latex",
       "\\begin{lccodebox}" .. opts .. "\n"
+      .. header
       .. "\\begin{Verbatim}[fontsize=\\fontsize{9.2}{11.2}\\selectfont,breaklines=true,breakanywhere=true,breakafter=/,breaksymbolleft={},breaksymbolright={},breakanywheresymbolpre={},breakanywheresymbolpost={},breakbeforesymbolpre={},breakbeforesymbolpost={},breakaftersymbolpre={},breakaftersymbolpost={}]\n"
       .. cb.text .. "\n\\end{Verbatim}\n\\end{lccodebox}")
+  end
+  if FORMAT_HTML and cap and #cap > 0 then
+    local id_attr = (#id > 0) and (' id="' .. html_escape(id) .. '"') or ""
+    return pandoc.RawBlock("html",
+      '<figure class="listing"' .. id_attr .. '><figcaption><strong>' .. html_escape(cap)
+      .. '</strong></figcaption><pre><code>' .. html_escape(cb.text) .. '</code></pre></figure>')
   end
   return nil
 end

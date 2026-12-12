@@ -165,17 +165,79 @@ SPEC = """# Figure {fid}: {title}
 """
 
 
-def write(dest: Path, fid: str, highlight: set[str] | None, purpose: str, see: str) -> None:
+# Control-system role and nested loop time-constant banner metadata for Chapters 6-18.
+CHAPTER_CONTROL_META: dict[int, tuple[str, str]] = {
+    6:  ("Plant (Canonical Substrate)", "Continuous Static Gate"),
+    7:  ("Setpoint (Contract + Check)", "Task Entry"),
+    8:  ("Workplan & DAG Decomposer", "Pre-Execution Gate"),
+    9:  ("Controller & Interlocks", "Turn (s) / Task (min)"),
+    10: ("Fleet Controller & Governor", "Multi-Agent Shift (hr)"),
+    11: ("Independent Sensor & Witness", "Per-Candidate Check"),
+    12: ("Actuator & Historian (Forge)", "Merge (hr) / Release (d)"),
+    13: ("Learning Loop (Eval -> Canon)", "Weekly / Release"),
+    14: ("Model Specialization Loop", "Quarterly Retrain"),
+    15: ("Outer Optimization Loop", "Campaign (hr-wk)"),
+    16: ("Campaign Portfolio Ledger", "Multi-Campaign"),
+    17: ("Offline Search -> First Lock", "Compile / Single Lock"),
+    18: ("Voice Setpoint & Interrupts", "Sub-Second Turn / Task"),
+}
+
+
+def draw_compact_banner(chapter_num: int, highlight: set[str]) -> str:
+    """Compact horizontal Control-Loop Stage Locator Banner for Chapters 6-18 (62pt tall)."""
+    hl = highlight or set()
+    W = TEXT_WIDTH_IN * PT_PER_IN
+    mx, gap = 0.6, 7.6
+    bw = (W - 2 * mx - 5 * gap) / 6
+    bh = 24.0
+    y0 = 2.0
+    cx = [mx + bw / 2 + i * (bw + gap) for i in range(6)]
+    role_lbl, loop_lbl = CHAPTER_CONTROL_META.get(chapter_num, ("Lifecycle Stage", "Closed Control Loop"))
+    H = 62.0
+    body: list[str] = [rect(0, 0, W, H, fill=PAPER, stroke="none", sw=0)]
+
+    # Row 1: Six compact stage pills with forward arrows
+    for i, name in enumerate(STAGES):
+        x = mx + i * (bw + gap)
+        on = name in hl
+        body.append(rect(x, y0, bw, bh, fill=ACCENT if on else PAPER, stroke=INK if on else GRAY_DARK, sw=1.5 if on else 0.8))
+        body.append(text(cx[i], y0 + bh / 2 + 3.0, name, size=8.5, weight="bold" if on else "normal", fill=PAPER if on else INK))
+        if i < 5:
+            body.append(line(x + bw + 0.6, y0 + bh / 2, x + bw + gap - 0.8, y0 + bh / 2, sw=0.85, stroke=GRAY_DARK, marker="arrow-gray"))
+
+    # Row 2: Compact Control-Loop Role + Substrate/Time-Constant Telemetry Strip
+    ys = y0 + bh + 6.0
+    sub_on = "substrate" in hl
+    strip_fill = ACCENT if sub_on else TINT
+    strip_stroke = INK if sub_on else GRAY_LIGHT
+    strip_txt = PAPER if sub_on else INK
+    body.append(rect(mx, ys, W - 2 * mx, 26.0, fill=strip_fill, stroke=strip_stroke, sw=1.4 if sub_on else 0.8))
+    label = f"Ch {chapter_num}  ·  {role_lbl}  ·  {loop_lbl}"
+    body.append(text(W / 2, ys + 15.8, label, size=8.2, weight="bold", fill=strip_txt))
+
+    alt = (
+        f"Compact horizontal control-loop locator banner for Chapter {chapter_num}. "
+        f"Highlights {', '.join(sorted(hl))} across the six stages (Intent, Planning, Execution, Verification, Integration, Learning) "
+        f"above a telemetry bar stating Control Role: {role_lbl} and Loop Cadence: {loop_lbl}."
+    )
+    return svg(W, H, body, f"Chapter {chapter_num} control-loop stage locator", alt)
+
+
+def write(dest: Path, fid: str, highlight: set[str] | None, purpose: str, see: str, compact_ch: int | None = None) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     src = dest.with_name(dest.name + ".src.svg")
-    src.write_text(draw(highlight))
+    src.write_text(draw_compact_banner(compact_ch, highlight or set()) if compact_ch is not None else draw(highlight))
     finish(src)
     hl_line = ""
     alt = ALT
     if highlight:
         names = " and ".join(sorted(highlight, key=lambda s: (STAGES + ["substrate"]).index(s)))
         hl_line = f" Filled, with a heavier border: {names}."
-        alt = ALT + f" The {names} {'band is' if highlight == {'substrate'} else 'stage is'} filled and outlined more heavily."
+        if compact_ch is not None:
+            role_lbl, loop_lbl = CHAPTER_CONTROL_META.get(compact_ch, ("Lifecycle Stage", "Closed Control Loop"))
+            alt = f"Compact control-loop locator banner highlighting {names}; Control Role: {role_lbl}; Loop Cadence: {loop_lbl}."
+        else:
+            alt = ALT + f" The {names} {'band is' if highlight == {'substrate'} else 'stage is'} filled and outlined more heavily."
     dest.with_name(dest.name + ".spec.md").write_text(
         SPEC.format(fid=fid, title=TITLE + (f", {names} highlighted" if highlight else ""), purpose=purpose,
                     elements=ELEMENTS, hl_line=hl_line, see=see, alt=alt)
@@ -203,7 +265,8 @@ def main(all_variants: bool = False) -> int:
             continue
         names = " and ".join(sorted(hl, key=lambda s: (STAGES + ["substrate"]).index(s)))
         write(FIGURES / f"ch{n:02d}" / f"fig-{n:02d}-1-lifecycle", f"{n}-1", hl,
-              f"locate Chapter {n} on the lifecycle", f"Where Chapter {n} sits: {names}.")
+              f"locate Chapter {n} on the control-loop lifecycle", f"Where Chapter {n} sits: {names}.",
+              compact_ch=n)
         done.append(n)
     print(f"lifecycle: master, Figure 2-1, and variants for chapters {done}")
     return 0
