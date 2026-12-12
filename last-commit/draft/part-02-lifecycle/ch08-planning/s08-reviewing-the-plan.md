@@ -4,7 +4,7 @@ Static lint clears a workplan for human inspection, never automatic dispatch, be
 
 At the 1,000x rung, the validation stack lifts your highest-leverage review from code diffs to task graphs. <!-- spine --> Michael Fagan built formal design inspections around four roles and five ordered steps [@fagan1976, 190, 193, 200–201], <!-- L-55d --> stating the core economics plainly: errors belong "found and fixed as close to their place of origin as possible" [@fagan1976, 185]. <!-- L-55d --> Reviewing the plan is the new code review. <!-- spine -->
 
-Borrow Fagan's three buckets of missing, wrong, and extra requirements as a fast reading lens [@fagan1976, 194]. <!-- L-55d --> Audit every cross-leaf seam for unnamed units, currencies, rounding rules, time zones, or exact output-schema contracts (such as whether filename keys include `.py` extensions, a real failure mode dissected in Section 8.11). Scan for hidden shared tables, authority-grant edges, and written tier rationales, scaling ceremony to blast radius (Principle 6). <!-- spine -->
+Borrow Fagan's three buckets of missing, wrong, and extra requirements as a fast reading lens [@fagan1976, 194]. <!-- L-55d --> Audit every cross-leaf seam for unnamed units, currencies, rounding rules, time zones, or exact output-schema contracts (such as whether structured filename keys require `.py` extensions, a harness seam examined in Measuring Plan Quality). Scan for hidden shared tables, authority-grant edges, and written tier rationales, scaling ceremony to blast radius (Principle 6). <!-- spine -->
 
 > **Questions to Ask.** Run these seven checks before signing off on any linted workplan. <!-- spine -->
 >

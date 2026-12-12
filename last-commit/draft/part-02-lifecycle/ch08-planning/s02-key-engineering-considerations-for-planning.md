@@ -2,7 +2,7 @@
 
 Five upfront checks separate disciplined decomposition from expensive ceremony. <!-- index: Planning; one writer per path -->
 
-First, verify that every leaf can be checked without waiting on another leaf. Each leaf needs an isolated executable check proving its own behavior on base code. Coupling sibling leaves hides broken seams until late integration. <!-- spine -->
+First, verify that every leaf can be checked without waiting on another leaf. Each leaf needs an isolated executable check verifying its own behavior on base code. Coupling sibling leaves hides broken seams until late integration. <!-- spine -->
 
 Second, confirm that zero mutable paths have two concurrent writers. Assign each file or directory to one active leaf at a time. Parallel edits to a shared file turn concurrency into merge collisions and silent overwrites, whereas disjoint ownership or an explicit dependency edge keeps execution waves predictable. <!-- spine -->
 

@@ -1,4 +1,4 @@
-## Undercurrents and Their Impact on Planning {#sec-8-13}
+## Control-Loop Constraints on Planning {#sec-8-13}
 
 Every undercurrent writes concrete fields onto the workplan before any worker boots. Table 8-3 summarizes all six controls before turning to the three undercurrents that bite hardest in Planning: Accountability, Security, and Economics. <!-- spine --> <!-- index: Accountability; Security; Provenance; Observability; Economics; Entropy -->
 

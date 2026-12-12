@@ -6,7 +6,7 @@ Some edits hold one indivisible invariant that fractures under parallel ownershi
 
 Workplans also require known seams on both sides. Splitting an undocumented external API probe into seven leaves freezes speculative interfaces that collapse the instant live responses arrive. <!-- illustrative --> Run a time-boxed, read-only spike first to capture schemas and fixtures, discard scratch notes, and plan afterward. Similarly, when one cross-cutting shift touches dozens of call sites together (converting a synchronous helper to async), Parnas's modularity criterion warns against premature cuts [@parnas1972, 1058]. <!-- L-55b --> Still, test coupling claims skeptically by asking whether one narrow facade can isolate the seam first.
 
-Over-decomposition occurs when slicing produces more coordination overhead than value. Splitting a thirty-line regex edit into five leaves creates wiring larger than the diff itself, echoing Chapter 10's coordination math. <!-- spine illustrative --> Table 8-2 matches each shape to its safer alternative. <!-- spine -->
+Over-decomposition occurs when slicing produces more coordination overhead than value. Splitting a thirty-line regex edit into five leaves creates wiring larger than the diff itself, echoing fleet coordination math. <!-- spine illustrative --> Table 8-2 matches each shape to its safer alternative. <!-- spine -->
 
 Table: Table 8-2. Four shapes of work where decomposition fails and the safer alternative.
 

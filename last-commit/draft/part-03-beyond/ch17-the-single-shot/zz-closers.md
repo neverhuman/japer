@@ -4,7 +4,7 @@ People define the task families, guard the forbidden-feedback boundary, and judg
 
 ## Open Problems {#sec-17-open}
 
-**GAP-19.** Joint measurement of first-artifact synthesis beyond the four-arm automated benchmark (`experiments/e07_first_artifact/`). <!-- GAP-19 --> Across twelve unseen algorithmic families, the pilot scored delivery, AST novelty, and held-out margin on identical committed bytes while varying frontier and mid tiers across arms. <!-- GAP-19 E-7 B-10 --> Closing GAP-19 requires matched-tier runs, the fifth human-expert arm under Experiment E-7, independent third-party replay, and immutable production artifacts. <!-- GAP-19 B-10 B-13 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
+**GAP-19.** Independent verification of first-artifact synthesis beyond the matched-tier automated benchmark (`experiments/e07_first_artifact/`). <!-- GAP-19 --> Holding the generative tier identical (`flash`) across twelve unseen algorithmic families removed the initial tier confound, yielding `11/12` (`+64.07%` held-out margin) for `first_artifact_commit` versus `12/12` for `best_of_4` (`+67.92%`, `-3.85 pp` gap) and `iterative_loop_4` (`+67.58%`, `-3.51 pp` gap) across `48` SHA-256 commits. <!-- GAP-19 E-7 B-10 --> Closing GAP-19 now requires the fifth human-expert baseline arm, independent third-party replay on the frozen manifest, and immutable production artifacts. <!-- GAP-19 B-10 B-13 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
 
 ## Half-Life {#sec-17-halflife}
 

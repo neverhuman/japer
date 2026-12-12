@@ -35,20 +35,20 @@ After static lint clears, Admiralty runs four baseline preflight rules (`PB001`�
 - `PB001`: Root feature or bugfix tasks require a base-failing check. <!-- R-AD-04 -->
 - `PB002`: Refactor, docs, chore, or `on_base: Pass` checks must pass on base. <!-- R-AD-04 -->
 - `PB003`: Infrastructure errors (missing binary exit `127`, timeouts) abort admission. <!-- R-AD-04 -->
-- `PB004`: Baseline checks exceeding one quarter of worker deadline emit a warning. <!-- R-AD-04 -->
+- `PB004`: Baseline checks exceeding a fourth of worker deadline emit a warning. <!-- R-AD-04 -->
 
 Zero hard errors gate execution admission (Principle 1). <!-- spine --> Admiralty's `workplan --file` previews up to 1 MiB and 1,000 tasks with deterministic digests, noting "a preview is not an import transaction or revision mechanism" [@admiralty-workplan-import]. <!-- R-AD-15 -->
 
 > **Engine Room.** Field Reference: Read-Only Planning and Static Plan Lint (Admiralty `0.1.0`, reviewed December 2026, `https://github.com/neverhuman/admiralty`) [@admiralty-github]. <!-- R-AD-04 -->
 >
-> **What it is.** A pre-dispatch gate pairing a read-only planner (capped at 3 repair passes) with zero-I/O static graph linting (`PL001`–`PL013`), detached baseline preflight (`PB001`–`PB004`), and deterministic digest previews up to 1 MiB and 1,000 tasks [@admiralty-planner; @admiralty-harness-lint; @admiralty-harness-baseline; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
+> **What it is.** A pre-dispatch gate pairing a read-only planner (capped at 3 repair passes) with zero-I/O static graph linting (`PL001`–`PL013`), detached baseline preflight (`PB001`–`PB004`), and deterministic digest previews within a 1 MiB, 1,000-task ceiling [@admiralty-planner; @admiralty-harness-lint; @admiralty-harness-baseline; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
 >
 > **Wins.** Catches dependency cycles, overlapping write paths, missing base-failing checks, and oversized capsules in milliseconds before spending worker tokens [@admiralty-harness-lint; @admiralty-workplan-import]. <!-- R-AD-04 R-AD-15 -->
 >
-> **Gaps.** Preview does not execute import transactions or revisions, and live-provider comparative planner runs inside the reference repository stay unfinished [@admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-04 R-AD-05 R-AD-15 -->
+> **Gaps.** Preview does not execute import transactions or revisions, and live-provider comparative planner runs inside the reference repository are not yet collected [@admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-04 R-AD-05 R-AD-15 -->
 >
-> **Blocker.** Production matched-spend cohorts comparing planner tiers on unseen enterprise parent orders stay open beyond Section 8.11's controlled pilot. <!-- B-04 -->
+> **Blocker.** Production matched-spend cohorts comparing planner tiers on unseen enterprise parent orders await collection beyond the controlled multi-file benchmark in Measuring Plan Quality. <!-- B-04 -->
 >
-> **How it closes.** Run live production E-2 cohorts at matched spend, publish full parent-order tables, and track pinned releases in the companion repository. <!-- E-2 B-04 -->
+> **How it closes.** Run matched-spend production cohorts on unseen parent orders, publish full parent-order tables, and track pinned releases in the companion repository. <!-- E-2 B-04 -->
 
 <!-- index: Engine Room -->
