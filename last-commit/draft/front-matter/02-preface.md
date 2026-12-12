@@ -2,7 +2,13 @@
 
 ## How This Book Came to Be {#pref-p1}
 
-[AUTHOR: Write this 300-word opening in your own voice. Trace the personal path and engineering work that led you to write this book. Keep all performance multipliers out of this section (reserve 300 words in the preface budget).]
+I have a love-and-hate relationship with software engineering. I love when engineers write crisp code that works cleanly under load and scales without drama. I hate when smart people over-optimize for imaginary futures and leave the team paying for it years later.
+
+Early in my career, we built a SQL database that would soon cross a billion rows. An ambitious engineer insisted on using a UUID instead of an integer for the primary key, defending it with a weak hypothetical we might someday need to handle. That single choice drove steep storage costs and painful throughput bottlenecks that a plain integer key would have prevented. Too often, teams engineer for a speculative future while starving the three to six months sitting right in front of them.
+
+I feel the same impatience toward religious stack debates. Arguing React versus Angular or Go versus Rust on personal preference wastes engineering hours. I would much rather hear a loud debate over the measurable KPIs and operational goals that tell us whether a language, database, or runtime actually serves the job. I also hold a blunt conviction about our craft: every human developer writes suboptimal code, myself included. Given clear goals and honest checks, coding agents can already find tighter code compression for identical output, faster execution paths, leaner memory and thread usage, and stronger security boundaries than hand-typed drafts.
+
+Earlier in my career, I worked as a process control and fault detection engineer at Micron, where fewer than ten people governed tens of thousands of interacting controllers across a 20,000-wafer-per-month semiconductor fab through observability, hard limits, and clear accountability. Autonomous software systems are simpler than a semiconductor fab once you apply the same discipline. That realization pushed me to treat agentic coding not as clever prompting, but as an engineering control system. This book is the manual I wished existed when we crossed that line.
 
 ## What This Book Isn't {#pref-p2}
 

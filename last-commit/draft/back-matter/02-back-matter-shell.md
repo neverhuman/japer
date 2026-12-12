@@ -8,7 +8,7 @@ The print index covers the six lifecycle stages, the six undercurrents, all defi
 
 # About the Author {.unnumbered}
 
-[AUTHOR: supply author biography aligned with Preface sections *How This Book Came to Be* and *How This Book Was Made*, with no unframed multiplier claims.]
+Jepson Taylor is an engineer, systems builder, and technology leader focused on autonomous software engineering, canonical codebases, verification pipelines, and Dynamic IP. Earlier in his career, he worked as a process control and fault detection engineer at Micron, helping a small team of fewer than ten engineers govern tens of thousands of production controllers across a 20,000-wafer-per-month semiconductor fabrication facility. Carrying industrial fault-detection discipline into software, he has built high-scale production data platforms, agent-first coding standards, and multi-agent engineering fleets designed around measurable KPIs, token economics, and independent verification gates. *The Last Commit* codifies the operational framework he applies across his own reference systems and teams.
 
 # Colophon {.unnumbered}
 
