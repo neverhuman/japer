@@ -1,0 +1,65 @@
+name: CI
+
+# Self-hosted-only workflow pinned strictly to the neverhuman-lan general
+# runner pool (disposable KVM guests; zero GitHub-hosted runners permitted).
+#
+# Activation checklist before enabling automatic push CI:
+#   1. Transfer repository ownership from personal account to orgs/neverhuman.
+#   2. Allow this repository inside runner group `neverhuman-lan` (group ID 3).
+#   3. Uncomment the `push:` block below.
+#
+# Security: NEVER add `pull_request` or `pull_request_target` triggers while
+# this repository is public, so untrusted fork PRs cannot run on self-hosted VMs.
+on:
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  runner-policy-and-checks:
+    name: runner policy and manuscript checks
+    # One job per disposable KVM guest; no host mounts, private controller keys, or LAN access.
+    runs-on: # zizmor: ignore[self-hosted-runner]
+      group: neverhuman-lan
+      labels: [self-hosted, Linux, X64, lan-ci, ubuntu24]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Verify zero GitHub-hosted runners in workflows
+        run: python3 last-commit/tools/check_ci_runners.py
+      - name: Run manuscript style, conduct, and 21-chapter continuity checks
+        working-directory: last-commit
+        run: |
+          python3 tools/style_scan.py
+          python3 tools/check_conduct.py
+          python3 tools/audit_book_continuity.py --draft-dir draft --chapters 1-21 --strict
+      - name: Run verifier and policy unit tests
+        working-directory: last-commit
+        run: python3 -m pytest -q tools/tests/
+
+  executable-tests:
+    name: W-17 companion lab and experiment suites
+    # One job per disposable KVM guest; no host mounts, private controller keys, or LAN access.
+    runs-on: # zizmor: ignore[self-hosted-runner]
+      group: neverhuman-lan
+      labels: [self-hosted, Linux, X64, lan-ci, ubuntu24]
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Run W-17 companion lab pytest suite
+        working-directory: last-commit/companion/w17-lab
+        run: python3 -m pytest -q
+      - name: Run pre-registered experiment test suites
+        working-directory: last-commit
+        run: make -C experiments test

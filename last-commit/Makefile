@@ -17,6 +17,7 @@ MODE     ?= review
 all: check pdf html
 
 check:
+	$(PY) tools/check_ci_runners.py
 	$(PY) tools/check_outline.py
 	$(PY) tools/audit_gaps.py
 	$(PY) tools/style_scan.py
