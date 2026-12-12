@@ -63,6 +63,12 @@ jobs:
         working-directory: last-commit/companion/w17-lab
         run: |
           "$RUNNER_TEMP/exp-venv/bin/python" -m pytest -q
+      - name: Check release files and run the cache and recovery exercises
+        working-directory: last-commit
+        run: |
+          (cd "v$(cat VERSION)-review" && sha256sum -c SHA256SUMS)
+          "$RUNNER_TEMP/exp-venv/bin/python" audit-v5/rehearsal.py
+          "$RUNNER_TEMP/exp-venv/bin/python" -m pytest -q companion/cache-campaign companion/recovery
       - name: Run core pre-registered experiment test suites
         working-directory: last-commit
         run: |

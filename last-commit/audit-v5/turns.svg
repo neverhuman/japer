@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="367.2pt" height="190pt" viewBox="0 0 367.2 190" role="img"><title>The revision that lost its permission</title><desc>Proposal version 7 is cancelled. Version 8 has no authorization. Only the newly authorized status read executes.</desc>
+<text x="4" y="13" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Conversation</text>
+<text x="135" y="13" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Decision</text>
+<text x="268" y="13" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Effect</text>
+<rect x="3" y="24" width="107" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="56.5" y="39" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Read status · v7</text>
+<rect x="130" y="24" width="111" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="185.5" y="39" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Await approval</text>
+<rect x="261" y="24" width="101" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="311.5" y="39" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">None</text>
+<path d="M112 35L127 35" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 32L127 35" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 38L127 35" fill="none" stroke="black" stroke-width="1" />
+<path d="M243 35L258 35" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 32L258 35" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 38L258 35" fill="none" stroke="black" stroke-width="1" />
+<rect x="3" y="56" width="107" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="56.5" y="71" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Interrupt · v8</text>
+<rect x="130" y="56" width="111" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="185.5" y="71" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Cancel v7</text>
+<rect x="261" y="56" width="101" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="311.5" y="71" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">None</text>
+<path d="M112 67L127 67" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 64L127 67" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 70L127 67" fill="none" stroke="black" stroke-width="1" />
+<path d="M243 67L258 67" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 64L258 67" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 70L258 67" fill="none" stroke="black" stroke-width="1" />
+<rect x="3" y="88" width="107" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="56.5" y="103" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Late yes · v7</text>
+<rect x="130" y="88" width="111" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="185.5" y="103" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Reject stale reply</text>
+<rect x="261" y="88" width="101" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="311.5" y="103" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">None</text>
+<path d="M112 99L127 99" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 96L127 99" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 102L127 99" fill="none" stroke="black" stroke-width="1" />
+<path d="M243 99L258 99" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 96L258 99" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 102L258 99" fill="none" stroke="black" stroke-width="1" />
+<rect x="3" y="120" width="107" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="56.5" y="135" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Pause queue · v8</text>
+<rect x="130" y="120" width="111" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="185.5" y="135" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Outside grant</text>
+<rect x="261" y="120" width="101" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="311.5" y="135" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">None</text>
+<path d="M112 131L127 131" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 128L127 131" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 134L127 131" fill="none" stroke="black" stroke-width="1" />
+<path d="M243 131L258 131" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 128L258 131" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 134L258 131" fill="none" stroke="black" stroke-width="1" />
+<rect x="3" y="152" width="107" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="56.5" y="167" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Read status · v9</text>
+<rect x="130" y="152" width="111" height="23" stroke="black" stroke-width="1" fill="white"/>
+<text x="185.5" y="167" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">Fresh approval</text>
+<rect x="261" y="152" width="101" height="23" stroke="black" stroke-width="1" fill="black"/>
+<text x="311.5" y="167" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="white">One read</text>
+<path d="M112 163L127 163" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 160L127 163" fill="none" stroke="black" stroke-width="1" />
+<path d="M123 166L127 163" fill="none" stroke="black" stroke-width="1" />
+<path d="M243 163L258 163" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 160L258 163" fill="none" stroke="black" stroke-width="1" />
+<path d="M254 166L258 163" fill="none" stroke="black" stroke-width="1" />
+</svg>

@@ -1,0 +1,368 @@
+ch,pdf,section,words,family,subheads,source
+1,24,Opening,144,body,0,draft/part-01-foundation/ch01-the-last-commit/00-opening.md
+1,24,The Last Commit,553,body,4,draft/part-01-foundation/ch01-the-last-commit/s01-the-last-commit.md
+1,24,Two Honest Clocks,720,body,4,draft/part-01-foundation/ch01-the-last-commit/s02-two-honest-clocks.md
+1,24,What Is Agentic Engineering?,560,body,5,draft/part-01-foundation/ch01-the-last-commit/s03-what-is-agentic-engineering.md
+1,24,Evolution of the Engineer,389,body,3,draft/part-01-foundation/ch01-the-last-commit/s04-evolution-of-the-engineer.md
+1,24,When Generation Becomes Cheap,495,body,4,draft/part-01-foundation/ch01-the-last-commit/s05-when-generation-becomes-cheap.md
+1,24,Agentic Engineering Skills and Activities,499,body,5,draft/part-01-foundation/ch01-the-last-commit/s06-agentic-engineering-skills-and-activities.md
+1,24,Agentic Engineers Inside an Organization,492,body,3,draft/part-01-foundation/ch01-the-last-commit/s07-agentic-engineers-inside-an-organization.md
+1,24,"The Case Against, Taken Seriously",933,body,5,draft/part-01-foundation/ch01-the-last-commit/s08-the-case-against-taken-seriously.md
+1,24,Where the Human Stays,36,ending,0,draft/part-01-foundation/ch01-the-last-commit/zz-closers.md
+1,24,Open Problems,75,ending,0,draft/part-01-foundation/ch01-the-last-commit/zz-closers.md
+1,24,Half-Life,33,ending,0,draft/part-01-foundation/ch01-the-last-commit/zz-closers.md
+1,24,Conclusion,60,ending,0,draft/part-01-foundation/ch01-the-last-commit/zz-closers.md
+1,24,Additional Resources,118,ending,0,draft/part-01-foundation/ch01-the-last-commit/zz-closers.md
+2,43,Opening,224,body,0,draft/part-01-foundation/ch02-the-lifecycle/00-opening.md
+2,43,What Is the Agentic Engineering Lifecycle?,766,body,5,draft/part-01-foundation/ch02-the-lifecycle/s01-what-is-the-agentic-engineering-lifecycle.md
+2,43,Intent,672,body,3,draft/part-01-foundation/ch02-the-lifecycle/s02-intent.md
+2,43,Planning,416,body,3,draft/part-01-foundation/ch02-the-lifecycle/s03-planning.md
+2,43,Execution,351,body,2,draft/part-01-foundation/ch02-the-lifecycle/s04-execution.md
+2,43,Verification,437,body,3,draft/part-01-foundation/ch02-the-lifecycle/s05-verification.md
+2,43,Integration,483,body,3,draft/part-01-foundation/ch02-the-lifecycle/s06-integration.md
+2,43,Learning,530,body,3,draft/part-01-foundation/ch02-the-lifecycle/s07-learning.md
+2,43,Major Undercurrents Across the Lifecycle,586,recurring,6,draft/part-01-foundation/ch02-the-lifecycle/s08-major-undercurrents-across-the-lifecycle.md
+2,43,Two Timelines,333,body,2,draft/part-01-foundation/ch02-the-lifecycle/s09-two-timelines.md
+2,43,"One Lifecycle, Three Vocabularies",412,body,2,draft/part-01-foundation/ch02-the-lifecycle/s10-one-lifecycle-three-vocabularies.md
+2,43,Where the Human Stays,61,ending,0,draft/part-01-foundation/ch02-the-lifecycle/zz-closers.md
+2,43,Open Problems,63,ending,0,draft/part-01-foundation/ch02-the-lifecycle/zz-closers.md
+2,43,Half-Life,30,ending,0,draft/part-01-foundation/ch02-the-lifecycle/zz-closers.md
+2,43,Conclusion,54,ending,0,draft/part-01-foundation/ch02-the-lifecycle/zz-closers.md
+2,43,Additional Resources,69,ending,0,draft/part-01-foundation/ch02-the-lifecycle/zz-closers.md
+3,57,Opening,152,body,0,draft/part-01-foundation/ch03-autonomy-and-leverage/00-opening.md
+3,57,Measuring Leverage,660,body,5,draft/part-01-foundation/ch03-autonomy-and-leverage/s01-measuring-leverage.md
+3,57,Count the Whole Job,852,body,6,draft/part-01-foundation/ch03-autonomy-and-leverage/s02-count-the-whole-job.md
+3,57,Amdahl's Law for Attention,573,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s03-amdahl-s-law-for-attention.md
+3,57,Six Zeros: The Leverage Ladder,430,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s04-six-zeros-the-leverage-ladder.md
+3,57,Moving Up the Validation Stack,389,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s05-moving-up-the-validation-stack.md
+3,57,Where the Ladder Breaks,435,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s06-where-the-ladder-breaks.md
+3,57,Maturity: Diagnosing Your Rung,861,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s07-maturity-diagnosing-your-rung.md
+3,57,The Road to 100%,359,body,3,draft/part-01-foundation/ch03-autonomy-and-leverage/s08-the-road-to-100-percent.md
+3,57,Other Maps and How They Relate,308,body,2,draft/part-01-foundation/ch03-autonomy-and-leverage/s09-other-maps-and-how-they-relate.md
+3,57,Where the Human Stays,32,ending,0,draft/part-01-foundation/ch03-autonomy-and-leverage/zz-closers.md
+3,57,Open Problems,79,ending,0,draft/part-01-foundation/ch03-autonomy-and-leverage/zz-closers.md
+3,57,Half-Life,22,ending,0,draft/part-01-foundation/ch03-autonomy-and-leverage/zz-closers.md
+3,57,Conclusion,68,ending,0,draft/part-01-foundation/ch03-autonomy-and-leverage/zz-closers.md
+3,57,Additional Resources,52,ending,0,draft/part-01-foundation/ch03-autonomy-and-leverage/zz-closers.md
+4,75,Opening,136,body,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/00-opening.md
+4,75,What a Coding Model Learns,738,body,4,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s01-just-enough-about-models.md
+4,75,How Models Fail in a Repository,857,body,5,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s02-how-models-fail-in-a-repository.md
+4,75,Five Mismatches,872,body,5,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s03-five-mismatches.md
+4,75,"One Diagnosis, Three Remedies",561,body,4,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s04-one-diagnosis-three-remedies.md
+4,75,What a Harness Can and Cannot Fix,364,body,2,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s05-what-a-harness-can-and-cannot-fix.md
+4,75,The Case That Scale Solves It,334,body,3,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s06-the-case-that-scale-solves-it.md
+4,75,Reading Capability Claims,561,body,2,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/s07-reading-capability-claims.md
+4,75,Where the Human Stays,34,ending,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/zz-closers.md
+4,75,Open Problems,85,ending,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/zz-closers.md
+4,75,Half-Life,28,ending,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/zz-closers.md
+4,75,Conclusion,54,ending,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/zz-closers.md
+4,75,Additional Resources,74,ending,0,draft/part-01-foundation/ch04-trained-on-the-wrong-thing/zz-closers.md
+5,90,Opening,159,body,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/00-opening.md
+5,90,What Is Agentic Architecture?,352,body,3,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s01-what-is-agentic-architecture.md
+5,90,Principles of Good Agentic Architecture,1054,body,12,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s02-principles-of-good-agentic-architecture.md
+5,90,Major Architecture Concepts,558,body,6,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s03-major-architecture-concepts.md
+5,90,Types of Agentic Architecture,477,body,5,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s04-types-of-agentic-architecture.md
+5,90,Choosing Technologies: The One Question,648,body,4,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s05-choosing-technologies-the-one-question.md
+5,90,Choosing Models and Platforms,471,body,4,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s06-choosing-models-and-platforms.md
+5,90,"A Reference Stack, with Its Gaps",291,body,2,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s07-a-reference-stack-with-its-gaps.md
+5,90,Who's Involved with Designing an Agentic Architecture?,220,body,3,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s08-who-s-involved-with-designing-an-agentic-architecture.md
+5,90,Undercurrents and Their Impact on Architecture and Technology Choice,610,recurring,6,draft/part-01-foundation/ch05-designing-good-agentic-architecture/s09-undercurrents-and-their-impact-on-architecture-and-technology-choice.md
+5,90,Where the Human Stays,35,ending,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/zz-closers.md
+5,90,Open Problems,90,ending,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/zz-closers.md
+5,90,Half-Life,29,ending,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/zz-closers.md
+5,90,Conclusion,51,ending,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/zz-closers.md
+5,90,Additional Resources,70,ending,0,draft/part-01-foundation/ch05-designing-good-agentic-architecture/zz-closers.md
+6,108,Opening,392,body,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/00-opening.md
+6,108,Code as Habitat,266,body,3,draft/part-02-lifecycle/ch06-the-canonical-codebase/s01-code-as-habitat.md
+6,108,Key Engineering Considerations for the Codebase,217,body,5,draft/part-02-lifecycle/ch06-the-canonical-codebase/s02-key-engineering-considerations-for-the-codebase.md
+6,108,Entropy,326,body,5,draft/part-02-lifecycle/ch06-the-canonical-codebase/s03-entropy.md
+6,108,What a Canonical Standard Is,518,body,5,draft/part-02-lifecycle/ch06-the-canonical-codebase/s04-what-a-canonical-standard-is.md
+6,108,The Machine-Readable Repository,396,body,6,draft/part-02-lifecycle/ch06-the-canonical-codebase/s05-the-machine-readable-repository.md
+6,108,Languages as Proof-Cost Compression,360,body,4,draft/part-02-lifecycle/ch06-the-canonical-codebase/s06-languages-as-proof-cost-compression.md
+6,108,One Obvious Way,386,body,3,draft/part-02-lifecycle/ch06-the-canonical-codebase/s07-one-obvious-way.md
+6,108,Scoring and Deciding,857,body,3,draft/part-02-lifecycle/ch06-the-canonical-codebase/s08-scoring-and-deciding.md
+6,108,Brownfield: Bringing Legacy Code Along,634,body,5,draft/part-02-lifecycle/ch06-the-canonical-codebase/s09-brownfield-bringing-legacy-code-along.md
+6,108,The Case for Variety,252,body,3,draft/part-02-lifecycle/ch06-the-canonical-codebase/s10-the-case-for-variety.md
+6,108,What Would Prove This Chapter Wrong,376,body,2,draft/part-02-lifecycle/ch06-the-canonical-codebase/s11-what-would-prove-this-chapter-wrong.md
+6,108,Whom You'll Work With,104,recurring,2,draft/part-02-lifecycle/ch06-the-canonical-codebase/s12-whom-you-ll-work-with.md
+6,108,Undercurrents and Their Impact on the Codebase,509,recurring,6,draft/part-02-lifecycle/ch06-the-canonical-codebase/s13-undercurrents-and-their-impact-on-the-codebase.md
+6,108,Where the Human Stays,30,ending,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/zz-closers.md
+6,108,Open Problems,117,ending,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/zz-closers.md
+6,108,Half-Life,36,ending,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/zz-closers.md
+6,108,Conclusion,62,ending,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/zz-closers.md
+6,108,Additional Resources,76,ending,0,draft/part-02-lifecycle/ch06-the-canonical-codebase/zz-closers.md
+7,129,Opening,203,body,0,draft/part-02-lifecycle/ch07-intent/00-opening.md
+7,129,Where the Source of Truth Moves,281,body,3,draft/part-02-lifecycle/ch07-intent/s01-where-the-source-of-truth-moves.md
+7,129,Key Engineering Considerations for Intent,214,body,5,draft/part-02-lifecycle/ch07-intent/s02-key-engineering-considerations-for-intent.md
+7,129,Writing Intent,464,body,4,draft/part-02-lifecycle/ch07-intent/s03-writing-intent.md
+7,129,Contracts First,308,body,4,draft/part-02-lifecycle/ch07-intent/s04-contracts-first.md
+7,129,Executable Specifications,391,body,3,draft/part-02-lifecycle/ch07-intent/s05-executable-specifications.md
+7,129,Protected Oracles,534,body,4,draft/part-02-lifecycle/ch07-intent/s06-protected-oracles.md
+7,129,Delegated Authority,576,body,4,draft/part-02-lifecycle/ch07-intent/s07-delegated-authority.md
+7,129,Design in the Loop,185,body,3,draft/part-02-lifecycle/ch07-intent/s08-design-in-the-loop.md
+7,129,How Specifications Fail,357,body,4,draft/part-02-lifecycle/ch07-intent/s09-how-specifications-fail.md
+7,129,Whom You'll Work With,198,recurring,2,draft/part-02-lifecycle/ch07-intent/s10-whom-you-ll-work-with.md
+7,129,Undercurrents and Their Impact on Intent,476,recurring,6,draft/part-02-lifecycle/ch07-intent/s11-undercurrents-and-their-impact-on-intent.md
+7,129,Where the Human Stays,37,ending,0,draft/part-02-lifecycle/ch07-intent/zz-closers.md
+7,129,Open Problems,65,ending,0,draft/part-02-lifecycle/ch07-intent/zz-closers.md
+7,129,Half-Life,35,ending,0,draft/part-02-lifecycle/ch07-intent/zz-closers.md
+7,129,Conclusion,55,ending,0,draft/part-02-lifecycle/ch07-intent/zz-closers.md
+7,129,Additional Resources,50,ending,0,draft/part-02-lifecycle/ch07-intent/zz-closers.md
+8,145,Opening,207,body,0,draft/part-02-lifecycle/ch08-planning/00-opening.md
+8,145,The Decomposition Thesis,456,body,3,draft/part-02-lifecycle/ch08-planning/s01-the-decomposition-thesis.md
+8,145,Key Engineering Considerations for Planning,198,body,5,draft/part-02-lifecycle/ch08-planning/s02-key-engineering-considerations-for-planning.md
+8,145,What Makes Planning the Hard Part,239,body,3,draft/part-02-lifecycle/ch08-planning/s03-what-makes-planning-the-hard-part.md
+8,145,The Work Order,221,body,3,draft/part-02-lifecycle/ch08-planning/s04-the-work-order.md
+8,145,From Contract to Workplan,344,body,4,draft/part-02-lifecycle/ch08-planning/s05-from-contract-to-workplan.md
+8,145,Planning with the Strongest Model,389,body,4,draft/part-02-lifecycle/ch08-planning/s06-planning-with-the-strongest-model.md
+8,145,Linting the Plan,520,body,3,draft/part-02-lifecycle/ch08-planning/s07-linting-the-plan.md
+8,145,Reviewing the Plan,419,body,3,draft/part-02-lifecycle/ch08-planning/s08-reviewing-the-plan.md
+8,145,A Plan That Looked Right,287,body,3,draft/part-02-lifecycle/ch08-planning/s09-a-plan-that-looked-right.md
+8,145,Where Decomposition Fails,280,body,4,draft/part-02-lifecycle/ch08-planning/s10-where-decomposition-fails.md
+8,145,Measuring Plan Quality,299,body,2,draft/part-02-lifecycle/ch08-planning/s11-measuring-plan-quality.md
+8,145,Whom You'll Work With,130,recurring,2,draft/part-02-lifecycle/ch08-planning/s12-whom-you-ll-work-with.md
+8,145,Undercurrents and Their Impact on Planning,457,recurring,6,draft/part-02-lifecycle/ch08-planning/s13-undercurrents-and-their-impact-on-planning.md
+8,145,Where the Human Stays,37,ending,0,draft/part-02-lifecycle/ch08-planning/zz-closers.md
+8,145,Open Problems,73,ending,0,draft/part-02-lifecycle/ch08-planning/zz-closers.md
+8,145,Half-Life,31,ending,0,draft/part-02-lifecycle/ch08-planning/zz-closers.md
+8,145,Conclusion,56,ending,0,draft/part-02-lifecycle/ch08-planning/zz-closers.md
+8,145,Additional Resources,64,ending,0,draft/part-02-lifecycle/ch08-planning/zz-closers.md
+9,165,Opening,202,body,0,draft/part-02-lifecycle/ch09-execution/00-opening.md
+9,165,The Loop at the Center,351,body,3,draft/part-02-lifecycle/ch09-execution/s01-the-loop-at-the-center.md
+9,165,Key Engineering Considerations for Execution,203,body,5,draft/part-02-lifecycle/ch09-execution/s02-key-engineering-considerations-for-execution.md
+9,165,Context Is the Program,512,body,6,draft/part-02-lifecycle/ch09-execution/s03-context-is-the-program.md
+9,165,Which World Did the Worker See?,387,body,3,draft/part-02-lifecycle/ch09-execution/s04-which-world-did-the-worker-see.md
+9,165,Tools and the Action Space,199,body,3,draft/part-02-lifecycle/ch09-execution/s05-tools-and-the-action-space.md
+9,165,Environments and Sandboxes,440,body,4,draft/part-02-lifecycle/ch09-execution/s06-environments-and-sandboxes.md
+9,165,"Permissions, Hooks, and Deterministic Control",472,body,3,draft/part-02-lifecycle/ch09-execution/s07-permissions-hooks-and-deterministic-control.md
+9,165,Leaving It Alone,374,body,4,draft/part-02-lifecycle/ch09-execution/s08-leaving-it-alone.md
+9,165,Recovery,484,body,4,draft/part-02-lifecycle/ch09-execution/s09-recovery.md
+9,165,Observing One Agent,160,body,2,draft/part-02-lifecycle/ch09-execution/s10-observing-one-agent.md
+9,165,"Fix the Harness, Not the Output",267,body,2,draft/part-02-lifecycle/ch09-execution/s11-fix-the-harness-not-the-output.md
+9,165,Whom You'll Work With,117,recurring,2,draft/part-02-lifecycle/ch09-execution/s12-whom-you-ll-work-with.md
+9,165,Undercurrents and Their Impact on Execution,531,recurring,6,draft/part-02-lifecycle/ch09-execution/s13-undercurrents-and-their-impact-on-execution.md
+9,165,Where the Human Stays,24,ending,0,draft/part-02-lifecycle/ch09-execution/zz-closers.md
+9,165,Open Problems,57,ending,0,draft/part-02-lifecycle/ch09-execution/zz-closers.md
+9,165,Half-Life,24,ending,0,draft/part-02-lifecycle/ch09-execution/zz-closers.md
+9,165,Conclusion,55,ending,0,draft/part-02-lifecycle/ch09-execution/zz-closers.md
+9,165,Additional Resources,66,ending,0,draft/part-02-lifecycle/ch09-execution/zz-closers.md
+10,184,Opening,168,body,0,draft/part-02-lifecycle/ch10-orchestration/00-opening.md
+10,184,The Mythical Agent-Month,235,body,3,draft/part-02-lifecycle/ch10-orchestration/s01-the-mythical-agent-month.md
+10,184,Key Engineering Considerations for Orchestration,190,body,5,draft/part-02-lifecycle/ch10-orchestration/s02-key-engineering-considerations-for-orchestration.md
+10,184,The Single-Controller Fleet,311,body,3,draft/part-02-lifecycle/ch10-orchestration/s03-the-single-controller-fleet.md
+10,184,Attention as a Budget,245,body,3,draft/part-02-lifecycle/ch10-orchestration/s04-attention-as-a-budget.md
+10,184,Start Cheap: The Routing Ladder,332,body,4,draft/part-02-lifecycle/ch10-orchestration/s05-start-cheap-the-routing-ladder.md
+10,184,The 97% Question,631,body,5,draft/part-02-lifecycle/ch10-orchestration/s06-the-97-percent-question.md
+10,184,"Four Things Called ""Completed""",447,body,4,draft/part-02-lifecycle/ch10-orchestration/s07-four-things-called-completed.md
+10,184,Defining a Cohort Before You Route,443,body,4,draft/part-02-lifecycle/ch10-orchestration/s08-defining-a-cohort-before-you-route.md
+10,184,Cost per Validated Outcome,489,body,3,draft/part-02-lifecycle/ch10-orchestration/s09-cost-per-validated-outcome.md
+10,184,When Cheap Is Wrong,267,body,3,draft/part-02-lifecycle/ch10-orchestration/s10-when-cheap-is-wrong.md
+10,184,Fleet Pathologies,155,body,2,draft/part-02-lifecycle/ch10-orchestration/s11-fleet-pathologies.md
+10,184,Operating the Fleet,290,body,3,draft/part-02-lifecycle/ch10-orchestration/s12-operating-the-fleet.md
+10,184,Whom You'll Work With,123,recurring,2,draft/part-02-lifecycle/ch10-orchestration/s13-whom-you-ll-work-with.md
+10,184,Undercurrents and Their Impact on Orchestration,427,recurring,6,draft/part-02-lifecycle/ch10-orchestration/s14-undercurrents-and-their-impact-on-orchestration.md
+10,184,Where the Human Stays,30,ending,0,draft/part-02-lifecycle/ch10-orchestration/zz-closers.md
+10,184,Open Problems,74,ending,0,draft/part-02-lifecycle/ch10-orchestration/zz-closers.md
+10,184,Half-Life,39,ending,0,draft/part-02-lifecycle/ch10-orchestration/zz-closers.md
+10,184,Conclusion,59,ending,0,draft/part-02-lifecycle/ch10-orchestration/zz-closers.md
+10,184,Additional Resources,127,ending,0,draft/part-02-lifecycle/ch10-orchestration/zz-closers.md
+11,202,Opening,147,body,0,draft/part-02-lifecycle/ch11-verification/00-opening.md
+11,202,The Review Bottleneck,380,body,3,draft/part-02-lifecycle/ch11-verification/s01-the-review-bottleneck.md
+11,202,Key Engineering Considerations for Verification,237,body,5,draft/part-02-lifecycle/ch11-verification/s02-key-engineering-considerations-for-verification.md
+11,202,A Hierarchy of Evidence,325,body,3,draft/part-02-lifecycle/ch11-verification/s03-a-hierarchy-of-evidence.md
+11,202,Receipts,315,body,3,draft/part-02-lifecycle/ch11-verification/s04-receipts.md
+11,202,The Merge Witness,284,body,3,draft/part-02-lifecycle/ch11-verification/s05-the-merge-witness.md
+11,202,False Green,415,body,4,draft/part-02-lifecycle/ch11-verification/s06-false-green.md
+11,202,Who Tests the Test?,600,body,4,draft/part-02-lifecycle/ch11-verification/s07-who-tests-the-test.md
+11,202,Simulation and Digital Twins,330,body,2,draft/part-02-lifecycle/ch11-verification/s08-simulation-and-digital-twins.md
+11,202,Risk-Tiered Review,386,body,3,draft/part-02-lifecycle/ch11-verification/s09-risk-tiered-review.md
+11,202,"Verification Without Reading, Examined",221,body,3,draft/part-02-lifecycle/ch11-verification/s10-verification-without-reading-examined.md
+11,202,Comprehension as an Asset,226,body,2,draft/part-02-lifecycle/ch11-verification/s11-comprehension-as-an-asset.md
+11,202,Whom You'll Work With,120,recurring,2,draft/part-02-lifecycle/ch11-verification/s12-whom-you-ll-work-with.md
+11,202,Undercurrents and Their Impact on Verification,420,recurring,6,draft/part-02-lifecycle/ch11-verification/s13-undercurrents-and-their-impact-on-verification.md
+11,202,Where the Human Stays,30,ending,0,draft/part-02-lifecycle/ch11-verification/zz-closers.md
+11,202,Open Problems,55,ending,0,draft/part-02-lifecycle/ch11-verification/zz-closers.md
+11,202,Half-Life,25,ending,0,draft/part-02-lifecycle/ch11-verification/zz-closers.md
+11,202,Conclusion,59,ending,0,draft/part-02-lifecycle/ch11-verification/zz-closers.md
+11,202,Additional Resources,63,ending,0,draft/part-02-lifecycle/ch11-verification/zz-closers.md
+12,221,Opening,248,body,0,draft/part-02-lifecycle/ch12-integration/00-opening.md
+12,221,What the Platform Is For,177,body,2,draft/part-02-lifecycle/ch12-integration/s01-what-the-platform-is-for.md
+12,221,Key Engineering Considerations for Integration,200,body,5,draft/part-02-lifecycle/ch12-integration/s02-key-engineering-considerations-for-integration.md
+12,221,What Breaks at Agent Scale,341,body,4,draft/part-02-lifecycle/ch12-integration/s03-what-breaks-at-agent-scale.md
+12,221,Admission,141,body,2,draft/part-02-lifecycle/ch12-integration/s04-admission.md
+12,221,Gating at the Exact Head,215,body,2,draft/part-02-lifecycle/ch12-integration/s05-gating-at-the-exact-head.md
+12,221,The Merge Queue,462,body,3,draft/part-02-lifecycle/ch12-integration/s06-the-merge-queue.md
+12,221,Agents as First-Class Users,189,body,3,draft/part-02-lifecycle/ch12-integration/s07-agents-as-first-class-users.md
+12,221,A Merged Change Is Not a Shipped Change,330,body,3,draft/part-02-lifecycle/ch12-integration/s08-a-merged-change-is-not-a-shipped-change.md
+12,221,Progressive Delivery for Agent-Made Changes,198,body,2,draft/part-02-lifecycle/ch12-integration/s09-progressive-delivery-for-agent-made-changes.md
+12,221,The Observation Window,158,body,2,draft/part-02-lifecycle/ch12-integration/s10-the-observation-window.md
+12,221,Taking It Back,450,body,3,draft/part-02-lifecycle/ch12-integration/s11-taking-it-back.md
+12,221,Compatibility and Migration,758,body,3,draft/part-02-lifecycle/ch12-integration/s12-compatibility-and-migration.md
+12,221,A Thesis You Can Test,445,body,2,draft/part-02-lifecycle/ch12-integration/s13-a-thesis-you-can-test.md
+12,221,Whom You'll Work With,106,recurring,2,draft/part-02-lifecycle/ch12-integration/s14-whom-you-ll-work-with.md
+12,221,Undercurrents and Their Impact on Integration,435,recurring,6,draft/part-02-lifecycle/ch12-integration/s15-undercurrents-and-their-impact-on-integration.md
+12,221,Where the Human Stays,20,ending,0,draft/part-02-lifecycle/ch12-integration/zz-closers.md
+12,221,Open Problems,94,ending,0,draft/part-02-lifecycle/ch12-integration/zz-closers.md
+12,221,Half-Life,24,ending,0,draft/part-02-lifecycle/ch12-integration/zz-closers.md
+12,221,Conclusion,55,ending,0,draft/part-02-lifecycle/ch12-integration/zz-closers.md
+12,221,Additional Resources,64,ending,0,draft/part-02-lifecycle/ch12-integration/zz-closers.md
+13,242,Opening,173,body,0,draft/part-02-lifecycle/ch13-learning/00-opening.md
+13,242,You Cannot Improve What You Cannot Score,172,body,2,draft/part-02-lifecycle/ch13-learning/s01-you-cannot-improve-what-you-cannot-score.md
+13,242,Key Engineering Considerations for Learning,186,body,5,draft/part-02-lifecycle/ch13-learning/s02-key-engineering-considerations-for-learning.md
+13,242,Building an Eval Suite from Your Own Work,241,body,3,draft/part-02-lifecycle/ch13-learning/s03-building-an-eval-suite-from-your-own-work.md
+13,242,Graders,225,body,2,draft/part-02-lifecycle/ch13-learning/s04-graders.md
+13,242,Statistics for Engineers,621,body,5,draft/part-02-lifecycle/ch13-learning/s05-statistics-for-engineers.md
+13,242,"Evaluating the Harness, Not Only the Model",141,body,2,draft/part-02-lifecycle/ch13-learning/s06-evaluating-the-harness-not-only-the-model.md
+13,242,Public Benchmarks and How to Read Them,282,body,3,draft/part-02-lifecycle/ch13-learning/s07-public-benchmarks-and-how-to-read-them.md
+13,242,Traces: Making an Episode Teachable,228,body,3,draft/part-02-lifecycle/ch13-learning/s08-traces-making-an-episode-teachable.md
+13,242,Six Places to Keep a Lesson,278,body,5,draft/part-02-lifecycle/ch13-learning/s09-six-places-to-keep-a-lesson.md
+13,242,Learning Across a Data Firewall,382,body,5,draft/part-02-lifecycle/ch13-learning/s10-data-that-cannot-move.md
+13,242,Eval Operations,182,body,2,draft/part-02-lifecycle/ch13-learning/s11-eval-operations.md
+13,242,Whom You'll Work With,116,recurring,2,draft/part-02-lifecycle/ch13-learning/s12-whom-you-ll-work-with.md
+13,242,Undercurrents and Their Impact on Learning,435,recurring,6,draft/part-02-lifecycle/ch13-learning/s13-undercurrents-and-their-impact-on-learning.md
+13,242,Where the Human Stays,23,ending,0,draft/part-02-lifecycle/ch13-learning/zz-closers.md
+13,242,Open Problems,58,ending,0,draft/part-02-lifecycle/ch13-learning/zz-closers.md
+13,242,Half-Life,26,ending,0,draft/part-02-lifecycle/ch13-learning/zz-closers.md
+13,242,Conclusion,63,ending,0,draft/part-02-lifecycle/ch13-learning/zz-closers.md
+13,242,Additional Resources,77,ending,0,draft/part-02-lifecycle/ch13-learning/zz-closers.md
+14,260,Opening,187,body,0,draft/part-02-lifecycle/ch14-specialization/00-opening.md
+14,260,The Claim,334,body,3,draft/part-02-lifecycle/ch14-specialization/s01-the-claim.md
+14,260,Key Engineering Considerations for Specialization,199,body,5,draft/part-02-lifecycle/ch14-specialization/s02-key-engineering-considerations-for-specialization.md
+14,260,When Tuning Wins,259,body,3,draft/part-02-lifecycle/ch14-specialization/s03-when-tuning-wins.md
+14,260,Why a Canon Shrinks the Problem,161,body,3,draft/part-02-lifecycle/ch14-specialization/s04-why-a-canon-shrinks-the-problem.md
+14,260,Choosing a Base,302,body,3,draft/part-02-lifecycle/ch14-specialization/s05-choosing-a-base.md
+14,260,The Curriculum Is the Standard,171,body,3,draft/part-02-lifecycle/ch14-specialization/s06-the-curriculum-is-the-standard.md
+14,260,Methods,179,body,3,draft/part-02-lifecycle/ch14-specialization/s07-methods.md
+14,260,Rewards You Can Verify,170,body,2,draft/part-02-lifecycle/ch14-specialization/s08-rewards-you-can-verify.md
+14,260,Serving the Own-Model Tier,475,body,3,draft/part-02-lifecycle/ch14-specialization/s09-serving-the-own-model-tier.md
+14,260,Proving It,324,body,3,draft/part-02-lifecycle/ch14-specialization/s10-proving-it.md
+14,260,Let a Better Model Earn Traffic,491,body,3,draft/part-02-lifecycle/ch14-specialization/s11-let-a-better-model-earn-traffic.md
+14,260,Supply Risk and Building to Delete,199,body,2,draft/part-02-lifecycle/ch14-specialization/s12-supply-risk-and-building-to-delete.md
+14,260,Whom You'll Work With,109,recurring,2,draft/part-02-lifecycle/ch14-specialization/s13-whom-you-ll-work-with.md
+14,260,Undercurrents and Their Impact on Specialization,547,recurring,6,draft/part-02-lifecycle/ch14-specialization/s14-undercurrents-and-their-impact-on-specialization.md
+14,260,Where the Human Stays,26,ending,0,draft/part-02-lifecycle/ch14-specialization/zz-closers.md
+14,260,Open Problems,46,ending,0,draft/part-02-lifecycle/ch14-specialization/zz-closers.md
+14,260,Half-Life,26,ending,0,draft/part-02-lifecycle/ch14-specialization/zz-closers.md
+14,260,Conclusion,67,ending,0,draft/part-02-lifecycle/ch14-specialization/zz-closers.md
+14,260,Additional Resources,66,ending,0,draft/part-02-lifecycle/ch14-specialization/zz-closers.md
+15,280,Opening,191,body,0,draft/part-03-beyond/ch15-invention/00-opening.md
+15,280,From Executing to Exploring,418,body,3,draft/part-03-beyond/ch15-invention/s01-from-executing-to-exploring.md
+15,280,The Anatomy of an Invention Loop,293,body,3,draft/part-03-beyond/ch15-invention/s02-the-anatomy-of-an-invention-loop.md
+15,280,Problems That Fit,603,body,4,draft/part-03-beyond/ch15-invention/s03-problems-that-fit.md
+15,280,Choosing a Search,596,body,5,draft/part-03-beyond/ch15-invention/s04-choosing-a-search.md
+15,280,The Evaluator Is the Product,542,body,5,draft/part-03-beyond/ch15-invention/s05-the-evaluator-is-the-product.md
+15,280,Auto Research,415,body,3,draft/part-03-beyond/ch15-invention/s06-auto-research.md
+15,280,"The Agent Approach, Examined",518,body,4,draft/part-03-beyond/ch15-invention/s07-the-agent-approach-examined.md
+15,280,Research Taste and the Judgment Gap,285,body,2,draft/part-03-beyond/ch15-invention/s08-research-taste-and-the-judgment-gap.md
+15,280,"Self-Improvement, Bounded",303,body,2,draft/part-03-beyond/ch15-invention/s09-self-improvement-bounded.md
+15,280,The Lifecycle and the Undercurrents in Invention,480,recurring,4,draft/part-03-beyond/ch15-invention/s10-the-lifecycle-and-the-undercurrents-in-invention.md
+15,280,Where the Human Stays,27,ending,0,draft/part-03-beyond/ch15-invention/zz-closers.md
+15,280,Open Problems,59,ending,0,draft/part-03-beyond/ch15-invention/zz-closers.md
+15,280,Half-Life,23,ending,0,draft/part-03-beyond/ch15-invention/zz-closers.md
+15,280,Conclusion,58,ending,0,draft/part-03-beyond/ch15-invention/zz-closers.md
+15,280,Additional Resources,73,ending,0,draft/part-03-beyond/ch15-invention/zz-closers.md
+16,300,Opening,237,body,0,draft/part-03-beyond/ch16-eight-campaigns/00-opening.md
+16,300,Seven Questions Before You Believe a Claim,430,body,5,draft/part-03-beyond/ch16-eight-campaigns/s01-seven-questions-before-you-believe-a-claim.md
+16,300,The Campaign Card,648,body,3,draft/part-03-beyond/ch16-eight-campaigns/s02-the-campaign-card.md
+16,300,Designs That Exist Only in Simulation,687,body,3,draft/part-03-beyond/ch16-eight-campaigns/s03-designs-that-exist-only-in-simulation.md
+16,300,Models and Data,265,body,3,draft/part-03-beyond/ch16-eight-campaigns/s04-models-and-data.md
+16,300,A Null Worth Printing,273,body,2,draft/part-03-beyond/ch16-eight-campaigns/s05-a-null-worth-printing.md
+16,300,Search in the Weights,405,body,3,draft/part-03-beyond/ch16-eight-campaigns/s06-search-in-the-weights.md
+16,300,Five Lessons Across the Campaigns,520,body,5,draft/part-03-beyond/ch16-eight-campaigns/s07-five-lessons-across-the-campaigns.md
+16,300,The Lifecycle and the Undercurrents in the Campaigns,398,recurring,3,draft/part-03-beyond/ch16-eight-campaigns/s08-the-lifecycle-and-the-undercurrents-in-the-campaigns.md
+16,300,Where the Human Stays,45,ending,0,draft/part-03-beyond/ch16-eight-campaigns/zz-closers.md
+16,300,Open Problems,89,ending,0,draft/part-03-beyond/ch16-eight-campaigns/zz-closers.md
+16,300,Half-Life,30,ending,0,draft/part-03-beyond/ch16-eight-campaigns/zz-closers.md
+16,300,Conclusion,54,ending,0,draft/part-03-beyond/ch16-eight-campaigns/zz-closers.md
+16,300,Additional Resources,123,ending,0,draft/part-03-beyond/ch16-eight-campaigns/zz-closers.md
+17,316,Opening,136,body,0,draft/part-03-beyond/ch17-the-single-shot/00-opening.md
+17,316,Two Places to Put a Search,236,body,3,draft/part-03-beyond/ch17-the-single-shot/s01-two-places-to-put-a-search.md
+17,316,What Self-Play Taught,179,body,2,draft/part-03-beyond/ch17-the-single-shot/s02-what-self-play-taught.md
+17,316,Self-Play for Algorithms,199,body,3,draft/part-03-beyond/ch17-the-single-shot/s03-self-play-for-algorithms.md
+17,316,"What ""Single Shot"" Means",367,body,3,draft/part-03-beyond/ch17-the-single-shot/s04-what-single-shot-means.md
+17,316,Three Claims That Get Confused,265,body,3,draft/part-03-beyond/ch17-the-single-shot/s05-three-claims-that-get-confused.md
+17,316,The First-Artifact Test,477,body,4,draft/part-03-beyond/ch17-the-single-shot/s06-the-first-artifact-test.md
+17,316,The Models Coming Online,405,body,3,draft/part-03-beyond/ch17-the-single-shot/s07-the-models-coming-online.md
+17,316,When the Single Shot Wins,439,body,3,draft/part-03-beyond/ch17-the-single-shot/s08-when-the-single-shot-wins.md
+17,316,The Case for the Loop,199,body,3,draft/part-03-beyond/ch17-the-single-shot/s09-the-case-for-the-loop.md
+17,316,What It Would Change,240,body,3,draft/part-03-beyond/ch17-the-single-shot/s10-what-it-would-change.md
+17,316,What Is Not Known,192,body,3,draft/part-03-beyond/ch17-the-single-shot/s11-what-is-not-known.md
+17,316,The Lifecycle and the Undercurrents in the Single Shot,510,recurring,4,draft/part-03-beyond/ch17-the-single-shot/s12-the-lifecycle-and-the-undercurrents-in-the-single-shot.md
+17,316,Where the Human Stays,34,ending,0,draft/part-03-beyond/ch17-the-single-shot/zz-closers.md
+17,316,Open Problems,61,ending,0,draft/part-03-beyond/ch17-the-single-shot/zz-closers.md
+17,316,Half-Life,37,ending,0,draft/part-03-beyond/ch17-the-single-shot/zz-closers.md
+17,316,Conclusion,54,ending,0,draft/part-03-beyond/ch17-the-single-shot/zz-closers.md
+17,316,Additional Resources,83,ending,0,draft/part-03-beyond/ch17-the-single-shot/zz-closers.md
+18,333,Opening,210,body,0,draft/part-03-beyond/ch18-voice/00-opening.md
+18,333,The Bandwidth of Intent,218,body,3,draft/part-03-beyond/ch18-voice/s01-the-bandwidth-of-intent.md
+18,333,The Real-Time Loop,281,body,4,draft/part-03-beyond/ch18-voice/s02-the-real-time-loop.md
+18,333,Cascade or Speech-to-Speech?,277,body,2,draft/part-03-beyond/ch18-voice/s03-cascade-or-speech-to-speech.md
+18,333,The Latency Budget,273,body,3,draft/part-03-beyond/ch18-voice/s04-the-latency-budget.md
+18,333,Speech Recognition on a Power Budget,520,body,5,draft/part-03-beyond/ch18-voice/s05-speech-recognition-on-a-power-budget.md
+18,333,Accuracy Where It Counts,231,body,2,draft/part-03-beyond/ch18-voice/s06-accuracy-where-it-counts.md
+18,333,The Interruption,404,body,3,draft/part-03-beyond/ch18-voice/s07-the-interruption.md
+18,333,From Talking to Doing,352,body,3,draft/part-03-beyond/ch18-voice/s08-from-talking-to-doing.md
+18,333,The Causal Record,255,body,3,draft/part-03-beyond/ch18-voice/s09-the-causal-record.md
+18,333,"Repair, Trust, and Proactivity",208,body,3,draft/part-03-beyond/ch18-voice/s10-repair-trust-and-proactivity.md
+18,333,Conversation Evals,234,body,2,draft/part-03-beyond/ch18-voice/s11-conversation-evals.md
+18,333,Limits,318,body,3,draft/part-03-beyond/ch18-voice/s12-limits.md
+18,333,The Lifecycle and the Undercurrents in Voice,418,recurring,4,draft/part-03-beyond/ch18-voice/s13-the-lifecycle-and-the-undercurrents-in-voice.md
+18,333,Where the Human Stays,27,ending,0,draft/part-03-beyond/ch18-voice/zz-closers.md
+18,333,Open Problems,44,ending,0,draft/part-03-beyond/ch18-voice/zz-closers.md
+18,333,Half-Life,29,ending,0,draft/part-03-beyond/ch18-voice/zz-closers.md
+18,333,Conclusion,54,ending,0,draft/part-03-beyond/ch18-voice/zz-closers.md
+18,333,Additional Resources,78,ending,0,draft/part-03-beyond/ch18-voice/zz-closers.md
+19,352,Opening,217,body,0,draft/part-04-ownership/ch19-security/00-opening.md
+19,352,The Threat Model Changed,378,body,3,draft/part-04-ownership/ch19-security/s01-the-threat-model-changed.md
+19,352,Prompt Injection,203,body,3,draft/part-04-ownership/ch19-security/s02-prompt-injection.md
+19,352,Containment,315,body,3,draft/part-04-ownership/ch19-security/s03-containment.md
+19,352,Supply Chain,174,body,3,draft/part-04-ownership/ch19-security/s04-supply-chain.md
+19,352,Identity,297,body,3,draft/part-04-ownership/ch19-security/s05-identity.md
+19,352,Authority,212,body,3,draft/part-04-ownership/ch19-security/s06-authority.md
+19,352,The Accountable Human,264,body,3,draft/part-04-ownership/ch19-security/s07-the-accountable-human.md
+19,352,Provenance and the Accountability Ledger,370,body,3,draft/part-04-ownership/ch19-security/s08-provenance-and-the-accountability-ledger.md
+19,352,Who Judges the Judge?,237,body,2,draft/part-04-ownership/ch19-security/s09-who-judges-the-judge.md
+19,352,"Liability, Regulation, and Safety",181,body,3,draft/part-04-ownership/ch19-security/s10-liability-regulation-and-safety.md
+19,352,Energy and Compute,117,body,2,draft/part-04-ownership/ch19-security/s11-energy-and-compute.md
+19,352,A Code of Practice for Agentic Engineers,261,body,2,draft/part-04-ownership/ch19-security/s12-a-code-of-practice-for-agentic-engineers.md
+19,352,Whom You'll Work With,227,recurring,2,draft/part-04-ownership/ch19-security/s13-whom-you-ll-work-with.md
+19,352,Where the Human Stays,27,ending,0,draft/part-04-ownership/ch19-security/zz-closers.md
+19,352,Open Problems,60,ending,0,draft/part-04-ownership/ch19-security/zz-closers.md
+19,352,Half-Life,24,ending,0,draft/part-04-ownership/ch19-security/zz-closers.md
+19,352,Conclusion,58,ending,0,draft/part-04-ownership/ch19-security/zz-closers.md
+19,352,Additional Resources,70,ending,0,draft/part-04-ownership/ch19-security/zz-closers.md
+20,369,Opening,163,body,0,draft/part-04-ownership/ch20-dynamic-ip/00-opening.md
+20,369,Static IP in a Dynamic World,264,body,2,draft/part-04-ownership/ch20-dynamic-ip/s01-static-ip-in-a-dynamic-world.md
+20,369,The Need,189,body,2,draft/part-04-ownership/ch20-dynamic-ip/s02-the-need.md
+20,369,Dynamic IP Defined,285,body,3,draft/part-04-ownership/ch20-dynamic-ip/s03-dynamic-ip-defined.md
+20,369,The Asset Stack,358,body,5,draft/part-04-ownership/ch20-dynamic-ip/s04-the-asset-stack.md
+20,369,Rights and Lineage,222,body,3,draft/part-04-ownership/ch20-dynamic-ip/s05-rights-and-lineage.md
+20,369,The Legal Baseline,420,body,4,draft/part-04-ownership/ch20-dynamic-ip/s06-the-legal-baseline.md
+20,369,Five Tests for a Dynamic Asset,353,body,5,draft/part-04-ownership/ch20-dynamic-ip/s07-five-tests-for-a-dynamic-asset.md
+20,369,The Regeneration Drill,767,body,4,draft/part-04-ownership/ch20-dynamic-ip/s08-the-regeneration-drill.md
+20,369,Protection Strategies,241,body,2,draft/part-04-ownership/ch20-dynamic-ip/s09-protection-strategies.md
+20,369,Contamination and Risk,247,body,3,draft/part-04-ownership/ch20-dynamic-ip/s10-contamination-and-risk.md
+20,369,Contracts,185,body,3,draft/part-04-ownership/ch20-dynamic-ip/s11-contracts.md
+20,369,Valuation and a Dynamic IP Program,323,body,2,draft/part-04-ownership/ch20-dynamic-ip/s12-valuation-and-a-dynamic-ip-program.md
+20,369,Objections,188,body,3,draft/part-04-ownership/ch20-dynamic-ip/s13-objections.md
+20,369,Whom You'll Work With,229,recurring,3,draft/part-04-ownership/ch20-dynamic-ip/s14-whom-you-ll-work-with.md
+20,369,Where the Human Stays,26,ending,0,draft/part-04-ownership/ch20-dynamic-ip/zz-closers.md
+20,369,Open Problems,97,ending,0,draft/part-04-ownership/ch20-dynamic-ip/zz-closers.md
+20,369,Half-Life,28,ending,0,draft/part-04-ownership/ch20-dynamic-ip/zz-closers.md
+20,369,Conclusion,59,ending,0,draft/part-04-ownership/ch20-dynamic-ip/zz-closers.md
+20,369,Additional Resources,72,ending,0,draft/part-04-ownership/ch20-dynamic-ip/zz-closers.md
+21,390,Opening,86,body,0,draft/part-04-ownership/ch21-initial-commit/00-opening.md
+21,390,The Cost of an Accepted Change,481,body,3,draft/part-04-ownership/ch21-initial-commit/s01-the-cost-of-an-accepted-change.md
+21,390,The New Role Stack,265,body,3,draft/part-04-ownership/ch21-initial-commit/s02-the-new-role-stack.md
+21,390,Adoption by Rung,418,body,3,draft/part-04-ownership/ch21-initial-commit/s03-adoption-by-rung.md
+21,390,The Human Cost,195,body,2,draft/part-04-ownership/ch21-initial-commit/s04-the-human-cost.md
+21,390,"The Gap Ledger, Read Back",179,body,2,draft/part-04-ownership/ch21-initial-commit/s05-the-gap-ledger-read-back.md
+21,390,What Gets Deleted,246,body,2,draft/part-04-ownership/ch21-initial-commit/s06-what-gets-deleted.md
+21,390,What I Am Unsure About,235,body,2,draft/part-04-ownership/ch21-initial-commit/s07-what-i-am-unsure-about.md
+21,390,A Second Team,432,body,2,draft/part-04-ownership/ch21-initial-commit/s08-a-second-team.md
+21,390,Initial Commit,301,body,2,draft/part-04-ownership/ch21-initial-commit/s09-initial-commit.md
+21,390,Where the Human Stays,25,ending,0,draft/part-04-ownership/ch21-initial-commit/zz-closers.md
+21,390,Open Problems,77,ending,0,draft/part-04-ownership/ch21-initial-commit/zz-closers.md
+21,390,Half-Life,33,ending,0,draft/part-04-ownership/ch21-initial-commit/zz-closers.md
+21,390,Conclusion,55,ending,0,draft/part-04-ownership/ch21-initial-commit/zz-closers.md
+21,390,Additional Resources,66,ending,0,draft/part-04-ownership/ch21-initial-commit/zz-closers.md

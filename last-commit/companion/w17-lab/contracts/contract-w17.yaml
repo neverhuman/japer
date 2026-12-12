@@ -50,6 +50,8 @@ groups:
       - "Store all event timestamps in UTC and resolve each contractual deadline (e.g., 06:00 or 18:00 local) in the customer's IANA time zone."
       - "Judge lateness by predicted customer arrival time rather than internal job green status."
       - "Arrival squarely on the deadline timestamp counts as on time; strictly after deadline counts as a miss."
+      - "Compare timestamps before rounding. Report started seconds of positive lateness."
+      - "Judge warning utility separately. Confirmation at least 30 minutes before cutoff qualifies. A late warning must still be sent."
     verifying_check: "Visible cross-zone and lateness unit suites + protected oracle hidden customer-arrival cases."
     check_holder: "product_owner"
 
