@@ -4,3 +4,8 @@
 !*.pdf
 !*.epub
 !*.html
+
+# Local typesetting intermediates. Versioned exports live under vX.Y.Z-review/.
+/release.pdf
+/release.html
+/release.artifact.html
