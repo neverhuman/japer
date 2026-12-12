@@ -5486,15 +5486,6 @@
   </macro>
   <macro name="source-date-accessed-DOI-URL-note">
     <group delimiter=", ">
-      <choose>
-        <if match="none" variable="DOI URL"/>
-        <else-if variable="accessed">
-          <group delimiter=" ">
-            <text term="accessed"/>
-            <date form="text" variable="accessed"/>
-          </group>
-        </else-if>
-      </choose>
       <text macro="source-DOI-URL"/>
     </group>
   </macro>

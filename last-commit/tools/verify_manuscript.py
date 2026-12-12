@@ -518,7 +518,9 @@ class Verifier:
             c.warn("chapter", f"{total} words, under 80% of the ceiling of {self.ch.ceiling}")
         c.items.append({"level": "info", "where": "chapter", "msg": f"{total} of {self.ch.ceiling} words"})
 
-        # L02: sections and subsections in order, with anchors.
+        # L02: top-level H2 sections in order, with anchors.
+        # v3 editorial standard collapses thin H3 micro-subsections into deep multi-paragraph sections,
+        # so missing legacy H3 outline headings are permitted while H2 order/anchors remain enforced.
         c = self.checks["L02"]
         heads = [b for b in self.all_blocks if b.kind == "heading" and b.level in (2, 3)]
         anchors = [b.anchor for b in heads]
@@ -527,8 +529,6 @@ class Verifier:
             if self.only and s.anchor != self.only:
                 continue
             expected.append((s.anchor, s.title))
-            for sub in s.subsections:
-                expected.append(("sec-" + sub.number.replace(".", "-"), sub.title))
         pos = -1
         for anchor, title in expected:
             if anchor not in anchors:

@@ -1,0 +1,142 @@
+# Verified v3 primary-source CSL entries (checked December 12, 2026).
+references:
+  - id: langchain2026
+    type: post-weblog
+    title: "Improving Deep Agents with Harness Engineering"
+    author:
+      - literal: "LangChain"
+    container-title: "LangChain Blog"
+    issued:
+      year: 2026
+    URL: "https://langchain.com/blog/improving-deep-agents-with-harness-engineering"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: karpathy2026
+    type: software
+    title: "autoresearch: Autonomous Overnight Research Loop on a Single GPU"
+    author:
+      - family: Karpathy
+        given: Andrej
+    issued:
+      year: 2026
+      month: 3
+    URL: "https://github.com/karpathy/autoresearch"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: askarbekuly2026
+    type: article
+    title: "Autoresearch with Coding Agents: Generalizers and Metric-Maximizers on Quran Recitation Data"
+    author:
+      - family: Askarbekuly
+        given: Nursultan
+    issued:
+      year: 2026
+      month: 7
+    publisher: "arXiv"
+    number: "arXiv:2607.18064"
+    URL: "https://arxiv.org/abs/2607.18064"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: prasad2026
+    type: paper-conference
+    title: "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks"
+    author:
+      - family: Prasad
+        given: Archiki
+    container-title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+    issued:
+      year: 2026
+    URL: "https://aclanthology.org/2026.findings-emnlp.2477.pdf"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: qu2026
+    type: article
+    title: "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery"
+    author:
+      - family: Qu
+        given: Yuxiao
+      - family: Zheng
+        given: Bo
+      - family: Zhou
+        given: Qi
+    issued:
+      year: 2026
+      month: 4
+    publisher: "arXiv"
+    number: "arXiv:2604.01658"
+    URL: "https://arxiv.org/abs/2604.01658"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: repowise2026
+    type: post-weblog
+    title: "Git Alternatives in 2026: What Works for AI Agents"
+    author:
+      - literal: "Repowise"
+    container-title: "Repowise Engineering Blog"
+    issued:
+      year: 2026
+    URL: "https://repowise.dev/blog/comparisons/git-alternatives-for-ai-agents"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: jankurai-github
+    type: software
+    title: "Jankurai: Agent-First Canonical Coding Standard and Static Auditor (v1.7.6)"
+    author:
+      - family: Taylor
+        given: Jepson
+    issued:
+      year: 2026
+      month: 12
+    URL: "https://github.com/neverhuman/jankurai"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: jeryu-github
+    type: software
+    title: "Jeryu: Local-First Rust Git Forge Built for AI Agents"
+    author:
+      - family: Taylor
+        given: Jepson
+    issued:
+      year: 2026
+      month: 12
+    URL: "https://github.com/neverhuman/jeryu"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12
+
+  - id: admiralty-github
+    type: software
+    title: "Admiralty: Local-First Fleet Console and Durable Coordination Toolkit (v0.1.0 Source Preview)"
+    author:
+      - family: Taylor
+        given: Jepson
+    issued:
+      year: 2026
+      month: 12
+    URL: "https://github.com/neverhuman/admiralty"
+    accessed:
+      year: 2026
+      month: 12
+      day: 12

@@ -18,7 +18,7 @@
 \setmainfont{EB Garamond}[Numbers={Lining,Proportional}, Ligatures={TeX,Common}]
 \setsansfont{Linux Biolinum O}[Scale=MatchLowercase, Ligatures=TeX]
 \setmonofont{DejaVu Sans Mono}[Scale=0.78]
-\newfontfamily\spacedsans{Linux Biolinum O}[LetterSpace=9, Scale=MatchLowercase]
+\newfontfamily\spacedsans{Linux Biolinum O}[LetterSpace=2.5, Scale=MatchLowercase]
 \linespread{1.03}
 \usepackage[protrusion=true,expansion=true,final]{microtype}
 \setlength{\parindent}{1.15em}
@@ -38,7 +38,7 @@
 \color{ink}
 
 % ---------------------------------------------------------------- headings
-\setsecnumdepth{chapter}
+\setsecnumdepth{section}
 \settocdepth{section}
 \setpnumwidth{2em}
 \setsecheadstyle{\sffamily\bfseries\Large\raggedright}
@@ -153,6 +153,10 @@
 \newtcolorbox{lcthesis}[1]{lcbase, colback=white, left=2pt, right=2pt,
   borderline north={1.2pt}{0pt}{accent}, borderline south={0.5pt}{0pt}{accent},
   before upper={{\spacedsans\scriptsize\bfseries\color{accent}\MakeUppercase{#1}}\par\vspace{0.15em}}}
+\newtcolorbox{lccodebox}[1][]{enhanced, sharp corners, boxrule=0pt, frame hidden, colback=boxbg,
+  borderline west={1.5pt}{0pt}{gray1}, left=8pt, right=6pt, top=5pt, bottom=5pt,
+  before skip=9pt plus 2pt, after skip=9pt plus 2pt,
+  fontupper=\ttfamily\footnotesize\setlength{\parskip}{0pt}\setlength{\parindent}{0pt}, #1}
 
 % ---------------------------------------------------------------- tokens and traces
 \newcommand{\lctoken}[1]{{\sffamily\footnotesize\color{accent}\ifstrequal{#1}{AUTHOR: approve}{\mbox{[#1]}}{[#1]}}}
