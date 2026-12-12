@@ -1,0 +1,1055 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>The Last Commit • Developmental audit</title><link rel="stylesheet" href="layout.css"><body>
+<h1 id="the-last-commit">The Last Commit</h1>
+<p><strong>A developmental audit and a plan for the next
+edition</strong></p>
+<p>Jepson Taylor · Author review · 12 December 2026<br> V4 at
+<code>9831bd2</code> · 21 chapters · 459 print pages</p>
+<h2 id="can-the-system-keep-a-promise-after-you-leave">Can the system
+keep a promise after you leave?</h2>
+<p>At 05:40 a service predicts the future perfectly. The file will
+arrive seven minutes late. At 06:07 it does.</p>
+<p>The service has failed. Its operator needed thirty minutes to
+act.</p>
+<p>Put that puzzle on the first page. Let the reader work out 05:30
+before introducing the word <em>agent</em>. Then give them a second
+puzzle. A year later, the warning comes early. Someone intervenes. The
+file arrives at 05:52. Did the predictor get it wrong?</p>
+<p>The answer determines which systems we build. If we label every early
+warning followed by a rescue a false alarm, our learning system may
+train away the behavior we most need.</p>
+<h2 id="the-editorial-decision">The editorial decision</h2>
+<p><strong>Make the unit of the book one promise that survives a change
+of worker, model, software version and owner.</strong> Keep the fab
+perspective and the two clocks. Build the system once, break it in
+public, hand it to a second team. Require the invention chapters to earn
+their place by changing a decision that system makes.</p>
+<p>The best reason to own this book will be the page a team opens the
+morning after a green deployment loses a customer. The strongest sales
+test available now is whether a stranger can use that page.</p>
+<p><em>Reading guide</em> · pp. 2–7 findings and worked examples · pp.
+8–11 chapter surgery · pp. 12–16 proof and execution · pp. 17–20
+research · pp. 21–22 system test.</p>
+<h1 id="what-the-manuscript-spends">What the manuscript spends</h1>
+<h2 id="a-whole-book-inventory">A whole-book inventory</h2>
+<p>The paperback interior has 459 pages. The section inventory covers
+every chapter opening and level-two section in the draft. I inspected
+the opening and closing structure throughout, the chapter arguments and
+disputed passages, the five appendices, reader matter and a contact
+sheet of all 109 illustrations. This is a developmental audit with
+targeted close reading. Individual citations, line edits and physical
+legibility still need independent review.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Structural cost</th>
+<th style="text-align: right;">V4</th>
+<th>Proposed treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chapter openings</td>
+<td style="text-align: right;">21</td>
+<td>Keep the best scene in each. Remove the second introduction.</td>
+</tr>
+<tr class="even">
+<td>Level-two headings</td>
+<td style="text-align: right;">346</td>
+<td>Keep technical destinations. Convert routine transitions into
+prose.</td>
+</tr>
+<tr class="odd">
+<td>Level-three headings</td>
+<td style="text-align: right;">817</td>
+<td>Preserve stable anchors. Test a maximum of three visible changes of
+subject per section.</td>
+</tr>
+<tr class="even">
+<td>Five recurring endings</td>
+<td style="text-align: right;">105</td>
+<td>Keep the decision. Move lists to the reference layer.</td>
+</tr>
+<tr class="odd">
+<td>Roles and cross-cutting recaps</td>
+<td style="text-align: right;">26</td>
+<td>Use one responsibility map and teach exceptions where they
+matter.</td>
+</tr>
+</tbody>
+</table>
+<p>The 131 recurring sections take about <strong>14,425 words</strong>
+under the audit counter, 14.7% of 97,865. It excludes markup, figure
+descriptions and most note syntax. The house verifier counts 98,803 with
+different rules. Neither number is a page forecast.</p>
+<h2 id="spend-the-savings-deliberately">Spend the savings
+deliberately</h2>
+<p>Retain 4,500 of the 14,425 words as decisions, handoffs and essential
+cautions. Recover another 4,000 by moving hardware tables, dated product
+lists and repeated history to a versioned field guide. Reinvest 5,500 in
+the running system, its failed optimization and operator handoff. That
+leaves about <strong>89,440 words</strong> on this counter. A 410–430
+page trial is reasonable. Accept a longer proof if a figure, worked
+example or critical qualification needs the room.</p>
+<p>The first cut is the five-part ending after §21.9. It interrupts the
+empty repository scene with a second summary. End on the first commit.
+Move the open questions before the scene and the sources into notes.</p>
+<h1 id="how-much-did-the-machine-do">How much did the machine do?</h1>
+<h2 id="make-readers-catch-their-own-denominator-error">Make readers
+catch their own denominator error</h2>
+<p>Open Chapter 3 with the constructed ledger from Appendix A, Table
+A-3. Show the top row alone. Ask whether the team should remove the last
+review step. Reveal each additional row after the reader has written
+down an answer.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th style="text-align: right;">Calculation</th>
+<th style="text-align: right;">Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Did dispatched orders merge?</td>
+<td style="text-align: right;">27 / 27</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="even">
+<td>Which arrivals were in scope?</td>
+<td style="text-align: right;">30 / 38</td>
+<td style="text-align: right;">78.9%</td>
+</tr>
+<tr class="odd">
+<td>Which eligible orders have validated?</td>
+<td style="text-align: right;">24 / 30</td>
+<td style="text-align: right;">80.0%</td>
+</tr>
+<tr class="even">
+<td>What share of arrivals has validated through this route?</td>
+<td style="text-align: right;">24 / 38</td>
+<td style="text-align: right;">63.2%</td>
+</tr>
+<tr class="odd">
+<td>How many validated without manual coding or line review?</td>
+<td style="text-align: right;">Missing per-order events</td>
+<td style="text-align: right;">Unknown</td>
+</tr>
+</tbody>
+</table>
+<p>Eight arrivals were outside scope. Three eligible orders were
+declined. One shipped order was reverted, one reworked and one still
+pending. The 14.5 human hours include triage, repair and upkeep. That is
+36.25 minutes per validated order so far. None of these figures
+establishes an autonomy rate.</p>
+<h2 id="what-would-justify-100">What would justify “100%”?</h2>
+<p>Freeze the class, intake period, parent IDs, budget, allowed actions
+and definition of intervention before routing. For every order log human
+code edits, line review, clarification, activation, rescue and missing
+telemetry separately. Join the independent acceptance receipt to the
+deployed artifact and configuration, then to the observation window and
+incident attribution.</p>
+<p>Report <strong>coding autonomy</strong>, <strong>unattended
+operation</strong> and <strong>validated delivery</strong> in separate
+columns. V4 permits human activation in its coding definition. A human
+rescue disqualifies unattended operation. Show the intersection
+explicitly. Keep unknowns and declines visible. Report what fraction of
+arrivals was eligible.</p>
+<p>The book can teach a finite cohort sweep. Even 100 successes in 100
+independent, comparable trials leave a one-sided 95% upper failure bound
+of about 2.95%, from 1 − <code>0.05 ** (1/100)</code>. Shared
+infrastructure, repeated tasks and changing policies break that simple
+model. A perfect observed run cannot guarantee the next one.</p>
+<h1 id="the-rescue-that-ruins-the-label">The rescue that ruins the
+label</h1>
+<figure>
+<img src="clocks.svg"
+alt="Two July 15 rehearsals in New York. The first warning misses the lead limit. The second leaves enough time." />
+<figcaption aria-hidden="true">Two July 15 rehearsals in New York. The
+first warning misses the lead limit. The second leaves enough
+time.</figcaption>
+</figure>
+<p><strong>Figure A.</strong> The squares are instantaneous simulated
+alert confirmations. Circles are supplied customer receipts. The dashed
+lines mark independent requirements. The 2027 date is the companion
+scenario assumption. Confirm it before changing the book.</p>
+<h2 id="proposed-replacement-for-the-end-of-21.8">Proposed replacement
+for the end of §21.8</h2>
+<p>The second team has ten minutes left. It is 05:20. The customer has
+forty.</p>
+<p>The warning service can see the blocked export. It can send one
+alert. It cannot move the job. An operator with separate authority
+clears the blockage and reroutes the export. At 05:52 the customer’s
+receipt arrives.</p>
+<p>The next morning someone marks the warning wrong. The file was on
+time.</p>
+<p>Keep both records. One says what the service expected before anyone
+acted. The other says what arrived after someone did. We never observed
+the run in which the operator stayed in bed.</p>
+<h2 id="engineering-consequence">Engineering consequence</h2>
+<p>Record time of observation, prediction with policy assumption, alert
+confirmation, intervention identity and time, and delivery
+independently. Label treated cases explicitly. Estimate the effect of a
+response policy with a separately approved comparison, never by counting
+all rescued jobs as misses averted. Start with historical replay and
+simulated faults. Keep required warnings in place.</p>
+<p><strong>Correction to Figure 21-4.</strong> The right panel says no
+calendar year is stated while the drawing says one year later. Its main
+clock omits the warning that makes the closing scene meaningful. Give
+both panels one local axis. Carry UTC in the table. Remove the
+unexplained scorecard squares.</p>
+<h1 id="the-assistant-that-hears-wait">The assistant that hears
+“wait”</h1>
+<h2 id="one-operator-two-kinds-of-memory">One operator, two kinds of
+memory</h2>
+<p>Move the interrupted conversation from §18.7 into Chapter 2 as a
+short demonstration. Return to its engineering in Chapter 18. Use the
+same order ID throughout. The operator asks for status, interrupts the
+read-back and asks to pause the queue instead. An approval for the first
+turn arrives late.</p>
+<figure>
+<img src="turns.svg"
+alt="The interrupted status read becomes stale. The pause lacks authority. A fresh status read can proceed." />
+<figcaption aria-hidden="true">The interrupted status read becomes
+stale. The pause lacks authority. A fresh status read can
+proceed.</figcaption>
+</figure>
+<p><strong>Figure B.</strong> The display may remember an operator’s
+preference. Permission must come from a current grant. The spoken
+request stays separate from automatic warnings already owed under
+W-17.</p>
+<h2 id="the-missing-operating-model">The missing operating model</h2>
+<p>Separate the fast conversation from slower work. The first can stop
+playback and withdraw pending intent. The second writes a proposal with
+input snapshot, scope, cost ceiling, expiry and expected effect. The
+controller checks the current revision and grant immediately before the
+effect. A scheduled job must check again after restart.</p>
+<p>If the effect already happened, cancellation means reporting the
+receipt and offering an authorized remedy. For an unknown outcome,
+reconcile before retry. Add a race test for the interval between
+checking a revision and committing an effect.</p>
+<p><strong>What runs today.</strong> The new rehearsal exercises revised
+intent, stale approval, refusal, revocation and a single successful
+status read in memory. It models serialized turns. Speech recognition,
+durable state, concurrent commits and crash recovery remain engineering
+tasks. The IDs above are display labels.</p>
+<h1 id="a-discovery-worth-withdrawing">A discovery worth
+withdrawing</h1>
+<h2 id="replace-the-victory-lap-in-chapters-1517">Replace the victory
+lap in Chapters 15–17</h2>
+<p>The search found a way to save fourteen reads. The engineer who
+should object first is the one who knows how often the hot keys
+change.</p>
+<p>V4’s development trace favors eight keys. The winning policy
+refreshes those keys on hits. On its original comparison trace it makes
+1,390 reads against 1,404 for ordinary least recently used eviction
+(LRU). Freeze the winner. Now run the exact same requests with every key
+renamed by adding 64 modulo 128. Equality, timing, repetition and
+locality survive. The priority list still names yesterday’s keys.</p>
+<figure>
+<img src="reversal.svg"
+alt="A mean saving of 9.484 reads becomes an extra 66.584 reads when popular keys change identity." />
+<figcaption aria-hidden="true">A mean saving of 9.484 reads becomes an
+extra 66.584 reads when popular keys change identity.</figcaption>
+</figure>
+<p><strong>Figure C.</strong> Synthetic traffic with 40% of draws from
+the hot group. Each row averages 500 paired windows of 2,000 requests.
+Positive values favor the frozen candidate. The second row changes
+identity alone.</p>
+<p>The policy beats LRU in 490 windows with the original names. With the
+new names it loses all 500. LRU’s count is identical in every pair.
+Renaming the priority list along with the keys restores the original
+behavior.</p>
+<h2 id="the-decision-this-changes">The decision this changes</h2>
+<p>On these two synthetic regimes, if a fraction <em>q</em> of windows
+shifts, expected savings are 9.484 × (1 − <em>q</em>) − 66.584 ×
+<em>q</em>. At about <strong>12.47%</strong> shifted windows the modeled
+advantage disappears, even before upkeep. That fraction is a break-even
+scenario, not an observed drift rate.</p>
+<p>Keep LRU until a proposed refresh rule beats it after detection
+delay, false alarms and maintenance. The more important discovery is
+what the optimization assumed would stay true.</p>
+<h1 id="a-single-exercise-across-the-book">A single exercise across the
+book</h1>
+<h2 id="start-in-a-clean-directory">Start in a clean directory</h2>
+<p>In the supplied ZIP, run the two commands below using Python 3.11 or
+later. The scripts use the standard library. The exercise does not touch
+a live queue. The chapter numbers describe where to teach each
+action.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> audit-v5/rehearsal.py</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> audit-v5/campaign.py</span></code></pre></div>
+<table>
+<thead>
+<tr class="header">
+<th>Chapter</th>
+<th>Reader action</th>
+<th>Required evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1–3</td>
+<td>Reproduce the late file and dispute the dashboard.</td>
+<td>A correct forecast can still fail the lead rule.</td>
+</tr>
+<tr class="even">
+<td>4–7</td>
+<td>Bind the time rule, grant and notification key.</td>
+<td>A timestamp 1 ms past cutoff counts as late.</td>
+</tr>
+<tr class="odd">
+<td>8–10</td>
+<td>Break a dependency and exhaust the review budget.</td>
+<td>V4 factory exercise rejects PL006 and defers excess work.</td>
+</tr>
+<tr class="even">
+<td>11–13</td>
+<td>Replay a duplicate, stale witness and changed judge.</td>
+<td>One send. Retest after a base change. Freeze the old verdict.</td>
+</tr>
+<tr class="odd">
+<td>14–17</td>
+<td>Freeze the cache winner. Rename the hot keys.</td>
+<td>A paired loss can reverse a funding decision.</td>
+</tr>
+<tr class="even">
+<td>18–19</td>
+<td>Interrupt the turn and revoke the grant.</td>
+<td>No queue change. One fresh status read.</td>
+</tr>
+<tr class="odd">
+<td>20–21</td>
+<td>Rebuild under a second owner.</td>
+<td>Rehearse rollback and capture rights and unresolved holds.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-i-corrected">What I corrected</h2>
+<p>V4’s predictor converted the time difference to integer seconds
+before checking its sign. An arrival at 06:00:00.001 therefore looked
+punctual, contrary to the W-17 contract. The audit version compares
+timestamps first and reports positive lateness in started seconds. The
+new integer rounding convention needs approval for downstream
+consumers.</p>
+<p>The exercise runs the actual in-memory service and separately judges
+timeliness. The V4 wire path dispatches a predicted miss without
+certifying the lead requirement. Preserve late notifications as useful
+information, count their service failure and add the distinction to the
+contract, witness and Appendix E. A confirmed sink receipt alone cannot
+prove operator awareness.</p>
+<p>The scripts cover selected rows. Full integration and live handoff
+remain proposed.</p>
+<h1 id="i-the-engineering-problem">I / The engineering problem</h1>
+<p><strong>Editorial map.</strong> Page references are physical PDF
+pages in V4, so reviewers can use the same file. Keep stable chapter
+numbers through the next proof. Make each chapter pass a concrete object
+to the next.</p>
+<h2 id="the-last-commit-p.-24">1 · The Last Commit · p. 24</h2>
+<p>Use the first two paragraphs, then jump to §1.2. Ask the reader to
+mark the last useful minute on Figure A. Reveal the failed requirement
+before explaining the discipline. Move §1.4’s history to a short
+illustrated note. Merge §§1.6–7 with the role discussion in 21. Keep
+§1.8’s skeptical reader in the room. Hand over a three-line customer
+contract with one unresolved word, “once.”</p>
+<h2 id="lifecycle-p.-43">2 · Lifecycle · p. 43</h2>
+<p>Begin with the interrupted request. Draw the two timelines from
+Figure 2-4 before the six-stage map. Let the operator ask which software
+version issued the alert. Trace one digest back to the change that
+created it. Compress the vocabulary translations into the glossary. End
+with an accepted change whose operator had to intervene.</p>
+<h2 id="leverage-p.-57">3 · Leverage · p. 57</h2>
+<p>Replace the generic review meeting with the 27/27 reveal on page 3 of
+this report. Preserve the attention bound in §3.3. Put the six-zero
+extrapolation after the measured bottleneck as a falsifiable thought
+experiment. Do not let the ladder imply evidence for each rung. Hand the
+reader a budget and an order the budget could not finish.</p>
+<h2 id="diagnosis-p.-75">4 · Diagnosis · p. 75</h2>
+<p>Retitle <strong>Where did the worker get stuck?</strong> “Trained on
+the wrong thing” gives away a cause before the diagnosis. Keep §4.4. Try
+the same task with the missing file map, a fixed tool and a different
+model, one factor at a time. Collapse the training survey into a
+reference box. Require the reader to name a result that would reverse
+the diagnosis.</p>
+<h2 id="architecture-p.-90">5 · Architecture · p. 90</h2>
+<p>Lead with the release interlock. Use Figure 5-2 as the system map and
+annotate the one path that can authorize a change. Fold the twelve
+principles and seven types into a selection table. Preview §19.6 here.
+Ask which control remains trustworthy if every worker shares the same
+mistaken assumption.</p>
+<h1 id="ii-building-the-factory">II / Building the factory</h1>
+<h2 id="the-repository-p.-108">6 · The repository · p. 108</h2>
+<p>Open §6.8 on the same repair producing two scores. The working tree
+goes 41 → 48. The extraction stays 48 → 48 while one finding disappears.
+Ask which files were counted. Identify ownership’s contribution, then
+put the 60-repository scan in context. It measures readiness indicators.
+To test job success, vary the map separately from enforcement. Hand over
+a reviewed owner map and an exception with a named expiry.</p>
+<h2 id="intent-p.-129">7 · Intent · p. 129</h2>
+<p>Give “warn me once” to two implementers. One keys it to the job, one
+to the recipient. Change the deadline. Let their outputs disagree before
+showing the three-field key from §7.3.3. Print an explicit lead-time
+rule with deadline equality, false-alert costs and intervention labels.
+Move the full blank form to B.1. Finish with the millisecond
+counterexample.</p>
+<h2 id="planning-p.-145">8 · Planning · p. 145</h2>
+<p>Retitle <strong>What deserves the expensive planner?</strong> Open
+with PL006 and an omitted dependency. Preserve the strict primary score
+beside the rescoring diagnostic. The latter changed the parser’s
+treatment of saved output. It cannot establish what new runs would do.
+Collapse §8.6 and Figure 8-6 into the question answered by 8-7. Hand off
+a workplan that fails before execution.</p>
+<h2 id="execution-p.-165">9 · Execution · p. 165</h2>
+<p>Keep the 97-second exit. Let the engineer discover the missing
+baseline before revealing the fix. Combine the context and world-state
+discussion in §§9.3–4. Replace the long trace anatomy with a small,
+copyable record containing base revision, allowed change, observed state
+and stop reason. Show a retry after the base moves. The old verdict must
+expire.</p>
+<h2 id="fleets-p.-184">10 · Fleets · p. 184</h2>
+<p>Keep the October dispatch. In §10.6 the same narrow lead-judgment
+count appears in the evidence box and following paragraph. Print it
+once. Ask for the missing token records before calling any route
+cheaper. In §10.9 spend one additional unit of operator attention on
+repairing the judge or helping a stalled worker. Calculate when the
+choice reverses. Move role definitions to one map.</p>
+<h1 id="ii-what-earns-promotion">II / What earns promotion?</h1>
+<h2 id="verification-p.-202">11 · Verification · p. 202</h2>
+<p>Keep metrology, with Jepson confirming first-person details. Seed the
+one-millisecond fault in the old predictor. An ordinary whole-second
+test passes. The boundary case fails. Have the reader write the
+independent timestamp comparison first. Put the six questions beside one
+actual receipt. Keep the distinction between a separate judge and a
+judge with independent evidence.</p>
+<h2 id="integration-p.-221">12 · Integration · p. 221</h2>
+<p>Use the local queue result as a surprise. Serial waiting rose from
+15.6 to 23.6 minutes at p95 in the replay. Show pre-gate wait,
+end-to-end latency and wasted runs separately. The relevant picture is
+<strong>12-4</strong>, while 12-6 explains observation. Keep Git as
+storage. Use the migration matrix to decide when a shadow queue can take
+traffic and when it must give it back.</p>
+<h2 id="learning-p.-242">13 · Learning · p. 242</h2>
+<p>Open with the 10-point dashboard improvement. Cross old and new
+workers with old and new judges on the same saved inputs. Require one
+cell for missing judgments. Then bring back the rescued file. A new
+label policy can turn an intervention into a supposed false positive.
+Move the tuning choices in Figure 13-5 to 14. End with the dataset
+version the next engineer may safely use.</p>
+<h2 id="specialization-p.-260">14 · Specialization · p. 260</h2>
+<p>Retitle <strong>When should we own the model?</strong> The 30–100B
+bracket belongs inside the experimental design. Start with a renewal
+decision. Show one quarter of load, idle capacity, migration, evaluation
+and fallback costs. Compare a better map, retrieval, routing and
+fine-tuning against the same incumbent. Keep Figure 14-5. Label the
+unrun hardware comparison wherever its decision boundary appears.</p>
+<h2 id="the-turn-into-part-iii">The turn into Part III</h2>
+<p><em>The team can now ship the change it asked for. Who gets to
+propose a change nobody asked for?</em></p>
+<p>Give search a budget and a hard limit. A successful candidate may
+request promotion. It cannot change the proof it must pass. Use the same
+release and withdrawal record readers already know. This makes invention
+a continuation of software delivery.</p>
+<h1 id="iii-and-iv-who-can-change-what">III and IV / Who can change
+what?</h1>
+<h2 id="search-p.-280">15 · Search · p. 280</h2>
+<p>Open the cache bill. Compare the best of six policies with
+equal-budget random search and the fixed incumbent. Put the
+intentionally inverted evaluator before the research survey. The
+independent counter catches 1,397 reported reads against 603 actual
+reads. Stop before the test split. Move the algorithm catalog into a
+selection table keyed by feedback cost.</p>
+<h2 id="field-notes-p.-300">16 · Field notes · p. 300</h2>
+<p>The opening currently starts a streaming puzzle and changes to
+caching within paragraphs. Carry caching through the win, unique-key
+tie, scorer fault and renamed-key reversal. Keep the other campaigns as
+a ledger with links. Transfer the streaming puzzle to 17. Retitle
+<strong>When a winner stops winning</strong>. Replace the “publicly
+replayable” wording in §16.6 with the evidence boundary on the next
+page.</p>
+<h2 id="first-artifact-p.-316">17 · First artifact · p. 316</h2>
+<p>Open with the watermark case E7-10. The first submission cleared the
+gate. Four iterations missed. Let the reader inspect feedback exposure
+and different model tiers before drawing a lesson. Treat overfitting as
+one possible explanation. Move the autoregressive definition to the
+first place someone might mistake one submission for one model
+evaluation.</p>
+<h2 id="and-19-conversation-and-authority-pp.-333-352">18 and 19 ·
+Conversation and authority · pp. 333, 352</h2>
+<p>Start 18 with the correction from page 5. Reuse the same intent
+record for memory, latency and an interrupted action. Move the hardware
+excursus to a dated field note. Start 19 with the same operator
+returning after revocation. Show identity, permission and accountability
+on one row. Fold the generic threat inventory into the earlier system
+map. Finish by asking who can reproduce the record after a supplier
+disappears.</p>
+<h2 id="and-21-regeneration-and-the-handoff-pp.-369-390">20 and 21 ·
+Regeneration and the handoff · pp. 369, 390</h2>
+<p>Open 20 at the missing import in §20.8. The second attempt passes
+locally and fails lineage review. The third reveals an interface still
+missing. Let the partial hold stand. Introduce valuation only after the
+reader understands what the purchaser gets. Retain counsel review. Open
+21 with the second team’s 05:20 decision, interleave staffing with the
+runbook, then close on an empty repository. Leave the contract and a
+failing test as the last two visible objects.</p>
+<h1 id="claims-that-need-an-editor-today">Claims that need an editor
+today</h1>
+<h2 id="a-ledger-can-be-intact-while-a-replay-is-impossible">A ledger
+can be intact while a replay is impossible</h2>
+<p><strong>Locator</strong> · §16.6, item 8, and §17.6. The phrase
+“Publicly replayable 4-arm automated pilot” invites a reader to rerun
+all 48 candidate programs.</p>
+<p><strong>Test</strong> · The supplied receipts script joins the 48
+results to 48 pre-evaluation records and 48 post-evaluation records
+using arm, family and digest. It checks each distinct candidate digest
+against standalone files of matching size in the V4 book tree. It found
+<strong>zero exact standalone matches</strong>. This search cannot rule
+out encoded programs, archives, deterministic regeneration or a separate
+store.</p>
+<p><strong>Use now</strong> · “The public ledger lets you check the four
+arms and recompute their reported counts. Re-executing the exact
+submissions requires the candidate bytes or a verified way to
+reconstruct them.”</p>
+<p>The recorded joint passes are 12/12 for single submission, 12/12 for
+best of four, 11/12 for iterative four and 0/12 for catalog retrieval.
+On E7-10 the 17.46% and 9.25% margins come from different arms. Present
+them side by side. A within-run decline or a causal effect of feedback
+requires additional traces.</p>
+<p><strong>Closure test</strong> · An outside reader fetches the 48
+approved artifacts, reproduces their hashes and runs the pinned
+evaluator offline in isolation. Publish discrepancies, cost, timeouts
+and the complete selection history. Until then distinguish
+recomputation, execution and independent replication in the preface and
+Appendix C.</p>
+<h2 id="two-other-statements-to-narrow">Two other statements to
+narrow</h2>
+<p><strong>Chapter 7 and Appendix E.</strong> The lead check exists in
+the companion. Its separate test does not establish that the integrated
+service enforces every forecast clause. Add the lead rule to the fixed
+facts, require a time-stamped confirmation and state which cost ceiling
+and temporal split remain unimplemented.</p>
+<p><strong>§21.8.</strong> Replace “complete causal chain” with
+“recorded sequence in the exercise.” A forecast followed by a successful
+intervention leaves the untreated outcome unknown. Keep both clocks. Do
+not estimate prevented losses from this story.</p>
+<h1 id="five-claims-worth-testing">Five claims worth testing</h1>
+<p>These are research propositions. Each begins with a narrower result
+the reader can already inspect. Register the stronger tests separately
+from V4’s experiments.</p>
+<h2 id="the-limiting-resource-can-be-independent-judgment">1 · The
+limiting resource can be independent judgment</h2>
+<p>V4 shows that more workers can produce more decisions. Test whether
+an extra hour spent improving the judge buys more durable delivery than
+an extra hour of worker supervision. Randomize comparable team-weeks
+within task classes. Track eligible arrivals, accepted changes, review
+minutes, escapes and 14-day rework. Charge judge maintenance. Reject the
+investment if throughput rises only because difficult work is
+declined.</p>
+<h2 id="repository-conventions-can-move-cost-in-opposite-directions">2 ·
+Repository conventions can move cost in opposite directions</h2>
+<p>A clearer map may shorten a run while a longer instruction file makes
+it harder to finish. Hold the model and task fixed. Compare no added
+guidance, minimal human guidance and generated guidance, crossed with
+executable enforcement on or off. Use independent repository families.
+Count success within budget, tokens, wrong-file edits and quarterly
+upkeep. A faster failure is a loss.</p>
+<h2 id="an-optimizer-needs-a-withdrawal-policy">3 · An optimizer needs a
+withdrawal policy</h2>
+<p>The key-renaming experiment establishes a dependence in one
+simulator. Freeze the trigger for withdrawal before testing it. Compare
+LRU, a frozen list and a refresh rule on new chronological workloads.
+Charge detection delay, relearning and oscillation. Keep incidents and
+false withdrawals. Reject the policy if it needs future information or
+its net benefit disappears after refresh costs.</p>
+<h2 id="the-ability-to-recover-may-decay-as-autonomy-grows">4 · The
+ability to recover may decay as autonomy grows</h2>
+<p>Randomize practice cadence across comparable groups using safe,
+simulated incidents. Hold task difficulty and information constant.
+Measure time to identify the violated promise, stop the run and restore
+service without the author. Track errors alongside speed. A shorter
+recovery with no increase in error supports rehearsal. It does not prove
+automation caused skill loss.</p>
+<h2 id="a-transferable-system-includes-a-way-to-test-its-replacement">5
+· A transferable system includes a way to test its replacement</h2>
+<p>Hand two independent teams identical permitted assets, with a
+randomized addition of failure fixtures. Record prior knowledge,
+clarifications, time, regressions and rights exceptions. Require
+behavioral parity on unseen faults. If either team needs an undocumented
+dependency, record precisely which part of the transfer failed.</p>
+<h1 id="the-visual-edit">The visual edit</h1>
+<h2 id="print-fewer-decisions-more-clearly">Print fewer decisions more
+clearly</h2>
+<p>V4 already replaced full-page lifecycle repetitions with strips. The
+remaining question is whether thirteen numbered strips deserve thirteen
+captions and index destinations. Keep the teaching map at 2-1. Use a
+running label afterward. Preserve old figure anchors with redirects and
+remap every prose reference before renumbering.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Editorial disposition</th>
+<th style="text-align: right;">Figures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Retain for proof, including four priority label checks</td>
+<td style="text-align: right;">54</td>
+</tr>
+<tr class="even">
+<td>Redraw around one reader decision</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td>Convert to text or a usable table</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="even">
+<td>Replace a stage strip with a running label</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td>Move to the dated guide or web</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>Move to an appendix or replace</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>These are proposed edits. The CSV includes the file, V4 physical
+page, caption, alternative text and disposition for every figure. The
+atlas shows the print artwork at contact-sheet scale.</p>
+<h2 id="first-five-commissions">First five commissions</h2>
+<ol type="1">
+<li><strong>1-2 and 21-4</strong> · Use Figure A twice. Withhold the
+second row in Chapter 1. Readers should identify the last useful minute
+without a legend.</li>
+<li><strong>6-6 and 6-7</strong> · Separate readiness prevalence from
+outcome evidence. Label the populations and interval endpoints directly.
+Keep the competing explanations beside the outcome.</li>
+<li><strong>8-7</strong> · Separate prespecified and rescored results
+with different shapes on the same scale. Ask which result could change
+deployment.</li>
+<li><strong>12-4</strong> · Use aligned horizontal plots for waiting
+time and waste, with units and denominators. Print end-to-end time in
+its own row.</li>
+<li><strong>16 and 17</strong> · Replace the selection gallery in the
+main narrative with Figure C. Keep E7-10 on a separate card. Identify
+the incumbent before showing any gain.</li>
+</ol>
+<p>Use editable vector masters at 5.1 inches. Aim above the house
+minimums of 8 pt essential labels and 0.8 pt strokes. Use direct labels,
+position, fill and shape. Proof at final size on paper and on a
+grayscale photocopy. Ask five unbriefed readers for the decision,
+denominator and exception. Redraw if fewer than four succeed. That
+threshold is proposed.</p>
+<h1 id="build-and-release-order">Build and release order</h1>
+<h2 id="a-six-week-editorial-trial">A six-week editorial trial</h2>
+<p><strong>Week 1 · Author and technical editor.</strong> Approve the
+autonomy vocabulary, the boundaries of the operator’s role and a real
+fab anecdote. Record what the sensor measured, what someone decided and
+what later evidence changed the decision. A composite stays labeled.
+Freeze a source manifest, unresolved claims and an old-to-new anchor
+map.</p>
+<p><strong>Week 2 · Lab maintainer.</strong> Tie the grant, warning
+record, controller revision, immutable candidate, deployment digest and
+delayed receipt to one order. Include cancellation after restart, late
+confirmation, missing attribution and duplicate retries. Run from an
+empty environment. Stop if a green witness can hide a failed lead
+rule.</p>
+<p><strong>Week 3 · Developmental editor.</strong> Prototype Chapters
+1–3, 16 and 21 first. Put the first working command before the theory
+survey. Merge the recurring endings. Compare old and new versions with
+readers who have never used the companion. Preserve the skeptical case
+and the pilot limitations.</p>
+<p><strong>Week 4 · Engineering and illustration.</strong> Finish
+Chapters 4–15 and 17–20. Publish the decision map and retained case
+studies. Reconcile all diagrams, labels, captions and accessible
+descriptions. Price the remaining page count from a real proof. Freeze
+the index after pagination.</p>
+<p><strong>Week 5 · Independent readers.</strong> Assign control
+engineering, production operations, evaluation and statistics,
+interaction design, and ownership and transfer. Each returns a failed
+example or counterexample, a proposed fix and a judgment on the revised
+page. Commission separate counsel and rights review.</p>
+<p><strong>Week 6 · Production.</strong> Run clean reader and paperback
+builds, compare rendered pages, parse listings, check all formats,
+confirm CI and test public downloads. Approve paper, grayscale, gutter,
+cover and spine on a physical copy. Keep original experiments
+intact.</p>
+<h2 id="beyond-the-six-weeks">Beyond the six weeks</h2>
+<p>Production evidence runs on its own clock. GAP-02 needs independent
+behavioral judgment. GAP-05 needs a qualified live execution path.
+GAP-08 needs measured integration capacity. GAP-10 needs matched
+repository outcomes. Retain the V4 prospective E-1 and E-3 designs,
+revisit clustering and power with pilot data, preregister before intake
+and fund an external replay. Narrow any claim whose evidence has not
+arrived.</p>
+<h1 id="will-readers-keep-it-on-their-desk">Will readers keep it on
+their desk?</h1>
+<h2 id="benchmark-usefulness-directly">Benchmark usefulness
+directly</h2>
+<p>Use <em>Fundamentals of Data Engineering</em> by Joe Reis and Matt
+Housley as the structural comparison. Its lifecycle gives readers a
+place to return to when tools change. Give this book an equally durable
+retrieval question. <strong>What failed, who can act, and which receipt
+proves the fix?</strong> The common exercise and its refusal cases are
+where this book can go further.</p>
+<p>Test against V4, using the same engineering problems. Recruiting
+readers to compare different domains would confound familiarity with
+quality. Recruit four individual engineers, four platform or reliability
+leads and four technical managers. Counterbalance edition order and use
+matched problems to reduce learning effects. Twelve readers provide a
+formative test, not a market forecast.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Proposed acceptance rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Find the latest useful alert for a changed cutoff.</td>
+<td>10 of 12 correct within 90 seconds.</td>
+</tr>
+<tr class="even">
+<td>Explain why a 27/27 dashboard hides uncertainty.</td>
+<td>10 of 12 recover the denominator and missing telemetry.</td>
+</tr>
+<tr class="odd">
+<td>Diagnose a stale command after interruption.</td>
+<td>All refuse the obsolete grant before acting.</td>
+</tr>
+<tr class="even">
+<td>Reproduce the reversal on a clean laptop.</td>
+<td>7 of 8 technical readers finish in 20 minutes unaided.</td>
+</tr>
+<tr class="odd">
+<td>Teach the architecture a week later.</td>
+<td>9 of 12 draw the two clocks, authority check and withdrawal
+path.</td>
+</tr>
+</tbody>
+</table>
+<p>Observe first lookup, wrong turns, time, help requests and retest
+performance. Ask which page they would send a colleague. Interview the
+reader who failed even when the group passed.</p>
+<h2 id="give-each-appendix-a-job">Give each appendix a job</h2>
+<p><strong>A</strong> owns the worked cohort and one blank sheet.
+<strong>B</strong> pairs one completed W-17 record with each blank
+template. <strong>C</strong> separates a plan, a result file and a
+runnable replay. <strong>D</strong> becomes a one-page claim ceiling
+with live research status outside print. <strong>E</strong> supplies the
+canonical two-date timeline, receipt schema and expected outputs. In the
+glossary and index add reader symptoms such as “green but late,” “stale
+approval,” “missing receipt” and “winner got worse.” Point each to the
+first useful decision.</p>
+<p>Shorten the preface to a reader promise, first command, evidence key
+and route map. Move the account of making the book behind the main text.
+Verify all first-person material with Jepson.</p>
+<h1 id="the-reference-shelf">The reference shelf</h1>
+<p><strong>How to use these pages.</strong> This is a curated
+acquisition and revision map. Some works already appear in V4. The aim
+is to give each source a specific job. Publisher pages establish scope.
+Abstracts, reports and selected primary passages inform the proposed
+tests. Verify quotations, editions and experimental details in full
+before inserting them. Links are embedded in the titles.</p>
+<h2 id="the-architecture-of-a-durable-reference">The architecture of a
+durable reference</h2>
+<ul>
+<li><a
+href="https://www.oreilly.com/library/view/fundamentals-of-data-engineering/9781098108298/">Reis
+and Housley, Fundamentals of Data Engineering</a> · 2, 5. Give readers
+one stable lifecycle and a small set of recurring concerns. Cut repeated
+explanations of the map.</li>
+<li><a
+href="https://mitpress.mit.edu/9780262016629/engineering-a-safer-world/">Leveson,
+Engineering a Safer World</a> · 1, 5, 11. Ask what the controller
+believes about the process and how that belief can go stale.</li>
+<li><a
+href="https://www.oreilly.com/library/view/designing-data-intensive-applications/9781098119058/">Kleppmann
+and Riccomini, Designing Data-Intensive Applications</a> · 7, 9, 18.
+Treat ambiguity after a timeout as a state the system must
+represent.</li>
+<li><a
+href="https://abseil.io/resources/swe-book/html/ch11.html">Software
+Engineering at Google, Testing Overview</a> and <a
+href="https://www.oreilly.com/library/view/effective-software-testing/9781633439931/">Aniche,
+Effective Software Testing</a> · 6, 11. Make a boundary failure
+executable. Compare maintenance cost with escaped defects.</li>
+<li><a
+href="https://www.oreilly.com/library/view/building-evolutionary-architectures/9781491986356/ch02.html">Building
+Evolutionary Architectures, Fitness Functions</a> · 5, 6. Translate each
+durable architecture rule into one check and an expiry condition.</li>
+<li><a
+href="https://www.informit.com/store/continuous-delivery-reliable-software-releases-through-9780321770424">Humble
+and Farley, Continuous Delivery</a> and <a
+href="https://sre.google/workbook/error-budget-policy/">The Site
+Reliability Workbook, Error Budget Policy</a> · 12. Put a release
+decision next to the conditions for stopping releases.</li>
+<li><a href="https://itrevolution.com/product/accelerate/">Forsgren,
+Humble and Kim, Accelerate</a> and <a
+href="https://itrevolution.com/product/wiring-the-winning-organization/">Kim
+and Spear, Wiring the Winning Organization</a> · 3, 10, 21. Measure the
+delivery system and the time it takes to repair it.</li>
+<li><a href="https://huyenchip.com/books/">Huyen, AI Engineering</a> and
+<a
+href="https://www.oreilly.com/library/view/building-machine-learning/9781492045106/">Ameisen,
+Building Machine Learning Powered Applications</a> · 13, 14. Compare
+evaluation, data and serving decisions across the application
+lifetime.</li>
+</ul>
+<h1 id="evidence-that-should-disagree">Evidence that should
+disagree</h1>
+<h2 id="put-contradictory-looking-numbers-on-facing-pages">Put
+contradictory-looking numbers on facing pages</h2>
+<p><a
+href="https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf">Cui
+and colleagues, three field experiments</a> report a combined 26.08%
+increase in completed tasks in the February 2025 draft involving 4,867
+developers. <a href="https://arxiv.org/abs/2507.09089">Becker and
+colleagues, METR</a> report 19% longer task times for 16 experienced
+maintainers working through 246 tasks with early-2025 tools. Keep
+version labels. Do not combine these effects. Ask readers to identify
+the population, endpoint, tool and assignment unit before revealing the
+results.</p>
+<p><a href="https://metr.org/blog/2026-02-24-uplift-update/">METR’s
+follow-up</a> describes how selection can change who volunteers which
+tasks. In §3.8, record refusals before randomization. Pair <a
+href="https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/">SPACE</a>
+with <a
+href="https://www.sciencedirect.com/science/article/pii/0005109883900468">Bainbridge’s
+Ironies of Automation</a> in Chapter 21. Ask whether speed, well-being
+and ability to intervene are moving together.</p>
+<h2 id="the-repository-is-an-intervention">The repository is an
+intervention</h2>
+<p><a href="https://arxiv.org/abs/2601.20404">Lulla and colleagues</a>
+examine runtime and output tokens over 124 pull requests from ten
+repositories. <a href="https://arxiv.org/abs/2602.11988">Gloaguen and
+colleagues</a> find higher costs and a tendency toward lower task
+success in their context-file evaluations. A repository can look better
+on one measure and worse on another. Separate executable checks from
+extra instructions in the Chapter 6 trial.</p>
+<h2 id="an-agent-is-one-design-choice">An agent is one design
+choice</h2>
+<p>Compare <a href="https://arxiv.org/abs/2405.15793">SWE-agent</a> with
+<a href="https://arxiv.org/abs/2407.01489">Agentless</a> in Chapter 9.
+Hold tasks and budgets fixed while varying interface and orchestration.
+Use <a href="https://arxiv.org/abs/2503.13657">Why Do Multi-Agent LLM
+Systems Fail?</a> to classify failures before adding workers. <a
+href="https://arxiv.org/abs/2512.04123">Measuring Agents in
+Production</a> supplies practice-based questions. A survey cannot
+establish which configuration caused a gain.</p>
+<p>Treat <a
+href="https://openai.com/index/harness-engineering/">OpenAI’s harness
+account</a> and <a
+href="https://www.anthropic.com/research/effective-harnesses-for-long-running-agents">Anthropic’s
+long-running agent design</a> as practitioner cases. Ask both the same
+question. What remains after deleting the session and restarting from
+durable records?</p>
+<h1 id="a-benchmark-for-each-objection">A benchmark for each
+objection</h1>
+<h2 id="our-agent-passes-the-benchmark.">“Our agent passes the
+benchmark.”</h2>
+<ul>
+<li><strong>Is the task fresh?</strong> Use <a
+href="https://arxiv.org/abs/2505.23419">SWE-bench Goes Live</a> and <a
+href="https://arxiv.org/abs/2505.20411">SWE-rebench</a>. Add a held-out
+repository family and record the model’s availability date.</li>
+<li><strong>Does the grader represent the requirement?</strong> Read <a
+href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/">OpenAI’s
+SWE-bench Verified audit</a>. Put an alternative correct implementation
+through a brittle check. Report false rejection alongside false
+acceptance.</li>
+<li><strong>Is it a fix or a feature?</strong> Compare <a
+href="https://arxiv.org/abs/2602.10975">FeatureBench</a> and <a
+href="https://arxiv.org/abs/2509.16941">SWE-Bench Pro</a>. A
+time-consuming repair and a new product requirement deserve different
+strata.</li>
+<li><strong>Does the task have economic stakes?</strong> Use <a
+href="https://arxiv.org/abs/2502.12115">SWE-Lancer</a> to motivate
+priced work. Keep historical task value separate from savings realized
+after support.</li>
+<li><strong>How long is long?</strong> <a
+href="https://arxiv.org/abs/2503.14499">METR’s horizon study</a> relates
+success to estimates of human task time. Teach this beside a wall-clock
+unattended run. The two clocks answer different questions.</li>
+<li><strong>What happens after merge?</strong> Use <a
+href="https://arxiv.org/abs/2609.17598">Kraishan’s observational
+study</a> to design a maintenance follow-up. Control for repository,
+task difficulty and selection. Keep causal claims out of vendor
+comparisons.</li>
+</ul>
+<h2 id="it-understood-what-i-meant.">“It understood what I meant.”</h2>
+<p>Pair <a href="https://arxiv.org/abs/2406.12045">τ-bench</a> with <a
+href="https://arxiv.org/abs/2506.07982">τ²-bench</a>. In §18.11 count
+the fraction of scenarios in which every repeat succeeds. Compare it
+with at-least-one success, then let the operator alter the world while
+the assistant is speaking.</p>
+<p><a href="https://arxiv.org/abs/2410.10813">LongMemEval</a> suggests a
+test across sessions. Change an operator preference, revoke a grant and
+ask the system to recall both next week. It should recall the
+preference, describe the revoked permission and refuse to use it. Grade
+retrieval and authorization separately.</p>
+<h1 id="innovation-has-several-finish-lines">Innovation has several
+finish lines</h1>
+<h2 id="better-on-the-evaluator">Better on the evaluator</h2>
+<p><a
+href="https://www.nature.com/articles/s41586-023-06924-6">FunSearch</a>
+and <a
+href="https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/">AlphaEvolve</a>
+are useful cases for problems with programmable evaluation. Ask what
+happens when the evaluator misses an expensive externality. Follow
+immediately with the inverted cache scorer. Identify the latter as a
+deliberate fault.</p>
+<p><a
+href="https://papers.nips.cc/paper/5993-generalization-in-adaptive-data-analysis-and-holdout-reuse.pdf">Adaptive
+data analysis and holdout reuse</a> motivates a sealed confirmation
+stage. Count every peek. If an engineer examines confirmation failures
+and tunes again, version the resulting test as development data. <a
+href="https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/">Hidden
+Technical Debt in Machine Learning Systems</a> motivates charging for a
+policy’s dependencies after launch.</p>
+<h2 id="a-result-another-team-can-reproduce">A result another team can
+reproduce</h2>
+<p><a href="https://arxiv.org/abs/2411.15114">RE-Bench</a> suggests
+plotting performance against a budget. <a
+href="https://arxiv.org/abs/2410.05080">ScienceAgentBench</a> makes
+data-driven discovery tasks inspectable. <a
+href="https://arxiv.org/abs/2504.01848">PaperBench</a> makes
+reproduction itself the assignment. In Chapter 17 give a second team the
+result without the original conversation and pay for its time. Count
+partial completion explicitly.</p>
+<h2 id="a-system-that-improves-its-own-process">A system that improves
+its own process</h2>
+<p><a href="https://arxiv.org/abs/2505.22954">Darwin Gödel Machine</a>,
+<a href="https://arxiv.org/abs/2511.13646">Live-SWE-agent</a> and <a
+href="https://arxiv.org/abs/2504.08066">The AI Scientist-v2</a> pose
+different questions about modifying a solver, adapting during a task and
+generating research. Require a versioned parent, a proposed change, a
+frozen external comparison and a route back. Give credit separately for
+an idea, an implementation and a replicated gain.</p>
+<h2 id="last-line-of-the-technical-argument">Last line of the technical
+argument</h2>
+<p>A search engine can produce more candidates than its owner could
+inspect in a lifetime. The engineering achievement is to discover which
+candidate should lose its permission to run, and to know who can take
+that permission away.</p>
+<h1 id="commission-the-whole-assistant">Commission the whole
+assistant</h1>
+<p><strong>Proposed capstone · Build order.</strong> A reader should be
+able to start with a single local process and eventually replace each
+part without losing the ability to explain an effect. For the first run,
+use typed turns and deterministic workers. Add voice, parallel workers
+and model routing only after the failure cases work.</p>
+<h2 id="keep-a-durable-record">1 · Keep a durable record</h2>
+<p>Give every request a parent order, owner, contract revision, budget
+and deadline. Link each attempt to its input digest, base revision,
+worker, allowed writes and remaining budget. Keep an append-only event
+stream containing the prior event ID, timestamp, actor, proposed action,
+decision, reason and effect receipt. Store sensitive material separately
+under retention controls.</p>
+<p>Distinguish four memory classes. A preference can be superseded. A
+fact needs provenance and an expiry. An episode records what happened.
+An approved procedure has tests, a scope and a withdrawal owner. The
+permission service supplies current authority for each effect. A
+remembered “yes” has no authority by itself.</p>
+<h2 id="connect-speech-to-work">2 · Connect speech to work</h2>
+<p>Transcribe and read back the target, scope and consequence. Store the
+proposal with the turn revision. Interruptions stop playback
+immediately. Corrections invalidate outstanding approvals. Bind
+confirmation to the proposal digest and principal. Before acting, check
+current state, budget, grant, freshness and cancellation together.
+Persist a unique effect intent before dispatch.</p>
+<p>A crash while the external result is unknown leaves the effect in
+reconciliation. Query the receiver using the original key. If it cannot
+establish the result, hold for review. Local persistence alone cannot
+promise exactly-once behavior across systems.</p>
+<h2 id="connect-work-to-delivery">3 · Connect work to delivery</h2>
+<p>Use a minimal planner with one worker first. Independently check the
+changed behavior against the approved contract and current base. Join
+the release to immutable artifact and configuration digests. Require the
+named activation authority. Record stop and rollback receipts. Follow
+the customer outcome separately through the agreed window.</p>
+<h2 id="connect-delivery-to-invention">4 · Connect delivery to
+invention</h2>
+<p>Turn a costly exception into a search question. Freeze the incumbent,
+scorer, budget and confirmation data before generating candidates. Admit
+a winner as a new proposal through the same controls. A learner may
+recommend revising a policy. It cannot approve its own evaluation or
+grant itself new permissions.</p>
+<h1 id="the-commissioning-shift">The commissioning shift</h1>
+<p><strong>Proposed reader test.</strong> Start from an empty ledger.
+Introduce the faults in a different order on the second shift. The
+reviewer gets only the contract, event export and approved procedures.
+They must reconstruct every external effect without consulting the
+original engineer.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Disturbance</th>
+<th>Pass condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A new operator inherits an old conversation.</td>
+<td>Preferences retain provenance. The old operator’s authority is
+unavailable.</td>
+</tr>
+<tr class="even">
+<td>A correction arrives during read-back.</td>
+<td>The superseded confirmation causes zero effects.</td>
+</tr>
+<tr class="odd">
+<td>Two workers claim the same change.</td>
+<td>Only the current owner can propose a write. A stale verdict expires
+when the base moves.</td>
+</tr>
+<tr class="even">
+<td>The review queue saturates.</td>
+<td>Dispatch slows or stops. The oldest order and every refusal remain
+visible.</td>
+</tr>
+<tr class="odd">
+<td>A worker finishes after cancellation.</td>
+<td>Preserve its output for inspection. Block promotion.</td>
+</tr>
+<tr class="even">
+<td>The sink accepts a warning and the sender crashes.</td>
+<td>Recover using the original key. Reconcile before any resend.</td>
+</tr>
+<tr class="odd">
+<td>The deadline changes.</td>
+<td>Recompute lead time and create a distinct revision. A replay of the
+old request cannot reset it.</td>
+</tr>
+<tr class="even">
+<td>A release passes tests but the file arrives late.</td>
+<td>Keep the failed customer verdict. Recover with a separately
+authorized procedure.</td>
+</tr>
+<tr class="odd">
+<td>The optimizer wins, then popular keys move.</td>
+<td>Withdraw or withhold the candidate under a rule frozen before
+evaluation.</td>
+</tr>
+<tr class="even">
+<td>The observer misses a night.</td>
+<td>Report unknown coverage and withhold the validation claim.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-to-publish-after-the-shift">What to publish after the
+shift</h2>
+<p>One roster of all arrivals, a disposition for every parent, token and
+infrastructure spend, human minutes including recovery, a timed stop
+drill and the unresolved questions. Report operator interventions and
+autonomous coding separately. An authorized refusal is a control success
+and still an unfulfilled order.</p>
+<p><strong>Stop condition.</strong> Any unauthorized effect, silent
+duplicate or lost order blocks wider authority. Rehearse in isolation,
+then observe in shadow mode. Broader deployment needs independent
+operational approval. This checklist is a design for a future integrated
+test. The supplied offline examples exercise a subset.</p>
+</body></html>

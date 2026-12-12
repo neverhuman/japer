@@ -122,3 +122,5 @@ Replay the early warning and inspect the delivery receipt.
 Cross-check these additional sources against the claims in this chapter before approval. B-02, B-03, B-13, B-14, E-10, GAP-05, GAP-07, GAP-09, R-AD-18, R-JY-03, T-10.
 
 Check the original results and limitations for E-1, E-2, E-3, E-4, E-5, E-6, E-7, E-8, E-9.
+
+V5 review source for the running exercise — R-JK-31. Preserve the limits of the observation.

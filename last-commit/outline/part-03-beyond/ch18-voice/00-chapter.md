@@ -131,3 +131,5 @@ Intent can now enter by voice. Part IV asks how to secure, own and staff what ha
 Interrupt a command before it acquires authority.
 
 Cross-check these additional sources against the claims in this chapter before approval. L-05, L-07.
+
+V5 review source for the running exercise — R-JK-31. Preserve the limits of the observation.

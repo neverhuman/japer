@@ -1,5 +1,9 @@
 # Authority
 
+## Current edition
+
+Follow [book versioning](23-editions.md) for v5.0.0 and later. The V4 review contract remains the editorial baseline. The V5 audit proposes changes. Only implemented changes belong in release notes.
+
 *The Last Commit* · authoring system · 10 December 2026 spine
 
 Read this file before any other file in the repository. An agent that starts in `tips/` and follows whichever document calls itself final will write the wrong book.

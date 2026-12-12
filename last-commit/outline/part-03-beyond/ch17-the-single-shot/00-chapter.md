@@ -128,3 +128,5 @@ A search can live in a loop or in the weights. Chapter 18 turns to the scarcest 
 Separate time to first artifact from utility.
 
 Cross-check these additional sources against the claims in this chapter before approval. B-13, L-05, T-10.
+
+V5 review source for the running exercise — R-EZ-32. Preserve the limits of the observation.

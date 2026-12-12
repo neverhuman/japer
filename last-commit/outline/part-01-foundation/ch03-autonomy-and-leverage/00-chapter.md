@@ -128,3 +128,5 @@ Choose the denominator before buying fleet capacity.
 Cross-check these additional sources against the claims in this chapter before approval. B-02, GAP-03, GAP-14, GAP-17, L-03, L-15, L-16, L-17, L-18.
 
 Check the original results and limitations for E-1, E-7.
+
+V5 review source for the running exercise — illustrative Appendix A cohort. Preserve the limits of the observation.

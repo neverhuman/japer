@@ -125,3 +125,5 @@ Inject a fault the worker cannot certify away.
 Cross-check these additional sources against the claims in this chapter before approval. L-71, L-72, L-73, L-74, L-75, L-76, L-77, R-AD-01, R-AD-04, R-AD-22, R-JK-01, R-JK-02, X-01, X-06.
 
 Check the original results and limitations for E-1.
+
+V5 review source for the running exercise — R-JK-31. Preserve the limits of the observation.

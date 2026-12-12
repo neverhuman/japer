@@ -117,3 +117,5 @@ You have a contract and an oracle. Chapter 8 divides the contract into pieces a 
 ## V4 decision
 
 Write the warning cutoff into the contract.
+
+V5 review source for the running exercise — R-JK-31. Preserve the limits of the observation.

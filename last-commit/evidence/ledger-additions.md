@@ -101,3 +101,11 @@ These legacy identifiers locate the cited CSL entries. A bibliographic mapping d
 - L-99 — humble2010
 
 R-JY-30. Jujutsu Git compatibility, Colocated Jujutsu/Git workspaces and conflict caveats. GitHub Docs, Managing a merge queue, temporary branches and merge groups. Direct links in §12.12, reviewed 2026-12-12. Documentation only.
+
+## V5 constructed exercises
+
+R-JK-31. In the W-17 teaching service a 1 ms delay exposed integer truncation in the former predictor. See companion/w17-lab/tests/test_lead.py and audit-v5/rehearsal.py. The new comparison uses timestamp precision. Positive partial seconds round up in the integer payload. Notification confirmation is simulated. A rescued delivery has no observed untreated outcome.
+
+R-EZ-31. Exploratory synthetic cache stress test. See audit-v5/campaign.py, traffic.csv and results.txt. Freeze keys 0 through 7 after six candidate sizes with seed 7. On seeds 1000 through 1499 with 40% hot draws and 2,000 requests per cold window, mean LRU reads less priority reads is 9.484 with 490 wins, 3 ties and 7 losses. Rotate keys by 64 modulo 128. The mean is then −66.584 with 500 losses. Break-even shifted share is 9.484 / (9.484 + 66.584), about 12.47%. No observed production rate.
+
+R-EZ-32. In audit-v5/receipts.py the 48 recorded E-7 submissions match the result and ledger keys. No standalone candidate files with matching hashes were found under last-commit at 9831bd2. E7-10 utility margins 17.459201% and 9.251023% come from different arms. No within-run decline or causal estimate follows.

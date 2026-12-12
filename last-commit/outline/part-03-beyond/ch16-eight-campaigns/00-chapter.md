@@ -122,3 +122,5 @@ Compare a gain, a tie and a broken evaluator.
 Cross-check these additional sources against the claims in this chapter before approval. B-10, R-AD-12.
 
 Check the original results and limitations for E-7, E-8.
+
+V5 review source for the running exercise — R-EZ-31, R-EZ-32. Preserve the limits of the observation.
