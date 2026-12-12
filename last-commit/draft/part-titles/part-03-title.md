@@ -1,7 +1,5 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; verify and freeze after all 21 chapters freeze. -->
+# Part III: The Frontier of the Software Factory
 
-# Part III: Beyond the Lifecycle
+Parts I and II build a factory that delivers what you already know how to specify. Chapters 15 to 18 extend that software factory without adding a seventh lifecycle stage. Chapters 15 to 17 wrap autonomous search around Execution and Learning: Chapter 15 builds the search and evaluation loop, Chapter 16 audits empirical discovery campaigns with the nine-field Campaign Card, and *Chapter 17: The First Artifact: From Problem to Committed Solution* tests first-artifact generation before external repair loops. Chapter 18 builds voice-driven engineering systems to protect the denominator of human attention during live triage and review.
 
-Parts I and II build what you specify. Chapters 15 to 18 add no lifecycle stages, covering two extensions with the book's thinnest evidence and largest claims. Chapters 15 to 17 wrap search around Execution and Learning, read eight invention campaigns, and evaluate single-shot claims. Chapter 18 addresses voice to protect human attention, not add another zero. Each chapter separates what is measured, reported, and projected.
-
-In the constructed Lab, W-17's predictor rule enters controlled search, where one candidate games the evaluator, producing a campaign card and first-artifact test. An interrupted spoken read-back then dispatches a read-only action under Contract W-17, leaving the export queue untouched.
+In the Lab, W-17's forecast rule enters bounded search, where one candidate games the evaluator, producing a campaign card and a first-artifact trial. An interrupted spoken read-back then dispatches a read-only status query while leaving the export queue untouched.

@@ -1,10 +1,10 @@
 ## Where the Human Stays {#sec-15-human}
 
-Humans retain three irreducible duties in invention, choosing the objective, owning the locked evaluator, and applying research taste to decide what earns compute. <!-- spine -->
+Humans keep three irreducible duties in invention: choosing the objective, owning the locked evaluator, and applying research taste to decide what earns compute. <!-- spine -->
 
 ## Open Problems {#sec-15-open}
 
-Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an uneditable scorer with a saved discard log. <!-- GAP-13 --> Work with no oracle: judgment-heavy tasks cannot be searched honestly, leaving GAP-03 open unless an uneditable check becomes practical. <!-- GAP-03 --> Chapter 17 pits one-pass emission against iterative refinement across four automated Python arms under E-7, leaving the human baseline and external replication ahead. <!-- E-7 -->
+Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an uneditable scorer with a saved discard archive. <!-- GAP-13 --> Judgment-heavy tasks lacking an oracle stay outside honest search (GAP-03) unless an uneditable check becomes practical. <!-- GAP-03 --> Chapter 17 tests first-artifact emission against iterative repair across four automated arms under E-7, leaving the human baseline and outside replication open. <!-- E-7 -->
 
 ## Half-Life {#sec-15-halflife}
 
@@ -12,7 +12,7 @@ Evaluator gaming by stronger search (GAP-13) narrows only per system, pairing an
 
 ## Conclusion {#sec-15-conclusion}
 
-You can now screen a problem against four structural tests before spending compute, leaving judgment-heavy work with people whenever an oracle is missing. When a task fits, you're ready to wire a four-part invention loop around a container-locked evaluator, a fixed budget, an equal-budget random baseline, and a permanent archive keeping losers beside winners. You'll also separate computational screen scores from written reports and physical tests so lower tiers hold only their earned weight. Looking back at the opening's locked gates, a 0-of-4 wave shows disciplined gates holding steady under pressure [A-09]. <!-- R-OT-02 --> Demand the locked scorer, total spend, random baseline, and discard log before judging any automated discovery claim. Applying those checks gets messy once real campaigns accumulate noisy screens, missing baselines, and holds. You have a loop and its evaluator. Chapter 16 shows eight real campaigns, with their nulls. <!-- spine -->
+You can now screen a software or engineering problem against four structural tests before spending compute, keeping judgment-heavy work with people whenever an oracle is missing. When a problem fits, you can wire a four-part invention loop around a container-locked evaluator, a declared budget, an equal-budget random baseline, and a permanent archive preserving losers beside winners. You also separate computational screen scores from written reports and real-world tests so lower tiers carry only their earned weight. Like the opening pipeline that held at 0 of 4 qualifying entries rather than relaxing a hard gate, honest search refuses to bend its ruler for a flattering chart. <!-- R-OT-02 --> Demand the locked scorer, total spend, random control, and discard pile before crediting any automated discovery claim. Applying those four checks gets sharp once real campaigns produce nulls, holds, and mixed screens. You have a loop and its evaluator. Chapter 16 audits real discovery campaigns, including their dead ends. <!-- spine -->
 
 ## Additional Resources {#sec-15-resources}
 

@@ -1,18 +1,18 @@
 ## Where the Human Stays {#sec-17-human}
 
-People stay in charge of defining the task families, guarding the forbidden-feedback boundary, and judging whether an output counts as genuinely novel. Ownership over intent, acceptance, and stopping a release remains firmly with people. <!-- spine -->
+People define the task families, guard the forbidden-feedback boundary, and judge whether an output delivers real engineering value. Authority over intent, acceptance, and stopping a release remains firmly with people. <!-- spine -->
 
 ## Open Problems {#sec-17-open}
 
-**GAP-19.** Unverified joint evaluation of first-pass synthesis beyond our team's automated benchmark (`experiments/e07_first_artifact/`). <!-- GAP-19 --> Across twelve unseen algorithmic families, our four-arm Python pilot scored delivery, novelty, and held-out margin on identical committed bytes, leaving three gates open. <!-- GAP-19 E-7 B-10 --> Closing GAP-19 requires adding the fifth human-expert baseline under Experiment E-7, independent third-party replay, and immutable author manuscripts with production evidence (`B-10`, `B-13`) [A-07] [A-08] [E-7] [EXPERIMENT NOT RUN]. <!-- GAP-19 B-10 B-13 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
+**GAP-19.** Joint measurement of first-artifact synthesis beyond our automated benchmark (`experiments/e07_first_artifact/`). <!-- GAP-19 --> Across twelve unseen algorithmic families, our four-arm Python pilot scored delivery, AST novelty, and held-out margin on identical committed bytes while varying frontier and mid tiers across arms. <!-- GAP-19 E-7 B-10 --> Closing GAP-19 requires matched-tier runs, the fifth human-expert arm under Experiment E-7, independent third-party replay, and immutable production artifacts. <!-- GAP-19 B-10 B-13 E-7 --> <!-- index: GAP-19; E-7; B-10 -->
 
 ## Half-Life {#sec-17-halflife}
 
-**Durable.** Two places to put a search, the three separated claims, and the first-artifact test. **Perishable.** Every pilot report, published input bound, and illustrative cost curve in this chapter. <!-- spine -->
+**Durable.** Two places to put a search, separating first-artifact commitment from a single forward pass, separating utility from novelty, and the first-artifact test. **Perishable.** Every pilot score, published input bound, and cost curve in this chapter. <!-- spine -->
 
 ## Conclusion {#sec-17-conclusion}
 
-You can now inspect any one-pass synthesis claim past headline latency numbers. Draw the single-shot contract around the first committed bytes, excluding answer lookup, hidden reranking, and verifier retries while keeping deterministic compilation. Pull delivery, constructive novelty, and held-out utility apart so separate pilots stay distinct instead of merging into one verdict. Use the first-artifact test with its forbidden-feedback boundary, escalating baselines, and declared budgets. Our December 11, 2026 pilot cleared twelve unseen families in one pass while a four-turn loop overfit one watermark family, yet human-expert baselines and independent replays remain open [E-7] [A-07] [EXPERIMENT NOT RUN]. <!-- E-7 B-10 --> Even when weights compress search, faster generation shifts your tightest bottleneck upstream toward specifying intent. A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention. <!-- spine -->
+You can now dissect any first-artifact synthesis claim past headline speed. Keep autoregressive token-by-token inference separate from external feedback: the discipline locks candidate bytes under a cryptographic hash before any external test-and-repair round trip, excluding catalog lookup, hidden reranking, and compiler retries while permitting deterministic builds. Separate delivery, AST structural novelty, and held-out utility so catalog retrieval is never misread as useless and separate pilots never blur into one verdict. Apply the first-artifact test with its forbidden-feedback boundary, matched-tier controls, and declared budgets. Our December 11, 2026 pilot cleared twelve unseen families on first-artifact commitment while four turns of dev feedback overfit `E7-10`, yet matched-tier runs, human-expert baselines, and outside replays remain open. <!-- E-7 B-10 --> Even when weights compress search, faster generation shifts your tightest bottleneck upstream toward specifying intent. A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention. <!-- spine -->
 
 ## Additional Resources {#sec-17-resources}
 

@@ -1,11 +1,21 @@
 ## A Null Worth Printing {#sec-16-5}
 
-A bounded search that spends its full budget and keeps the starting baseline belongs on the same footing as any win. <!-- R-OT-06 -->
+A bounded search that spends its full budget and retains the starting baseline earns the same prominence as any win. <!-- R-OT-06 -->
 
 ### Three Hundred Fifty-Six Formulas and No Winner {#sec-16-5-1}
 
-A *held negative result*{.def} is a bounded search whose interval crosses its comparator and retains the baseline, recorded with its denominator instead of dropped or coded zero. <!-- spine --> The sixth track gives you that nine-field model [A-21]. <!-- R-OT-06 --> **Objective:** automated feature synthesis on a synthetic tabular problem. <!-- R-OT-06 --> **Evaluator:** screen-tier ROC-AUC difference from baseline. <!-- R-OT-06 --> **Algorithm and budget:** bounded symbolic search testing exactly 356 candidate formulas. <!-- R-OT-06 --> **Control:** the incumbent baseline feature set. <!-- R-OT-06 --> **Result:** difference-from-baseline ROC-AUC intervals crossed zero, phrased against baseline because raw AUC stays inside zero to one, backed by two validation reversals so the team kept the baseline. <!-- R-OT-06 --> **Discards:** all 356 candidate formulas rejected and logged. <!-- R-OT-06 --> **Status:** finished held negative result at screen tier. <!-- R-OT-06 --> **Rights:** underlying row counts and test deltas stay withheld pending permission and ethics review [A-21]. <!-- R-OT-06 -->
+A *held negative result*{.def} is a bounded search whose interval crosses its comparator and keeps the baseline, logged with its exact denominator instead of dropped or coded zero. <!-- spine --> The 356-formula feature-search run gives you a complete nine-field null card. <!-- R-OT-06 -->
+
+1. **Objective and chooser.** Automated feature synthesis on a synthetic tabular task inside the research group. <!-- R-OT-06 -->
+2. **Evaluator and tier.** Screen-tier ROC-AUC difference from the incumbent baseline. <!-- R-OT-06 -->
+3. **Algorithm.** Bounded symbolic formula search. <!-- R-OT-06 -->
+4. **Budget.** Exactly 356 candidate formulas evaluated end to end. <!-- R-OT-06 -->
+5. **Equal-budget control.** The incumbent baseline feature set. <!-- R-OT-06 -->
+6. **Result.** Difference-from-baseline ROC-AUC intervals crossed zero across the suite, accompanied by two validation reversals, so the team retained the baseline. <!-- R-OT-06 -->
+7. **Discards.** All 356 candidate formulas rejected and archived. <!-- R-OT-06 -->
+8. **Status.** Completed held negative result at screen tier. <!-- R-OT-06 -->
+9. **Rights.** Internal research-group record, with underlying row counts held pending release review. <!-- R-OT-06 -->
 
 ### Why the Baseline Was Kept {#sec-16-5-2}
 
-Keeping the incumbent baseline wins right away. Adopting a noisy winner adds maintenance debt for unsupported lift. <!-- spine --> Hiding flat runs feeds the *file drawer problem*{.def}, named by Robert Rosenthal in 1979 (after Theodore Sterling's 1959 journal-bias study), where suppressed nulls warp the visible record [@rosenthal1979]. <!-- spine --> Separate three card states, namely a reported null, a literal zero score, and an uncleared blank card. <!-- R-OT-06 --> If your team pays bonuses solely for wins, logging 356 rejections can feel slow. <!-- R-OT-06 --> Skip that card, and you'll pay again months later when someone reruns those same 356 formulas, like deleting an A/B pricing log after twelve flat checkout tests. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->
+Keeping the incumbent baseline saves engineering time immediately because adopting a noisy winner adds maintenance debt for unsupported lift. <!-- spine --> Suppressing flat runs creates the *file drawer problem*{.def}, named by Robert Rosenthal in 1979 (after Theodore Sterling's 1959 journal-bias study), where buried nulls distort every downstream decision [@rosenthal1979]. <!-- spine --> Separate three distinct states on every ledger: a completed null, a literal zero score, and an uncleared blank slot. <!-- R-OT-06 --> If your organization rewards only wins, filing 356 rejections feels slow. <!-- R-OT-06 --> Skip that card, and another engineer will spend the same compute next quarter rediscovering the exact same dead end. <!-- R-OT-06 --> <!-- index: held negative result; file drawer problem -->

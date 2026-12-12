@@ -1,15 +1,15 @@
 ## Contracts {#sec-20-11}
 
-Boilerplate software contracts leave the generator's reusable core ambiguous because they assign ownership of deliverable source code without naming oracles, harness rules, traces, tuning rights, or exit portability. Every clause split below is an engineering checklist for qualified counsel under Section 20.6's Legal Scope Boundary, never ready-to-sign legal text. <!-- COUNSEL --> <!-- index: contracts -->
+Boilerplate software contracts leave the generator's reusable core ambiguous because they assign deliverable source code without naming oracles, harness rules, traces, tuning rights, or exit portability. <!-- index: contracts -->
 
 ### With Customers: What They Can Take Home {#sec-20-11-1}
 
-Work with counsel to split customer agreements into three parts covering the generated production artifact, customer data and configuration, and your reusable generator stack. <!-- COUNSEL --> Commercial photography draws that line between prints, raw negatives, and lighting presets. Set data-use rights, exit export formats, and bounded escrow triggers like insolvency or uncured shutdown explicitly. <!-- COUNSEL --> <!-- index: escrow --> Standardize two or three counsel-approved tiers so small deals close without bespoke schedules while keeping shared evaluators outside per-customer transfer.
+Split customer agreements into three distinct layers: the generated production artifact, customer data and configuration, and your reusable generator stack. Commercial photography draws that line between prints, raw negatives, and lighting presets. Define data-use rights, exit export formats, and bounded escrow triggers explicitly across two or three standard tiers so small deals close cleanly while keeping shared evaluators out of per-customer transfer. <!-- index: escrow -->
 
 ### With Vendors and Model Providers {#sec-20-11-2}
 
-Review upstream agreements for operational continuity alongside pricing. <!-- COUNSEL --> Raise output retention, distillation rights, portable evaluation logs, zero-retention options, and advance deprecation notice with counsel so vendor shifts stay manageable. <!-- COUNSEL B-07 GAP-16 --> Missing one clause traps your switching budget inside a single supplier and creates a single point of legal failure. <!-- index: model provider -->
+Negotiate upstream agreements for operational switchability alongside pricing: output retention, distillation rights, portable evaluation logs, zero-retention options, and advance deprecation notice. <!-- B-07 GAP-16 --> Missing one clause traps your switching budget inside one vendor. <!-- index: model provider -->
 
 ### With Employees and Contractors {#sec-20-11-3}
 
-Employment and contractor templates drafted years ago rarely mention agent artifacts beyond source files. <!-- COUNSEL --> Ask counsel to address intellectual-property assignment, confidentiality, and approved-tool rules covering contracts, oracles, workplans, harness rules, evaluation suites, curated traces, and authored prompts created for work. <!-- COUNSEL --> In an illustrative contracting gap, an external specialist delivers clean source patches under an older agreement that omits the companion regression harness, clouding commercial reuse until both parties sign an amendment.
+Older employment and contractor templates rarely mention agent artifacts beyond source code. Update IP assignment, confidentiality, and approved-tool schedules to cover contracts, oracles, workplans, harness rules, evaluation suites, curated traces, and authored prompts created for work so an external specialist's companion regression harness never lands outside clear company rights.

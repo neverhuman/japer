@@ -1,15 +1,15 @@
 ## Prompt Injection {#sec-19-2}
 
-Agents reading external text encounter strings built to hijack tool calls, because models mix instructions with data.
+Agents reading external text encounter strings crafted to hijack tool calls because models process instructions and data on one shared token stream.
 
 ### Why It Is Unsolved {#sec-19-2-1}
 
-No filter, prompt, or model is presented here as preventing *prompt injection*{.def}, where untrusted text directs a model to override operator rules. <!-- GAP-07 L-27 --> Simon Willison coined the label in September 2022 around Riley Goodside's examples, comparing text inputs to unparameterized SQL concatenation [@willison2022]. <!-- L-27 --> Classifiers catch noisy attacks and raise attacker effort, yet unlike prepared database statements, statistical token streams carry no structural delimiter between operator rule and retrieved string, so missed payloads still pass.
+No filter, prompt, or model prevents *prompt injection*{.def}, where untrusted text directs a model to override operator rules [@willison2022]. <!-- GAP-07 --> Simon Willison named the failure in September 2022 around Riley Goodside's examples, comparing it to unparameterized SQL concatenation [@willison2022]. Detectors raise attacker effort and catch noisy probes, yet without a structural boundary separating policy from retrieved tokens, missed payloads still cross.
 
 ### Direct and Indirect {#sec-19-2-2}
 
-Autonomous jobs face *indirect prompt injection*{.def}, directives hidden inside retrieved files, web pages, tickets, or customer fields [@greshake2023]. <!-- L-28 --> Unattended workers pull third-party text continuously across repositories and queues without a human typing each request. A dependency-issue comment can instruct your documentation agent to append a hostile webhook URL whenever a release summary runs. <!-- illustrative --> Direct injection persists inside multi-tenant tools whose interactive callers lack host privileges.
+Autonomous pipelines face *indirect prompt injection*{.def}: hostile directives planted inside retrieved repository files, web pages, tickets, or customer fields [@greshake2023]. Unattended workers ingest third-party text continuously without a human reviewing each input. A dependency-issue comment can instruct a release-notes worker to call an attacker webhook whenever a summary runs. <!-- illustrative -->
 
 ### Contain, Do Not Detect {#sec-19-2-3}
 
-Your working defense is *containment*{.def}, capping what an environment and credential reach regardless of model output under Principles 5 and 6. <!-- spine --> When a hostile payload slips past a detector into a worker holding a broad token, the action fires anyway. <!-- GAP-07 --> Restrict your log-reader agent to append-only summaries, and a hostile stack trace hits a permission denial instead of triggering a reboot. <!-- illustrative --> Legitimate restarts then require a separate identity with its own approval gate. <!-- index: prompt injection; indirect prompt injection; containment; GAP-07 -->
+Your reliable defense is *containment*{.def}: capping what credentials and sandboxes can reach regardless of what the model emits under Principles 5 and 6. <!-- spine --> When a hostile payload slips past every filter into a broad token, the action executes anyway. <!-- GAP-07 --> Restrict a log-reader agent to append-only summaries, and a poisoned stack trace hits permission denied instead of rebooting a node. <!-- illustrative --> <!-- index: prompt injection; indirect prompt injection; containment; GAP-07 -->

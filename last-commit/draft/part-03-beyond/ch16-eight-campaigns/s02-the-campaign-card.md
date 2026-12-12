@@ -1,10 +1,10 @@
 ## The Campaign Card {#sec-16-2}
 
-Each bounded search run defined in the preceding chapter pairs an objective, an evaluator, an evaluation allowance, a matched control, and an observed outcome. <!-- spine --> Putting runs into one rigid template blocks cherry-picking before a review deck is written, as Table 16-1 shows. <!-- spine -->
+Every bounded search pairs an objective, an evaluator, a spending cap, a matched control, and an observed outcome. <!-- spine --> Locking runs into one nine-field template blocks cherry-picking before anyone builds a review deck, as Table 16-1 maps out. <!-- spine -->
 
 ### Nine Fields {#sec-16-2-1}
 
-Recording a run requires a *campaign card*{.def}, a fixed nine-field table holding one bounded campaign in standard order, including nulls, holds, and overrides. <!-- spine --> Finished cards cap at ninety words and follow Appendix B's template rather than ad-hoc prose, exposing missing inputs fast like clinical or reproducibility checklists [@pineau2021]. <!-- spine --> Below, four reproducible tracks fill all nine fields (led by Campaign 1's cleared fluid-screen recount and Campaign 7's printed null), while four uncleared tracks keep unverified private scores off printed cards until provenance closes. <!-- spine --> For an end-to-end public card you can rerun verbatim today, see Chapter 17's nine-field E-7 record (`experiments/e07_first_artifact/`), logging both wins and an overfitting loss. <!-- E-7 --> Hurried wiki edits drop fields five and seven first.
+A *campaign card*{.def} is a fixed nine-field table recording one bounded search in standard order, including nulls, holds, and overrides. <!-- spine --> Keep finished cards tight (under 90 words, following Appendix B's template) so missing controls or unverified tiers stand out immediately, the same way reproducibility checklists catch omitted baselines [@pineau2021]. <!-- spine --> Hurried summaries drop fields five and seven first. This chapter spotlights four complete, inspectable records: W-17's nine-field template, a paired fluid screen showing external verification outside code, a 356-formula negative run, and the open E-7 companion benchmark (`experiments/e07_first_artifact/`). <!-- spine R-OT-05 R-OT-06 E-7 --> Remaining uncleared or held tracks sit in one compact portfolio ledger in Section 16.7 so clearance gates stay visible without drowning the page in redactions.
 
 Table: Table 16-1. The nine fields of a campaign card and how uncleared or null entries are recorded.
 
@@ -18,28 +18,28 @@ Table: Table 16-1. The nine fields of a campaign card and how uncleared or null 
 | 6 | Result | Score, interval | Kept baseline |
 | 7 | Discards | Rejected count | Log missing |
 | 8 | Status | State, noun | Hold or blank |
-| 9 | Rights | License, lineage | Open tokens |
+| 9 | Rights | License, lineage | Open clearance |
 
 ### Screen, Report, Physical {#sec-16-2-2}
 
-Field two sorts every judge into screen, report, or physical tier. <!-- spine --> Field eight repeats that tier in plain words, because hurried readers lift headline scores straight from summaries and drop methods tables. <!-- spine --> Compare three battery-electrolyte checks. <!-- illustrative --> A molecular proxy runs at screen tier, a vendor datasheet sits at report tier, and a cycled coin cell hits physical tier. <!-- illustrative --> You move upward only through fresh testing.
+Field two assigns the judge to screen, report, or physical tier, and field eight repeats that tier in plain English so readers can't lift a headline score free of its boundary. <!-- spine --> A simulation proxy stays at screen tier, a benchmark write-up sits at report tier, and a live shadow run or built hardware trial reaches physical tier. You promote the noun only after promoting the test.
 
 ### How to Fill in a Null {#sec-16-2-3}
 
-When your search finds zero lift, fill field six completely with the denominator, the zero-crossing interval, and the kept baseline. <!-- spine --> Leaving field six empty or typing zero invites future readers to confuse a finished null with missing work. <!-- spine --> A reported null, like the held feature-search run below, differs from an uncleared blank card holding open review tokens in field nine. <!-- R-OT-06 --> The constructed Lab box right below fills all nine fields on a toy order and stays outside the eight candidate records. <!-- spine --> <!-- index: campaign; campaign card; null result; The Lab (constructed) -->
+When a search finishes with zero lift, fill field six completely with the denominator, the zero-crossing interval, and the retained baseline. <!-- spine --> Leaving field six blank or typing zero blurs a completed negative result with missing work. <!-- spine --> The Lab box below formats W-17's predictor search as a complete nine-field card. <!-- spine --> <!-- index: campaign; campaign card; null result; The Lab (constructed) -->
 
 > **The Lab (constructed).**
 >
-> Campaign card W-17 converts the preceding chapter's constructed deadline-predictor search into the nine-field schema, staying strictly outside the real campaign roster [DECISION: D-21]. <!-- illustrative -->
+> Campaign card W-17 puts Station 15's deadline-predictor search into all nine fields. <!-- illustrative -->
 >
-> - **1. Objective and chooser.** Product owner asked the loop to warn once per late-risk tuple (`export_attempt_id`, `deadline_revision`, `subscribed_recipient`) before 10:00 UTC (06:00 America/New_York), keeping the queue read-only. <!-- illustrative -->
-> - **2. Evaluator and tier.** Replay against held-out nightly export logs, strictly at screen tier. <!-- illustrative -->
-> - **3. Algorithm and structure.** Rule search over candidate warning-trigger predicates. <!-- illustrative -->
-> - **4. Budget and compute.** Fixed cap of 40 candidate triggers, matching the constructed loop. <!-- illustrative -->
-> - **5. Equal-budget control.** Random trigger search capped at 40 candidates. <!-- illustrative -->
-> - **6. Result and interval.** Marked "illustrative" and excluded from evidence. Nightly CSV bytes stayed unchanged, and the 14-night release window remains pending. <!-- illustrative -->
-> - **7. Failures and discards.** One candidate read a post-export timestamp field, triggering discard and immediate evaluator repair. <!-- illustrative -->
-> - **8. Status and boundary.** Screen-qualified candidate awaiting standard release gating, stopping short of production test. <!-- illustrative -->
-> - **9. Rights and provenance.** Internal synthetic telemetry under a read-only grant, labeled constructed. <!-- illustrative -->
+> - **1. Objective.** Warn once per tuple (`export_attempt_id`, `deadline_revision`, `subscribed_recipient`) before 10:00 UTC (06:00 America/New_York), keeping the export queue read-only. <!-- illustrative -->
+> - **2. Evaluator.** Replay over held-out nightly export logs, screen tier. <!-- illustrative -->
+> - **3. Algorithm.** Rule search over candidate trigger predicates. <!-- illustrative -->
+> - **4. Budget.** Fixed cap of 40 candidates. <!-- illustrative -->
+> - **5. Control.** Random predicate search capped at 40 candidates. <!-- illustrative -->
+> - **6. Result.** Screen-qualified candidate selected, legacy CSV bytes unchanged, 14-night release observation pending. <!-- illustrative -->
+> - **7. Discards.** One leaked candidate read a post-export timestamp, forcing discard and schema repair. <!-- illustrative -->
+> - **8. Status.** Screen-qualified rule entering standard integration gating. <!-- illustrative -->
+> - **9. Rights.** Synthetic Lab telemetry under read-only grant. <!-- illustrative -->
 >
 > **Artifact.** Campaign card W-17. <!-- illustrative -->

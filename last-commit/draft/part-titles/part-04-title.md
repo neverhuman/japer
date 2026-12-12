@@ -1,7 +1,5 @@
-<!-- Provisional Wave 5 draft (agy / Gemini, based on docs/12-front-back.md at 40a534e); introduces no new argument; verify and freeze after all 21 chapters freeze. -->
-
 # Part IV: Security, Ownership, and What Comes Next
 
-The first three parts build a capability, and Chapters 19 to 21 focus on keeping it. Chapter 19 pairs agent threat models with one accountable human per change. Chapter 20 examines Dynamic IP, inventorying the generator when code is regenerated on demand alongside open legal questions. Chapter 21 covers staffing, adoption by rung, and what comes next.
+A high-throughput software factory raises the blast radius of every loose boundary. Chapters 19 to 21 focus on keeping, governing, and compounding what the first three parts build. Chapter 19 confronts autonomous attackers and confused-deputy failures with hard containment and one accountable human per change. Chapter 20 defines Dynamic IP, using a live regeneration drill to show why the generator outlasts any single static repository. Chapter 21 maps roles, staged adoption, and the enduring work of building an engineering organization that improves on every completed job.
 
-In the constructed Lab, a customer's label enters W-17 with an injected instruction, yet it has nothing to act with. A second team inventories Contract W-17's artifacts and regenerates the service after a changed requirement and withdrawn grant, finishing at an empty repository for an initial commit.
+In the Lab, a poisoned customer label hits W-17 and finds no permission to abuse. A second team inventories the generator, regenerates the warning service under changed constraints, and closes the operational loop from early warning to an authorized intervention and an on-time 05:52 arrival before making the initial commit of the next system.
