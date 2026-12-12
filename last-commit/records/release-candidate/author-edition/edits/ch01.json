@@ -34,5 +34,21 @@
   {
     "old": "Chapter 2 follows those responsibilities",
     "new": "Try the same question on a change from your own team. Put the job record beside the result a customer could observe, and mark the point where the records stop agreeing. If nobody can find the second record, leave the outcome open. Give one person responsibility for obtaining it before the team counts the change as delivered. That person now knows where to look when the dashboard next turns green. Chapter 2 follows those responsibilities"
+  },
+  {
+    "old": "I treat this transition as a broader mandate for engineering craft, and I refuse to turn it into a headcount forecast [AUTHOR: approve].",
+    "new": "Even if agents do all the programming, I still need a person to decide what is worth building next. That judgment is part of the engineer’s job."
+  },
+  {
+    "old": "A canonical codebase is one an agent can navigate and a tool can check. <!-- spine -->",
+    "new": "A canonical codebase is one an agent can navigate and a tool can check. <!-- spine --> I increasingly expect two more readers. The customer may send their own agent to use our service, so the interface must tell it what succeeded and what it can safely retry. The next agent to change our code may arrive without this conversation. It needs to find the rule, the example and the check in the repository."
+  },
+  {
+    "old": "Retiring routine typing acts as a graduation because stepping past syntax entry raises the weight of every judgment call you keep.",
+    "new": "I want engineers to argue about React and Angular, or Go and Rust. Start by naming the outcome that would change your vote. For a checkout page it might be whether a customer on a slow phone can finish the purchase. For an export service it might be the cost of delivering a file by its deadline. Agree on that key performance indicator and a workload before comparing implementations. A preference is easier to reconsider when everyone knows what evidence would settle it."
+  },
+  {
+    "old": "[AUTHOR: Supply your own last hand-written commit for the personal opening.]",
+    "new": "[AUTHOR: Which change did you last type by hand because it was quicker, and what made that commit the one you remember?]"
   }
 ]

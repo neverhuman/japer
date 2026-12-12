@@ -6,5 +6,13 @@
   {
     "old": "Fill in the autonomy scorecard for one class of your work over the last 30 days.",
     "new": "Fill in the autonomy scorecard for one class of your work over the last 30 days, or use the hypothetical month in Run the Numbers."
+  },
+  {
+    "old": "A timer attached to the editor captures a narrow slice of the job.",
+    "new": "A timer attached to the editor captures a narrow slice of the job. When I say a project is never done, I mean that customers can still need changes after this repair ships. Today’s job can finish. Give it an acceptance condition and an observation window so that tomorrow’s request becomes a new entry."
+  },
+  {
+    "old": "Attach the evidence to the class whose work produced it.",
+    "new": "I call a rough first demonstration an s-MVP, a simple minimum viable product. A solid MVP should survive the failures its first users will meet. For example, an enterprise buyer may ask for access controls, recovery evidence and a SOC 2 report. <!-- illustrative --> As agents reduce the effort of a first build, I want to know how much of the production system we can deliver in the time we used to allow for a demo. Before promising enterprise readiness, ask the customer what access controls and recovery tests they require, what audit evidence they expect, and who will accept it. Count the demonstration when it passes its check. Count the production system when it meets the obligations you promised."
   }
 ]

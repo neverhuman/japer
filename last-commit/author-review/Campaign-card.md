@@ -1,6 +1,6 @@
 # Campaign card · Which data would you train on?
 
-**Record selected for the author’s December 11, 2026 review.** Chapter 16 uses the book team’s corrected E-8 pilot. The [result table and replay instructions](../records/release-candidate/e08/README.md) and the [machine-readable record](../records/release-candidate/e08/corrected.json) are available in this repository. The record identifies the inputs, software versions, observation counts and paired scores.
+**Pilot record dated December 11, 2026.** Chapter 16 uses the book team’s corrected E-8 pilot. The [result table and replay instructions](../records/release-candidate/e08/README.md) and the [machine-readable record](../records/release-candidate/e08/corrected.json) are available in this repository. The record identifies the inputs, software versions, observation counts and paired scores.
 
 **Decision.** Suppose you have a strict storage budget. Does the generated dataset help the evaluator more than the real rows you could store in the same number of bytes? Now suppose you can keep all the real rows. Would you make the same choice?
 

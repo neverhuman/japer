@@ -10,5 +10,25 @@
   {
     "old": "Name the owner who can stop release while counsel resolves the grant.",
     "new": "Chapter 21 puts that decision in the hands of a named owner who can stop release while counsel resolves the grant."
+  },
+  {
+    "old": "If a competitor could regenerate your codebase from its behavior in a week, what do you own [DECISION: D-30]? <!-- spine --> That question exposes an awkward gap in software accounting. When code took years of manual typing to assemble, the frozen source tree stood in neatly for the firm's technical advantage. <!-- illustrative --> Cheap regeneration flips that assumption overnight. <!-- index: Dynamic IP -->",
+    "new": "A breakthrough algorithm once bought its inventors time. Imagine that you developed the best known way to schedule a factory. A competing team can measure the same outcome, verify a proposed schedule and buy compute. What keeps them from searching past your result [DECISION: D-30]? <!-- illustrative --> I would ask that question even if my team held a patent on the original method. The question concerns the next method someone could discover. Counsel assesses what the patent covers [COUNSEL]. <!-- index: Dynamic IP -->"
+  },
+  {
+    "old": "Parts II and III moved engineering effort upstream, away from hand-typing files and toward contracts, oracles, workplans, harness rules, evaluation suites, traces, tuned weights, and search records. <!-- spine --> Yet balance sheets, board decks, and acquisition checklists still point straight at the repository snapshot. You invest in the factory, then insure only the last crate on the loading dock.",
+    "new": "An agent searching for a better schedule can try ideas from fields its designers never studied. That changes the work I want people to do. Someone must decide whether a gain in throughput is worth a longer wait for one customer, and design a check that exposes the trade. Choosing the measure and judging increasingly complex outcomes can be harder than supplying the first promising idea. <!-- spine -->"
+  },
+  {
+    "old": "Defining ownership through the generator, its component rights, and its improvement rate makes the claim testable because dropping any part leaves a stagnant copy or an unshippable liability.",
+    "new": "Wherever competitors can search for a better answer to the same measurable problem, I believe a dynamic IP strategy is necessary. Can another team use the generator, with inputs it has permission to use, and demonstrate that the next result is better? <!-- T-09 -->"
+  },
+  {
+    "old": "Under the book's unpolished working definition, *Dynamic IP*{.def} is a firm's maintained, provable, and lawful ability to regenerate a valuable solution when requirements, data, or constraints change. <!-- spine --> The asset is the generator, the rights to each component, and the rate at which it improves. <!-- spine --> Keep this as a temporary label until the author's own statement replaces it [DECISION: D-01] [A-06] [AUTHOR]. <!-- A-06 --> Owning one batch of medicine vials differs from owning the validated manufacturing dossier, supply contracts, and quality-improvement loop. <!-- index: T-09; Thesis; Dynamic IP -->",
+    "new": "I use *Dynamic IP*{.def} for the capability a firm maintains so it can produce a better solution when the requirement changes, demonstrate the improvement and establish its permission to use the inputs. <!-- spine --> The generator, the rights to its components and its rate of improvement all matter. A team can have a faster search and still lack permission to ship what it finds [COUNSEL]. <!-- B-07 --> <!-- index: T-09; Thesis; Dynamic IP -->"
+  },
+  {
+    "old": "Calling Dynamic IP an asset names an engineering practice, never a new legal category [COUNSEL]. <!-- spine --> I treat Dynamic IP as an operational asset-management discipline, separate from any novel legal doctrine [AUTHOR: approve]. <!-- spine --> It leaves value on stable source code and expects realistic supplier links instead of total self-sufficiency.",
+    "new": "I use Dynamic IP to make investment decisions. A rival might beat the performance of a patented method while the status and scope of the patent remain questions for counsel [COUNSEL]. The source tree still has value when it already solves the customer's problem and the requirement stays stable. <!-- spine -->"
   }
 ]
