@@ -599,11 +599,24 @@ def build_full_wrap_svg(concept_key: str, pages: int) -> tuple[str, float, float
     return svg_doc, wrap_w_in, wrap_h_in, spine_in
 
 
+def build_back_svg(concept_key: str) -> str:
+    """Build standalone 7.00 x 10.00 in (no-bleed) back-cover SVG for digital Full-Edition PDF."""
+    cfg = CONCEPTS[concept_key]
+    w_pt = TRIM_W_IN * PT_PER_IN
+    h_pt = TRIM_H_IN * PT_PER_IN
+    body = render_back_panel(0.0, 0.0, w_pt, h_pt, 0.0, cfg)
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_pt:.2f}pt" height="{h_pt:.2f}pt" '
+        f'viewBox="0 0 {w_pt:.2f} {h_pt:.2f}">\n' + "\n".join(body) + "\n</svg>\n"
+    )
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--concept", choices=sorted(CONCEPTS.keys()), default="a")
     ap.add_argument("--pages", type=int, default=538)
     ap.add_argument("--all-concepts", action="store_true")
+    ap.add_argument("--panels", action="store_true", help="Also emit standalone 7x10 front-7x10.pdf and back-7x10.pdf for digital full-book PDF")
     ap.add_argument("--brain-dir", type=Path, default=None)
     args = ap.parse_args()
 
@@ -665,6 +678,23 @@ def main() -> int:
         raw_front_png.unlink(missing_ok=True)
     finally:
         front_svg_ebook.unlink(missing_ok=True)
+
+    if args.panels:
+        for panel_name, svg_content in (
+            ("front-7x10", build_front_svg(args.concept)),
+            ("back-7x10", build_back_svg(args.concept)),
+        ):
+            tmp_svg = COVER_DIR / f".tmp-{panel_name}.svg"
+            out_pdf = COVER_DIR / f"{panel_name}.pdf"
+            tmp_svg.write_text(svg_content, encoding="utf-8")
+            try:
+                subprocess.run(
+                    ["rsvg-convert", "--format=pdf", "--dpi-x=300", "--dpi-y=300", "-o", str(out_pdf), str(tmp_svg)],
+                    check=True,
+                )
+            finally:
+                tmp_svg.unlink(missing_ok=True)
+            print(f"wrote {out_pdf.relative_to(ROOT)}")
 
     if args.brain_dir:
         (args.brain_dir / "cover-kdp-full-wrap-preview.png").write_bytes(preview_png.read_bytes())

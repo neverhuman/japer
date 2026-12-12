@@ -90,6 +90,8 @@ local READER_STRIP_PATTERNS = {
   "^%[E%-%d+%a?%]$",
   "^%[COUNSEL%]$",
   "^%[EXPERIMENT NOT RUN%]$",
+  "^%[SCENE NEEDED%]$",
+  "^%[INTERVIEW%]$",
 }
 
 local function should_strip_in_reader(tok)
