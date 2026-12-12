@@ -1,0 +1,86 @@
+{
+  "experiment": "E-2v2",
+  "title": "Pre-Registered Deterministic Harness Seam Rerun on 12 Multi-File Parent Orders",
+  "date_utc": "2026-12-12",
+  "preregistration_commit": "bff3fc4",
+  "n_orders": 12,
+  "total_runs": 24,
+  "by_arm": {
+    "frontier_plan__small_work_fixed_seam": {
+      "passed": 5,
+      "n": 12,
+      "pass_rate": 0.4167,
+      "wilson_ci95": [
+        0.1933,
+        0.6805
+      ],
+      "plan_lint_pass": 12,
+      "runs_using_seam": 11,
+      "total_keys_normalized": 23,
+      "median_wall_s": 83.63
+    },
+    "small_plan__small_work_fixed_seam": {
+      "passed": 6,
+      "n": 12,
+      "pass_rate": 0.5,
+      "wilson_ci95": [
+        0.2538,
+        0.7462
+      ],
+      "plan_lint_pass": 12,
+      "runs_using_seam": 9,
+      "total_keys_normalized": 25,
+      "median_wall_s": 18.95
+    }
+  },
+  "paired_contrasts": {
+    "frontier_small_v2__minus__frontier_small_v1_strict": {
+      "a_pass": 5,
+      "b_pass": 4,
+      "diff_pp": 8.33,
+      "newcombe_ci95_pp": [
+        -21.54,
+        36.07
+      ],
+      "b_wins": 2,
+      "c_losses": 1,
+      "mcnemar_p": 1.0
+    },
+    "small_small_v2__minus__small_small_v1_strict": {
+      "a_pass": 6,
+      "b_pass": 2,
+      "diff_pp": 33.33,
+      "newcombe_ci95_pp": [
+        0.35,
+        58.19
+      ],
+      "b_wins": 4,
+      "c_losses": 0,
+      "mcnemar_p": 0.125
+    },
+    "frontier_small_v2__minus__small_small_v2": {
+      "a_pass": 5,
+      "b_pass": 6,
+      "diff_pp": -8.33,
+      "newcombe_ci95_pp": [
+        -35.42,
+        21.04
+      ],
+      "b_wins": 1,
+      "c_losses": 2,
+      "mcnemar_p": 1.0
+    },
+    "frontier_small_v2__minus__single_mid_v1": {
+      "a_pass": 5,
+      "b_pass": 9,
+      "diff_pp": -33.33,
+      "newcombe_ci95_pp": [
+        -56.74,
+        -0.82
+      ],
+      "b_wins": 0,
+      "c_losses": 4,
+      "mcnemar_p": 0.125
+    }
+  }
+}
