@@ -73,12 +73,12 @@ Each chapter separates core teaching prose from labeled boxes, so reading straig
 
 These decisions run on different clocks. A turn ends when the worker receives its tool result. A task ends when an independent check judges the candidate. A merge must answer for the combined revision. Release judgment extends through observation. Only then can the learning loop use the outcome to change a rule, or the innovation loop try a better way to meet the same deadline. Follow the evidence around those loops whenever the stages on the page look too orderly.
 
-**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/d644fab). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
+**Run the export yourself.** Start at the [pinned companion archive](https://api.github.com/repositories/1252795807/tarball/146ebe8). Its `companion/w17-lab` directory contains the contract, the worker’s permitted actions, the independent checks and the release record. With curl, tar, Make and Python 3.11 or later, reproduce the example from the command line:
 
 ```sh
 mkdir book-companion && cd book-companion
 curl -fsSL -o book.tgz \
-  https://api.github.com/repositories/1252795807/tarball/d644fab
+  https://api.github.com/repositories/1252795807/tarball/146ebe8
 tar -xzf book.tgz --strip-components=1
 cd last-commit/companion/w17-lab
 python3 -m venv .venv

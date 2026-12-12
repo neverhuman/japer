@@ -29,7 +29,7 @@ Sign artifacts inside an isolated build host outside agent workspaces, and verif
 Jez Humble and David Farley stated the build-once rule in 2010: "The binaries that get deployed into production should be exactly the same" across environments [@humble2010, 114]. <!-- L-82 --> Bind artifact and configuration hashes into one composite deployed release digest (`D1`, Figure 12-5) so a config tweak raising timeouts from 200 to 2,000 milliseconds in region B emits a distinct digest immediately. <!-- spine illustrative --> <!-- index: release digest; build once; Humble, Jez; Farley, David -->
 
 ```yaml
-release_id: rel-w17-20260715-01
+release_id: rel-w17-warning-v1
 contract_id: W-17
 candidate_revision: <exact-head-commit-sha>
 merge_witness_id: wit-w17-002

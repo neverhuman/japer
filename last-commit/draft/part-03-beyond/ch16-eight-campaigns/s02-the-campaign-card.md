@@ -20,6 +20,10 @@ Table: Table 16-1. The nine fields of a campaign card and how uncleared or null 
 | 8 | Status | State, noun | Hold or blank |
 | 9 | Rights | License, lineage | Open clearance |
 
+**Try the card on a cache.** From the book directory, run `python3 companion/cache-campaign/replay.py`. Six frequency-ranked eviction policies compete against six seeded random alternatives on the same development requests. Freeze each arm’s best candidate. Then cut the hot-key share from 80% to 40% and count backend reads on 2,000 new synthetic requests. <!-- illustrative -->
+
+The chosen policy misses 1,390 times. The random control misses 1,437 times, and ordinary LRU misses 1,404 times. Beating the random search sounds impressive until you see the fourteen reads saved over the policy you already have. Would that pay for maintaining another policy? This replay measures no CPU overhead and uses one held-out stream. Keep LRU in production and take that cost question to a fresh workload. The companion card records the discarded alternatives and the decision. <!-- illustrative -->
+
 ### Screen, Report, Physical {#sec-16-2-2}
 
 Field two assigns the judge to screen, report, or physical tier, and field eight repeats that tier in plain English so readers can't lift a headline score free of its boundary. <!-- spine --> A simulation proxy stays at screen tier, a benchmark write-up sits at report tier, and a live shadow run or built hardware trial reaches physical tier. You promote the noun only after promoting the test.
