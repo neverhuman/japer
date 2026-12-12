@@ -413,8 +413,8 @@ local function Header(h)
     if n then
       local short = title:match("^([^:]+):") or title
       local ltx = pandoc.write(pandoc.Pandoc({ pandoc.Plain(h.content) }), "latex"):gsub("%s+$", "")
-      -- The contents font has no TeX dash ligature. Preserve numeric ranges.
-      ltx = ltx:gsub("(%d)%-%-(%d)", "%1–%2")
+      -- EB Garamond Bold lacks the en dash in the contents. Use the regular glyph.
+      local toc = ltx:gsub("(%d)%-%-(%d)", "%1\\textnormal{–}%2")
       local pre = ""
       if not MAINMATTER then
         pre = "\\mainmatter\n"
@@ -422,7 +422,7 @@ local function Header(h)
       end
       return pandoc.RawBlock("latex", pre
         .. "\\setcounter{chapter}{" .. (tonumber(n) - 1) .. "}\\setcounter{footnote}{0}\n"
-        .. "\\chapter[" .. ltx .. "][" .. latex_escape(short) .. "]{" .. ltx .. "}\\label{" .. h.identifier .. "}")
+        .. "\\chapter[" .. toc .. "][" .. latex_escape(short) .. "]{" .. ltx .. "}\\label{" .. h.identifier .. "}")
     end
     return pandoc.RawBlock("latex",
       "\\chapter*{" .. latex_escape(title) .. "}\\addcontentsline{toc}{chapter}{" .. latex_escape(title) .. "}"

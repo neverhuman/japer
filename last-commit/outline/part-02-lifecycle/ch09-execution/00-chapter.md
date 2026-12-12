@@ -121,3 +121,5 @@ One worker can finish one leaf. Chapter 10 runs all of them and counts what was 
 Run a bounded worker and recover from a stale receipt.
 
 Cross-check these additional sources against the claims in this chapter before approval. L-63, L-64, L-65, L-66, L-67, L-68, L-69, L-70, R-AD-01, R-JY-09, X-18.
+
+Check the original results and limitations for E-2.

@@ -123,3 +123,5 @@ You have a diagnosis and three remedies. Chapter 5 turns them into principles an
 Diagnose the failed layer with a counterexample.
 
 Cross-check these additional sources against the claims in this chapter before approval. D-17, L-23, L-24, L-25, L-26, L-29, L-30.
+
+Check the original results and limitations for E-3, E-4.

@@ -30,7 +30,7 @@ These are lineage sources: they credit a borrowed term or place an idea in its h
 
 ## V4 repository observations
 
-R-JK-30. Local Jankurai 1.7.6, standard 0.9.0, run 1797107497 and the root-instruction follow-up on the working W-17 directory. See companion/audit/observations.json and the two extracted-directory checks summarized in fixture.json. The latter held at 48. The first queue record for HLT-005-PYTHON-PRODUCT-TRUTH lacked rerun_command. The public b9d5e05 repair-queue schema requires it. No causal score or delivery claim follows.
+R-JK-30. Local Jankurai 1.7.6, standard 0.9.0, run 1797107497 and the root-instruction follow-up on the working W-17 directory. See companion/audit/observations.json and the two extracted-directory checks summarized in fixture.json. With 48 rules and an 85 floor, ownership weight 13 times 58/100 yields 7.54 points before, then 13 times 76/100 yields 9.88. Summing the dimensions gives 40.94 and 47.55, rounded to 41 and 48. The archive scores held at 48 with 11 then 10 findings. The first queue record for HLT-005-PYTHON-PRODUCT-TRUTH lacked rerun_command. The public b9d5e05 repair-queue schema requires it. No causal score or delivery claim follows.
 
 ## V4 lineage concordance
 

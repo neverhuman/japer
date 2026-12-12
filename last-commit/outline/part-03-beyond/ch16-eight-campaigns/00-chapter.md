@@ -120,3 +120,5 @@ Every campaign here ran a loop. Chapter 17 asks whether the first answer can alr
 Compare a gain, a tie and a broken evaluator.
 
 Cross-check these additional sources against the claims in this chapter before approval. B-10, R-AD-12.
+
+Check the original results and limitations for E-7, E-8.

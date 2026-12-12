@@ -74,7 +74,7 @@ The automated run covered 98,803 chapter words. Across 462 chapter/check pairs i
 | [20](../records/ch20.evidence.md) | L01, L03, L04, L06, L20, L21, L22 |
 | [21](../records/ch21.evidence.md) | L01, L03, L04, L05, L06, L11, L18, L20, L21, L22 |
 
-The [numerical review queue](../records/v4-numbers.md) lists the 161 L21 comparisons where the cited record lacks a matching value. The pack lookup now resolves all cited IDs. Counts in headings, derived quantities and substantive mismatches need different treatment. The separate continuity scan found 26 warnings and zero errors.
+The [numerical review queue](../records/v4-numbers.md) lists the 141 L21 comparisons where the cited record lacks a matching value. The pack lookup now resolves all cited IDs. Counts in headings, derived quantities and substantive mismatches need different treatment. The separate continuity scan found 26 warnings and zero errors.
 
 ## Decisions before release
 

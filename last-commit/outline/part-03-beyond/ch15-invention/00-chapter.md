@@ -122,3 +122,5 @@ You have a loop and its evaluator. Chapter 16 shows eight real campaigns, with t
 Freeze the search budget and name the held-out judge.
 
 Cross-check these additional sources against the claims in this chapter before approval. GAP-07, GAP-16, R-AD-12, T-06, T-07, T-09, T-10, X-06.
+
+Check the original results and limitations for E-4, E-7.

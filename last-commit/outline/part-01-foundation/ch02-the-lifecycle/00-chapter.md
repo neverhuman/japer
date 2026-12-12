@@ -117,3 +117,5 @@ You can locate a failure. Chapter 3 gives you the ruler: how to count what agent
 ## V4 decision
 
 Draw the feedback path and locate the actuator.
+
+Check the original results and limitations for E-1, E-10, E-2, E-3.

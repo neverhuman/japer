@@ -117,3 +117,5 @@ You have a definition and its strongest objections. Chapter 2 draws the map the 
 Judge the first warning against the lead requirement and record both clocks.
 
 Cross-check these additional sources against the claims in this chapter before approval. B-02, GAP-03, GAP-05, GAP-07, L-68a, L-68b, L-68c, L-68d, L-68e, L-68f.
+
+Check the original results and limitations for E-1.

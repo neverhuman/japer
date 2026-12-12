@@ -130,3 +130,5 @@ The fleet reports that it is done. Chapter 11 asks who says so.
 Cap the queue at the attention available to judge it.
 
 Cross-check these additional sources against the claims in this chapter before approval. B-03, B-04, R-AD-02, R-AD-03, R-AD-04, R-AD-05, R-AD-09, R-AD-10, R-AD-14, R-AD-16, R-AD-22, R-JY-06, R-JY-07, S-10.
+
+Check the original results and limitations for E-2.
