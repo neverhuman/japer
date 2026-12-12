@@ -1,0 +1,7 @@
+Jeryu, the reference forge in this book, lists downstream mirroring among the highlights of its README, and the same line marks the feature "not yet working" [@jeryu-readme] [A-18] [DECISION: D-06] [DECISION: D-30]. <!-- R-JY-04 S-06 --> In its October 30, 2026 revision, the README reported that no mirror push from the family's own forge had yet succeeded and described the downstream copies as stale [@jeryu-readme]. <!-- R-JY-04 --> The README put a claim and its status in one line, and this chapter asks the same of every number about agents. <!-- R-JY-04 --> <!-- index: Jeryu; mirroring; gaps, printed -->
+
+If you have a number for how much faster agents made your team, it is a fraction, whether or not anyone wrote it as one. Ask what it counts, what it divides by, and what it is compared with. A number that cannot answer those three questions cannot be checked, and a number nobody can check cannot guide a decision.
+
+This chapter builds that fraction, and then a ladder of six zeros to climb with it. The ladder's exponents are a model, not a measurement. <!-- spine --> By the end of the chapter you will be able to count a whole job, measure your own leverage, name your rung, and find the one bottleneck between you and the next zero.
+
+First comes the fraction and the whole job behind it, then the ceiling that attention sets and the ladder that ceiling bounds, and last the sheet on which a team writes what it can count and what it cannot.

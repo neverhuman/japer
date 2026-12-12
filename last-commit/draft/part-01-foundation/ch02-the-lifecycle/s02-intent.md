@@ -1,0 +1,21 @@
+## Intent {#sec-2-2}
+
+Intent turns a person's request into something a worker can be held to. It is the stage whose input is a person's request, and it hands its product to the planner and to whoever will judge the result. Every later stage inherits what that request left open.
+
+### The Question, What It Produces, How It Fails {#sec-2-2-1}
+
+What outcome, under what limits, on whose authority? <!-- spine --> The product is a contract, and the typical failure is ambiguity found after the work is done. <!-- spine --> Take a team that asks a worker to make a profile page faster. The worker adds a cache, and nobody has said how stale a profile may be. The ambiguity surfaces only after the cache ships, when a user changes a privacy setting and expects to see the change on the next read.
+
+A worker that meets an open clause has to choose a reading in order to act, and its change does not record which reading it chose. When you cannot yet write a check for a clause, a clarifying question or an abstention with its reason is a valid product of this stage. Either one hands the choice back to a person before any work depends on it. <!-- index: Intent -->
+
+### Outcomes, Constraints, Non-Goals, Delegated Authority {#sec-2-2-2}
+
+Four things turn a request into intent a worker can act on: outcomes, constraints, non-goals, and delegated authority. For the profile page, the outcome is faster reads of the profile. The constraint is that a changed privacy setting is visible on the next read. The non-goal rules out any change to how the profile is stored. The delegated authority lets the worker change the read path and withholds the right to deploy, and a named person grants it, because no worker may grant itself authority. Leave one of the four out, and the worker fills the gap with a reading of its own. A contract template that asks you for all four before work starts is a guide at this stage. <!-- index: outcomes; constraints; non-goals; delegated authority -->
+
+### A Contract Is Intent Plus a Check {#sec-2-2-3}
+
+A *contract*{.def} is intent plus a check: outcomes, constraints, non-goals, delegated authority, and how each will be verified. <!-- spine --> The check is what makes intent inspectable by someone other than the worker. For the privacy constraint, the check is to change the setting, read the profile, and see the change. A part with no check is a part the worker may read however it likes, and nobody learns which reading it took until a user meets it. When a worker misreads your request, find the clause that has no check, because a misreading can pass through it unseen. <!-- index: contract -->
+
+> **The Lab (constructed).** Before any worker runs, the team walks order W-17 once around the lifecycle on paper, starting at Intent, where one word holds up every later stage. <!-- lab --> The operator's first sentence gives Intent its outcome: "Tell me which exports will miss their deadline." <!-- lab --> The second, "Warn me once," holds the word. It can mean once per export, per night, per recipient, or ever. <!-- lab --> Until someone chooses, Planning cannot give any leaf the duplicate check. A retry in Execution would have to guess whether a second warning is a duplicate. Verification would have nothing to score, Integration nothing to watch for, and Learning only a guess to keep. <!-- lab --> The operator spoke as people do, and settling the word is the product owner's job. <!-- lab --> The product owner decides that "once" means once per tuple of `export_attempt_id`, `deadline_revision`, and `subscribed_recipient`. A revision is a real change to the export's deadline. A new forecast, a model release, a configuration change, a replayed spoken request, or a queue poll does not reset the tuple. <!-- lab --> The third sentence, "Leave the queue alone," makes the queue read-only to everything built under W-17. <!-- lab --> The service may write only to its own notification ledger, and a spoken request cannot widen that permission or confer deployment authority. The bytes of the legacy CSV export do not change. <!-- lab -->
+>
+> **Artifact:** contract W-17: outcomes, constraints, non-goals, delegated authority, and "once" as the tuple of export attempt, deadline revision, and subscribed recipient. <!-- lab --> <!-- index: The Lab -->

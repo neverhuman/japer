@@ -1,0 +1,33 @@
+# Figure 2-3: Six places a system can keep a lesson
+
+- **Figure id:** 2-3
+- **Title:** Six places a system can keep a lesson
+- **Kind:** diagram
+- **Section:** 2.7.2, after the paragraph that names it and says what to look for
+- **Purpose:** show that one lesson has six possible places to be kept, and how far a wrong lesson kept in each would reach, without ranking the places
+- **Data:** none; a diagram makes no claim
+- **Elements:**
+  - Six equal cells in one row, in the brief's order: memory, skills, the harness, the canon, the weights, the solver.
+  - Under each cell, a first line saying what keeping a lesson there changes:
+    - memory, "a note the next run reads";
+    - skills, "a procedure a worker can load";
+    - the harness, "a rule around the model";
+    - the canon, "a checked rule for the code";
+    - the weights, "the model itself";
+    - the solver, "how candidate solutions are searched for or generated".
+  - Under that, in the accent color, a second line saying what a wrong lesson kept there would reach:
+    - memory, "the next run that reads it";
+    - skills, "every worker that loads it";
+    - the harness, "every run in the harness";
+    - the canon, "every change to the code";
+    - the weights, "every use of the model";
+    - the solver, "every candidate it produces".
+  - No arrows, no ordering by cost or permanence, no grouping brackets. Choosing the cheapest place that works is Chapter 13's job.
+- **As drawn:**
+  - Six cells of equal width and equal spacing, place names in bold; nothing marks one cell above another.
+  - Each phrase is printed in full, broken over as many lines as its column needs (the solver's first line takes four). The second lines start at the same height in every column, so they read as one row.
+  - A thin gray rule in each column separates the two lines. The second line is set in the accent and in italics, so it does not depend on color alone.
+- **The one thing to see:** One lesson can be kept in six places, and each place carries a wrong lesson as far as it carries a right one.
+- **Caption:** Figure 2-3. Six places to keep a lesson, and how far each carries a wrong one.
+- **Alt text:** Six equal cells in a row, labeled memory, skills, the harness, the canon, the weights, and the solver. Under each cell, one line says what keeping a lesson there changes, and a second line says what a wrong lesson kept there would reach. Memory: a note the next run reads; it reaches the next run that reads it. Skills: a procedure a worker can load; it reaches every worker that loads it. The harness: a rule around the model; it reaches every run in the harness. The canon: a checked rule for the code; it reaches every change to the code. The weights: the model itself; it reaches every use of the model. The solver: how candidate solutions are searched for or generated; it reaches every candidate it produces. The cells are not ranked.
+- **Source:** `tools/figures/ch02_lessons.py`. Do not redraw or relabel; change the generator.

@@ -1,0 +1,21 @@
+# Figure 2-4: Two timelines joined by a digest
+
+- **Figure id:** 2-4
+- **Title:** Two timelines joined by a digest
+- **Kind:** diagram
+- **Section:** 2.9.2, after the paragraph that names it and says what to look for
+- **Purpose:** show that the two histories meet only at the digest of the running release, and where each history's verdict sits
+- **Data:** none; a diagram makes no claim
+- **Elements:**
+  - An upper horizontal line labeled "building the service", with marks for a contract, a workplan, a change, a receipt, a merge and a release. The receipt mark is drawn in the accent color and labeled "judges a revision".
+  - A lower line labeled "using the service", with marks for the release starting to run, requests served, an observation record, an incident and an operator's action. The observation record is drawn in the accent color and labeled "judges a release in use".
+  - One vertical connector from the release mark to the point where it starts running, labeled "digest of the running release". No other line joins the two.
+- **As drawn:**
+  - Generic only: no Lab labels, no Lab times, no clock zones (those stay in the Lab box).
+  - Both lines run the full width, left to right, with an arrowhead at the right end. The upper line's marks all fall before the release; the lower line's marks all fall after the release starts running, so the connector is vertical. Marks are evenly spaced on each line and the figure has no time scale.
+  - Mark labels sit above the upper line and below the lower line, and each line's name sits under the line's left end, so the connector is the only thing that crosses the space between the lines. The lower marks read "starts running", "requests served", "observation record", "incident" and "operator's action", each set on one or two lines.
+  - Ordinary marks are short ticks. The release and the point where it starts running are solid dots joined by the connector, drawn heavier than the lines. The two verdicts are accent diamonds with their labels in accent italics, so they do not depend on color alone.
+- **The one thing to see:** The two histories run side by side, each with its own verdict, and meet only at the digest of what is running.
+- **Caption:** Figure 2-4. Two timelines joined by the digest of the running release.
+- **Alt text:** Two horizontal timelines, one above the other. The upper line, labeled building the service, carries marks for a contract, a workplan, a change, a receipt, a merge, and a release; the receipt is labeled judges a revision. The lower line, labeled using the service, carries marks for the release starting to run, requests served, an observation record, an incident, and an operator's action; the observation record is labeled judges a release in use. A single vertical connector joins the release mark on the upper line to the point where that release starts running on the lower line, labeled digest of the running release. No other line joins the two timelines.
+- **Source:** `tools/figures/ch02_timelines.py`. Do not redraw or relabel; change the generator.

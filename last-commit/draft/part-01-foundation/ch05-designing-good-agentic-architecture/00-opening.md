@@ -1,0 +1,5 @@
+An agent system can pass every component check and still fail as a system [SCENE NEEDED] [DECISION: D-30]. If the model returns an answer, the tool writes the file, and the test runner reports success, the review still has a decision to make. Ask who established that the file under test is the one about to ship, and who could have changed the test before the decision to merge. A diagram of the calls between components can be accurate down to the last arrow and leave both questions unanswered.
+
+Take a change you've accepted. Does its receipt identify the revision the check saw, the worker's grant, and the person who authorized the effect? A worker may pass a test on its branch and submit a different revision for merge. In that case, a stronger model leaves you with exactly the same missing link.
+
+Use the twelve principles to locate the first place wrong code could be rejected. <!-- spine --> Then compare architectures by what rejection costs, name the signer for decisions that are hard to undo, and date the next review of the tools behind them. <!-- spine -->

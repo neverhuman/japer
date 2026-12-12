@@ -1,0 +1,25 @@
+# Figure 2-2: One lifecycle at four scales
+
+- **Figure id:** 2-2
+- **Title:** One lifecycle at four scales
+- **Kind:** diagram
+- **Section:** 2.1.2, after the paragraph that names it
+- **Purpose:** make the spine's Scale line visible, so the promise "at any scale" has a picture
+- **Data:** none; a diagram makes no claim
+- **Elements:**
+  - Four rows, top to bottom, labeled "a company", "a project", "a work order" and "a tool call".
+  - Each row holds six small equal boxes in Figure 2-1's order and names.
+  - In each of the top three rows, the Execution box opens downward into the whole row beneath it. A bracket or fan carries the label "made of whole lifecycles one scale down".
+  - The bottom row has nothing beneath it.
+  - No bands, no return paths, no numbers.
+  - Rows may shrink from top to bottom, but every row keeps all six labels legible.
+- **As drawn:**
+  - Each opening is a fan: two accent lines from the bottom corners of the Execution box to the two ends of the row beneath, over a light gray tint, with the label in italics inside the fan, once per fan.
+  - The three Execution boxes that open are filled with the accent and lettered in white; the tool call row's Execution box is drawn like the others. The fan's shape carries the meaning, so nothing depends on color alone.
+  - Rows are centered and shrink in width, height and type: stage labels in bold at 9, 8.5, 8 and 8 points. No arrows between the boxes; the plan's elements and alt text name none.
+  - Each row's name is set in roman under the row's left end, outside the fan.
+- **The one thing to see:** Execution at each scale is made of whole lifecycles at the scale below, so a failure has a stage and a scale.
+- **Caption:** Figure 2-2. One lifecycle at four scales, from a company to a tool call.
+- **Alt text:** Four rows of six small boxes, one row for each scale, labeled from top to bottom a company, a project, a work order, and a tool call. Each row repeats the six stages in order: Intent, Planning, Execution, Verification, Integration, and Learning. In each of the top three rows, the Execution box opens downward into the whole row beneath it, labeled made of whole lifecycles one scale down. The tool call row is the smallest and has nothing beneath it.
+- **Freeze:** the label "made of whole lifecycles one scale down" is the book's structural claim, not the spine's. It is frozen with the vocabulary only after the author signs it at the hold (records/ch02.plan.md, sections 5 and 10; records/author-queue.md, "Freeze the vocabulary").
+- **Source:** `tools/figures/ch02_scales.py`. Do not redraw or relabel; change the generator.

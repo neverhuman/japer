@@ -1,0 +1,317 @@
+# Verified CSL entries for Ch 2-5 (from book/last-commit-render-review) plus Lakens (2017) equivalence testing.
+
+references:
+- id: amdahl1967
+  type: paper-conference
+  author:
+  - family: Amdahl
+    given: Gene M.
+  title: Validity of the Single Processor Approach to Achieving Large Scale Computing
+    Capabilities
+  container-title: 'AFIPS Conference Proceedings, Volume 30: 1967 Spring Joint Computer
+    Conference'
+  publisher: Thompson Book Co.
+  publisher-place: Washington, DC
+  issued:
+    date-parts:
+    - - 1967
+  page: 483-485
+  DOI: 10.1145/1465482.1465560
+- id: graicunas1937
+  type: chapter
+  author:
+  - family: Graicunas
+    given: V. A.
+  title: Relationship in Organization
+  editor:
+  - family: Gulick
+    given: Luther
+  - family: Urwick
+    given: L.
+  container-title: Papers on the Science of Administration
+  publisher: Institute of Public Administration, Columbia University
+  publisher-place: New York
+  issued:
+    date-parts:
+    - - 1937
+  page: 181-187
+  note: Reprinted from the Bulletin of the International Management Institute, March
+    1933.
+- id: parasuraman2000
+  type: article-journal
+  author:
+  - family: Parasuraman
+    given: Raja
+  - family: Sheridan
+    given: Thomas B.
+  - family: Wickens
+    given: Christopher D.
+  title: A Model for Types and Levels of Human Interaction with Automation
+  container-title: 'IEEE Transactions on Systems, Man, and Cybernetics—Part A: Systems
+    and Humans'
+  volume: '30'
+  issue: '3'
+  page: 286-297
+  issued:
+    date-parts:
+    - - 2000
+      - 5
+  DOI: 10.1109/3468.844354
+- id: paulk1993
+  type: report
+  author:
+  - family: Paulk
+    given: Mark C.
+  - family: Curtis
+    given: Bill
+  - family: Chrissis
+    given: Mary Beth
+  - family: Weber
+    given: Charles V.
+  title: Capability Maturity Model for Software, Version 1.1
+  genre: Technical report
+  number: CMU/SEI-93-TR-024
+  publisher: Software Engineering Institute, Carnegie Mellon University
+  publisher-place: Pittsburgh, PA
+  issued:
+    date-parts:
+    - - 1993
+      - 2
+  DOI: 10.21236/ADA263403
+- id: sheridan1978
+  type: report
+  author:
+  - family: Sheridan
+    given: Thomas B.
+  - family: Verplank
+    given: William L.
+  title: Human and Computer Control of Undersea Teleoperators
+  genre: Technical report
+  publisher: Man-Machine Systems Laboratory, Massachusetts Institute of Technology
+  publisher-place: Cambridge, MA
+  issued:
+    date-parts:
+    - - 1978
+  DOI: 10.21236/ADA057655
+- id: dellacqua2023
+  type: report
+  author:
+  - family: Dell'Acqua
+    given: Fabrizio
+  - family: McFowland
+    given: Edward
+    suffix: III
+  - family: Mollick
+    given: Ethan
+  - family: Lifshitz-Assaf
+    given: Hila
+  - family: Kellogg
+    given: Katherine C.
+  - family: Rajendran
+    given: Saran
+  - family: Krayer
+    given: Lisa
+  - family: Candelon
+    given: François
+  - family: Lakhani
+    given: Karim R.
+  title: 'Navigating the Jagged Technological Frontier: Field Experimental Evidence
+    of the Effects of AI on Knowledge Worker Productivity and Quality'
+  genre: Working Paper
+  number: 24-013
+  publisher: Harvard Business School
+  issued:
+    date-parts:
+    - - 2023
+      - 9
+  number-of-pages: '58'
+  DOI: 10.2139/ssrn.4573321
+  URL: https://www.hbs.edu/faculty/Pages/item.aspx?num=64700
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'The September 2023 working paper, 58 pages: SSRN dates it September 15, 2023,
+    and the PDF read is the revision dated September 22, 2023 (copy at https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf).
+    The title is the paper''s own; the HBS record and Crossref now read ''Effects
+    of Artificial Intelligence'', and the DOI now reaches SSRN''s revision of March
+    17, 2026. Journal version: Organization Science 37, no. 2 (2026): 403-423, https://doi.org/10.1287/orsc.2025.21838,
+    which names Hila Lifshitz.'
+- id: workaccount2-2025
+  type: webpage
+  author:
+  - literal: Workaccount2
+  title: Comment on “Is there a half-life for the success rates of AI agents?”
+  container-title: Hacker News
+  issued:
+    date-parts:
+    - - 2025
+      - 6
+      - 18
+  URL: https://news.ycombinator.com/item?id=44310054
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: 'Item 44310054, posted 14:09:51 UTC, a reply in the thread on item 44308711.
+    Cited with the suffix: the name goes back at least to this comment.'
+- id: jimenez2024
+  type: paper-conference
+  author:
+  - family: Jimenez
+    given: Carlos E.
+  - family: Yang
+    given: John
+  - family: Wettig
+    given: Alexander
+  - family: Yao
+    given: Shunyu
+  - family: Pei
+    given: Kexin
+  - family: Press
+    given: Ofir
+  - family: Narasimhan
+    given: Karthik
+  title: '[SWE-bench]{.nocase}: Can Language Models Resolve Real-World GitHub Issues?'
+  container-title: The Twelfth International Conference on Learning Representations
+    (ICLR 2024)
+  issued:
+    date-parts:
+    - - 2024
+  DOI: 10.48550/arXiv.2310.06770
+  note: Oral, ICLR 2024, Vienna, May 7-11, 2024. ICLR issues no DOI for the paper;
+    this is arXiv's DOI for arXiv:2310.06770, whose v2 (April 5, 2024) and v3 (November
+    11, 2024) are headed 'Published as a conference paper at ICLR 2024' and were read.
+    The OpenReview forum the arXiv record names (VTF8yNQM66) asked for a browser check,
+    so the camera-ready there was not seen.
+- id: bezos2016
+  type: document
+  author:
+  - family: Bezos
+    given: Jeffrey P.
+  title: 2015 Letter to Shareholders
+  genre: Exhibit 99.1 to Form 8-K
+  publisher: Amazon.com, Inc.
+  publisher-place: Seattle, WA
+  issued:
+    date-parts:
+    - - 2016
+      - 4
+      - 5
+  archive: SEC EDGAR
+  archive_location: Accession no. 0001193125-16-530910
+  URL: https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+- id: conway1968
+  type: article-magazine
+  author:
+  - family: Conway
+    given: Melvin E.
+  title: How Do Committees Invent?
+  container-title: Datamation
+  volume: '14'
+  issue: '4'
+  page: 28-31
+  issued:
+    date-parts:
+    - - 1968
+      - 4
+  URL: https://www.melconway.com/Home/Committees_Paper.html
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+- id: fowler2003
+  type: article-journal
+  author:
+  - family: Fowler
+    given: Martin
+  title: Who Needs an Architect?
+  container-title: IEEE Software
+  volume: '20'
+  issue: '5'
+  page: 11-13
+  issued:
+    date-parts:
+    - - 2003
+      - 9
+  DOI: 10.1109/MS.2003.1231144
+- id: lin2026-scaling
+  type: post-weblog
+  author:
+  - family: Lin
+    given: Wilson
+  title: Scaling long-running autonomous coding
+  container-title: Cursor
+  issued:
+    date-parts:
+    - - 2026
+      - 1
+      - 14
+  URL: https://cursor.com/blog/scaling-agents
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+  note: Archived January 14, 2026, at https://web.archive.org/web/20260114224138/https://cursor.com/blog/scaling-agents.
+- id: ford2027
+  type: book
+  author:
+  - family: Ford
+    given: Chris
+  title: 'Enterprise Agentic Engineering: Harnessing Coding Agents at Scale'
+  publisher: O'Reilly Media
+  publisher-place: Santa Rosa, CA
+  issued:
+    date-parts:
+    - - 2027
+  ISBN: '9798341674530'
+  note: 'Early Release, first released July 28, 2026; first edition dated July 2027.
+    Also listed as *Agentic Engineering at Scale: Building Reliable Harnesses for
+    Coding Agents* (Thoughtworks).'
+- id: github-agent-risks
+  type: webpage
+  title: Risks and mitigations for GitHub Copilot cloud agent
+  container-title: GitHub Docs
+  publisher: GitHub
+  URL: https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+- id: gitlab-duo-agent-platform
+  type: webpage
+  title: GitLab Duo Agent Platform
+  container-title: GitLab Docs
+  publisher: GitLab
+  URL: https://docs.gitlab.com/user/duo_agent_platform/
+  accessed:
+    date-parts:
+    - - 2026
+      - 12
+      - 11
+- id: lakens2017
+  type: article-journal
+  author:
+  - family: Lakens
+    given: Daniël
+  issued:
+    date-parts:
+    - - 2017
+      - 5
+  title: 'Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses'
+  container-title: Social Psychological and Personality Science
+  volume: '8'
+  issue: '4'
+  page: 355-362
+  DOI: 10.1177/1948550617697177
+  URL: https://doi.org/10.1177/1948550617697177
