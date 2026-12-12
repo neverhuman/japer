@@ -1,31 +1,42 @@
 ## Undercurrents and Their Impact on Specialization {#sec-14-14}
 
-All six standing undercurrents bind straight onto the weight binary because fine-tuning compresses proprietary code, licensing duties, and fixed capital into a file you can't inspect with a line diff [DECISION: D-12]. <!-- spine --> <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy -->
+Every undercurrent binds straight onto the weight binary, because fine-tuning freezes code idioms, licensing obligations, and fixed capital inside a file no diff tool can read. Table 14-3 summarizes all six before we examine the three that bite hardest in Specialization: Provenance, Observability, and Economics. <!-- spine --> <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy -->
+
+Table: Table 14-3. How the six undercurrents act on Specialization.
+
+| Undercurrent | Stage pressure | Specialization control |
+| -------------- | ------------------------------------------------- | ---------------------------------------------------------- |
+| Accountability | Tuned weights enter routing without clear owner | Require one named owner on every shadow/canary promotion |
+| Security | Weights encode proprietary code and sensitive logs | Guard checkpoints like source code and screen training mixes |
+| Provenance | Revoked customer consent invalidates checkpoints | Publish full model cards linking base, data, and rights |
+| Observability | Frozen priors drift silently after SDK upgrades | Monitor acceptance and tool errors by canon and SDK tag |
+| Economics | Idle GPUs and short tune half-life erase savings | Amortize full training plus failed trials at real volume |
+| Entropy | Polyglot trees dilute compact specialist capacity | Narrow repo entropy first so weights learn one canon |
 
 ### Accountability: Who Promotes a Model {#sec-14-14-1}
 
-One named owner signs every promotion from shadow into canary and from canary into tier-0 traffic, tying personal responsibility to live blast radius. <!-- spine --> Automated checks gate technical eligibility, yet checks don't absorb sign-off accountability or block an on-call operator's stop switch when anomalies surface.
+One named owner signs every transition from shadow to canary and tier-0 production, keeping human stop authority independent of automated eligibility checks. <!-- spine -->
 
 ### Security: Weights as an Asset to Protect {#sec-14-14-2}
 
-Tuned weights and adapters can encode proprietary repository idioms and sensitive debugging traces, so you'll guard checkpoints under the same custody controls as production source code. Restrict download tokens, verify signed artifact digests at load time, and screen the training mix against poisoned pull requests, a threat Part IV treats in depth.
+Guard checkpoints and adapters under source-code custody controls, verify signed load digests, and screen training trajectories against poisoned pull requests (Chapter 19).
 
 ### Provenance: Lineage of Base, Data, and Method {#sec-14-14-3}
 
-Mitchell and colleagues proposed a model-card framework in 2019, noting that "Model cards are short documents accompanying trained machine learning models" [@mitchell2019]. <!-- L-102 --> Extending their framework, attach base digest, dataset snapshot, cleared-rights status, recipe, canon tag, and promotion verdict to every build. <!-- L-102 --> Skipping manifests accelerates prototypes until a customer withdraws a trace grant, whereas complete lineage lets you retire affected adapters without scrapping an entire model line. <!-- B-07 GAP-12 -->
+Mitchell and colleagues framed model cards in 2019 as "short documents accompanying trained machine learning models" [@mitchell2019]. <!-- L-102 --> Bind base digest, dataset snapshot, cleared-rights tags, recipe, canon version, and promotion decision onto every card so a withdrawn customer grant retires affected adapters surgically instead of scrapping an entire model line. <!-- L-102 B-07 GAP-12 -->
 
 ### Observability: Drift {#sec-14-14-4}
 
-Because silent degradation hides inside fleet-wide averages, monitor live drift sliced by routing class, tool-schema version, and canon tag. Track tool-format errors, retry depths, abstention rates, and escalation shares beside final acceptance receipts so subtle parser breaks trigger alerts long before user incidents pile up.
+Fleet averages hide post-upgrade decay. Slice acceptance rate, tool-format errors, retry depths, and escalations by routing class, tool-schema version, and canon tag so stale weight priors trigger canary holds and bundle rollback before incidents pile up.
 
 ### Economics: Break-Even Volume {#sec-14-14-5}
 
-Figure 14-5 in Section 14.10 plots the break-even curves from Run the Numbers against monthly eligible traffic. <!-- illustrative --> Amortized training outlay plus fixed hosting declines steeply as accepted leaves climb, while shortening a checkpoint's service window from 3 to 1.5 months lifts fixed monthly load and moves break-even from 15,000 to 25,000 leaves per month. <!-- illustrative -->
+Figure 14-5 charts amortized unit cost against monthly leaf volume, showing how halving useful checkpoint lifetime from 3 to 1.5 months pushes break-even from 15,000 to 25,000 eligible leaves per month. <!-- illustrative --> Always judge any parameter bracket on amortized cost per validated outcome, never raw token sticker price.
 
 ### Entropy: A Narrower World to Learn {#sec-14-14-6}
 
-Entropy closes the thread launched at the lifecycle's opening. A narrower canonical codebase trims the structural variety compact weights must allocate capacity to predict, lowering the target entropy a specialist must model alongside any E-3 layout gains. <!-- spine E-3 E-4 --> <!-- index: My Advice; Try It -->
+Entropy closes the thread opened in Chapter 2: a tight canonical codebase narrows the distribution compact weights must model alongside any layout gains measured in E-3. <!-- spine E-3 E-4 --> <!-- index: My Advice; Try It -->
 
-> **My Advice.** Written December 2026. <!-- E-4 --> Deciding whether to train your own coder comes down less to headcount than to agent flow and token efficiency. Every agent pass executed inside your canonical standard is either throwaway exhaust or an internal dataset row that lets a 30B to 100B model absorb an ever-larger share of decomposed coding subtasks while reserving frontier models for workplanning and bleeding-edge R&D. <!-- T-06 E-4 --> Start banking rights-cleared, receipt-joined trajectories now so that ledger compounds immediately, wait to spend training compute until your canon settles and monthly leaf volume approaches break-even, and let E-4's controlled factorial test confirm the real unit-cost win. <!-- E-4 -->
+> **My Advice.** Written December 2026. <!-- E-4 --> Deciding whether to train your own coder is about agent flow and token efficiency, not team size. Every agent run inside your canon is either throwaway exhaust or an internal dataset row that can let a compact specialist (today tested in an experimental 30B to 100B bracket, never a rigid floor) absorb decomposed coding leaves while reserving frontier tiers for planning and bleeding-edge R&D. <!-- T-06 E-4 --> Bank rights-cleared, receipt-joined trajectories now, let task receipts and amortized unit economics qualify any size that wins, and wait to spend training compute until E-4 confirms real break-even lift. <!-- E-4 -->
 
-> **Try It.** Count last month's accepted agent trajectories that you have the right to train on. If the answer is unknown, that is the finding. Tag each eligible episode with its canon version and tool-schema version, drop any lacking an independent receipt, and run `experiments/e04_canon_coder/` alongside `companion/w17-lab/` to validate rights filtering, leakage alarms, and break-even thresholds offline before pricing GPUs. <!-- E-4 illustrative -->
+> **Try It.** Count last month's accepted trajectories carrying verified training rights. If the count is unknown, that is your first task. Tag eligible runs with canon and tool-schema versions, drop any lacking independent receipts, and run `experiments/e04_canon_coder/` beside `companion/w17-lab/` to test rights filtering, leakage alarms, and break-even thresholds before pricing GPUs. <!-- E-4 illustrative -->

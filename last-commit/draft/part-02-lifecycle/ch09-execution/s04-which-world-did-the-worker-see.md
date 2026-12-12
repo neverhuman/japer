@@ -1,29 +1,29 @@
 ## Which World Did the Worker See? {#sec-9-4}
 
-Identical models running identical prompt text face different tasks whenever checkout state, baseline commit, or visible tests diverge.
+Identical weights running identical prompt text face different tasks whenever checkout state, baseline commit, or visible tests drift.
 
 ### The Checkout, the Baseline, and the Visible Tests {#sec-9-4-1}
 
-Table 9-2 compares the opening Admiralty log's two qualification attempts for an installation observed October 18, 2026 [@admiralty-opencode-ssh]. <!-- R-AD-09 --> <!-- index: S-02; baseline commit; visible tests; Table 9-2 -->
+Here is the complete October 18, 2026 `opencode-ssh` post-mortem, told once in full [@admiralty-opencode-ssh]. <!-- R-AD-09 --> Attempt one launched a self-hosted model against a checkout with an unborn Git `HEAD`, no README contract, no visible tests, and no file-edit scope. <!-- R-AD-09 --> Inside five calls, the worker hit a Git lookup error and a refused external read, stalled on `gaps.py`, and let its wrapper exit 0 at 97.565 seconds [@admiralty-opencode-ssh]. <!-- R-AD-09 -->
 
-Table: Table 9-2. Two qualification attempts recorded for an installation observed October 18, 2026 [@admiralty-opencode-ssh]. <!-- R-AD-09 -->
+Trusting exit 0 would have marked that untouched stub green. <!-- R-AD-09 --> Instead, an external verifier exited 1 and caught the stub. <!-- R-AD-09 --> The log classified it as a blocked workflow, "not successful coding or proof that the model cannot solve the task" [@admiralty-opencode-ssh]. <!-- R-AD-09 --> The operator repaired the world around the model: a baseline commit, README contract, read-only visible tests, and a `gaps.py` edit rule. <!-- R-AD-09 --> Attempt two finished in 30.039 seconds with zero escalation, passing all eight oracle methods, 80 seeded cases, and an owner recheck (Table 9-2) [@admiralty-opencode-ssh]. <!-- R-AD-09 --> <!-- index: S-02; baseline commit; visible tests; Table 9-2 -->
 
-| Record field | First attempt | Setup-corrected attempt |
-| -------- | -------- | -------- |
-| Checkout baseline | Unborn Git head (no commits) | Baseline commit added |
-| Contract and tests | Absent from checkout | README contract, visible tests |
-| Edit condition | Omitted from record | Checkout only, edit `gaps.py` |
-| Observed events | Five calls, Git error, external read refused | Completed, zero escalation |
-| Duration (s) | 97.565 (helper exit) | 30.039 (attempt completion) |
-| Helper / verifier exit | 0 / 1 (stub unchanged) | 0 / 0 (8 methods, 80 cases) |
-| Disposition | Setup-blocked, unaccepted | Passed, trusted-local loop only |
+Table: Table 9-2. The October 18, 2026 `opencode-ssh` post-mortem: identical model, repaired world [@admiralty-opencode-ssh]. <!-- R-AD-09 -->
 
-On attempt one, the checkout held an unborn Git head with neither a contract nor visible tests. <!-- R-AD-09 --> After five tool calls, a Git lookup error, and a refused external read, the helper exited 0 at 97.565 s while the target stub sat untouched and the external verifier returned exit code 1, a failure the log labeled "not successful coding or proof that the model cannot solve the task" [@admiralty-opencode-ssh]. <!-- R-AD-09 --> Adding a baseline commit, README contract, read-only visible tests, and an edit rule scoped to `gaps.py` let the setup-corrected attempt finish in 30.039 s with zero escalation, clearing an external eight-method, 80-case oracle and an owner recheck [@admiralty-opencode-ssh]. <!-- R-AD-09 --> Because several setup inputs shifted together and the two timers measure different endpoints (helper exit versus full completion) on one trusted-local installation observed October 18, 2026, the pair isolates no single cause or speedup ratio and stops short of native fleet execution or adversarial defense [@admiralty-opencode-ssh]. <!-- R-AD-09 --> <!-- index: Admiralty; trusted_local -->
+| Dimension | Attempt one | Setup-corrected attempt |
+|------------|----------------|---------------------------|
+| Checkout setup | Unborn `HEAD`, no contract or tests | Baseline commit, contract, tests, `gaps.py` scope |
+| Events | Five calls, Git error, refused read | Clean run, zero escalation |
+| Elapsed time | 97.565 s (helper exit) | 30.039 s (completion) |
+| Helper / verifier | 0 / 1 (stub untouched) | 0 / 0 (8 methods, 80 cases) |
+| Verdict | Setup-blocked | Passed (trusted-local loop) |
+
+Multiple setup inputs changed together and the timers measure different endpoints, so Table 9-2 isolates no speedup ratio and qualifies one trusted-local loop rather than native fleet execution [@admiralty-opencode-ssh]. <!-- R-AD-09 --> The operational rule stands: fix the checkout and harness before blaming the model, and never let exit 0 certify shipped code. <!-- R-AD-09 --> <!-- index: Admiralty; trusted_local -->
 
 ### A Context Manifest {#sec-9-4-2}
 
-Saved prompts omit live state discovered mid-run, including `HEAD`, stubs, visible assertions, read rules, and tool schemas. A *context manifest*{.def} pins and hashes every input forming one run's world before launch (Figure 9-2, right). Record immutable digests (tree SHA, lockfile hash, image digest) instead of copying gigabyte checkouts. The constructed station after Section 9.9 tracks one such manifest. <!-- index: context manifest -->
+Saved prompts omit live disk state discovered mid-run: `HEAD`, stubs, fixtures, read boundaries, and tool schemas. A *context manifest*{.def} hashes every input forming one run's world before launch (Figure 9-2, right), logging immutable digests instead of cloning gigabyte trees. <!-- index: context manifest -->
 
 ### Reproducing a Run {#sec-9-4-3}
 
-Reproduction starts when you rebuild the manifest. Verify its digest before launching any worker. If a failing parser task passes after `main` moves, saved baseline and lockfile hashes ensure you won't close a live harness bug masked by fresh fixtures. Separate world reproducibility (deterministic via digests) from output determinism, which sampling and provider routing still vary (Section 9.10). <!-- index: reproducibility -->
+Rebuild the manifest and check its digest before launching a replay. Pinned baseline and lockfile hashes stop fresh `main` commits from masking live harness bugs, separating deterministic world state from stochastic model outputs (Section 9.10). <!-- index: reproducibility -->

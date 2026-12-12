@@ -1,31 +1,42 @@
 ## Undercurrents and Their Impact on Intent {#sec-7-11}
 
-Every one of the six undercurrents leaves a concrete footprint on a contract, ready to record while the page stays in draft.
+Every undercurrent writes a concrete field onto the contract while it stays in draft. Table 7-2 summarizes all six before we examine the three that bite hardest at Intent: Accountability, Security, and Economics.
+
+Table: Table 7-2. How the six undercurrents act on Intent.
+
+| Undercurrent | Stage pressure | Contract control |
+|--------------|-------------------------------------------------|-------------------------------------------------------------|
+| Accountability | Relayed chat prompts hide who owns outcomes | Name one accountable signer in the contract header |
+| Security | Broad credentials turn reads and writes into attack surface | Issue a four-axis grant bound to an isolated worker identity |
+| Provenance | Regenerations drop why edge rules exist | Record the originating request or ruling beside each clause |
+| Observability | Brainstorming threads bury settled wording | Log the settled decision, decider, and date on the contract |
+| Economics | Late ambiguity funds automated retry loops | Enforce an external spend cap only the signer can raise |
+| Entropy | Ad hoc specs force fresh interpretation each run | Use one standard contract template across the repository |
 
 ### Accountability: The Person Who Signs the Contract {#sec-7-11-1}
 
-One named signer answers for the shipped contract (Principle 8). <!-- spine --> Here "commit" carries both senses, because a signature commits a person to an outcome before any code gets committed against it. Without a named header owner, relayed chat asks and agent edits leave nobody answerable when alerts misfire. Add the signer's name and ownership boundary to the header. <!-- index: Accountability -->
+One named signer answers for every shipped contract (Principle 8). <!-- spine --> Here "commit" holds both meanings: a signature commits an accountable owner to the business obligation before any worker commits a byte of code. Without a named owner in the header, relayed chat messages and agent edits leave nobody answering when alerts misfire. Put the signer and ownership scope on line one. <!-- index: Accountability -->
 
 ### Security: Authority Granted Is Attack Surface Granted {#sec-7-11-2}
 
-Every permission line widens exposure, which is why W-17 constrains queue access to read-only. <!-- spine --> Reusing a developer's broad repository token lets prompt-injected customer data or stray tool calls cross boundaries before review runs. That fence holds only when tied to a dedicated execution identity isolated from broader repository tasks. Add the exact identity bound to the grant. <!-- index: Security -->
+Every granted read or external call widens attack surface, which is why W-17 replaces broad queue access with a redacted read-only snapshot and a reconciled alert sink. <!-- spine --> Passing a developer's personal token into an agent harness lets prompt-injected customer strings exfiltrate regulated data or trigger unrecoverable external actions before review runs. Bind every four-axis grant to a dedicated, short-lived worker identity isolated from unrelated services. <!-- index: Security -->
 
 ### Provenance: Where Each Requirement Came From {#sec-7-11-3}
 
-Trace each clause directly to its origin, whether an operator sentence, a product owner ruling, or a standing order. When a stateless worker summarizes requirements in a fresh session, source links vanish first, leaving stale workarounds indistinguishable from signed rules. Add the originating source beside each clause. <!-- index: Provenance -->
+Tag each clause with its originating request, ruling, or standing order so later regenerations never confuse a signed rule with a forgotten workaround. <!-- index: Provenance -->
 
 ### Observability: Recording Decisions and Who Made Them {#sec-7-11-4}
 
-Chat logs capture every brainstorming candidate while leaving the winning rule buried. Fresh regeneration discards thread history completely, while pasting raw transcripts forces a worker to weigh rejected guesses beside settled wording. Add the decision, decider, and date directly onto the contract. <!-- index: Observability -->
+Record the settled wording, decider, and date directly on the contract instead of burying rulings inside chat transcripts. <!-- index: Observability -->
 
 ### Economics: The Cost of Ambiguity Found Late {#sec-7-11-5}
 
-Late ambiguity wastes the implementation built on a mistaken reading, and automated execution burns token and tool budget across every unattended retry chasing that mistake (Principle 12). <!-- spine --> Without an external ceiling, failing checks keep funding extra retries instead of forcing clarification. Add a spending cap that only the signer is entitled to raise. <!-- index: Economics -->
+Ambiguity discovered after launch wastes both implementation and automated retry spend, because unattended workers keep burning tokens and tool calls chasing a bad reading until stopped (Principle 12). <!-- spine --> Attach an external spending ceiling that only the contract signer can lift, forcing a stop-and-ask pause instead of runaway retries. <!-- index: Economics -->
 
 ### Entropy: One Template for Every Contract {#sec-7-11-6}
 
-Reusing a consistent contract layout reduces the structural variety your worker must resolve before taking its first action (Principle 9). <!-- spine --> Ad hoc prose forces each session to re-infer where constraints stop and non-goals begin, inviting quiet omissions across runs. Appendix B supplies the standard form, so add the template's name at the top and keep headings unchanged. <!-- index: Entropy -->
+Pinning one shared contract schema (Appendix B) stops fresh sessions from guessing where constraints end and non-goals begin (Principle 9). <!-- spine --> <!-- index: Entropy -->
 
-> **Try It.** Take one request from this week. Write its contract in under 40 lines. <!-- illustrative --> Then list which lines the worker could redefine without your noticing. For the riskiest line on that list, decide who will hold its check where the worker cannot reach it. Compare your draft against the companion lab's runnable W-17 YAML contract to verify every obligation pairs with an owner, check, and credential bound. <!-- illustrative -->
+> **Try It.** Take one real request from this week and write its executable contract in under 40 lines. <!-- illustrative --> Audit your deciding check against all six verification questions, classify every permission on the four authority axes, and verify your draft against `companion/w17-lab/contracts/contract-w17.yaml`. <!-- illustrative -->
 
 <!-- index: Try It -->

@@ -1,32 +1,49 @@
 ## Executable Specifications {#sec-7-5}
 
-Prose intent only binds an unattended loop once every checkable clause compiles down to a runnable command or credential refusal.
+Prose intent binds an unattended worker only after every checkable clause compiles into a runnable check or a credential refusal.
 
 ### Examples, Properties, and Models {#sec-7-5-1}
 
-Examples check single points, whereas a property asserts an invariant across every input and a reference model provides a small, slow oracle for comparing outputs. As a complete property, W-17's "once" ensures each key heading for a missed deadline triggers one alert, barring duplicates and silence alike. The narrower rule forbidding duplicates passes trivially on a broken service that swallows every alert in silence. Shown fixed examples inside an automated retry loop, a worker can special-case each row without implementing the underlying rule, whereas checking properties against withheld inputs leaves no lookup table to memorize. Below is a compact YAML excerpt shaped like the runnable W-17 contract, pairing outcomes, non-goals, and authority bounds directly with enforcement.
+Fixed examples test single points, properties enforce invariants across wide input spaces, and reference models supply a small, slow oracle for cross-checking outputs. On W-17, forbidding duplicate alerts passes trivially on a broken service that swallows every warning, so the complete property requires one timely warning per late tuple while penalizing missed catches and false alerts alike.
 
-```yaml
-contract_id: W-17
-outcomes:
-  - warn_once_key:
-      [export_attempt_id, deadline_revision, subscribed_recipient]
-  - lateness_judge: customer_arrival_utc > deadline_utc
-non_goals:
-  - legacy_csv_bytes: bit_for_bit_unchanged
-  - deploy_release: forbidden
-authority_grant:
-  read: [queue:snapshot, maps:repo, tests:visible]
-  write: [branch:work, ledger:notifications]
-  may_not: [queue:write, grant:widen, oracle:read, deploy:release]
+Compare a typical vague prompt against an executable YAML contract for W-17. The prompt leaves lead time, look-ahead leakage, alert noise, key resets, and credential scope entirely to worker guesswork:
+
+```text
+# BAD: Vague Prompt (worker guesses every operational boundary)
+"Add late-export warnings for W-17. Warn operators once before
+ exports miss the 06:00 deadline. Don't mess with the queue or
+ break the existing CSV export."
 ```
 
-Every block maps straight to a machine check. The `outcomes` lines feed property tests and hidden arrival cases, `non_goals` runs a byte digest against a read-only reference CSV, and `authority_grant` compiles into scoped runtime credentials rather than prompt text. <!-- index: executable specification -->
+Now read the executable contract that locks all five forecasting bounds, the deduplication tuple, byte parity, and runtime authority into machine-enforced checks:
+
+```yaml
+# GOOD: Executable YAML Contract (machine-checked & credential-enforced)
+contract_id: W-17
+forecast_contract:
+  min_lead_time_minutes: 30        # actionable window before 06:00 cutoff
+  inputs_allowed: [queue_depth_t, prior_durations_t, dep_health_t]
+  lookahead_forbidden: true        # strictly observable at prediction time
+  scoring: { utility: timely_catch_rate, max_false_alert_rate: 0.05 }
+  evaluation_split: temporal_forward_replay
+outcomes:
+  - lateness_judge: customer_arrival_utc > deadline_utc
+  - warn_once_key: [export_attempt_id, deadline_revision, subscribed_recipient]
+non_goals:
+  - legacy_csv_bytes: bit_for_bit_unchanged
+authority_grant:
+  read: [queue:snapshot_redacted, maps:repo, tests:visible]
+  write: [branch:work, ledger:notifications]
+  external_effects: { sink: alert_once_with_reconciliation }
+  forbidden: [queue:write, pii:raw_export, grant:widen, deploy:release]
+```
+
+Every line compiles straight to enforcement. Forecast clauses feed temporal replay tests that verify causal prediction-time inputs and false-alert budgets, `non_goals` runs a byte digest against a protected CSV reference, and `authority_grant` compiles into scoped runtime credentials rather than prompt prose. <!-- index: executable specification -->
 
 ### What Can Be Executed and What Cannot {#sec-7-5-2}
 
-Clauses a machine can't run fall to a named human judge or go unjudged. Some promises execute as permission blocks, as W-17's queue limit runs through a read-only credential. <!-- spine --> Taste, legal risk, and unwritten customer context defy scripts. Elaine Weyuker called a program "non-testable if either an oracle does not exist" or checking output would take far too long [@weyuker1982]. When a worker emits such output at scale, its named judge may be the sole human reader, leaving work with no oracle open as GAP-03. <!-- GAP-03 --> Mark every line executable or assign a named judge. <!-- index: GAP-03 -->
+Clauses no machine can check go to a named human judge or remain unjudged. Elaine Weyuker defined a program as "non-testable if either an oracle does not exist" or checking output is impractical [@weyuker1982]. Taste, legal exposure, and novel product tradeoffs stay human, leaving oracle-free classes tracked as GAP-03. <!-- GAP-03 --> Mark every clause executable or assign a named judge. <!-- index: GAP-03 -->
 
 ### Keeping the Specification and the System from Drifting {#sec-7-5-3}
 
-Checks run from memory drift rapidly away from regenerated code. Wire every executable clause into your repository gate alongside a schema version so every submission runs it automatically. When a field gets renamed, a live check referencing the old schema breaks loudly on that commit, while a deleted check leaves silent drift. Record the exact trigger that invalidates each line right beside it.
+Checks held outside the gate drift fast from regenerated code. Wire every executable clause into CI with its schema version and invalidation trigger so schema changes fail loudly instead of silently passing obsolete assumptions.

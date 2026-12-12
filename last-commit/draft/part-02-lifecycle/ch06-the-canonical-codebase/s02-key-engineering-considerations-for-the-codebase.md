@@ -1,25 +1,25 @@
 ## Key Engineering Considerations for the Codebase {#sec-6-2}
 
-Put five questions to the repository you already own before moving a file. You can verify every failure sign by hand today.
+Put five diagnostic questions to your repository before moving a single file.
 
 ### How Many Ways Can the Same Thing Be Written Here, and Who Decided? {#sec-6-2-1}
 
-Each extra pattern adds a branch every fresh worker must resolve, driving up entropy until a canon picks one. When finding how many ways your service reads configuration sends you searching the tree, variation already runs unmanaged.
+Every rival pattern adds a branch each fresh worker must settle. If answering how your service loads config forces a grep across the tree, variation already runs unmanaged.
 
 ### Can an Agent Find the Owner and the Proof for Any Path Without Asking? {#sec-6-2-2}
 
-Here "proof" means a repository-local receipt showing a path's checks ran, not formal proof of program semantics [@jankurai-mission]. <!-- R-JK-03 --> When finding an owner or check sends you to ask whoever wrote the file, your maps still live inside people's heads.
+Here "proof" means a repository-local check receipt, not formal semantics [@jankurai-mission]. <!-- R-JK-03 --> If locating an owner or test command requires messaging an engineer, your maps still live in people's heads.
 
 ### Which Rules Are Enforced by a Tool, and Which Are Only Written Down? {#sec-6-2-3}
 
-Reading prose alone, a worker treats a hard requirement like advice unless a failing check intervenes. Any instructions-file rule that breaks silently when ignored is an unenforced wish waiting for a check.
+Workers treat prose constraints as advice unless a failing tool blocks the diff. Any written rule that breaks silently is an unenforced wish.
 
 ### What Does One More Language Cost Across a Fleet-Month? {#sec-6-2-4}
 
-Every extra runtime bills across each fleet-month, one month of everything the fleet runs.[^ch06-fleet-month] When nobody can name who absorbs the second toolchain's upgrade hours, Run the Numbers lays out the bill.
+Every extra runtime bills across each fleet-month, one month of everything the fleet runs.[^ch06-fleet-month] When nobody owns a second toolchain's upgrade hours, Run the Numbers below prices the bill.
 
 ### What Must Be Recorded Before Anything Changes? {#sec-6-2-5}
 
-Editing old code before recording its live outputs strips workers of a regression baseline. The sequence is inverted whenever a worker's opening edit lands on legacy logic before an automated check measures what the code returns today.
+Editing legacy code before capturing its live outputs strips workers of a baseline. Recording behavior comes before the first edit.
 
-[^ch06-fleet-month]: The unit echoes the classic man-month metaphor, and Chapter 10 gives the lineage credit to Brooks.
+[^ch06-fleet-month]: The unit echoes the classic man-month metaphor, credited to Brooks in Chapter 10.

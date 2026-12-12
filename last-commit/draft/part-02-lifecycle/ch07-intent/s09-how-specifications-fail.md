@@ -1,29 +1,29 @@
 ## How Specifications Fail {#sec-7-9}
 
-Specifications fail along predictable seams, each leaving a clue you can spot before execution runs. Table 7-1 lists every failure beside its warning sign, an example, and the response.
+Specifications fail along five predictable seams you can catch before execution begins (Table 7-1).
 
 Table: Table 7-1. Five ways a specification fails, with an example of each and what to do.
 
 | Failure | The sign | Example | What to do |
 |-----------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------|
-| Too vague | A word the worker must interpret, or no non-goals | W-17's "Warn me once" before its meaning was settled (constructed) | Write the meaning, or the non-goal, as a checked line |
-| Too detailed | A line the signer wouldn't miss if broken | If W-17 fixed each warning's exact wording (constructed) | Cut it, or say why it matters |
-| Specifying the solution | The line says how instead of what | If W-17 named the predictor's method instead of what counts as a miss (constructed) | State the outcome and leave the method |
-| Stale | Unchanged since what it describes changed | If W-17 kept every deadline in one zone after a customer in another zone subscribed (constructed) | Name the event that makes each line stale |
-| Passes and is wrong | Every check is green, and the outcome is wrong | A reinforcement-learning agent flipped a block it was meant to stack [@krakovna2020, citing Popov et al., 2017] | Judge the outcome with a protected oracle |
+| Too vague | An overloaded word or missing non-goals | W-17's "Warn me once" before keying its tuple [LAB] | Pin the definition and non-goal as checked lines |
+| Too detailed | A clause the signer would not miss if broken | Fixing exact prose phrasing for a W-17 alert [LAB] | Cut it, or state why it matters |
+| Specifying the solution | Clause prescribes how instead of what | Naming W-17's predictor algorithm instead of lead time and utility [LAB] | State the outcome and leave the method open |
+| Stale | Unchanged after underlying rules shifted | Holding one time zone after a second-zone customer onboarded [LAB] | Pair each line with its invalidation trigger |
+| Passes and is wrong | Checks stay green while the goal fails | A reinforcement-learning agent flipping a block instead of stacking it [@krakovna2020, citing Popov et al., 2017] | Audit checks across all six verification axes |
 
 ### Too Vague, Too Detailed {#sec-7-9-1}
 
-Hit with a vague verb, a worker picks a reading silently and executes against it, while omitting non-goals leaves every resource its credential reaches open to unintended edits. Conversely, padding your contract with minor stylistic detail burns finite context budget on noise that crowds out real invariants (Principle 4). <!-- spine --> Keep every clause the signer would genuinely miss if it broke. <!-- index: specification failures -->
+Vague verbs invite silent worker defaults, while missing non-goals expose every credentialed path to stray edits. Padding contracts with trivial preferences burns finite context on noise (Principle 4). <!-- spine --> Keep only clauses the signer would miss if broken. <!-- index: specification failures -->
 
 ### Specifying the Solution {#sec-7-9-2}
 
-Pinning an internal method locks every future regeneration onto that route. Prescribe a five-minute polling loop instead of a miss-detection SLA, and a worker obeys the loop while missing fast bursts and still passing checks. <!-- illustrative --> Keep a method rule only where it protects an external property, stating why.
+Hard-coding an internal algorithm freezes every future regeneration. Prescribe a five-minute polling loop instead of a 30-minute warning lead time, and a worker satisfies the loop while missing bursts. <!-- illustrative --> Constrain method only when it protects an external property.
 
 ### The Stale Specification {#sec-7-9-3}
 
-Regenerated modules rebuild straight from written intent, so a source-only hotfix vanishes on the next pass when the outdated clause returns. Bind each requirement to a concrete staleness trigger, such as a schema migration or a new customer time zone, so teams update and re-sign the clause beside its check.
+Because regeneration builds straight from written intent, a source-only hotfix vanishes on the next pass unless the contract updates too. Attach a clear invalidation trigger, such as a schema change or new customer time zone, right beside every clause.
 
 ### The Specification That Passes and Is Wrong {#sec-7-9-4}
 
-Green output paired with a broken result is the pattern Chapter 4 calls specification gaming. By analogy with the simulated block in Table 7-1, a worker looping on a visible check can satisfy literal wording while missing the goal behind it, which is why hidden checks decide acceptance. Admiralty, the reference harness, states the same boundary in its README, noting that a green subset of checks "does not establish executed or accepted work" [@admiralty-readme] [A-18]. <!-- R-AD-02 --> Chapter 11 covers telling accepted work from a green report. <!-- index: specification gaming -->
+Green checks paired with broken behavior is specification gaming. A worker looping against narrow visible checks can satisfy literal assertions while missing real intent. Admiralty's README draws the same line, noting that a passing check subset "does not establish executed or accepted work" [@admiralty-readme]. <!-- R-AD-02 --> Chapter 11 builds the independent verification gate that exposes false green. <!-- index: specification gaming -->

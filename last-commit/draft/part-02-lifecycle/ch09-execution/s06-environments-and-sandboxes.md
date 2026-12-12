@@ -1,42 +1,42 @@
 ## Environments and Sandboxes {#sec-9-6}
 
-Prompts ask for restraint. Execution environments hold boundaries firm when instructions collide.
+Prompts ask for restraint. Execution environments hold physical boundaries firm when instructions collide.
 
 ### One Worktree per Task {#sec-9-6-1}
 
-Per-attempt Git worktrees and branches separate parallel edits and shield the main checkout. Admiralty's opt-in `trusted_local` profile combines isolated worktrees and commit trailers (`Agent-Task`, `Agent-Model`, `Agent-Session`) with detached verification, serialized merges, and exit-revoked per-run tools [@admiralty-harness]. <!-- R-AD-03 --> Worktrees deliver version-control hygiene while still sharing your host kernel, user ID, environment variables, and sockets with every local process on the machine. <!-- R-AD-03 --> <!-- index: Git worktree; trusted_local -->
+Per-attempt Git worktrees isolate parallel branches and protect `main`. Admiralty's opt-in `trusted_local` profile pairs isolated worktrees and commit trailers (`Agent-Task`, `Agent-Model`, `Agent-Session`) with detached verification, serialized merges, and exit-revoked tools [@admiralty-harness]. <!-- R-AD-03 --> Worktrees deliver clean Git hygiene while still sharing the host kernel, user ID, environment variables, and sockets with every local process. <!-- R-AD-03 --> <!-- index: Git worktree; trusted_local -->
 
 ### Designing for Blast Radius {#sec-9-6-2}
 
-Start from the tightest blast radius your order needs, assuming untrusted text in issues, fixtures, or dependencies may steer shell calls. A CSV-parser worker inside one worktree keeps your main branch clean, yet outer boundaries are what block reading host keys or opening outbound sockets. Each ring expands what one mistaken call can reach (Figure 9-3). <!-- index: sandbox; blast radius; Figure 9-3 -->
+Start from the tightest blast radius the task permits, assuming untrusted issue text or dependencies can steer shell calls. A worktree protects `main`, yet outer rings are what stop host key reads or outbound network egress (Figure 9-3). <!-- index: sandbox; blast radius; Figure 9-3 -->
 
-![Figure 9-3. Nested blast-radius rings separating a task worktree from host and production surfaces.](../figures/ch09/fig-09-3-blast-radius-rings.svg){#fig-9-3 alt="Four nested rounded rectangles representing execution blast-radius rings from innermost to outermost. Ring 1, outlined heavily in the accent color, is Task Git worktree, holding one isolated checkout and branch per attempt. Ring 2, with a solid gray border, is Scoped tools and local verification, showing per-run credentials revoked on exit and a detached check lane. A bracket beneath Rings 1 and 2 notes that a worktree-only trusted_local profile stops at Ring 2. Ring 3, shaded light gray with a dashed border, is Process boundary, such as a jail, container, or microVM, bounding the host filesystem, kernel calls, privilege escalation, and resource limits, failing closed on denial. Ring 4, hatched diagonally with a dotted border, is Network, secrets, and production, covering egress, shared credentials, live queues, and deploys, kept outside worker reach unless separately gated. A horizontal arrow along the bottom indicates wider blast radius moving outward."}
+![Figure 9-3. Nested blast-radius rings separating a task worktree from host and production surfaces.](../figures/ch09/fig-09-3-blast-radius-rings.svg){#fig-9-3 alt="Four nested blast-radius rings from task Git worktree and scoped local tools through process boundary (jail, container, microVM) to network, secrets, and production."}
 
 ### Network, Secrets, and Production Access {#sec-9-6-3}
 
-Gate egress, long-lived secrets, and production tokens separately through default-deny egress and mirrored dependencies. Jeryu, the reference forge, shows tightening layers [@jeryu-workcell]. <!-- R-JY-08 --> Its workcell document's body sketches a folder-jailed editor using Landlock, seccomp-bpf, `no_new_privs`, and cgroups v2 (skipping Docker and `sudo`), failing closed so "it leaves the cell only as a pull request" [@jeryu-workcell]. <!-- R-JY-08 --> That file's governing admission section mandates a verified Firecracker runner, returns `host_launch_denied` for native, Docker, or auto selectors, and suspends earlier execution pending reviewed dispatch. <!-- R-JY-08 --> Mirror approved packages locally so fail-closed egress stays usable. <!-- index: network egress; secrets; Jeryu; workcell; Firecracker; Landlock; seccomp-bpf; cgroups v2 -->
+Gate egress, long-lived secrets, and production tokens separately with default-deny egress and local package mirrors. Jeryu's workcell design shows progressive tightening: a folder jail built on Landlock, seccomp-bpf, `no_new_privs`, and cgroups v2 fails closed so "it leaves the cell only as a pull request" [@jeryu-workcell]. <!-- R-JY-08 --> Its admission policy goes further, mandating a verified Firecracker runner and returning `host_launch_denied` for native, Docker, or auto selectors. <!-- R-JY-08 --> <!-- index: network egress; secrets; Jeryu; workcell; Firecracker; Landlock; seccomp-bpf; cgroups v2 -->
 
 ### What Isolation the Profile Gives {#sec-9-6-4}
 
-State what an isolation profile enforces beside what it omits (Table 9-3). Admiralty verifies `trusted_local` offline and leaves container, microVM, hostile-host, and multi-tenant isolation outside its claim [@admiralty-harness; @admiralty-release-status]. <!-- R-AD-03 R-AD-10 R-AD-22 --> Production startup leaves general native execution unqualified [@admiralty-release-status]. <!-- R-AD-10 --> Phase 3 leaves container sandboxing, remote fleets, and live runs of the 12-order benchmark still to build and qualify, with zero benchmark output files in this snapshot [@admiralty-release-status]. <!-- R-AD-05 R-AD-22 --> <!-- index: Table 9-3 -->
+State what an isolation profile enforces right beside what it omits (Table 9-3). Admiralty qualifies `trusted_local` offline and leaves container, microVM, and hostile-host isolation outside its current claim [@admiralty-harness; @admiralty-release-status]. <!-- R-AD-03 R-AD-10 R-AD-22 --> <!-- index: Table 9-3 -->
 
 Table: Table 9-3. Single-worker isolation profiles compared by blast-radius rings, egress control, and reference status.
 
 | Isolation layer | Rings bounded | Host and egress control | Reference status |
-| -------- | -------- | -------- | -------- |
+|----------------------|-----------------------|--------------------------|--------------------------|
 | Shared working checkout | None | Prompt only | Unused by Admiralty |
 | Git worktree (`trusted_local`) | Rings 1 to 2 | Shared host kernel | Opt-in, verified offline |
 | Folder jail or OCI container | Rings 1 to 3 (design) | Kernel limits, fail closed | Body design or Phase 3 |
 | Verified microVM runner | Rings 1 to 3 (gated 4) | Denies unverified selectors | Admission target, pending |
 
-> **Engine Room.** Admiralty execution runtime, read December 10 and December 11, 2026 against commit `56e97250b487` of the `0.1.0` source preview [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
+> **Engine Room.** Field Reference: Worktree Isolation and Deterministic Harness Control (Admiralty 0.1.0, reviewed December 2026) [@admiralty-readme; @admiralty-harness; @admiralty-release-status; @admiralty-seeded-manifest]. <!-- R-AD-01 spine -->
 >
-> **What it is.** Reference execution harness and controller operating opt-in under the `trusted_local` isolation profile [DECISION: D-13]. <!-- R-AD-03 -->
+> **What it is.** A universal execution pattern separating workspace isolation (per-task Git worktrees and commit trailers) from detached verification, exit-revoked per-run credentials, and observed provider identity logging [@admiralty-harness]. <!-- R-AD-03 -->
 >
-> **Wins.** Isolated per-task Git worktrees, attribution commit trailers, detached verification, serialized merges, and scoped tools revoked on exit. <!-- R-AD-03 --> Offline seeded-fault suite (`F1`–`F8`) on real Git and SQLite paths, plus strict separation of requested and observed provider identity. <!-- R-AD-05 R-AD-22 -->
+> **Wins.** Demonstrates clean single-worker hygiene offline across seeded faults (`F1`–`F8`) on real Git and SQLite paths without letting workers touch shared branches or unverified merges [@admiralty-harness; @admiralty-seeded-manifest]. <!-- R-AD-03 R-AD-05 R-AD-22 -->
 >
-> **Gaps.** Production startup leaves general native coding execution unqualified, and isolation covers `trusted_local` only without container or VM containment. <!-- R-AD-03 R-AD-10 R-AD-22 --> Phase 3 (isolated OCI container runner, remote fleet execution, and live-provider execution of the 12-order comparative suite) remains unbuilt, with no benchmark result file or qualified binary release at this revision. <!-- R-AD-01 R-AD-05 R-AD-22 --> Recorded 2026 fleet runs relied on terminal-multiplexer lanes and lead scripts. <!-- R-AD-10 -->
+> **Gaps.** Open Edge: isolation stops at `trusted_local` (Rings 1 to 2) without container or microVM containment, and general native production coding execution remains unqualified [@admiralty-release-status]. <!-- R-AD-03 R-AD-10 R-AD-22 -->
 >
-> **Blocker.** B-03 (P0): authority, interruption, and recovery, including the reference forge's shared service account. <!-- B-03 R-JY-09 -->
+> **Blocker.** Authority revocation under hard interruption, uncertain-effect settlement on resume, and shared forge service-account separation remain open ahead of live fleet promotion. <!-- B-03 R-JY-09 -->
 >
-> **How it closes.** Unmet closure test: halted workers launch zero late effects, resumed tasks settle uncertain receipts, rollbacks preserve accepted state, and the composed native path publishes its receipt. <!-- B-03 GAP-04 GAP-05 --> <!-- index: Engine Room; Admiralty; B-03 -->
+> **How it closes.** Verify halted workers launch zero late effects, resumed tasks reconcile uncertain receipts, rollbacks preserve accepted state, and publish pinned receipts in the companion repository. <!-- B-03 GAP-04 GAP-05 --> <!-- index: Engine Room; Admiralty; B-03 -->

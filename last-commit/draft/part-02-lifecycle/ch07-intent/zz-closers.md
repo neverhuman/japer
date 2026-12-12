@@ -1,25 +1,25 @@
 ## Where the Human Stays {#sec-7-human}
 
-A person states the outcome, settles each ambiguity the contract surfaces, and grants the authority the worker acts under. Workers may draft any of those lines, yet each binds only once the entitled signer approves it.
+A person states the business outcome, settles every ambiguity, signs the four-axis authority grant, and owns the verification criteria. Workers may draft clauses, yet every line binds only once the accountable owner signs.
 
 ## Open Problems {#sec-7-open}
 
-**GAP-03, work with no oracle.** Where no automated check can judge whether an outcome is right, a contract can state the outcome without settling it. <!-- GAP-03 --> It closes, for a class of work, when someone builds a check the worker cannot edit. <!-- GAP-03 --> <!-- index: GAP-03 -->
+**GAP-03, work with no oracle.** Where no automated check can judge correctness, a contract states the outcome and names a human judge without settling machine verification. <!-- GAP-03 --> It closes for a work class once independent checks can score it reliably. <!-- GAP-03 --> <!-- index: GAP-03 -->
 
-**A shared format for delegated authority.** This book does not settle whether one written grant can serve across teams and harnesses. It closes when separate teams and harnesses enforce one grant unchanged.
+**A shared format for delegated authority.** Cross-harness enforcement of one portable four-axis grant remains open until distinct harnesses enforce the same signed schema unchanged.
 
 ## Half-Life {#sec-7-halflife}
 
-**Durable.** A contract pairs intent with a check, the deciding check sits outside the worker's reach, and authority travels inside intent. **Perishable.** Specification tooling and contract file formats will change.
+**Durable.** A contract pairs intent with checks, checks are judged on six dimensions rather than secrecy alone, and authority classifies consequences, confidentiality, recoverability, and reconciliation. **Perishable.** YAML schemas and harness credential formats will evolve.
 
 ## Conclusion {#sec-7-conclusion}
 
-You can now translate an ambiguous request from your own week into a concise contract, pairing a check and custodian with every machine-checkable line and assigning a named judge to everything else. That single signed page is the prerequisite for delegating real work safely. Rather than supervising every edit step by step, you inspect finished outcomes against written clauses set before execution began, judged by cases the worker never saw, inside a credentialed grant capping what it may touch or spend. That page outlives the source code, because every regenerated revision faces the same clauses, oracle, and authority boundary. Before launching a run, compare each new draft against Table 7-1 so familiar specification flaws get caught ahead of execution rather than afterward. Yet handing one whole contract directly to a single worker run still asks it to juggle cross-cutting modules, shared files, and competing failure modes at once. You have a contract and an oracle. Chapter 8 divides the contract into pieces a small model can pass.
+You can now turn an informal request into an executable contract that survives regeneration, complete with lead time, causal prediction-time inputs, utility and false-alert bounds, and temporal replay rules when forecasting is involved. Rather than trusting hidden tests blindly or sorting permissions into naive reads and reversible writes, you now evaluate every check across six verification dimensions and bound every runtime action by consequences, confidentiality, recoverability, and reconciliation. That signed contract outlives generated code, because every future rewrite faces the same clauses, independent checks, and credential fences. Before launching a run, screen every draft against Table 7-1 so vague words and stale clauses fail early instead of burning retries. Yet handing an entire multi-module contract directly to one worker still forces it to juggle cross-cutting seams and competing failures at once. You have a contract, independent checks, and a grant. Chapter 8 divides that contract into pieces a smaller model can pass cleanly.
 
 ## Additional Resources {#sec-7-resources}
 
-- Meyer [@meyer1992]: the caller-and-supplier routine contract, and the rule against hidden clauses.
-- Weyuker [@weyuker1982]: programs whose output no practical oracle can check.
-- Fowler [@fowler2004]: specification by example, and why tests stay incomplete.
+- Meyer [@meyer1992]: Design by Contract, routine obligations, and the rule against hidden clauses.
+- Weyuker [@weyuker1982]: programs lacking practical automated oracles.
+- Fowler [@fowler2004]: specification by example and why test suites stay incomplete.
 - Admiralty README [@admiralty-readme]: separating local check output from accepted work.
-- Barr and colleagues [@barr2015]: a survey of the oracle problem in software testing.
+- Barr and colleagues [@barr2015]: survey of the oracle problem in software testing.

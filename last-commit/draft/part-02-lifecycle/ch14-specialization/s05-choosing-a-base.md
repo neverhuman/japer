@@ -1,18 +1,16 @@
 ## Choosing a Base {#sec-14-5}
 
-Picking an open-weight base locks in memory footprint, per-token compute, effective context reach, and legal duties together. Single-turn chat benchmarks chase raw decoding speed, whereas multi-turn coding agents saturate KV-cache memory across parallel worktrees and stumble over restrictive licenses during rollout. <!-- index: base model; mixture-of-experts; active parameters; weight memory -->
+Picking an open-weight base pins memory footprint, per-token compute, effective context, and license obligations together. Multi-turn coding agents saturate KV-cache memory across parallel worktrees long before single-turn chat benchmarks notice. <!-- index: base model; mixture-of-experts; active parameters; weight memory -->
 
 ### The 30 to 100 Billion Range {#sec-14-5-1}
 
-Treat 30 to 100 billion total parameters as a working bracket instead of a prescription. <!-- T-06 --> Below that floor, multi-file tool edits break down across module edges. Above it, training memory and serving racks climb toward frontier budgets. In planned test slots, candidate dense and sparse checkpoints stay unpinned by vendor until arms freeze [VERIFY]. <!-- X-24 --> Always record exact architecture class and revision digest alongside your configuration.
+Treat 30 to 100 billion total parameters strictly as an experimental bracket for current trials, never as a universal capability floor. <!-- T-06 --> Smaller checkpoints qualify the instant they clear your held-out task receipts at lower amortized cost per validated outcome, and larger checkpoints fail promotion the instant receipts slip. Record exact architecture class, quantization, and revision digest before freezing experimental arms. <!-- X-24 -->
 
 ### Dense and Mixture-of-Experts: Total and Active Parameters {#sec-14-5-2}
 
-Dense transformers evaluate every stored weight per token, while sparse mixture-of-experts models route each token through selected subnetworks. Shazeer and colleagues introduced the sparsely gated mixture-of-experts layer in 2017, building on earlier theory of "Conditional computation, where parts of the network are active on a per-example basis" [@shazeer2017]. <!-- L-96 --> Their paper compares parameter counts against operations per timestep, keeping compute sublinear as capacity scales. <!-- L-96 -->
+Dense models evaluate every parameter per token, while sparse mixture-of-experts models route tokens through selected subnetworks. Shazeer and colleagues introduced sparsely gated mixture-of-experts in 2017 via "Conditional computation, where parts of the network are active on a per-example basis" [@shazeer2017]. <!-- L-96 --> Current cards track *active parameters*{.def}, the slice evaluated per token while total weights still sit in memory: Flint stores 39.8B total weights while activating 2.5B per token [@recursive2026-flint]. <!-- X-16 --> Table 14-1 shows decimal weight-memory floors before KV cache and runtime overhead. <!-- illustrative -->
 
-Current model cards call that routed slice *active parameters*{.def}, the subset of a sparse mixture-of-experts model's stored parameters evaluated for a single token, smaller than total parameter count while all weights still occupy memory. Flint, documented in Recursive's October 2026 release note, stores roughly 40B (39.8B) weights overall while routing 2.5B per token [@recursive2026-flint]. <!-- X-16 --> Table 14-1 compares projected decimal weight-memory floors (`parameters × bits / 8`), omitting KV cache, activations, and runtime overhead. <!-- illustrative -->
-
-Table: Table 14-1. Projected weight-memory floor by total parameters, excluding KV cache, activations, and runtime overhead. <!-- illustrative -->
+Table: Table 14-1. [MODEL] Weight-memory floor by total parameters, excluding KV cache, activations, and runtime overhead. <!-- illustrative -->
 
 | Total params (B) | Active params (B) | 16-bit weights (GB) | Idealized 4-bit (GB) |
 | ---------------- | ----------------: | ------------------: | -------------------: |
@@ -21,8 +19,8 @@ Table: Table 14-1. Projected weight-memory floor by total parameters, excluding 
 | 70 (dense) | 70 | 140 | 35 |
 | 100 (dense) | 100 | 200 | 50 |
 
-In binary units, those 16-bit floors equal roughly 59.6, 74.5, 130.4, and 186.3 GiB before loading any prompt token. <!-- illustrative --> Long transcripts and parallel sessions push live memory far past those floors once KV cache enters the budget.
+In binary units, those 16-bit floors equal roughly 59.6, 74.5, 130.4, and 186.3 GiB before loading a single transcript token. <!-- illustrative -->
 
 ### License, Context Length, Hardware {#sec-14-5-3}
 
-Read the base license and any acceptable-use clause before downloading. Apache 2.0 permits internal modification and hosting with attribution [@recursive2026-flint]. <!-- X-02 X-16 --> Check effective context instead of advertised token ceilings, because multi-file recall and edit accuracy degrade long before a model fills its nominal window. Size GPUs for concurrent transcripts plus 16-bit training or quantized serving headroom. <!-- illustrative -->
+Verify license and acceptable-use clauses before downloading (Apache 2.0 permits internal tuning and hosting with attribution [@recursive2026-flint]). <!-- X-02 X-16 --> Measure effective multi-file context empirically rather than trusting nominal token limits, and size GPUs for concurrent transcripts plus KV cache.

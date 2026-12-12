@@ -1,23 +1,23 @@
 ## Key Engineering Considerations for Specialization {#sec-14-2}
 
-Five pre-flight gates stop premature training because weight tuning magnifies weak checks, unclear rights, and unpriced vendor exits faster than it lifts code quality. Skipping these checks for a weekend prototype feels fast until an unbaselined checkpoint drifts toward production traffic. <!-- index: specialization, engineering considerations; promotion rule -->
+Five pre-flight gates block premature training, because weight updates amplify weak checks, murky rights, and unpriced vendor exits faster than they lift code quality. <!-- index: specialization, engineering considerations; promotion rule -->
 
 ### Have Context and Harness Changes Been Exhausted First? {#sec-14-2-1}
 
-Classical model pipelines verify feature freshness first, whereas agent specialization checks harness maturity first. Confirm that updated documentation, retrieved examples, clean tool schemas, and explicit stop rules stall on your eval suite before altering weights. Skipping that check bakes prompt and tool flaws straight into model weights.
+Confirm that concise maps, retrieved examples, typed tool schemas, and deterministic hooks have plateaued on your eval suite before touching weights. Skipping this gate bakes harness defects straight into checkpoint weights.
 
 ### Is There Enough Accepted, Rights-Cleared Work to Train On? {#sec-14-2-2}
 
-Training demands verified, rights-cleared coding episodes instead of raw chat transcripts. If your ledger-reconciliation repository lacks third-party contractor trace grants, you'll pause right here because muddled provenance voids every downstream checkpoint. <!-- B-07 --> Keep failed retries beside passing fixes only when independent receipts separate real repairs from noise.
+Training requires receipt-backed, rights-cleared coding episodes rather than raw chat logs. Missing contractor or customer training rights halt ingestion immediately because muddled provenance voids downstream checkpoints. <!-- B-07 -->
 
 ### Which Base Model, at What Size and License, Can the Team Run? {#sec-14-2-3}
 
-Match total weight memory, active per-token compute, effective context window, and license duties to hardware your organization controls. Every term governing internal redistribution and commercial output applies to the tuned descendant. Oversizing a checkpoint forces aggressive quantization or multi-node serving before you establish quality.
+Match total weight memory, active per-token compute, effective context reach, and license terms to hardware you control rather than chasing a fixed parameter badge.
 
 ### What Result, Fixed in Advance, Would Let the Model Take Traffic? {#sec-14-2-4}
 
-Write the acceptance bar, fault ceiling, and amortized cost floor before launching a single epoch. Post-hoc thresholds flatter noisy runs and push unready checkpoints into live queues. <!-- E-4 B-09 -->
+Register your acceptance bar, fault ceiling, and amortized cost floor before launching epoch one so noisy runs never get talked into production. <!-- E-4 B-09 -->
 
 ### What Happens When the Base Model Is Withdrawn? {#sec-14-2-5}
 
-Upstream maintainers pull hosted mirrors and revise licenses with short notice. Archive pinned weight digests, exact license text, and base-agnostic training scripts so your team can rebuild cleanly on a replacement base.
+Archive pinned weight digests, exact license text, and base-agnostic training scripts so an upstream withdrawal never strands your pipeline.

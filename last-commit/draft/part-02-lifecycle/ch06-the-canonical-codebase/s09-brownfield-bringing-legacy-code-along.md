@@ -1,33 +1,33 @@
 ## Brownfield: Bringing Legacy Code Along {#sec-6-9}
 
-Legacy code holds decisions nobody wrote down, and a worker must learn what they are before editing a line.[^ch06-brownfield]
+Legacy code holds business decisions nobody wrote down, and a worker must learn them before editing a line.[^ch06-brownfield]
 
 ### Legacy Code Is Undocumented Intent {#sec-6-9-1}
 
-Here legacy code means undocumented intent, behavior a business relies on whose rationale sits outside checkable files. Michael Feathers gives a separate working lens in his 2005 book, defining legacy code as code without tests [@feathers2005, xvi]. <!-- L-42 --> Keep both frames distinct rather than treating Feathers's phrasing as universal. Asking a previous maintainer can recover unwritten history for a teammate, yet an executing agent sees solely the code, maps, and tests committed to disk. <!-- index: legacy code; Feathers, Michael C. -->
+Here legacy code means undocumented intent, behavior your business relies on whose rationale lives outside checkable files. Michael Feathers offered a companion definition in 2005, calling legacy code "code without tests" [@feathers2005, xvi]. <!-- L-42 --> A human maintainer can sometimes ask a veteran colleague what a quirk means, while an executing agent reads only the code, maps, and tests on disk. <!-- index: legacy code; Feathers, Michael C. -->
 
 ### The First Hour: Observe, Advise, Map, Baseline {#sec-6-9-2}
 
-Turning every rule to blocking on day one halts delivery, so spend your first hour read-only. Emit findings as advice, draft owner and test maps from layout, and snapshot current finding counts as a baseline before enabling any ratchet. Historical debt stays parked inside that snapshot, allowing today's pull requests to merge on schedule while tomorrow's worker confronts only regressions introduced by its own diff.
+Turning every rule to blocking on day one stops delivery, so spend your first hour read-only. Emit findings as advice, generate initial owner and test maps from the tree, and snapshot existing findings as a baseline before switching on ratchets. Historical debt stays parked inside that snapshot so active pull requests merge on schedule while every new diff faces only regressions it introduces itself.
 
 ### Characterization First {#sec-6-9-3}
 
-Borrowing the name from Feathers, whose thirteenth chapter includes "Characterization Tests" [@feathers2005, 186], a *characterization test*{.def} records what existing code outputs now, right or wrong, so unintended shifts fail immediately. <!-- L-42 --> Requiring characterization before an agent edits legacy logic extends that practice. Suppose a helper pads exported filenames in a strange format nobody remembers designing. Lock that exact string in a test first. When a worker "tidies" the quirk away, a failing test turns silent cleanup into an explicit question asking the owner whether that quirk is a defect or a downstream promise. <!-- index: characterization test -->
+Borrowing from Feathers [@feathers2005, 186], a *characterization test*{.def} records what existing code returns right now, right or wrong, so silent behavioral shifts fail immediately. <!-- L-42 --> Require characterization before any worker touches legacy code. When a helper pads filenames in a peculiar format nobody remembers writing, lock that exact string into a test first. If a worker "tidies" the quirk away, the red test turns silent refactoring into an explicit owner decision. <!-- index: characterization test -->
 
 ### Zones: Agent-Ready, Agent-Assisted, Human-Only {#sec-6-9-4}
 
-Rarely does a ten-year-old codebase fit one blanket rule across every folder. Divide the repository into three mapped zones marking how far a worker may act unaided. An *agent-ready*{.def} zone is owned, routed to checks, and covered by characterization tests where old behavior matters. An *agent-assisted*{.def} zone lets workers propose patches while a person reviews every diff. A *human-only*{.def} zone blocks worker edits under a dated exception. Encoding those autonomy boundaries directly on the map replaces tribal caution with an explicit gate every run reads. <!-- index: agent-ready; agent-assisted; human-only -->
+Rarely does a decade-old tree fit one rule across every folder. Mark three autonomy zones directly in your map. An *agent-ready*{.def} zone is owned, routed to checks, and protected by characterization tests where old behavior matters. An *agent-assisted*{.def} zone lets workers draft changes while a person reviews every diff. A *human-only*{.def} zone blocks worker edits under a dated exception. Writing those boundaries into the map replaces tribal caution with a gate every run obeys. <!-- index: agent-ready; agent-assisted; human-only -->
 
 ### Ratchets and the Cost of Maintaining Maps {#sec-6-9-5}
 
-Ratchets lock direction above the baseline, letting tracked counts drop freely on any commit while blocking upward drift. Be candid about upkeep, because owner maps, test maps, and manifests shift as modules split and teams reorganize. A stale map silently misroutes trusting workers to wrong checks, which is why B-05 counts net gain strictly after maintenance cost, with a separate estimate reserved for legacy code. <!-- B-05 -->
+Ratchets lock direction above your baseline, allowing tracked counts to drop on any commit while blocking upward drift. Budget for upkeep honestly, because owner maps and test maps shift whenever teams reorganize or split services. A stale map misroutes trusting workers to wrong checks, which is why our evaluation counts net gain strictly after subtracting map maintenance. <!-- B-05 -->
 
-> **The Lab (constructed).** Before any worker edits the W-17 repository, its owner records who owns each path and which check covers it.
+> **The Lab (constructed).** [LAB] Before any worker touches the W-17 tree, the repository owner maps accountability and proof lanes.
 >
-> The owner map assigns every path one owner role except the legacy queue client, which stays ownerless. The test map routes each directory to its smallest check, routing the export path to a byte-for-byte comparison with the legacy CSV because those bytes do not change. <!-- lab --> The generated zone lists its output path, source file, and regeneration command.
+> Every path receives one owner role except the legacy queue client, which stays ownerless. The test map routes each directory to its smallest check, wiring the export path to a byte-for-byte comparison with the legacy CSV because those bytes do not change. <!-- lab --> The generated zone binds its output path to its source and regeneration command.
 >
-> The inventory then forces three decisions. Standardize: an owned helper script in a second language adds a toolchain and CI lane, so a worker records its outputs on fixed inputs and ports it to the primary language until outputs match. Retain: job finish and customer file arrival keep two names, because the deadline governs arrival. Fence: before any worker touches the legacy queue client, a person records its returns on recorded queue entries, right or wrong, as characterization tests. The client stays human-only, and the queue stays read-only under a 90-day dated exception held by the repository owner. <!-- illustrative --> Running `make test` inside `companion/w17-lab/` exercises the constructed service modules and CSV byte-parity checks locally. <!-- lab -->
+> The inventory forces three calls. Standardize: a worker records outputs for a second-language helper script and ports it to the core language until outputs match. Retain: job finish and customer arrival keep separate names because the deadline governs arrival. Fence: a person locks the legacy queue client's live returns into characterization tests, holding it human-only and keeping the queue read-only under a 90-day dated exception. <!-- illustrative --> Local execution in `companion/w17-lab/` verifies the service modules and CSV byte parity. <!-- lab -->
 >
 > **Artifact:** the canonical repository map, the entropy inventory, and one dated exception. <!-- index: The Lab (constructed) -->
 
-[^ch06-brownfield]: Chapter 5 defines brownfield repositories, and this section covers operating a canon inside one.
+[^ch06-brownfield]: Chapter 5 defines brownfield repositories, and this section covers enforcing a canon inside one.

@@ -1,29 +1,40 @@
 ## Undercurrents and Their Impact on Verification {#sec-11-13}
 
-Six undercurrents cut beneath every Verification gate [DECISION: D-12]. <!-- spine --> Calibrate depth from your risk tiers so doc edits skip heavy hardening.
+Every undercurrent acts directly on the verification gate, scaled to your risk-tier table so trivial edits avoid needless drag. Table 11-4 summarizes all six before we unpack the three that bite hardest in Verification: Security, Provenance, and Observability. <!-- spine -->
+
+Table: Table 11-4. How the six undercurrents act on Verification.
+
+| Undercurrent | Stage pressure | Gate control |
+|--------------|-------------------------------------------------|-----------------------------------------------------------|
+| Accountability | Unmeetable gates tempt counterfeit approvals | Name one gate owner who retires broken rules openly |
+| Security | Workers actively target fixtures and verdicts | Isolate runners, lock check write paths, seal holdouts |
+| Provenance | Unpinned logs attach stale passes to new commits | Require signed four-field receipts per target head SHA |
+| Observability | Raw exit 1 hides root cause, full logs leak keys | Emit structured failure codes while redacting holdouts |
+| Economics | Over-testing stalls velocity, misses cost outages | Tier check depth by blast radius and fault-seed quarterly |
+| Entropy | Inconsistent trees multiply static check upkeep | Canonical maps keep structural audits fast and uniform |
 
 ### Accountability: Who Owns the Gate {#sec-11-13-1}
 
-One named person owns the gate logic, the protected oracle, and the risk-tier table. While a witness records one revision's verdict, the owner answers for the policy rules making that verdict trustworthy over time. When a human control turns unmeetable in practice, retire it openly in policy instead of letting automation simulate an approval. <!-- spine --> <!-- index: accountability -->
+One named owner answers for gate policy, check curation, and risk tiers, retiring unmeetable rules openly instead of simulating sign-offs. <!-- spine --> <!-- index: accountability -->
 
 ### Security: The Verifier as a Target {#sec-11-13-2}
 
-Every check guarding `main` is a high-value attack target. A worker granted edit rights over oracle fixtures or allowed to switch identities grades its own submission, collapsing the trust boundary before a single line merges. <!-- spine --> Chapter 19 builds the full threat model across credentials, sandboxes, and runner isolation. <!-- spine --> <!-- index: security -->
+Every check guarding `main` is a primary attack target. Granting a worker edit rights over property suites, path-tier configs, or holdout fixtures collapses the trust boundary before a single line merges, turning Verification into self-grading. <!-- spine --> Chapter 19 expands this boundary across credentials, sandboxes, and isolated runners. <!-- spine --> <!-- index: security -->
 
 ### Provenance: Receipts {#sec-11-13-3}
 
-Four-field receipts weld check identity, exact commit revision, outcome digest, and pinned verifier key into one unbroken chain of custody. Dropping any link erases downstream release auditability immediately. Standing orders banning invented hashes protect the record layer from synthetic shortcuts that look complete at a glance. <!-- spine R-AD-14 --> <!-- index: provenance -->
+Four-field receipts weld check identity, exact target commit SHA, outcome digest with `executed_cases`, and pinned verifier key into one tamper-evident chain. Dropping any field snaps downstream auditability immediately, and standing orders banning invented hashes protect the ledger from synthetic shortcuts. <!-- spine R-AD-14 --> <!-- index: provenance -->
 
 ### Observability: Seeing Why a Change Was Refused {#sec-11-13-4}
 
-Every refusal must stay readable without worker narration. Contrast exit code 1 with the failed-receipt digest on W-17's witness (Figure 11-4). <!-- spine illustrative --> Still, redact held-out expected payloads from returned logs, because an agent actively probes rich error output to extract hidden fixtures. <!-- spine --> <!-- index: observability -->
+Every `block` witness must explain itself without worker narration, contrasting raw exit 1 against W-17's failed-receipt witness (Figure 11-4). <!-- spine illustrative --> At the same time, redact withheld holdout payloads from returned failure logs, because retry loops actively mine verbose errors to extract sealed fixtures. <!-- spine --> <!-- index: observability -->
 
 ### Economics: The Price of a Check Against the Price of a Miss {#sec-11-13-5}
 
-Weigh compute and oracle upkeep against the rework cost of an escape. This book prints zero measured prices or savings. Cheap worker-editable checks fail once one escape hits users. <!-- spine --> <!-- index: economics -->
+Match verification spend and twin upkeep to blast radius, because cheap worker-editable checks cost far more the first time an escape reaches customers. <!-- spine --> <!-- index: economics -->
 
 ### Entropy: A Canon Makes Checks Cheaper {#sec-11-13-6}
 
-Canonical repository structure cuts the cost of repeated static verification, because an auditor like Jankurai scans uniform files without executing the program [@jankurai-hub-readme]. <!-- spine R-JK-11 --> Keep that mechanism squarely inside its lane. Structural consistency speeds scanning while leaving runtime behavior unverified under open blocker `B-01`. <!-- spine B-01 --> <!-- index: entropy -->
+Canonical structure keeps static auditing fast and uniform across repositories [@jankurai-hub-readme], while behavioral verification still requires dynamic execution. <!-- spine R-JK-11 B-01 --> <!-- index: entropy -->
 
-> **Try It.** On a throwaway branch, inject three faults one at a time: a flipped boundary comparison, a deleted test assertion, and a skipped check returning exit zero. Record whether your pipeline blocks or passes each run, and log the mechanism behind any false green. To inspect a working model first, run the executable W-17 verification gate (`companion/w17-lab/verification/`), which issues a 4-field HMAC-signed receipt, evaluates the closed 5-value witness, and catches 5 of 5 seeded mutants with strict fault attribution. <!-- illustrative --> <!-- index: Try It -->
+> **Try It.** On a throwaway branch, inject three faults one at a time: a flipped boundary comparison, a deleted assertion, and a skipped suite exiting 0. <!-- illustrative --> Log any false green, then run `companion/w17-lab/verification/` to inspect a working 4-field receipt and 5-of-5 seeded-mutant gate. <!-- illustrative --> <!-- index: Try It -->

@@ -1,29 +1,40 @@
 ## Undercurrents and Their Impact on Learning {#sec-13-13}
 
-Six undercurrents constrain every learning loop, pressing their standing questions onto the suites, traces, and records built above [DECISION: D-12].
+Every undercurrent presses concrete controls onto your eval suites, traces, and datasets. Table 13-2 summarizes all six before we unpack the three that bite hardest in Learning: Security, Provenance, and Observability.
+
+Table: Table 13-2. How the six undercurrents act on Learning.
+
+| Undercurrent | Stage pressure | Learning control |
+| -------------- | ------------------------------------------------- | ---------------------------------------------------------- |
+| Accountability | Unowned graders drift and quietly lower bars | Name one human owner per grader, calibration, and HOLD call |
+| Security | Leaked splits and poisoned traces corrupt tuning | Isolate hidden splits and screen untrusted traces upstream |
+| Provenance | Revoked customer consent taints downstream models | Attach license, digest, and stop-use tags to every episode |
+| Observability | Grader edits and dropped cases fake upward trends | Plot counts, intervals, split version, and tombstones |
+| Economics | Fine-tuning gets used where a lint rule suffices | Start at memory/harness and climb only on red evals |
+| Entropy | Failing evals cluster in messy, non-canonical trees | Group failures by repo and language to route canon fixes |
 
 ### Accountability: Who Owns Each Evaluator {#sec-13-13-1}
 
-One named person owns every grader, its calibration slice, its retirement log, and the call to HOLD when an interval crosses zero. Automated pipelines execute checks and emit verdicts, yet no script answers for lowering a promotion bar (examined further in Part IV).
+One named owner maintains every grader, calibration slice, retirement ledger, and HOLD decision when intervals cross zero.
 
 ### Security: Leaked Oracles and Poisoned Traces {#sec-13-13-2}
 
-Exfiltrated hidden splits let workers pass without honoring contracts. Poisoned traces, where untrusted tool outputs or injected instructions enter saved episodes, carry hostile behavior straight into memory, skills, or tuned weights. Scale your intake controls to match data sensitivity instead of stalling low-risk internal fixtures.
+Exfiltrated hidden splits turn promotion gates into open-book lookups, while poisoned traces carrying injected instructions or untrusted tool output inject hostile habits directly into memory, skills, or tuned weights. Isolate hidden splits outside worker access and run upstream redaction and injection screening before episodes enter curation.
 
 ### Provenance: Rights to Every Trace and Table {#sec-13-13-3}
 
-Attach source revisions, license clauses, and a digest-keyed stop-use tag to every eval case, episode bucket, and compiled artifact. When one grant expires or gets revoked, that chain enumerates every affected suite or checkpoint cleanly, narrowing the trace-rights risk covered by blocker B-07. <!-- B-07 -->
+Bind source revisions, license clauses, consent scope, and a digest-keyed stop-use tag to every eval case, episode bucket, and compiled artifact. When a customer revokes consent or a license expires, that lineage lets you enumerate and purge every affected suite or checkpoint cleanly. <!-- B-07 -->
 
 ### Observability: Results over Time, Not One Run {#sec-13-13-4}
 
-Plot counts, uncertainty intervals, split version, grader version, and tombstoned denominators across releases instead of staring at a lone snapshot. When pass rates jump right beside a grader update or denominator shift, your chart exposes an instrument edit instead of genuine worker progress.
+Plot counts, uncertainty intervals, split version, grader version, and tombstoned denominators over time instead of reading a lone snapshot. Whenever scores leap right beside a grader edit or denominator shift, your chart flags an instrument change rather than real worker improvement.
 
 ### Economics: The Cheapest Place a Lesson Can Live {#sec-13-13-5}
 
-Budget both evaluator execution (especially model-based judges and human calibration slices) and ongoing upkeep on your chosen tuning-ladder rung. Never spend training compute or sprawling stochastic suites chasing a recurring defect that a deterministic lint check catches straight on the diff.
+Budget grader execution and calibration upkeep honestly, and never spend fine-tuning compute chasing a recurring bug that a deterministic lint rule blocks straight on the diff.
 
 ### Entropy: What the Evals Say About Variety {#sec-13-13-6}
 
-Group failing evals by repository, language, and dependency wrapper. If retry-handling failures cluster inside one bespoke YAML workflow dialect while uniform modules stay green, your suite has diagnosed substrate entropy instead of model decay, sending repair straight back toward the canon. <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy; data poisoning -->
+Slice failing evals by repository, language, and wrapper so failures clustering inside one bespoke dialect route back to canon cleanup rather than model swaps. <!-- index: undercurrents; Accountability; Security; Provenance; Observability; Economics; Entropy; data poisoning -->
 
-> **Try It.** Turn your last ten completed agent tasks into eval cases, run today's setup against them twice, and compute the rate with its Wilson interval. <!-- illustrative --> Count how many tasks flip between runs to see your noise floor before touching a prompt or model. To inspect a working pattern first, explore the sealed oracle split in `companion/w17-lab/tests/sealed/` and the paired bootstrap script in `experiments/e08_compiled_data/`. <!-- illustrative --> <!-- index: Try It -->
+> **Try It.** Turn your last ten completed agent tasks into eval cases, run your current setup twice, and compute the Wilson interval. <!-- illustrative --> Count how many tasks flip between runs to measure your noise floor before touching a prompt or model, then inspect `companion/w17-lab/tests/sealed/` and `experiments/e08_compiled_data/`. <!-- illustrative --> <!-- index: Try It -->

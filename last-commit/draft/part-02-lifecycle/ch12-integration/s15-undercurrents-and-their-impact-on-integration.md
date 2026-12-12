@@ -1,31 +1,42 @@
 ## Undercurrents and Their Impact on Integration {#sec-12-15}
 
-Each integration choice answers the six standing undercurrents through one concrete control [DECISION: D-12]. <!-- spine --> <!-- index: undercurrent -->
+Every undercurrent maps onto concrete forge and release controls. Table 12-4 summarizes all six before we examine the three that bite hardest in Integration: Security, Provenance, and Observability. <!-- spine --> <!-- index: undercurrent -->
+
+Table: Table 12-4. How the six undercurrents act on Integration.
+
+| Undercurrent | Stage pressure | Integration control |
+| -------------- | ------------------------------------------------- | ---------------------------------------------------------- |
+| Accountability | Rapid deploys blur who authorized user exposure | Name one human approver per release and irreversible effect |
+| Security | Poisoned workspaces and shared keys threaten prod | Isolate build signing, fail-closed workcells, distinct keys |
+| Provenance | Identical binaries behave differently under config | Bind artifact and config into one composite release digest |
+| Observability | Missing telemetry and lagging tickets fake passes | Fail-closed holds and explicit pending observation states |
+| Economics | Rebase storms quietly multiply runner spend | Track total runs per merge, rate-cap agents, speculate `K=4` |
+| Entropy | Ad-hoc SSH hotfixes bypass every gate at once | Enforce one gated route with audited break-glass only |
 
 ### Accountability: Who Approved the Release {#sec-12-15-1}
 
-Agents open candidates and automation triggers exposure holds, yet accountability never delegates. One named person holds release-approval and deployment-activation authority, recorded beside approval scope before traffic moves so urgent speed never erases ownership. Any inherently irreversible external effect carries explicit prior human approval on that record, keeping responsibility legible long after the session closes. <!-- index: Accountability -->
+One named person owns release activation and any inherently irreversible external effect, logged permanently on the release record before traffic moves. <!-- index: Accountability -->
 
 ### Security: Signing, Verified Installs, Agent Identities {#sec-12-15-2}
 
-Three chokepoint controls guard access and artifact integrity across every deployment. Distinct, revocable, non-approving agent identities confine work inside fail-closed workcells. Signing runs inside isolated build pipelines rather than agent workspaces, preventing a poisoned session from forging production bytes. Deployers verify checksums, signatures, and pinned signer identities fail-closed before executing any downloaded artifact. <!-- index: Security -->
+Three chokepoints hold the line across every release: distinct revocable non-approving agent accounts inside fail-closed workcells, cryptographic signing isolated inside build hosts off agent workspaces, and fail-closed signature and checksum checks at deploy time. <!-- index: Security -->
 
 ### Provenance: One Digest from Gate to Production {#sec-12-15-3}
 
-One unbroken chain traces every live process back to authorization. The contract links to source revision, merge witness, and pinned auditor, build outputs connect artifact and configuration hashes, and activation emits one deployed release digest tied to individual runs [@humble2010, 114]. <!-- L-82 --> Skipping configuration hashing blinds incident correlation across identical binaries. <!-- index: Provenance -->
+One unbroken chain links contract, candidate revision, merge witness, artifact hash, and configuration hash into a single deployed release digest joined to every live run [@humble2010, 114]. <!-- L-82 --> Skipping configuration hashing blinds incident correlation across identical binaries. <!-- index: Provenance -->
 
 ### Observability: The Observation Window {#sec-12-15-4}
 
-Pre-merge logs record queue wait, evictions, and replay cycles beside each commit. After activation, your deployed digest joins those records to live telemetry, automatic holds, and an observation window held `pending` until elapsed time and incident attribution both settle. Missing telemetry shows `unknown`, never collapsing silence into zero errors. <!-- index: Observability -->
+Log queue wait, total integration time, evictions, and replay counts pre-merge, then join live telemetry and fail-closed holds to the deployed digest post-activation. Hold every release explicitly `pending` until both window duration and incident attribution settle, displaying `unknown` whenever telemetry drops instead of zero errors. <!-- index: Observability -->
 
 ### Economics: Gate Capacity and Re-Gates {#sec-12-15-5}
 
-Cheap diff generation pushes delivery cost straight onto exact-head runners, aborted speculative builds, bisected batch retries, and rollback rehearsal hours. Measure cost per validated outcome with discarded re-gates included, because unpriced retries look free to individual agents while saturating fleet budgets. Per-agent admission caps and warm-cache dedicated gate hosts enforce direct cost discipline. <!-- index: Economics -->
+Count discarded re-gates, aborted speculative builds, and rollback rehearsal inside cost per validated outcome, backed by per-agent admission caps and dedicated warm-cache gate runners. <!-- index: Economics -->
 
 ### Entropy: One Path to Production {#sec-12-15-6}
 
-One ad-hoc SSH config edit breaks all six undercurrents together, skipping signing, hiding approver identity, blinding observation, and tangling rollback. Keep one gated route everywhere [@humble2010, 115]. <!-- L-82 --> Reserve true break-glass recovery for dual-party human sign-off with short expiry, session recording, and mandatory reconciliation back to mainline. <!-- index: Entropy -->
+Keep one gated delivery path everywhere [@humble2010, 115], reserving break-glass access strictly for dual-party signed, session-recorded recovery reconciled back to `main`. <!-- L-82 --> <!-- index: Entropy -->
 
-> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what artifact ran, under which configuration, on whose approval, and how to withdraw it. Paired with a rehearsed rollback and observation status, it preserves control after agent sessions end. Chapter 20 gathers this record into the asset inventory. <!-- index: Asset Note -->
+> **Asset Note.** A release record turns a passing merge into an inspectable firm asset: what binary ran, under which configuration, on whose approval, and how to take it back cold after agent sessions vanish, feeding Chapter 20's inventory. <!-- index: Asset Note -->
 
-> **Try It.** Pick one client your team depends on and pin its exact version. Write the ten platform operations it runs most often as the first column of your compatibility matrix, marking untested error behavior as unknown. Then inspect `companion/w17-lab/integration/` to compute release digest `D1`, step through the 14-night observation window, and execute the rehearsed `D0` rollback without a second merge. <!-- illustrative --> <!-- index: Try It -->
+> **Try It.** Pin one client version your team relies on and list its ten core forge operations as your compatibility matrix, marking untested error contracts unknown. Then run `companion/w17-lab/integration/` to compute composite digest `D1`, step through the 14-night window, and rehearse rolling back cold to `D0`. <!-- illustrative --> <!-- index: Try It -->

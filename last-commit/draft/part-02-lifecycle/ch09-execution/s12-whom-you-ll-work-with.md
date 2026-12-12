@@ -1,11 +1,11 @@
 ## Whom You'll Work With {#sec-9-12}
 
-Single-worker execution touches six neighboring roles asynchronously. Three artifacts carry that seam (context manifest, execution trace, and handoff note) instead of a morning status call.
+Single-worker execution links six neighboring roles asynchronously through three artifacts: context manifest, execution trace, and handoff note.
 
 ### Upstream: Planners, Canon Stewards, and Tool Owners {#sec-9-12-1}
 
-Planners deliver scoped work orders with disjoint owned paths and a failing baseline check verified at handoff. Canon stewards keep owner maps, test maps, and short root pointers synchronized with the repository tree so workers stop guessing paths. Tool owners maintain typed wrappers, hooks, and sandbox images, answering directly for each tool's blast radius. <!-- index: planners; canon stewards; tool owners -->
+Planners deliver disjoint, base-failing work orders. Canon stewards keep owner maps, test maps, and root pointers synchronized with the tree. Tool owners maintain typed wrappers, hooks, and sandbox images and answer for each tool's blast radius. <!-- index: planners; canon stewards; tool owners -->
 
 ### Downstream: Verifiers, Fleet Operators, and On-Call Engineers {#sec-9-12-2}
 
-Verifiers pair each candidate change with its execution trace and run independent checks outside the worker's reach. Fleet operators schedule concurrent leaves and rely on truthful stops, idle quiescence, and compact handoff notes. On-call engineers read the stop record, grant revocation, and any unresolved receipts after a 03:00 UTC crash instead of paging a vanished process. <!-- illustrative --> Even on a small team where one engineer plays all six roles, preserving those three artifacts stops duplicate webhook incidents from bouncing across boundaries. <!-- index: verifiers; fleet operators; on-call engineers -->
+Verifiers judge candidate diffs beside their traces outside worker reach. Fleet operators schedule parallel leaves on truthful stops and compact handoff notes. On-call engineers read stop records, grant revocations, and unresolved receipts after a 03:00 UTC crash instead of guessing what a dead process touched. <!-- illustrative --> <!-- index: verifiers; fleet operators; on-call engineers -->

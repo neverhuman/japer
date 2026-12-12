@@ -1,11 +1,11 @@
 ## You Cannot Improve What You Cannot Score {#sec-13-1}
 
-Agent systems improve predictably when a versioned score tracks whether an edit beat its prior baseline.
+Agent systems improve reliably only when a versioned score measures whether a change beat its baseline across unchanged tasks.
 
 ### Evals as the Instrument Panel {#sec-13-1-1}
 
-Spot-checking two prompts after a model swap tells you almost nothing about tomorrow's release. <!-- illustrative --> Learning answers what the system keeps from finished work, and an evaluation suite supplies its instrument panel. <!-- spine --> Because agents sample stochastically, a single passing rerun of yesterday's failure masks variance across sibling routes. Appending one instruction alters attention weights and tool-call order inside the fixed context window of every unrelated task sharing that harness. A repeatable suite pinned to contract outcomes turns hunches about improvement into inspectable signals. Still, a suite checks the slice of behavior already encoded. On exploratory prototypes whose interfaces shift daily, locking cases too early measures loyalty to yesterday's draft instead of real utility. <!-- index: Learning; eval suite; instrument panel -->
+Spot-checking two prompts after a model swap tells you almost nothing about tomorrow's release. <!-- illustrative --> Because workers sample stochastically, rerunning yesterday's bug until green masks regressions across sibling paths. Appending one instruction shifts attention inside the fixed window of every unrelated task sharing that harness. A versioned eval suite tied to contract clauses turns hunches into inspectable signals, though exploratory prototypes with shifting interfaces should stay lightly tested until seams settle. <!-- spine --> <!-- index: Learning; eval suite; instrument panel -->
 
 ### What a Team Without Evals Is Doing {#sec-13-1-2}
 
-Operating without a suite doesn't stop optimization. You still optimize, aimed at the loudest recent outage. Imagine an execution worker skipping an idempotency header on a webhook retry handler. You append an explicit header clause to your harness instructions, rerun that lone webhook order until it passes, and ship the patch. Overnight, that extra clause crowds out timeout guidance inside queue-consumer tasks loaded into the same context window. Silent retry loops accumulate across parallel runs until fresh pages fire. Without a shared score recorded across untouched tasks, each fix trades one visible bug for unseen regressions waiting behind the next deploy.
+Skipping evals never stops optimization. You still optimize, aimed at the loudest recent outage. When a worker misses an idempotency header on a webhook retry, you append a header rule to the prompt, rerun that one ticket until green, and ship. Overnight, that extra prose crowds out timeout guidance inside queue consumers sharing the same prefix, trading one visible bug for silent regressions downstream.
