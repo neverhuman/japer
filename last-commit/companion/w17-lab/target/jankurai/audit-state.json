@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "last_full_scan_at": 1797107385,
+  "last_full_scan_commit": "c92e48bbc7c47bee872c5da5a2155428223aebb2",
+  "last_full_hard_findings": 13,
+  "last_full_caps": [
+    "no-root-agent-instructions",
+    "no-one-command-setup-or-validation",
+    "no-security-lane-on-high-risk-repo",
+    "generated-contracts-or-public-api-drift-untested",
+    "python-direct-product-truth-or-db-ownership",
+    "no-secret-or-dependency-scanning-in-ci",
+    "no-jankurai-audit-lane-in-ci",
+    "non-optimal-product-language-found",
+    "too-much-python-in-product-surface",
+    "fallback-soup-in-product-code",
+    "secret-like-content-detected",
+    "release-readiness-gap",
+    "no-agent-friendly-exception-pattern",
+    "missing-agent-readable-docs"
+  ],
+  "last_full_auditor_version": "1.7.6"
+}

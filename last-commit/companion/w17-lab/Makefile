@@ -1,4 +1,4 @@
-.PHONY: test lint-plan witness drill
+.PHONY: test lint-plan witness drill conformance forge-lab
 
 PYTHON ?= python3
 
@@ -13,3 +13,9 @@ witness:
 
 drill:
 	$(PYTHON) -m tools.run_witness drill
+
+conformance:
+	$(PYTHON) -m pytest -v tests/test_fault_conformance_f1_f8.py
+
+forge-lab:
+	$(PYTHON) -m integration.forge_lab
