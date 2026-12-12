@@ -2,7 +2,28 @@
 
 Keeping a second pattern out of a repository is harder than writing the first. Every leftover duplicate acts as a live template a fresh worker will imitate on its next task. Anchor each recurring concern in one canonical module an agent can copy mechanically. Duplicates drift once a bug fix patches one copy and leaves its twin behind. Exercise care before merging look-alike helpers that encode distinct domain rules. On W-17, internal job completion and customer file arrival govern separate contractual promises, so explicit names stop cleanup workers from collapsing them into one helper.
 
-A canon improves through a closed **failure-to-rule loop** that turns last week's review comments into next week's static checks. When a reviewer catches a recurring defect (an unowned directory, a swallowed sink timeout, or a hand-edited generated client), do not stop at a pull-request comment. Add a minimal failing fixture, encode the rule under a permanent ID with an `agent_fix` and `rerun_command`, and snapshot existing occurrences into the baseline. Every later session hits the boundary inside its own turn loop while active releases keep shipping.
+A canon improves through a closed **failure-to-rule loop** that turns last week's review comments into next week's static checks. Suppose coding agents keep silencing webhook timeouts on W-17 with `except Exception: pass` so local unit tests turn green. <!-- spine --> Instead of leaving another pull-request comment, you turn that defect into a versioned rule extending the `HLT` catalog (Listing 6-5). <!-- R-JK-01 --> First, assign a permanent ID (`HLT-101-SILENT-FALLBACK`), severity, `agent_fix`, and `rerun_command`. <!-- R-JK-01 --> Second, commit one failing positive fixture and one passing negative fixture so the detector cannot regress. Third, snapshot existing occurrences into the baseline and wire CI's diff-audit ratchet so zero new silent handlers merge while older files refactor incrementally. Every later session hits the boundary inside its own turn loop while active releases keep shipping.
+
+```{#lst-6-5 .python caption="Listing 6-5. Failure-to-Rule Specification with Positive and Negative Test Fixtures."}
+# rule: HLT-101-SILENT-FALLBACK (severity: high, hardness: hard, lane: fast)
+# agent_fix: Return typed SinkDeliveryUncertain error and write ledger receipt
+# rerun_command: pytest tests/rules/test_hlt_101.py && jankurai diff-audit --base-ref origin/main
+
+# Positive fixture (MUST FAIL rule HLT-101-SILENT-FALLBACK)
+def send_warning_bad(client, payload):
+    try:
+        client.post(payload)
+    except Exception:
+        pass  # violation: swallows sink uncertainty silently
+
+# Negative fixture (MUST PASS rule HLT-101-SILENT-FALLBACK)
+def send_warning_good(client, ledger, payload):
+    try:
+        return client.post(payload)
+    except TimeoutError as exc:
+        ledger.record_uncertain(payload.attempt_id, reason=str(exc))
+        raise SinkDeliveryUncertain(payload.attempt_id) from exc
+```
 
 Two controls keep variety from creeping back. A *ratchet*{.def} lets a defect count drop freely and fails any diff pushing it up. A *dated exception*{.def} records an approved deviation's human owner, scope, reason, bounding check, and expiry. Always record current behavior before deduplicating legacy helpers, and reserve exception files for humans so cleanup workers cannot grant themselves waivers. Table 6-3 pairs each answer with its stop signal. <!-- index: ratchet; dated exception -->
 

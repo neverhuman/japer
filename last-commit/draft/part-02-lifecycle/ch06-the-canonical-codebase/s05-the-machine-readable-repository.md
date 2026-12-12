@@ -8,12 +8,11 @@ Standard reviewer lists diffuse responsibility when production breaks. An *owner
 
 ![Figure 6-4. Constructed owner map, test map, and generated-zone entry highlighting one ownerless path and one path claimed twice.](../figures/ch06/fig-06-4-owner-and-test-maps.svg){#fig-6-4 alt="Four small panels from a constructed repository. A root file points to three maps. An owner map lists three directories: the first has one owner, the second is flagged as having no owner, and the third as claimed by two owners. A test map routes each directory to a fast lane and a full lane. A generated-zone entry names a directory of generated files, its source, and the command that regenerates it, with the note do not edit by hand."}
 
-Alongside ownership, a *test map*{.def} routes every path to its governing checks, and a *verification lane*{.def} (called a proof lane in Jankurai's CLI) sizes that check bundle to risk [@jankurai-github]. <!-- R-JK-03 --> Editing notification delivery runs notification tests, not unrelated frontend builds. Letting a worker pick its own suite wastes compute or invites false greens. Pin check routing inside `agent/test-map.json`, outside worker discretion. <!-- index: test map; proof lane -->
+Alongside ownership, a *test map*{.def} routes every path to its governing checks, and a *verification lane*{.def} sizes that evidence-receipt bundle to risk [@jankurai-github]. <!-- R-JK-03 --> Editing notification delivery runs notification checks, not unrelated frontend builds. Letting a worker pick its own suite wastes compute or invites false greens. Pin check routing inside `agent/test-map.json`, outside worker discretion. <!-- index: test map; verification lane -->
 
-Below are runnable excerpts modeled on Jankurai's `agent/owner-map.json` and `agent/test-map.json` control files [@jankurai-github]:
+Listings 6-1 and 6-2 show runnable excerpts modeled on Jankurai's `agent/owner-map.json` and `agent/test-map.json` control files [@jankurai-github].
 
-```json
-// agent/owner-map.json
+```{#lst-6-1 .json caption="Listing 6-1. Owner Map Control File (agent/owner-map.json)."}
 {
   "workspace": "export-service",
   "owners": {
@@ -28,8 +27,7 @@ Below are runnable excerpts modeled on Jankurai's `agent/owner-map.json` and `ag
 }
 ```
 
-```json
-// agent/test-map.json
+```{#lst-6-2 .json caption="Listing 6-2. Test Map Control File (agent/test-map.json)."}
 {
   "workspace": "export-service",
   "tests": {
@@ -53,9 +51,9 @@ Compiled schemas look like hand-written source to a file-editing tool. A *genera
 
 ### The Twelve-Field Structured Error Contract {#sec-6-5-2}
 
-Mid-run, an error payload is the only colleague beside the worker. A one-line failure message forces guesses about which file matters, whether retry is safe, and which command rechecks the fix. Jankurai's `finding.schema.json` requires 12 fields (plus routing fields `rule_id`, `owner`, and `lane`) so every violation teaches a worker how to self-repair locally [@jankurai-github]:
+Mid-run, an error payload is the only colleague beside the worker. A one-line failure message forces guesses about which file matters, whether retry is safe, and which command rechecks the fix. Jankurai's `finding.schema.json` requires 12 fields (plus routing fields `rule_id`, `owner`, and `lane`) so every violation teaches a worker how to self-repair locally (Listing 6-3) [@jankurai-github].
 
-```json
+```{#lst-6-3 .json caption="Listing 6-3. Twelve-Field Structured Audit Finding JSON Payload."}
 {
   "severity": "high",
   "category": "architecture",
@@ -82,16 +80,20 @@ Each field resolves one operational ambiguity. `hardness: "hard"` tells the harn
 
 ### An End-to-End Audit and Self-Repair Walkthrough {#sec-6-5-3}
 
-Closing the loop takes five commands from repository root [@jankurai-github]. First, run the auditor in advisory mode and emit the posture score, Markdown report, and repair queue:
+Closing the loop takes five commands from your repository root [@jankurai-github]. First, run `jankurai 1.7.6` in advisory mode to emit the posture JSON, Markdown report, and repair queue (Listing 6-4) [@jankurai-github]. <!-- R-JK-01 --> On the clean `companion/w17-lab/` teaching lab before adding control maps, that run returned `score=42` (`raw=42`, `14` hard caps, `13` hard and `15` soft findings) in `211 ms` [@jankurai-github]. <!-- R-JK-01 --> Listing 6-4 shows the command beside one verbatim `repair-queue.jsonl` record from that run [@jankurai-github]. <!-- R-JK-01 -->
 
-```bash
+```{#lst-6-4 .bash caption="Listing 6-4. Live jankurai 1.7.6 Audit Command and Verbatim repair-queue.jsonl Record on companion/w17-lab/."}
+# 1. Run advisory audit and emit JSON score, Markdown summary, and repair queue
 jankurai audit . \
   --json target/jankurai/repo-score.json \
   --md target/jankurai/repo-score.md \
   --repair-queue-jsonl target/jankurai/repair-queue.jsonl
+
+# 2. Verbatim JSONL line emitted from companion/w17-lab/ before remediation:
+{"path":"contracts/","priority":"high","rule_id":"HLT-007-HANDWRITTEN-CONTRACT","tlr":"Contracts/data","lane":"contract","owner":"tools","task":"generate boundary clients and gate drift with public-API or semver checks","why":"generated contracts or public API drift are not being checked"}
 ```
 
-Second, inspect `target/jankurai/repo-score.json` (schema `1.9.0`), checking the posture score against the default 85-point floor, the `HL3` conformance state, and active hard caps [@jankurai-github]. Third, hand the top record in `repair-queue.jsonl` (carrying the 12-field JSON finding above) to a scoped worker allowed to edit `src/notifier/` and `src/storage/` while locked out of `agent/` maps [@jankurai-github]. Fourth, the worker applies the refactor and executes `rerun_command` locally until the finding clears. Fifth, CI runs `jankurai diff-audit --base-ref origin/main`, confirms zero new hard findings, and ratchets the baseline score upward before merge [@jankurai-github].
+Second, inspect `target/jankurai/repo-score.json` (schema `1.9.0`), checking posture against the default 85-point floor, `HL3` conformance, and active hard caps [@jankurai-github]. Third, hand the top `repair-queue.jsonl` record to a scoped worker allowed to edit target source directories while locked out of `agent/` maps [@jankurai-github]. Fourth, the worker applies the patch and executes `rerun_command` locally until the finding clears. Fifth, CI runs `jankurai diff-audit --base-ref origin/main`, confirms zero new hard findings, and ratchets the baseline upward before merge [@jankurai-github]. Section 6.9 walks through the full before-and-after remediation of `companion/w17-lab/`. <!-- R-JK-01 -->
 
 [^ch06-ch4-err]: Chapter 4 covers stable error codes across sessions, while here the focus is payload actionability inside one run.
 [^ch06-ctx]: Chapter 9 examines how repeated file reads consume the execution context budget.
