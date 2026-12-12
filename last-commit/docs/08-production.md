@@ -53,7 +53,7 @@ If no person is available, the lead records the hold, the time from `date -u`, a
 
 1. The researcher writes an evidence pack: each ledger entry the brief names, its class, its mark, its printable wording, and for dagger entries the result of re-verification.
 2. The planner writes one work order per section file. Budgets sum to the section total. Blocking questions go to the lead before drafting.
-3. The lead checks the plan. Every section has an evidence list or is marked `teaching, not a measured claim`. No two sections teach the same home concept.
+3. The lead checks the plan. Every section has an evidence list or is marked `teaching, not a measured claim`. No two sections teach the same home concept. The lead answers every item the plan marks as a decision requested, in the decision log, before the drafter starts. A plan with an unanswered request is not a work order.
 4. The drafter writes one section at a time. Each factual sentence carries its trace. Missing evidence becomes a token.
 5. The figure maker writes a spec for each exhibit.
 6. The verifier runs the checks. The report lists failures by section and sentence.
@@ -65,7 +65,7 @@ If no person is available, the lead records the hold, the time from `date -u`, a
 
 The source template addressed `chNN.sM` as a block inside a chapter draft. Here the work order is the section file under `outline/`. Its fields are the ones the splitter already created: Job, Agent goals, Subsections, Allowed claims, Forbidden claims, Evidence to load, Lab, Depends on, Handoff, Done when.
 
-When a planner fills a section, the budget is the `words` value in that file. A move of up to 20% between sections of the same chapter is noted on both files. The chapter ceiling does not move. Subsection word counts are a planning split that sums to the section ceiling. The label on that split is `planning split, not emphasis`.
+When a planner fills a section, the budget is the `words` value in that file. A move of up to 20% between sections of the same chapter is noted on both files. The chapter ceiling does not move. The manuscript may also record the move in its own budget file. This package writes the from and to ceilings on both section files when those two numbers are posted. Nobody raises the chapter total. Subsection word counts are a planning split that sums to the section ceiling. The label on that split is `planning split, not emphasis`.
 
 Allowed claims are either ledger sentences, with IDs, or the single line `teaching, not a measured claim`.
 

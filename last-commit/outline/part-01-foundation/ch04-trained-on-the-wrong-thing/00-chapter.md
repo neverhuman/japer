@@ -92,7 +92,7 @@ The planner may move up to 20% between sections. The chapter total is a ceiling.
 
 ## Devices
 
-Thesis box T-01 · Questions to Ask of any model before giving it work · Failure File: exit zero, stub intact (S-02, two sentences) · Run the Numbers: reliability compounding over a twenty-step task · My Advice on the default tier, dated.
+Thesis box T-01 · Questions to Ask of any model before giving it work · Failure File: exit zero, stub intact (S-02, two sentences) · Run the Numbers: reliability compounding over a twenty-step task · My Advice on the diagnosis, dated. The default-tier box stays in Chapter 10.
 
 ## Try it
 

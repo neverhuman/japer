@@ -46,6 +46,8 @@ A probe can invent a bad sentence that this book has never printed. That sentenc
 
 A checker that exits 0 is not evidence that a cited row supports the sentence. A structural trace can accept a real ledger ID and a number the row does not contain. That hole stays with the manuscript verifier and with the person who reads the chapter review. This package does not reimplement it.
 
+A claim about what a file or a tool does cites the file and the line. A decision about an artifact names the version that was read.
+
 A helper that stores the command, the commit, and the exit code is useful on the manuscript branch, next to the records. It is not a gate on this branch. The handoff still has to name the command.
 
 ## What the checker does not do
