@@ -1,0 +1,41 @@
+{
+  "workspace": "hookrelay-webhook",
+  "full_lane": "pytest -q",
+  "tests": {
+    "webhook/signing.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k signing",
+      "purpose": "verify canonical JSON HMAC-SHA256 signing and inbound header verification"
+    },
+    "webhook/backoff.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k backoff",
+      "purpose": "verify exponential backoff delay computation and retry budget checks"
+    },
+    "webhook/rate_limit.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k rate_limit",
+      "purpose": "verify token-bucket refill, consumption, and wait-delay calculation"
+    },
+    "webhook/circuit_breaker.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k circuit_breaker",
+      "purpose": "verify closed, open, and half-open circuit-breaker transitions"
+    },
+    "webhook/dead_letter.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k dlq",
+      "purpose": "verify dead-letter enqueueing and entry structure"
+    },
+    "webhook/pipeline.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k cli_webhook",
+      "purpose": "verify end-to-end webhook dispatch cycle orchestration and metrics"
+    },
+    "cli.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py",
+      "purpose": "verify unified stdin/--input JSON CLI contract"
+    }
+  }
+}

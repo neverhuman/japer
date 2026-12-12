@@ -1,0 +1,46 @@
+{
+  "workspace": "meterflow-billing",
+  "full_lane": "pytest -q",
+  "tests": {
+    "billing/ingestion.py": {
+      "test_file": "tests/test_core_stages.py",
+      "command": "pytest -q tests/test_core_stages.py -k ingestion",
+      "purpose": "verify event validation, deduplication, and metric aggregation"
+    },
+    "billing/pricing.py": {
+      "test_file": "tests/test_core_stages.py",
+      "command": "pytest -q tests/test_core_stages.py -k pricing",
+      "purpose": "verify flat and graduated tier usage pricing calculations"
+    },
+    "billing/proration.py": {
+      "test_file": "tests/test_core_stages.py",
+      "command": "pytest -q tests/test_core_stages.py -k proration",
+      "purpose": "verify subscription base fee and mid-cycle day-fraction proration"
+    },
+    "billing/discounts.py": {
+      "test_file": "tests/test_core_stages.py",
+      "command": "pytest -q tests/test_core_stages.py -k discounts",
+      "purpose": "verify percent and fixed discount rules and breakdown totals"
+    },
+    "billing/audit.py": {
+      "test_file": "tests/test_pipeline_render.py",
+      "command": "pytest -q tests/test_pipeline_render.py -k audit",
+      "purpose": "verify single-event spike and invoice cap anomaly alerts"
+    },
+    "billing/renderer.py": {
+      "test_file": "tests/test_pipeline_render.py",
+      "command": "pytest -q tests/test_pipeline_render.py -k render",
+      "purpose": "verify deterministic plain-text invoice rendering and currency formatting"
+    },
+    "billing/pipeline.py": {
+      "test_file": "tests/test_pipeline_render.py",
+      "command": "pytest -q tests/test_pipeline_render.py",
+      "purpose": "verify full six-stage billing orchestration and JSON response assembly"
+    },
+    "cli.py": {
+      "test_file": "tests/test_pipeline_render.py",
+      "command": "pytest -q tests/test_pipeline_render.py",
+      "purpose": "verify unified stdin/--input JSON CLI contract"
+    }
+  }
+}

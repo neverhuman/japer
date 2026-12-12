@@ -1,0 +1,61 @@
+{
+  "workspace": "meterflow-billing",
+  "owners": {
+    "AGENTS.md": "platform-lead",
+    "agent/": "platform-lead",
+    "cli.py": "billing-api-owner",
+    "billing/__init__.py": "billing-core-owner",
+    "billing/errors.py": "billing-core-owner",
+    "billing/models.py": "billing-core-owner",
+    "billing/ingestion.py": "metering-owner",
+    "billing/pricing.py": "pricing-owner",
+    "billing/proration.py": "subscriptions-owner",
+    "billing/discounts.py": "discounts-owner",
+    "billing/audit.py": "risk-audit-owner",
+    "billing/renderer.py": "invoicing-owner",
+    "billing/pipeline.py": "billing-core-owner",
+    "tests/": "billing-qa-owner"
+  },
+  "responsibilities": {
+    "cli.py": {
+      "scope": "JSON stdin/--input CLI entrypoint and error serialization",
+      "symbols": ["run_billing", "main"]
+    },
+    "billing/errors.py": {
+      "scope": "Domain exception hierarchy",
+      "symbols": ["BillingError", "ValidationError", "PricingConfigError"]
+    },
+    "billing/models.py": {
+      "scope": "Frozen typed dataclasses, enums, and exact half-up integer rounding",
+      "symbols": ["PricingModel", "DiscountKind", "DiscountScope", "AnomalySeverity", "round_half_up", "LineItem", "Anomaly", "DiscountEntry", "IngestionReport", "DiscountResult"]
+    },
+    "billing/ingestion.py": {
+      "scope": "Raw usage event validation, deduplication, and per-metric aggregation",
+      "symbols": ["ingest_events"]
+    },
+    "billing/pricing.py": {
+      "scope": "Metered usage pricing rules and catalog fee calculations",
+      "symbols": ["price_metric", "price_usage"]
+    },
+    "billing/proration.py": {
+      "scope": "Subscription base-fee calculation and mid-cycle plan-change proration",
+      "symbols": ["calculate_subscription_cents"]
+    },
+    "billing/discounts.py": {
+      "scope": "Discount rule evaluation, scoping, and breakdown assembly",
+      "symbols": ["apply_discounts"]
+    },
+    "billing/audit.py": {
+      "scope": "Post-ingestion and post-total anomaly detection checks",
+      "symbols": ["run_audit"]
+    },
+    "billing/renderer.py": {
+      "scope": "Currency cent formatting and deterministic plain-text invoice rendering",
+      "symbols": ["format_cents", "render_invoice_text"]
+    },
+    "billing/pipeline.py": {
+      "scope": "End-to-end invoice orchestration across all billing stages and JSON response assembly",
+      "symbols": ["process_billing_request"]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "workspace": "orderflow-fulfillment",
+  "full_lane": "pytest -q",
+  "tests": {
+    "fulfillment/inventory.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k inventory",
+      "purpose": "verify warehouse stock ledger adjustments, availability, and reorder alerts"
+    },
+    "fulfillment/reservations.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k reservations",
+      "purpose": "verify active and expired reservation TTL partitioning and held totals"
+    },
+    "fulfillment/shipping.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k shipping",
+      "purpose": "verify weight-tier rates, express surcharges, and free-shipping thresholds"
+    },
+    "fulfillment/allocation.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k cli_fulfillment",
+      "purpose": "verify warehouse selection, order allocation, and shipment assembly"
+    },
+    "fulfillment/formatter.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k cli_fulfillment",
+      "purpose": "verify deterministic plain-text fulfillment manifest rendering"
+    },
+    "fulfillment/pipeline.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py -k cli_fulfillment",
+      "purpose": "verify full batch orchestration and JSON response structure"
+    },
+    "cli.py": {
+      "test_file": "tests/test_baseline.py",
+      "command": "pytest -q tests/test_baseline.py",
+      "purpose": "verify unified stdin/--input JSON CLI contract"
+    }
+  }
+}

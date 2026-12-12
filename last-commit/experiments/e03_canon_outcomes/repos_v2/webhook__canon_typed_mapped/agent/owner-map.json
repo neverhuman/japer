@@ -1,0 +1,51 @@
+{
+  "workspace": "hookrelay-webhook",
+  "owners": {
+    "AGENTS.md": "platform-lead",
+    "agent/": "platform-lead",
+    "cli.py": "webhook-api-owner",
+    "webhook/__init__.py": "webhook-core-owner",
+    "webhook/models.py": "webhook-core-owner",
+    "webhook/signing.py": "security-signing-owner",
+    "webhook/backoff.py": "delivery-retry-owner",
+    "webhook/rate_limit.py": "traffic-shaping-owner",
+    "webhook/circuit_breaker.py": "reliability-owner",
+    "webhook/dead_letter.py": "dlq-storage-owner",
+    "webhook/pipeline.py": "webhook-core-owner",
+    "tests/": "webhook-qa-owner"
+  },
+  "responsibilities": {
+    "cli.py": {
+      "scope": "JSON stdin/--input CLI entrypoint and error serialization",
+      "symbols": ["run_scheduler", "main"]
+    },
+    "webhook/models.py": {
+      "scope": "Domain exception hierarchy, action/state enums, and decision dataclasses",
+      "symbols": ["WebhookError", "ValidationError", "EndpointConfigError", "DeliveryAction", "CircuitState", "RetryDecision", "RateLimitDecision", "CircuitCheck", "VerificationResult"]
+    },
+    "webhook/signing.py": {
+      "scope": "Canonical payload serialization, HMAC-SHA256 header generation, and inbound verification",
+      "symbols": ["canonical_payload_json", "compute_hmac_hex", "build_signature_header", "verify_signature"]
+    },
+    "webhook/backoff.py": {
+      "scope": "Exponential backoff delay calculation and retry eligibility checks",
+      "symbols": ["compute_backoff_delay_ms", "decide_retry"]
+    },
+    "webhook/rate_limit.py": {
+      "scope": "Per-endpoint token-bucket refill, admission checks, and wait delay calculation",
+      "symbols": ["refill_and_consume"]
+    },
+    "webhook/circuit_breaker.py": {
+      "scope": "Endpoint closed/open/half-open circuit-breaker checks and outcome recording",
+      "symbols": ["check_circuit", "record_outcome"]
+    },
+    "webhook/dead_letter.py": {
+      "scope": "Dead-letter queue enqueueing and replay candidate selection",
+      "symbols": ["enqueue_dead_letter", "select_replayable"]
+    },
+    "webhook/pipeline.py": {
+      "scope": "End-to-end delivery cycle orchestration, verification dispatch, and state reporting",
+      "symbols": ["process_delivery_cycle"]
+    }
+  }
+}
