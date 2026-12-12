@@ -1,5 +1,12 @@
 # *The Last Commit: Agentic Engineering from the First Agent to the Autonomous Fleet*
 
+**[v5.0.0 author review](v5.0.0-review/README.md)** · [Full PDF](v5.0.0-review/v5.0.0-The-Last-Commit.pdf) · [Companion](v5.0.0-review/v5.0.0-Companion.zip) · [Audit](audit-v5/Audit.md) · [Edition roadmap](docs/23-editions.md)
+
+The source at Git tag `last-commit-v5.0.0` reproduces the 457-page review. The 504-page V4 below follows a separate editorial branch. Its editable chapters, extended experiments and Appendix F remain available on main.
+
+### V4 evidence and runnable labs
+
+
 **Author:** Jepson Taylor  
 **Edition:** **v4 Evidence, Catalogs & Runnable Labs 21-Chapter Edition (`main` / `book/last-commit-v2`)**  
 **Format:** `7.00 × 10.00 in` Amazon KDP Paperback, Digital Color Vector PDF, Kindle / Apple Books EPUB3, and Standalone HTML5 Web Reader (**21/21 chapters** across 4 parts, **6 appendices A–F**, unified glossary, **109 numbered vector figures** with compact control-loop stage banners, numbered runnable Listings, executable `W-17` companion lab + minimal harness + `F1–F8` fault suite + forge lab, and 15 pre-registered empirical protocols)

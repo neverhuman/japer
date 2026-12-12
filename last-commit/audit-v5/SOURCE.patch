@@ -1,0 +1,44 @@
+diff --git a/last-commit/companion/w17-lab/service/predictor.py b/last-commit/companion/w17-lab/service/predictor.py
+index 64c1684..8be9281 100644
+--- a/last-commit/companion/w17-lab/service/predictor.py
++++ b/last-commit/companion/w17-lab/service/predictor.py
+@@ -30,10 +30,13 @@ class DeliveryPredictor:
+         predicted_job_green_utc = parse_utc(job.estimated_job_green_utc)
+         predicted_arrival_utc = predicted_job_green_utc + timedelta(seconds=job.estimated_transfer_seconds)
+
+-        delta_seconds = int((predicted_arrival_utc - deadline_utc).total_seconds())
+-        # Contract W-17 ruling: arrival squarely on the deadline (delta == 0) is on time.
+-        will_miss = delta_seconds > 0
+-        lateness_seconds = max(0, delta_seconds)
++        # Decide at timestamp precision. The integer payload reports started
++        # seconds of lateness so even a subsecond miss remains visible.
++        delta = predicted_arrival_utc - deadline_utc
++        will_miss = predicted_arrival_utc > deadline_utc
++        lateness_seconds = 0
++        if will_miss:
++            lateness_seconds = delta // timedelta(seconds=1) + int(bool(delta.microseconds))
+
+         return PredictionResult(
+             export_attempt_id=job.export_attempt_id,
+diff --git a/last-commit/companion/w17-lab/tests/test_lead.py b/last-commit/companion/w17-lab/tests/test_lead.py
+index db32f92..3c4e9a4 100644
+--- a/last-commit/companion/w17-lab/tests/test_lead.py
++++ b/last-commit/companion/w17-lab/tests/test_lead.py
+@@ -22,3 +22,17 @@ def test_station(year, minute, receipt, expected):
+     if expected:
+         assert actionable(pred, snapshot, f"{date}T09:30:00Z")
+         assert not actionable(pred, snapshot, f"{date}T09:30:01Z")
++
++
++@pytest.mark.parametrize("finish,late,seconds", [
++    ("09:50:59.999", False, 0), ("09:51:00", False, 0),
++    ("09:51:00.001", True, 1), ("09:51:01", True, 1),
++    ("09:51:01.001", True, 2),
++])
++def test_fractional_deadline(finish, late, seconds):
++    job = ExportJob("W-17", "A", "operator", "2026-07-15", "06:00",
++                    "America/New_York", 1, "2026-07-15T09:20:00Z",
++                    f"2026-07-15T{finish}Z", 540)
++    result = DeliveryPredictor().predict(job)
++    assert result.will_miss is late
++    assert result.lateness_seconds == seconds

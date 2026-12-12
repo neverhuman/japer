@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="367.2pt" height="150pt" viewBox="0 0 367.2 150" role="img"><title>The last useful minute</title><desc>New York local time. A 05:40 alert misses the 05:30 limit. A 05:20 alert passes. Delivery is measured separately.</desc>
+<text x="56.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">05:20</text>
+<text x="113.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">05:30</text>
+<path d="M113.0 18L113.0 119" fill="none" stroke="black" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="170.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">05:40</text>
+<text x="227.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">05:50</text>
+<text x="284.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">06:00</text>
+<path d="M284.0 18L284.0 119" fill="none" stroke="black" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="341.0" y="12" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="9" fill="black">06:10</text>
+<text x="1" y="54" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">2026</text>
+<path d="M170.0 51L323.90000000000003 51" fill="none" stroke="black" stroke-width="1" />
+<rect x="166.5" y="47.5" width="7" height="7" stroke="black" stroke-width="1" fill="black"/>
+<circle cx="323.90000000000003" cy="51" r="4" stroke="black" fill="white" stroke-width="1.4"/>
+<text x="170.0" y="41" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Alert 05:40</text>
+<text x="323.90000000000003" y="68" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">File 06:07</text>
+<text x="1" y="100" text-anchor="start" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">2027</text>
+<path d="M56.0 97L238.4 97" fill="none" stroke="black" stroke-width="1" />
+<rect x="52.5" y="93.5" width="7" height="7" stroke="black" stroke-width="1" fill="black"/>
+<circle cx="238.4" cy="97" r="4" stroke="black" fill="white" stroke-width="1.4"/>
+<text x="56.0" y="87" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Alert 05:20</text>
+<text x="238.4" y="114" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">File 05:52</text>
+<text x="113" y="137" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">Lead limit</text>
+<text x="284" y="137" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="9" fill="black">File due</text>
+</svg>

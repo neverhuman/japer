@@ -1,0 +1,489 @@
+{
+  "standard": "0.9.0",
+  "auditor": "1.7.6",
+  "rules": [
+    {
+      "id": "HLT-001-DEAD-MARKER",
+      "name": "Future-hostile language and placeholder markers",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-002-GENERATED-MUTATION",
+      "name": "Generated zone mutation risk",
+      "lane": "contract",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-003-OWNERLESS-PATH",
+      "name": "Ownerless path",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-004-UNMAPPED-PROOF",
+      "name": "Unmapped proof lane",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-005-PYTHON-PRODUCT-TRUTH",
+      "name": "Python product truth spill",
+      "lane": "contract",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-006-DIRECT-DB-WRONG-LAYER",
+      "name": "Direct DB access from wrong layer",
+      "lane": "db",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-007-HANDWRITTEN-CONTRACT",
+      "name": "Handwritten contract drift",
+      "lane": "contract",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-008-FALSE-GREEN-RISK",
+      "name": "False green test risk",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-009-GENERATED-SECURITY",
+      "name": "Generated security gap",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-010-SECRET-SPRAWL",
+      "name": "Secret-like content detected",
+      "lane": "security",
+      "severity": "critical"
+    },
+    {
+      "id": "HLT-011-PROMPT-INJECTION",
+      "name": "Prompt injection risk",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-012-OVERBROAD-AGENCY",
+      "name": "Overbroad agent agency",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-013-RENDERED-UX-GAP",
+      "name": "Rendered UX proof gap",
+      "lane": "web",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-014-A11Y-GAP",
+      "name": "Accessibility proof gap",
+      "lane": "web",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-015-CONTEXT-SETUP-GAP",
+      "name": "Context and setup gap",
+      "lane": "fast",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-016-SUPPLY-CHAIN-DRIFT",
+      "name": "Supply-chain drift",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-017-OPAQUE-OBSERVABILITY",
+      "name": "Opaque observability",
+      "lane": "observability",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-018-PERF-CONCURRENCY-DRIFT",
+      "name": "Performance and concurrency drift",
+      "lane": "fast",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-019-STREAMING-RUNTIME-DRIFT",
+      "name": "Streaming runtime drift",
+      "lane": "db",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-020-CI-HARDENING-GAP",
+      "name": "CI workflow hardening gap",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-021-DESTRUCTIVE-MIGRATION",
+      "name": "Destructive SQL migration without safety evidence",
+      "lane": "db-migration-analyze",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-022-AUTHZ-ISOLATION-GAP",
+      "name": "Authorization and data-isolation proof gap",
+      "lane": "db",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-023-INPUT-BOUNDARY-GAP",
+      "name": "Input boundary proof gap",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-024-AGENT-TOOL-SUPPLY-GAP",
+      "name": "Agent tool supply-chain proof gap",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-025-RELEASE-READINESS-GAP",
+      "name": "Release readiness proof gap",
+      "lane": "release",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-026-COST-BUDGET-GAP",
+      "name": "Cost and budget proof gap",
+      "lane": "release",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-027-HUMAN-REVIEW-EVIDENCE-GAP",
+      "name": "Human review evidence gap",
+      "lane": "audit",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-028-BOUNDARY-EVIDENCE-GAP",
+      "name": "Audited runtime boundary evidence gap",
+      "lane": "contract",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-029-RUST-BAD-BEHAVIOR",
+      "name": "Rust bad behavior",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-030-SQL-BAD-BEHAVIOR",
+      "name": "SQL bad behavior",
+      "lane": "db",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-031-TYPESCRIPT-BAD-BEHAVIOR",
+      "name": "TypeScript bad behavior",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-032-DOCKER-BAD-BEHAVIOR",
+      "name": "Docker bad behavior",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-033-PYTHON-BAD-BEHAVIOR",
+      "name": "Python bad behavior",
+      "lane": "contract",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-034-CI-BAD-BEHAVIOR",
+      "name": "CI bad behavior",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-035-GIT-BAD-BEHAVIOR",
+      "name": "Git bad behavior",
+      "lane": "audit",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-036-GITTOOLS-BAD-BEHAVIOR",
+      "name": "GitTools bad behavior",
+      "lane": "audit",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-037-RELEASE-BAD-BEHAVIOR",
+      "name": "Release bad behavior",
+      "lane": "release",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-038-REFERENCE-PROFILE-STRUCTURE-GAP",
+      "name": "Reference profile structure gap",
+      "lane": "fast",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-039-WEB-SECURITY-BAD-BEHAVIOR",
+      "name": "Web security bad behavior",
+      "lane": "security",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-040-REPO-ROT-BAD-BEHAVIOR",
+      "name": "Repository rot bad behavior",
+      "lane": "audit",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-041-COMMENT-HYGIENE",
+      "name": "Dangerous comment hygiene",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-042-CI-LOCAL-PARITY",
+      "name": "CI lacks local-run parity",
+      "lane": "fast",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-043-COPY-PASTE-BAD-BEHAVIOR",
+      "name": "Copy-code redundancy in active source",
+      "lane": "copy-code",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-044-WORKTREE-SPRAWL",
+      "name": "Worktree sprawl across same-origin sibling checkouts",
+      "lane": "audit",
+      "severity": "high"
+    },
+    {
+      "id": "HLT-045-GENERATED-ZONE-GOVERNANCE",
+      "name": "Hand-edit inside a declared generated zone",
+      "lane": "contract",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-046-UNNECESSARY-VARIETY",
+      "name": "Redundant variety where consistency is expected",
+      "lane": "copy-code",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-047-CANONICAL-README",
+      "name": "README drifts from the canonical agent-native shape",
+      "lane": "fast",
+      "severity": "medium"
+    },
+    {
+      "id": "HLT-048-CANONICAL-CI-GAP",
+      "name": "CI drifts from the canonical local-parity shape",
+      "lane": "audit",
+      "severity": "medium"
+    }
+  ],
+  "before": {
+    "decision": {
+      "status": "fail",
+      "minimum_score": 85,
+      "passed": false,
+      "hard_findings": 2,
+      "soft_findings": 9,
+      "ratchet": {
+        "baseline_score": 48,
+        "allowed_drop": 0,
+        "passed": false,
+        "score_delta": 0,
+        "baseline_report_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "baseline_input_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "baseline_policy_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "new_caps": [],
+        "new_hard_findings": [],
+        "policy_changed": false
+      }
+    },
+    "score": 48,
+    "raw": 48,
+    "caps": [
+      "no-root-agent-instructions",
+      "no-one-command-setup-or-validation",
+      "no-deterministic-fast-lane",
+      "missing-agent-readable-docs"
+    ],
+    "findings": 11,
+    "dimensions": [
+      {
+        "name": "Ownership and navigation surface",
+        "weight": 13,
+        "score": 50,
+        "weighted_points": 6.5
+      },
+      {
+        "name": "Contract and boundary integrity",
+        "weight": 13,
+        "score": 35,
+        "weighted_points": 4.55
+      },
+      {
+        "name": "Proof lanes and test routing",
+        "weight": 12,
+        "score": 32,
+        "weighted_points": 3.84
+      },
+      {
+        "name": "Security and supply-chain posture",
+        "weight": 12,
+        "score": 14,
+        "weighted_points": 1.68
+      },
+      {
+        "name": "Code shape and semantic surface",
+        "weight": 12,
+        "score": 90,
+        "weighted_points": 10.8
+      },
+      {
+        "name": "Data truth and workflow safety",
+        "weight": 8,
+        "score": 90,
+        "weighted_points": 7.2
+      },
+      {
+        "name": "Observability and repair evidence",
+        "weight": 8,
+        "score": 35,
+        "weighted_points": 2.8
+      },
+      {
+        "name": "Context economy and agent instructions",
+        "weight": 7,
+        "score": 0,
+        "weighted_points": 0.0
+      },
+      {
+        "name": "Jankurai tool adoption and CI replacement",
+        "weight": 7,
+        "score": 90,
+        "weighted_points": 6.3
+      },
+      {
+        "name": "Python containment and polyglot hygiene",
+        "weight": 4,
+        "score": 100,
+        "weighted_points": 4.0
+      },
+      {
+        "name": "Build speed signals",
+        "weight": 4,
+        "score": 20,
+        "weighted_points": 0.8
+      }
+    ]
+  },
+  "after": {
+    "decision": {
+      "status": "fail",
+      "minimum_score": 85,
+      "passed": false,
+      "hard_findings": 2,
+      "soft_findings": 8,
+      "ratchet": {
+        "baseline_score": 48,
+        "allowed_drop": 0,
+        "passed": false,
+        "score_delta": 0,
+        "baseline_report_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "baseline_input_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "baseline_policy_fingerprint": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "new_caps": [],
+        "new_hard_findings": [],
+        "policy_changed": false
+      }
+    },
+    "score": 48,
+    "raw": 48,
+    "caps": [
+      "no-one-command-setup-or-validation",
+      "no-deterministic-fast-lane",
+      "missing-agent-readable-docs"
+    ],
+    "findings": 10,
+    "dimensions": [
+      {
+        "name": "Ownership and navigation surface",
+        "weight": 13,
+        "score": 68,
+        "weighted_points": 8.84
+      },
+      {
+        "name": "Contract and boundary integrity",
+        "weight": 13,
+        "score": 35,
+        "weighted_points": 4.55
+      },
+      {
+        "name": "Proof lanes and test routing",
+        "weight": 12,
+        "score": 32,
+        "weighted_points": 3.84
+      },
+      {
+        "name": "Security and supply-chain posture",
+        "weight": 12,
+        "score": 14,
+        "weighted_points": 1.68
+      },
+      {
+        "name": "Code shape and semantic surface",
+        "weight": 12,
+        "score": 90,
+        "weighted_points": 10.8
+      },
+      {
+        "name": "Data truth and workflow safety",
+        "weight": 8,
+        "score": 90,
+        "weighted_points": 7.2
+      },
+      {
+        "name": "Observability and repair evidence",
+        "weight": 8,
+        "score": 35,
+        "weighted_points": 2.8
+      },
+      {
+        "name": "Context economy and agent instructions",
+        "weight": 7,
+        "score": 43,
+        "weighted_points": 3.01
+      },
+      {
+        "name": "Jankurai tool adoption and CI replacement",
+        "weight": 7,
+        "score": 10,
+        "weighted_points": 0.7
+      },
+      {
+        "name": "Python containment and polyglot hygiene",
+        "weight": 4,
+        "score": 100,
+        "weighted_points": 4.0
+      },
+      {
+        "name": "Build speed signals",
+        "weight": 4,
+        "score": 20,
+        "weighted_points": 0.8
+      }
+    ]
+  }
+}

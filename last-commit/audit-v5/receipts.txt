@@ -1,0 +1,5 @@
+best_of_4 12 12 E7-10 16.692941
+catalog_retrieval 0 12 E7-10 0.0
+iterative_loop_4 11 12 E7-10 9.251023
+single_shot 12 12 E7-10 17.459201
+48 distinct hashes. 0 exact standalone file matches under last-commit/
