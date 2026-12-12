@@ -47,8 +47,17 @@ Bit-exact streaming speech recognition on one CPU core. The 11-page paper and bo
 - **[CTO brief (PDF)](Isosyll/briefs/isosyll-v4-cto-brief.pdf)** · [Markdown](Isosyll/briefs/cto-brief.md)
 - [Isosyll folder](Isosyll/README.md)
 
+---
+
+## *The Last Commit: Agentic Engineering from the First Agent to the Autonomous Fleet*
+
+Complete 21-chapter engineering textbook (4 parts, 4 appendices, 101 pure-vector diagrams, executable `W-17` companion lab, and 11 pre-registered empirical protocols — `393/393` passing tests) typeset for Amazon KDP `7.00 × 10.00 in` paperback, digital color vector PDF, Kindle/Apple Books EPUB3, and standalone HTML5.
+
+- **[Full Showcase Edition PDF (556 pp, Cover-to-Cover)](last-commit/build/The-Last-Commit-Full-Edition.pdf)** · **[Amazon KDP Print Interior PDF (517 pp, B&W)](last-commit/build/the-last-commit-reader-kdp.pdf)** · **[Color Screen Interior PDF (554 pp)](last-commit/build/the-last-commit-reader-screen.pdf)**
+- **[Kindle / Apple Books EPUB3 (6.5 MB)](last-commit/build/The-Last-Commit.epub)** · **[Standalone HTML5 Web Reader](last-commit/build/The-Last-Commit.html)** · **[Exact 517pp KDP Full-Wrap Cover PDF](last-commit/cover/kdp-7x10-517pp-white-cover.pdf)**
+- [Book Index, Verification Matrix & Companion Lab](last-commit/README.md)
+
 ## Other papers
 
 - [Earlier postoperative atrial fibrillation manuscripts](POATFIB/README.md)
 - [NoAccident paper](noaccident/paper/)
-- [*The Last Commit*](last-commit/README.md), an authoring system for a book. The manuscript has not been drafted.
