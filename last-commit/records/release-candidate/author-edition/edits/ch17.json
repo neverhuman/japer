@@ -9,10 +9,10 @@
   },
   {
     "old": "Honest roadmaps draw a firm border between concepts you can apply today and empirical bets awaiting verification. Three concrete unknowns keep single-shot code synthesis firmly in projection status. <!-- T-07 E-7 -->",
-    "new": "I would keep frontier models on planning and exploratory research. To try a project-trained planner, give both planners the same order, hold worker resources fixed and compare the integrated changes that pass. <!-- E-2 T-07 -->"
+    "new": "I would keep using a frontier model to plan unfamiliar work and explore research ideas. To test a project-trained planner, give it the same order and worker budget as the frontier planner. Judge each plan by the integrated change its workers deliver. <!-- E-2 T-07 -->"
   },
   {
     "old": "Fast emission and held-out wins sit on separate experimental tracks today, leaving blocker B-10 open",
-    "new": "The author’s two manuscripts separate speed from utility. The automated pilot scores the same artifact on all three measures. <!-- E-7 --> A separate team must still enforce the feedback boundary during generation and compare the result with a human submission"
+    "new": "My two manuscripts report speed and utility separately. In the automated pilot, each committed file faces three questions. Did it arrive, did it differ from the catalog, and did it work on unseen cases? <!-- E-7 --> A separate team must still enforce the feedback boundary during generation and supply a human comparison"
   }
 ]
