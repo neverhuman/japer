@@ -120,3 +120,7 @@ The whole Gap Ledger. The fifth and sixth zeros lack published measurements.
 ## Handoff
 
 You can count. Chapter 4 asks why capable models still fail inside real repositories.
+
+## V4 decision
+
+Choose the denominator before buying fleet capacity.

@@ -124,3 +124,7 @@ GAP-04, GAP-06, GAP-08, GAP-15. Long-horizon recovery: restart, settlement, and 
 ## Handoff
 
 The change is in production and observed. Chapter 13 turns what happened into something the system can learn from.
+
+## V4 decision
+
+Compare two queue decisions on one base revision.

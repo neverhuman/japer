@@ -114,3 +114,7 @@ GAP-13, GAP-19. No campaign here has an independent replication. No computationa
 ## Handoff
 
 Every campaign here ran a loop. Chapter 17 asks whether the first answer can already be a good one.
+
+## V4 decision
+
+Compare a gain, a tie and a broken evaluator.

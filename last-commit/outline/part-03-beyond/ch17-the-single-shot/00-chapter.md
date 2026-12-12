@@ -122,3 +122,7 @@ GAP-19. No independent measurement of first commitment, novelty and held-out uti
 ## Handoff
 
 A search can live in a loop or in the weights. Chapter 18 turns to the scarcest input, a person's attention.
+
+## V4 decision
+
+Separate time to first artifact from utility.

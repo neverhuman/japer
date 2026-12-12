@@ -117,3 +117,7 @@ GAP-02, GAP-03, GAP-14. Behavioral acceptance independent of the fleet (B-01). J
 ## Handoff
 
 A change has earned a witness. Chapter 12 carries it to production and back.
+
+## V4 decision
+
+Inject a fault the worker cannot certify away.

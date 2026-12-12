@@ -124,3 +124,7 @@ GAP-01, GAP-02, GAP-05, GAP-17. Plans still need the strongest model and a human
 ## Handoff
 
 The fleet reports that it is done. Chapter 11 asks who says so.
+
+## V4 decision
+
+Cap the queue at the attention available to judge it.

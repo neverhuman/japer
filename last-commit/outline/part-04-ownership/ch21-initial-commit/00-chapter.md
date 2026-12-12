@@ -114,3 +114,7 @@ GAP-14, GAP-15, GAP-17, GAP-20. The early-career pipeline. No shared measure of 
 ## Handoff
 
 The book ends here. The Gap Ledger continues on the companion site.
+
+## V4 decision
+
+Replay the early warning and inspect the delivery receipt.

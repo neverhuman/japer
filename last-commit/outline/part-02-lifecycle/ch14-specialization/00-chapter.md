@@ -123,3 +123,7 @@ GAP-11, GAP-12. No published evidence that a canon-tuned small coder matches a h
 ## Handoff
 
 The system improves on work it was given. Part III turns to work nobody specified.
+
+## V4 decision
+
+Price qualification and drift against repeated workload.

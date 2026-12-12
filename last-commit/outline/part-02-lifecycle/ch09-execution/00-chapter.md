@@ -115,3 +115,7 @@ GAP-04, GAP-05. No qualified production path for native coding execution in the 
 ## Handoff
 
 One worker can finish one leaf. Chapter 10 runs all of them and counts what was finished.
+
+## V4 decision
+
+Run a bounded worker and recover from a stale receipt.

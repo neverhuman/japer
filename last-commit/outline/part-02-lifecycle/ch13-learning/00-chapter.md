@@ -117,3 +117,7 @@ GAP-12, GAP-13. Rights in traces. Evaluators that stronger systems learn to game
 ## Handoff
 
 You have evals and teachable episodes. Chapter 14 asks whether the lesson belongs in the weights.
+
+## V4 decision
+
+Distinguish a measured difference from equivalence.

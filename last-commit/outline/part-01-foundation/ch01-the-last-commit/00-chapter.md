@@ -111,3 +111,7 @@ No shared measure of leverage (GAP-17). Productivity studies conflict.
 ## Handoff
 
 You have a definition and its strongest objections. Chapter 2 draws the map the rest of the book uses.
+
+## V4 decision
+
+Judge the first warning against the lead requirement and record both clocks.

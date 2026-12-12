@@ -118,3 +118,7 @@ GAP-06, GAP-07, GAP-16. Prompt injection. Agents under shared or borrowed creden
 ## Handoff
 
 You can say who answered for each change. Chapter 20 asks what the firm owns.
+
+## V4 decision
+
+Trace an untrusted label to a permission boundary.

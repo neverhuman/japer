@@ -120,3 +120,7 @@ GAP-01. No published comparison of planner tiers at matched spend.
 ## Handoff
 
 You have a linted workplan. Chapter 9 gives one leaf to one worker and leaves it alone.
+
+## V4 decision
+
+Reject a plan with a missing prerequisite.

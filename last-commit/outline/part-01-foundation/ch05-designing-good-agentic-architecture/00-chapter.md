@@ -112,3 +112,7 @@ No single open reference implementation covers all six stages. No neutral benchm
 ## Handoff
 
 You can judge an architecture. Part II builds one, starting beneath the lifecycle with the codebase.
+
+## V4 decision
+
+Locate the interlock that survives a disobedient worker.

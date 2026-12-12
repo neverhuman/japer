@@ -116,3 +116,7 @@ GAP-13, GAP-03. Evaluators that stronger search learns to game. No published com
 ## Handoff
 
 You have a loop and its evaluator. Chapter 16 shows eight real campaigns, with their nulls.
+
+## V4 decision
+
+Freeze the search budget and name the held-out judge.

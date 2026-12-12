@@ -125,3 +125,7 @@ GAP-12, GAP-16, GAP-20. Protectability; inventorship; no published drill.
 ## Handoff
 
 You know what the asset is. Chapter 21 organizes people around it and closes the book.
+
+## V4 decision
+
+Keep the evidence from all three regeneration attempts.

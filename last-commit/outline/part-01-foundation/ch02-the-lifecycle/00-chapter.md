@@ -113,3 +113,7 @@ The weakest joints today are planning (GAP-01) and evidence quality (GAP-02).
 ## Handoff
 
 You can locate a failure. Chapter 3 gives you the ruler: how to count what agents finish.
+
+## V4 decision
+
+Draw the feedback path and locate the actuator.

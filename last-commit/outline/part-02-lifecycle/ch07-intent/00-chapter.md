@@ -113,3 +113,7 @@ GAP-03: work with no oracle. No standard format for delegated authority.
 ## Handoff
 
 You have a contract and an oracle. Chapter 8 divides the contract into pieces a small model can pass.
+
+## V4 decision
+
+Write the warning cutoff into the contract.

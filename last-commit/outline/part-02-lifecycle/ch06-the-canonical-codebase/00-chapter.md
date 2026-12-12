@@ -126,3 +126,7 @@ GAP-09, GAP-10. Pre-1.0 standard; ten conformance fixtures; static analysis only
 ## Handoff
 
 The repository can now reject wrong code quickly. Chapter 7 says what right means for one request.
+
+## V4 decision
+
+Cost one repair queue and inspect its false positives.

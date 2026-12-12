@@ -125,3 +125,7 @@ GAP-18. Whole-device power, acoustic turn-taking, interruption and action correc
 ## Handoff
 
 Intent can now enter by voice. Part IV asks how to secure, own and staff what has been built.
+
+## V4 decision
+
+Interrupt a command before it acquires authority.

@@ -117,3 +117,7 @@ GAP-10, GAP-11. No controlled result yet shows that any of the three remedies ra
 ## Handoff
 
 You have a diagnosis and three remedies. Chapter 5 turns them into principles and choices.
+
+## V4 decision
+
+Diagnose the failed layer with a counterexample.

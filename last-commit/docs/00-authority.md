@@ -79,3 +79,7 @@ Confirmed by editing this file or `docs/10-decisions.md`, not by an agent mid-dr
 ## How a change is allowed
 
 Renaming a chapter, moving a section, or raising a word ceiling starts in `outline/00-book-map.md` and the chapter file together. A section file does not outgrow its ceiling by quiet addition. `tools/check_outline.py` is the test that the tree still matches the spine.
+
+## V4 author review
+
+The approved V4 revision supersedes archived part names and page targets. Follow [the review contract](20-v4.md) and the V4 decision in each chapter brief. Keep the 21 chapter numbers and stable section identifiers.
