@@ -1,33 +1,29 @@
 #!/usr/bin/env python3
 """Draw Figure 20-6: Clean-room technical regeneration drill receipt (W-17, 3 attempts).
 
-Chapter 20 (Section 20.8, The Regeneration Drill) pure-vector three-attempt
-empirical receipt built strictly with tools/figures/theme.py from verified
-experiment output in experiments/e09_regen_drill/summary.json:
-
-- Top badge: CLEAN-ROOM TECHNICAL DRILL (W-17)
-- Shared shock strip: withdrawn zone_resolver.py (grant-tz-helper-v1,
-  SHA 54522084) plus webhook sink upgrade to Envelope v2 inside an isolated
-  clean-room workspace with an external sealed oracle.
-- Band A (Attempt 1: Initial manifest, FAIL, 215.5 s): omitted service/__init__.py,
-  taint purge PASS (0 old refs, Jaccard 0.0097), ImportError on COMPONENT_ID (rc=2).
-- Band B (Attempt 2: Post-closure, AUDIT CATCH, 153.4 s): added service/__init__.py
-  and passed 11/11 service & oracle locally, but independent cross-family audit caught
-  that stop-use derivatives (predictor.py, wire.py) remained in the builder manifest
-  and the v2 check inspected source literals rather than live dispatch.
-- Band C (Attempt 3: Strict derivative-purged 9-file allowlist, PARTIAL HOLD, 119.3 s):
-  excluded all 4 withdrawn/derivative modules (0 bytes supplied), rebuilt 5 modules
-  (stdlib zoneinfo + Webhook v2), passed taint purge (0 old refs, Jaccard 0.1083) and
-  live behavioral v2 dispatch (1/1 PASS; v1 negative control FAIL), passed 10/11
-  service and 7/9 sealed oracle checks, and surfaced Closure Item #2: DeniedAction
-  lived inside quarantined wire.py rather than surviving models.py / contract.
-- Split bottom status bar: Technical drill PARTIAL HOLD (live v2 PASS; Closure #2 +
-  2 ledger tests open) beside diagonally hatched Legal clean-room status OPEN
-  (requires US/UK/EU counsel review).
+Chapter 20 (Section 20.8, The Regeneration Drill) de-cluttered pure-vector
+three-attempt empirical progression built strictly with tools/figures/theme.py
+from verified experiment output in experiments/e09_regen_drill/summary.json:
+- Preserves the crisp 3-attempt engineering progression:
+  * Band A (Attempt 1: Initial manifest -> FAIL, 215.5 s): missing __init__.py
+    causes ImportError on COMPONENT_ID -> Closure #1.
+  * Band B (Attempt 2: Post-closure -> AUDIT CATCH, 153.4 s): appeared green
+    locally (11/11), but cross-family audit caught retained stop-use derivatives
+    (predictor, wire) and a source-text v2 check instead of live dispatch.
+  * Band C (Attempt 3: Strict 9-file clean room -> PARTIAL HOLD, 119.3 s):
+    0 bytes of 4 purged modules, rebuilt 5 modules (stdlib zoneinfo + Webhook
+    v2), live v2 dispatch PASS (1/1; v1 neg ctrl FAIL), and surfaced Closure #2
+    (hidden interface dependency: DeniedAction lived inside quarantined wire.py).
+- Preserves the split Technical (PARTIAL HOLD) vs. diagonally hatched Legal
+  (OPEN: US/UK/EU counsel) status bar.
+- Moves raw 8-char SHA digests (54522084, 4f717203, 9ce6d282) and 5-word
+  Jaccard decimals (0.0097, 0.0635, 0.1083) OUT of the main reading path into
+  a clean, quiet footer receipt strip, opening generous whitespace and raising
+  main story typography to 8.2-8.8 pt.
 
 Pure vector, Linux Biolinum O only (every label >= 8.0 pt), every non-zero
-stroke >= 0.85 pt, zero Unicode em dashes, zero raster tags, zero SVG
-patterns, zero transparency attributes, zero ledger IDs inside artwork.
+stroke >= 0.85 pt, zero Unicode em dashes, zero rasters, zero opacity, zero
+ledger IDs inside artwork.
 
     SOURCE_DATE_EPOCH=1765411200 python3 tools/figures/ch20_regen_drill_receipt.py
 """
@@ -46,6 +42,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from theme import (  # noqa: E402
     ACCENT,
     FIGURES,
+    FONT,
     GRAY_DARK,
     GRAY_LIGHT,
     INK,
@@ -69,74 +66,63 @@ SLUG = "fig-20-6-regen-drill-receipt"
 SUMMARY_PATH = ROOT / "experiments" / "e09_regen_drill" / "summary.json"
 
 W = round(TEXT_WIDTH_IN * PT_PER_IN, 1)  # 367.2 pt (5.10 in)
-H = 538.0  # 7.47 in (<= 545.0 pt single-page KDP budget with caption)
+H = 532.0  # 7.39 in (<= 545.0 pt single-page KDP budget with caption)
 
-TITLE = "Clean-room technical regeneration drill receipt on the W-17 Export Service across three attempts"
-DISPLAY_TITLE = "Clean-room regeneration drill receipt"
-BADGE_TEXT = "CLEAN-ROOM TECHNICAL DRILL (W-17)"
+TITLE = "Clean-room technical regeneration drill progression on the W-17 Export Service across three attempts"
+DISPLAY_TITLE = "Clean-room regeneration drill"
+BADGE_TEXT = "W-17 TECHNICAL DRILL (3 ATTEMPTS)"
 DISPLAY_SUBTITLE = (
     f"W-17 Export Service (Dec 11, 2026)  {MIDDOT}  "
     "A failed regeneration drill is a result, with a closure list"
 )
 
 CAPTION = (
-    "Figure 20-6. Three-attempt clean-room technical regeneration drill receipt on "
-    "the W-17 Export Service (Experiment E-9, December 11, 2026): Attempt 1 import "
-    "failure, Attempt 2 derivative-inclusion audit catch, and Attempt 3 strict "
-    "9-file derivative-purged rebuild (live v2 dispatch PASS, closure item on "
-    "DeniedAction schema, legal counsel gate OPEN)."
+    "Figure 20-6. Three-attempt clean-room technical regeneration drill on the W-17 "
+    "Export Service (Experiment E-9, December 11, 2026): Attempt 1 import failure, "
+    "Attempt 2 derivative-inclusion audit catch, and Attempt 3 strict 9-file clean-room "
+    "rebuild (live v2 dispatch PASS, Closure Item #2 on hidden DeniedAction interface "
+    "dependency, legal counsel gate OPEN; SHA-256 and Jaccard audit values in footer)."
 )
 
 ALT = (
-    "Three-band stacked pure-vector empirical drill receipt titled Clean-room "
-    "regeneration drill receipt with an inverted black top-right badge reading "
-    "CLEAN-ROOM TECHNICAL DRILL (W-17) and a subtitle dating the W-17 Export "
-    "Service drill to Dec 11, 2026 beside the maxim that a failed regeneration "
-    "drill is a result, with a closure list. Below the header, a shaded context "
-    "strip states the shared shocks: withdrawn grant grant-tz-helper-v1 on "
-    "zone_resolver.py (SHA 54522084) removed plus webhook sink_client.py upgraded "
-    "to Envelope v2 against an isolated external oracle. Band A at the top, with "
-    "a dashed border and shaded gray header reading Attempt 1: Initial manifest, "
-    "Wall 215.5 s, and a hatched-tab FAIL badge, holds three cards: Manifest "
-    "withdrew zone_resolver.py and omitted service/__init__.py; Taint purge PASS "
-    "with 0 old refs, Jaccard 0.0097, and distinct SHA 4f717203; Gate FAIL rc=2 "
-    "hit ImportError on COMPONENT_ID and emitted Closure #1 to add __init__.py. "
-    "Band B in the middle, with a dashed border and gray header reading Attempt 2: "
-    "Post-closure manifest, Wall 153.4 s, and an AUDIT CATCH pill, holds three "
-    "cards: Manifest added service/__init__.py while retaining derivatives "
-    "predictor.py and wire.py; Local run scored 11/11 service and 11/11 oracle "
-    "with 0 old refs and Jaccard 0.0635; Cross-family audit flagged that stop-use "
-    "derivatives were not excluded and the v2 check inspected source literals "
-    "rather than live dispatch. Band C below, framed in heavy black with a solid "
-    "teal header reading Attempt 3: Strict 9-file derivative-purged, Wall 119.3 s, "
-    "and a white PARTIAL HOLD pill, holds three cards above a closure strip: "
-    "Strict 9-file input excluded 100 percent of zone_resolver, predictor, wire, "
-    "and __init__; Rebuild and Taint PASS rebuilt 5 modules using stdlib zoneinfo "
-    "and Webhook v2 with 0 old refs, Jaccard 0.1083, and distinct SHA 9ce6d282; "
-    "Live Oracles passed 1/1 live behavioral v2 dispatch while v1 negative control "
-    "failed, plus 10/11 service and 7/9 sealed oracle checks. Across the bottom of "
-    "Band C, a shaded strip with a teal left bar labeled CLOSURE ITEM #2 reports "
-    "that 3 behavioral failures (1 service and 2 sealed oracle) hit "
-    "denied_actions[0].action because DeniedAction lived inside excluded wire.py, "
-    "requiring promotion of CycleReport and DeniedAction into surviving models.py "
-    "and contract. Beneath Band C sits a split bottom status bar: the left shaded "
-    "half with a teal bar reads Technical drill: PARTIAL HOLD, live v2 PASS, "
-    "Closure #2 and 2 governance tests open; the right diagonally hatched half "
-    "with a white plate reads Legal clean-room status: OPEN, requires US/UK/EU "
-    "counsel review. A four-item inline legend and two-line italic footer cite "
-    "companion/w17-lab/ and experiments/e09_regen_drill/."
+    "Three-band stacked pure-vector empirical progression titled Clean-room regeneration "
+    "drill with a top-right dark badge reading W-17 TECHNICAL DRILL (3 ATTEMPTS) and a "
+    "subtitle dating the W-17 Export Service drill to Dec 11, 2026 beside the maxim that "
+    "a failed regeneration drill is a result, with a closure list. Below the header, a "
+    "shaded context strip states the shared shocks: withdraw zone_resolver.py under a "
+    "withdrawn grant and upgrade sink_client.py to Webhook Envelope v2 against an external "
+    "sealed oracle. Band A at the top (Attempt 1: Initial manifest, 215.5 seconds, FAIL) "
+    "traces three cards: Initial manifest purged zone_resolver and omitted __init__.py; "
+    "Clean-room check confirmed 0 old-grant refs; Gate FAIL (rc=2) hit ImportError on "
+    "COMPONENT_ID and emitted Closure #1 to add __init__.py. Band B in the middle "
+    "(Attempt 2: Post-closure, 153.4 seconds, AUDIT CATCH) traces three cards: Flawed "
+    "manifest added __init__.py while retaining stop-use predictor and wire modules; "
+    "Local run appeared green at 11 of 11 service and oracle checks; Cross-family audit "
+    "caught leaked derivatives and a v2 test that inspected source text instead of live "
+    "dispatch. Band C below (Attempt 3: Strict 9-file clean room, 119.3 seconds, PARTIAL "
+    "HOLD) traces three cards above a closure strip: Strict 9-file input excluded 100 "
+    "percent of the four purged modules; Rebuild and taint rebuilt 5 modules using stdlib "
+    "zoneinfo and Webhook v2 with 0 old-grant refs; Live oracles passed 1 of 1 live v2 "
+    "dispatch while v1 negative control failed, with 10 of 11 service and 7 of 9 sealed "
+    "oracle checks. The Closure Item #2 strip reports 3 behavioral fails hitting "
+    "denied_actions[0].action because DeniedAction lived inside quarantined wire.py, "
+    "requiring promotion into surviving models.py. Beneath Band C sits a split status bar "
+    "pairing Technical PARTIAL HOLD on the left with diagonally hatched Legal status OPEN "
+    "for US/UK/EU counsel review on the right. A quiet footer receipt strip preserves the "
+    "exact withdrawn and rebuilt 8-character SHA prefixes, five-word Jaccard similarity "
+    "decimals across all three attempts, and full-lab 59 of 66 score out of the main visual path."
 )
 
 SPEC = """# Figure 20-6: {title}
 
 - **Figure ID:** {fig_id} (`figures/ch20/{slug}.svg`)
 - **Title:** {title}
-- **Kind:** Three-band stacked empirical execution receipt with cross-family audit disclosure, emitted closure item, and split technical-versus-legal status bar
-- **Elements:** Header with inverted top-right badge and subtitle; shared shock strip (withdrawn `zone_resolver.py` + Webhook Envelope v2 upgrade); Band A (Attempt 1 FAIL, 3 horizontal step cards, Closure #1 callout); Band B (Attempt 2 AUDIT CATCH, 3 cards documenting derivative leakage and literal v2 check); Band C (Attempt 3 PARTIAL HOLD, 3 cards for strict 9-file allowlist, rebuild/taint SHA, live v2 dispatch, plus Closure Item #2 banner); split bottom Technical (`PARTIAL HOLD`) versus diagonally hatched Legal (`OPEN`, US/UK/EU counsel) status bar; 4-item inline B&W-safe legend and 2-line italic footer.
+- **Kind:** De-cluttered three-band empirical progression diagram with emitted closure list, split technical-versus-legal status bar, and subtle cryptographic/Jaccard audit receipt footer
+- **Elements:** Header with bold `10.5 pt` title `Clean-room regeneration drill`, dark top-right badge `W-17 TECHNICAL DRILL (3 ATTEMPTS)`, subtitle, and rule; clean shared-shock context strip (withdrawn `zone_resolver.py` + Webhook Envelope v2 upgrade, free of raw hashes); Band A (Attempt 1 FAIL: missing export -> Closure #1); Band B (Attempt 2 AUDIT CATCH: local green 11/11 -> cross-family audit catches leaked derivatives & literal v2 check); Band C (Attempt 3 PARTIAL HOLD: strict 9-file input -> rebuild & taint PASS -> live v2 dispatch PASS -> prominent Closure Item #2 exposing hidden `DeniedAction` dependency in quarantined `wire.py`); split bottom Technical (`PARTIAL HOLD`) versus diagonally hatched Legal (`OPEN`, US/UK/EU counsel) status bar; compact inline legend; and a quiet two-line footer receipt strip housing raw 8-char SHA prefixes (`54522084`, `4f717203`, `9ce6d282`) and Jaccard decimals (`0.0097`, `0.0635`, `0.1083`) cleanly outside the main narrative flow. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (main story cards `8.2-8.6 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
 - **Section:** 20.8 The Regeneration Drill (`20.8.4` Reading the Result, `s08-the-regeneration-drill.md`)
-- **Purpose:** Present the complete three-attempt empirical clean-room drill on executable W-17 (`experiments/e09_regen_drill/summary.json`), showing Attempt 1's manifest-omission import failure, Attempt 2's cross-family derivative-inclusion audit catch, and Attempt 3's strict 9-file derivative-purged rebuild (which passed live behavioral Webhook v2 dispatch while surfacing an undocumented `DeniedAction` schema trapped in quarantined `service/wire.py`), keeping technical and legal gates strictly separated.
-- **Data:** Read directly from `experiments/e09_regen_drill/summary.json`. Attempt 1 (`215.5 s`, FAIL, `ImportError: COMPONENT_ID`, Jaccard `0.0097`, SHA `4f717203`); Attempt 2 (`153.4 s`, AUDIT CATCH, `11/11` local service & oracle, Jaccard `0.0635`, cross-family audit flagged derivatives `predictor.py`/`wire.py` in manifest and literal v2 check); Attempt 3 (`119.25 s`, PARTIAL HOLD, 9 non-tainted files only with 4 excluded modules verified absent, 5 modules rebuilt, `0` old-grant refs, Jaccard `0.1083`, SHA `9ce6d282`, `1/1` live behavioral v2 dispatch PASS with v1 negative control FAIL, `10/11` service, `7/9` sealed oracle, `59/66` full lab suite, emitting Closure Item #2 to promote `CycleReport` and `DeniedAction` into surviving `service/models.py` and contract); US/UK/EU legal clean-room review OPEN (`[COUNSEL]`, `[A-06]`).
-- **The one thing to see:** Strict derivative exclusion turns a seemingly green rebuild into a sharper engineering receipt: live Webhook v2 dispatch passes with zero tainted references while surfacing a hidden contract boundary (`DeniedAction` trapped inside a quarantined derivative), proving why failed or partial drills emit concrete closure lists and never substitute for legal review.
+- **Purpose:** Tell the memorable three-attempt clean-room regeneration story cleanly (missing export -> false-green audit catch -> hidden interface dependency exposed) while moving raw SHA hashes and Jaccard decimals out of the main reading path into a subtle audit receipt strip and keeping technical and legal gates strictly separated.
+- **Data:** Read directly from `experiments/e09_regen_drill/summary.json`. Attempt 1 (`215.5 s`, FAIL, `ImportError: COMPONENT_ID`, Jaccard `0.0097`, SHA `4f717203`); Attempt 2 (`153.4 s`, AUDIT CATCH, `11/11` local service & oracle, Jaccard `0.0635`); Attempt 3 (`119.3 s`, PARTIAL HOLD, 9-file allowlist with 4 excluded modules verified absent, 5 modules rebuilt, `0` old-grant refs, Jaccard `0.1083`, SHA `9ce6d282`, `1/1` live behavioral v2 dispatch PASS with v1 negative control FAIL, `10/11` service, `7/9` sealed oracle, `59/66` full lab suite, emitting Closure Item #2 on `DeniedAction` in quarantined `wire.py`); withdrawn `zone_resolver.py` SHA `54522084`; US/UK/EU legal clean-room review OPEN (`[COUNSEL]`, `[A-06]`).
+- **The one thing to see:** Each clean-room drill attempt exposes a deeper layer of undocumented capability (a missing export, leaked derivatives hidden by a local green check, and a hidden `DeniedAction` interface inside quarantined code), yielding concrete closure items while leaving legal review cleanly separated.
 - **Caption:** {caption}
 - **Alt text:** {alt}
 - **Source:** `tools/figures/ch20_regen_drill_receipt.py`. Do not redraw or relabel; change the generator.
@@ -153,10 +139,7 @@ def load_summary() -> dict[str, Any]:
         return json.load(fh)
 
 
-def clip_diag_hatch(
-    x: float, y: float, w: float, h: float,
-    step: float = 5.4, stroke: str = GRAY_DARK, sw: float = 0.85,
-) -> list[str]:
+def clip_diag_hatch(x: float, y: float, w: float, h: float, step: float = 5.4, stroke: str = GRAY_DARK, sw: float = 0.85) -> list[str]:
     out: list[str] = []
     if w <= 1.0 or h <= 1.0:
         return out
@@ -195,8 +178,7 @@ def hollow_diamond(cx: float, cy: float, r: float, stroke: str = INK, fill: str 
 
 
 def arrow_right(x1: float, y: float, x2: float, stroke: str = INK, sw: float = 1.15) -> list[str]:
-    hl = 4.6
-    hw = 2.6
+    hl, hw = 4.6, 2.6
     return [
         line(x1, y, x2 - hl, y, stroke=stroke, sw=sw),
         f'<polygon points="{x2:.2f},{y:.2f} {x2 - hl:.2f},{y - hw:.2f} {x2 - hl:.2f},{y + hw:.2f}" fill="{stroke}" stroke="none"/>',
@@ -204,8 +186,7 @@ def arrow_right(x1: float, y: float, x2: float, stroke: str = INK, sw: float = 1
 
 
 def arrow_down(x: float, y1: float, y2: float, stroke: str = INK, sw: float = 1.25) -> list[str]:
-    hl = 4.5
-    hw = 2.8
+    hl, hw = 4.5, 2.8
     return [
         line(x, y1, x, y2 - hl, stroke=stroke, sw=sw),
         f'<polygon points="{x:.2f},{y2:.2f} {x - hw:.2f},{y2 - hl:.2f} {x + hw:.2f},{y2 - hl:.2f}" fill="{stroke}" stroke="none"/>',
@@ -218,15 +199,15 @@ def draw_card(
     hdr_fill: str = SHADE, hdr_text: str = INK,
     border: str = GRAY_DARK, dash: str = "",
 ) -> list[str]:
-    out: list[str] = []
-    out.append(rect(x, y, w, h, fill=PAPER, stroke=border, sw=0.85, dash=dash))
-    hh = 14.5
-    out.append(rect(x, y, w, hh, fill=hdr_fill, stroke=border, sw=0.85))
-    out.append(text(x + 4.5, y + 10.3, hdr, size=8.0, weight="bold", fill=hdr_text, anchor="start"))
-    ly = y + hh + 11.4
-    step = 11.2
+    out: list[str] = [
+        rect(x, y, w, h, fill=PAPER, stroke=border, sw=0.85, dash=dash),
+        rect(x, y, w, 15.0, fill=hdr_fill, stroke=border, sw=0.85),
+        text(x + 4.8, y + 10.6, hdr, size=8.2, weight="bold", fill=hdr_text, anchor="start"),
+    ]
+    ly = y + 26.8
+    step = 11.8
     for ln in lines:
-        out.append(text(x + 4.5, ly, ln, size=8.0, fill=INK, anchor="start"))
+        out.append(text(x + 4.8, ly, ln, size=8.2, fill=INK, anchor="start"))
         ly += step
     return out
 
@@ -253,32 +234,29 @@ def draw(summary: dict[str, Any]) -> str:
     a3_v2 = f"{a3_v['v2_behavioral_dispatch_passed']}/{a3_v['v2_behavioral_dispatch_passed'] + a3_v['v2_behavioral_dispatch_failed']}"
     a3_full = f"{a3_v['full_lab_suite_passed']}/{a3_v['full_lab_suite_passed'] + a3_v['full_lab_suite_failed']}"
 
-    mx = 7.6
-    right = W - mx  # 359.6
-    cw = right - mx  # 352.0
-    body: list[str] = []
+    mx = 6.0
+    right = W - mx  # 361.2
+    cw = right - mx  # 355.2
+    body: list[str] = [rect(0.0, 0.0, W, H, fill=PAPER, stroke="none", sw=0)]
 
-    # Opaque paper backdrop
-    body.append(rect(0.0, 0.0, W, H, fill=PAPER, stroke="none", sw=0))
+    # ── Header ───────────────────────────────────────────────────────────────
+    body.append(text(mx, 16.5, DISPLAY_TITLE, size=10.6, weight="bold", fill=INK, anchor="start"))
+    bw, bh = 166.0, 15.0
+    body.append(rect(right - bw, 5.0, bw, bh, fill=INK, stroke=INK, sw=0.90, rx=1.8))
+    body.append(text(right - bw / 2.0, 15.5, BADGE_TEXT, size=8.1, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx, 29.6, DISPLAY_SUBTITLE, size=8.2, fill=GRAY_DARK, anchor="start"))
+    body.append(line(mx, 35.6, right, 35.6, stroke=INK, sw=1.05))
 
-    # Header
-    body.append(text(mx, 16.0, DISPLAY_TITLE, size=10.0, weight="bold", fill=INK, anchor="start"))
-    bw, bh = 166.0, 14.5
-    body.append(rect(right - bw, 5.5, bw, bh, fill=INK, stroke=INK, sw=0.90))
-    body.append(text(right - bw / 2.0, 15.6, BADGE_TEXT, size=8.0, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(text(mx, 28.8, DISPLAY_SUBTITLE, size=8.0, fill=GRAY_DARK, anchor="start"))
-    body.append(line(mx, 34.5, right, 34.5, stroke=INK, sw=1.10))
-
-    # Shared shock strip
-    sy, sh = 39.5, 27.0
+    # ── Shared shock strip (CLEAN — raw SHA moved to footer receipt strip!) ──
+    sy, sh = 41.0, 26.5
     body.append(rect(mx, sy, cw, sh, fill=SHADE, stroke=INK, sw=0.90))
-    body.append(rect(mx, sy, 3.2, sh, fill=INK, stroke="none", sw=0))
+    body.append(rect(mx, sy, 3.4, sh, fill=INK, stroke="none", sw=0))
     body.append(
         text(
-            mx + 8.0,
+            mx + 8.5,
             sy + 10.8,
-            f"Shared shocks: withdraw zone_resolver.py (grant-tz-helper-v1, SHA {withdrawn_sha})",
-            size=8.0,
+            "Shared shocks: withdraw zone_resolver.py (withdrawn grant) + upgrade",
+            size=8.2,
             weight="bold",
             fill=INK,
             anchor="start",
@@ -286,148 +264,142 @@ def draw(summary: dict[str, Any]) -> str:
     )
     body.append(
         text(
-            mx + 8.0,
+            mx + 8.5,
             sy + 22.0,
-            "+ upgrade sink_client.py to Webhook Envelope v2 against isolated external oracle",
-            size=8.0,
+            "sink_client.py to Webhook Envelope v2 against an isolated external oracle.",
+            size=8.2,
             fill=INK,
             anchor="start",
         )
     )
 
-    # Card horizontal geometry (3 cards + 2 arrows inside inner band width 340.0 pt)
-    ix = mx + 6.0  # 13.6
-    card_w = 104.0
+    # 3-card horizontal geometry inside band (cw = 355.2; 3 cards of 105 + 2 gaps of 14 = 343 -> 6.1 pt inset)
+    ix = mx + 6.1
+    card_w = 105.0
     gap = 14.0
     cx1 = ix
     cx2 = cx1 + card_w + gap
-    cx3 = cx2 + card_w + gap  # ends at 13.6 + 312 + 28 = 353.6 (6 pt inside right=359.6)
+    cx3 = cx2 + card_w + gap
 
     # =========================================================================
     # BAND A: Attempt 1 (Initial manifest -> FAIL)
     # =========================================================================
-    ay, ah = 72.5, 86.0
+    ay, ah = 73.5, 83.0
     body.append(rect(mx, ay, cw, ah, fill=PAPER, stroke=INK, sw=1.05, dash="4.0,2.2"))
     body.append(rect(mx, ay, cw, 18.0, fill=SHADE, stroke=INK, sw=0.90))
-    body.append(rect(mx + 4.5, ay + 2.5, 13.0, 13.0, fill=INK, stroke=INK, sw=0.85))
-    body.append(text(mx + 11.0, ay + 11.8, "A", size=8.0, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(text(mx + 22.5, ay + 12.0, "Attempt 1: Initial manifest", size=8.4, weight="bold", fill=INK, anchor="start"))
-    body.append(text(right - 52.0, ay + 12.0, f"Wall: {a1_wall:.1f} s", size=8.0, fill=GRAY_DARK, anchor="end"))
-    # FAIL pill
+    body.append(rect(mx + 4.5, ay + 2.5, 13.0, 13.0, fill=INK, stroke=INK, sw=0.85, rx=1.4))
+    body.append(text(mx + 11.0, ay + 11.8, "A", size=8.2, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx + 22.5, ay + 12.2, "Attempt 1: Initial manifest", size=8.6, weight="bold", fill=INK, anchor="start"))
+    body.append(text(right - 52.0, ay + 12.2, f"Wall: {a1_wall:.1f} s", size=8.1, fill=GRAY_DARK, anchor="end"))
     body.append(rect(right - 46.0, ay + 2.4, 42.0, 13.2, fill=PAPER, stroke=INK, sw=0.95, rx=1.5))
     body.extend(circle_x(right - 38.0, ay + 9.0, 3.6, stroke=INK, fill=PAPER))
-    body.append(text(right - 19.0, ay + 11.8, "FAIL", size=8.0, weight="bold", fill=INK, anchor="middle"))
+    body.append(text(right - 19.0, ay + 11.9, "FAIL", size=8.1, weight="bold", fill=INK, anchor="middle"))
 
-    c_y = ay + 23.0
-    c_h = 57.5
+    c_y = ay + 22.5
+    c_h = 55.5
     body.extend(draw_card(cx1, c_y, card_w, c_h, "1. Initial manifest", [
         "Purged zone_resolver",
         "Omitted __init__.py",
         "from asset manifest",
     ]))
     body.extend(arrow_right(cx1 + card_w + 1.5, c_y + c_h / 2.0, cx2 - 1.5, stroke=INK))
-    body.extend(draw_card(cx2, c_y, card_w, c_h, "2. Taint purge: PASS", [
+    body.extend(draw_card(cx2, c_y, card_w, c_h, "2. Taint check: PASS", [
         "0 old-grant refs",
-        f"Jaccard {a1_jac:.4f}",
-        f"New SHA {a1_sha}",
+        "Clean rebuild;",
+        "no source carryover",
     ]))
     body.extend(arrow_right(cx2 + card_w + 1.5, c_y + c_h / 2.0, cx3 - 1.5, stroke=INK))
     body.extend(draw_card(cx3, c_y, card_w, c_h, "3. Gate: FAIL (rc=2)", [
-        "ImportError:",
+        "Missing export:",
         "COMPONENT_ID",
         "Closure #1: +__init__",
     ], hdr_fill=INK, hdr_text=PAPER, border=INK))
 
     # Down bridge A -> B
-    body.extend(arrow_down(mx + 60.0, ay + ah + 0.5, 169.5, stroke=INK))
-    body.append(text(mx + 68.0, 166.5, "Applied Closure #1 (+service/__init__.py)", size=8.0, style="italic", fill=GRAY_DARK, anchor="start"))
+    body.extend(arrow_down(mx + 58.0, ay + ah + 0.5, 168.0, stroke=INK))
+    body.append(text(mx + 66.0, 164.6, "Applied Closure #1 (+service/__init__.py)", size=8.2, style="italic", fill=GRAY_DARK, anchor="start"))
 
     # =========================================================================
     # BAND B: Attempt 2 (Post-closure -> AUDIT CATCH)
     # =========================================================================
-    by, bh2 = 170.5, 86.0
+    by, bh2 = 169.0, 83.0
     body.append(rect(mx, by, cw, bh2, fill=PAPER, stroke=GRAY_DARK, sw=1.05, dash="2.2,2.2"))
     body.append(rect(mx, by, cw, 18.0, fill=SHADE, stroke=GRAY_DARK, sw=0.90))
-    body.append(rect(mx + 4.5, by + 2.5, 13.0, 13.0, fill=GRAY_DARK, stroke=GRAY_DARK, sw=0.85))
-    body.append(text(mx + 11.0, by + 11.8, "B", size=8.0, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(text(mx + 22.5, by + 12.0, "Attempt 2: Post-closure", size=8.4, weight="bold", fill=INK, anchor="start"))
-    body.append(text(right - 78.0, by + 12.0, f"Wall: {a2_wall:.1f} s", size=8.0, fill=GRAY_DARK, anchor="end"))
-    # AUDIT CATCH pill
+    body.append(rect(mx + 4.5, by + 2.5, 13.0, 13.0, fill=GRAY_DARK, stroke=GRAY_DARK, sw=0.85, rx=1.4))
+    body.append(text(mx + 11.0, by + 11.8, "B", size=8.2, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx + 22.5, by + 12.2, "Attempt 2: Post-closure", size=8.6, weight="bold", fill=INK, anchor="start"))
+    body.append(text(right - 78.0, by + 12.2, f"Wall: {a2_wall:.1f} s", size=8.1, fill=GRAY_DARK, anchor="end"))
     body.append(rect(right - 72.0, by + 2.4, 68.0, 13.2, fill=PAPER, stroke=INK, sw=0.95, rx=1.5))
-    body.append(text(right - 38.0, by + 11.8, "AUDIT CATCH", size=8.0, weight="bold", fill=INK, anchor="middle"))
+    body.append(text(right - 38.0, by + 11.9, "AUDIT CATCH", size=8.1, weight="bold", fill=INK, anchor="middle"))
 
-    c_y = by + 23.0
+    c_y = by + 22.5
     body.extend(draw_card(cx1, c_y, card_w, c_h, "1. Flawed manifest", [
         "Added __init__.py,",
         "but kept stop-use",
         "predictor & wire",
     ]))
     body.extend(arrow_right(cx1 + card_w + 1.5, c_y + c_h / 2.0, cx2 - 1.5, stroke=GRAY_DARK))
-    body.extend(draw_card(cx2, c_y, card_w, c_h, "2. Local score only", [
+    body.extend(draw_card(cx2, c_y, card_w, c_h, "2. Local score: green", [
         "11/11 svc & oracle",
         "0 old-grant refs",
-        f"Jaccard {a2_jac:.4f}",
+        "Appeared green locally",
     ]))
     body.extend(arrow_right(cx2 + card_w + 1.5, c_y + c_h / 2.0, cx3 - 1.5, stroke=GRAY_DARK))
     body.extend(draw_card(cx3, c_y, card_w, c_h, "3. Cross-family audit", [
         "Derivatives leaked;",
-        "v2 check read source",
-        "instead of dispatch",
+        "v2 test read text,",
+        "not live dispatch",
     ], hdr_fill=GRAY_DARK, hdr_text=PAPER, border=INK))
 
     # Down bridge B -> C
-    body.extend(arrow_down(mx + 60.0, by + bh2 + 0.5, 267.5, stroke=ACCENT, sw=1.40))
-    body.append(text(mx + 68.0, 264.5, "Purged all 4 derivatives + added live v2 dispatch test", size=8.0, weight="bold", fill=ACCENT, anchor="start"))
+    body.extend(arrow_down(mx + 58.0, by + bh2 + 0.5, 263.5, stroke=ACCENT, sw=1.40))
+    body.append(text(mx + 66.0, 260.0, "Purged all 4 derivatives + added live v2 dispatch test", size=8.3, weight="bold", fill=ACCENT, anchor="start"))
 
     # =========================================================================
-    # BAND C: Attempt 3 (Strict 9-file derivative-purged -> PARTIAL HOLD)
+    # BAND C: Attempt 3 (Strict 9-file clean room -> PARTIAL HOLD + Closure #2)
     # =========================================================================
-    cy, ch3 = 268.5, 143.0
+    cy, ch3 = 264.5, 131.5
     body.append(rect(mx, cy, cw, ch3, fill=PAPER, stroke=INK, sw=1.30))
     body.append(rect(mx, cy, cw, 18.5, fill=ACCENT, stroke=INK, sw=1.00))
-    body.append(rect(mx + 4.5, cy + 2.8, 13.0, 13.0, fill=PAPER, stroke=INK, sw=0.85))
-    body.append(text(mx + 11.0, cy + 12.1, "C", size=8.0, weight="bold", fill=ACCENT, anchor="middle"))
-    body.append(text(mx + 22.5, cy + 12.3, "Attempt 3: Strict 9-file clean room", size=8.4, weight="bold", fill=PAPER, anchor="start"))
-    body.append(text(right - 82.0, cy + 12.3, f"Wall: {a3_wall:.1f} s", size=8.0, fill=PAPER, anchor="end"))
-    # PARTIAL HOLD pill
+    body.append(rect(mx + 4.5, cy + 2.8, 13.0, 13.0, fill=PAPER, stroke=INK, sw=0.85, rx=1.4))
+    body.append(text(mx + 11.0, cy + 12.1, "C", size=8.2, weight="bold", fill=ACCENT, anchor="middle"))
+    body.append(text(mx + 22.5, cy + 12.4, "Attempt 3: Strict 9-file clean room", size=8.6, weight="bold", fill=PAPER, anchor="start"))
+    body.append(text(right - 82.0, cy + 12.4, f"Wall: {a3_wall:.1f} s", size=8.1, fill=PAPER, anchor="end"))
     body.append(rect(right - 76.0, cy + 2.6, 72.0, 13.3, fill=PAPER, stroke=INK, sw=0.95, rx=1.5))
-    body.append(text(right - 40.0, cy + 12.0, "PARTIAL HOLD", size=8.0, weight="bold", fill=INK, anchor="middle"))
+    body.append(text(right - 40.0, cy + 12.1, "PARTIAL HOLD", size=8.1, weight="bold", fill=INK, anchor="middle"))
 
-    c3_y = cy + 23.5
-    c3_h = 71.0
+    c3_y = cy + 23.0
+    c3_h = 58.5
     body.extend(draw_card(cx1, c3_y, card_w, c3_h, "1. Strict 9-file input", [
         "0 bytes of 4 purged",
-        "files: zone_resolver,",
-        "predictor, wire,",
-        "and __init__.py",
+        "modules supplied",
+        "(taint-free input)",
     ], border=INK))
     body.extend(arrow_right(cx1 + card_w + 1.5, c3_y + c3_h / 2.0, cx2 - 1.5, stroke=ACCENT, sw=1.25))
-    body.extend(draw_card(cx2, c3_y, card_w, c3_h, "2. Rebuild & Taint", [
+    body.extend(draw_card(cx2, c3_y, card_w, c3_h, "2. Rebuild & taint", [
         "Rebuilt 5 modules",
         "stdlib zoneinfo + v2",
-        f"0 refs {MIDDOT} Jac {a3_jac:.4f}",
-        f"New SHA {a3_sha}",
+        "0 old-grant refs",
     ], border=INK))
     body.extend(arrow_right(cx2 + card_w + 1.5, c3_y + c3_h / 2.0, cx3 - 1.5, stroke=ACCENT, sw=1.25))
-    body.extend(draw_card(cx3, c3_y, card_w, c3_h, "3. Live Oracles", [
+    body.extend(draw_card(cx3, c3_y, card_w, c3_h, "3. Live oracles", [
         f"Live v2: {a3_v2} PASS",
         "v1 neg ctrl: FAIL",
         f"Svc {a3_svc} {MIDDOT} Ora {a3_ora}",
-        f"Full lab: {a3_full}",
     ], hdr_fill=ACCENT, hdr_text=PAPER, border=INK))
 
-    # Closure Item #2 strip inside Band C
-    cl_y, cl_h = cy + 99.5, 37.5
-    body.append(rect(ix, cl_y, cw - 12.0, cl_h, fill=SHADE, stroke=INK, sw=0.90))
-    body.append(rect(ix, cl_y, 3.2, cl_h, fill=ACCENT, stroke="none", sw=0))
-    body.append(rect(ix + 7.5, cl_y + 4.5, 72.0, 12.5, fill=ACCENT, stroke=INK, sw=0.85, rx=1.2))
-    body.append(text(ix + 43.5, cl_y + 13.4, "CLOSURE ITEM #2", size=8.0, weight="bold", fill=PAPER, anchor="middle"))
+    # Closure Item #2 banner inside Band C
+    cl_y, cl_h = cy + 87.5, 38.0
+    body.append(rect(ix, cl_y, cw - 12.2, cl_h, fill=SHADE, stroke=INK, sw=0.90))
+    body.append(rect(ix, cl_y, 3.4, cl_h, fill=ACCENT, stroke="none", sw=0))
+    body.append(rect(ix + 7.5, cl_y + 4.5, 74.0, 12.8, fill=ACCENT, stroke=INK, sw=0.85, rx=1.4))
+    body.append(text(ix + 44.5, cl_y + 13.7, "CLOSURE ITEM #2", size=8.0, weight="bold", fill=PAPER, anchor="middle"))
     body.append(
         text(
-            ix + 85.0,
-            cl_y + 13.4,
-            "3 behavioral fails hit denied_actions[0].action (str vs obj)",
-            size=8.0,
+            ix + 87.0,
+            cl_y + 13.7,
+            "3 fails hit denied_actions[0].action (str vs. obj)",
+            size=8.2,
             weight="bold",
             fill=INK,
             anchor="start",
@@ -436,76 +408,81 @@ def draw(summary: dict[str, Any]) -> str:
     body.append(
         text(
             ix + 7.5,
-            cl_y + 30.0,
-            "Root cause: DeniedAction lived inside quarantined wire.py; promote into surviving models.py.",
-            size=8.0,
+            cl_y + 30.8,
+            "Root cause: DeniedAction lived inside quarantined wire.py; promote into models.py.",
+            size=8.2,
             fill=INK,
             anchor="start",
         )
     )
 
     # =========================================================================
-    # PROMINENT SPLIT BOTTOM STATUS BAR (Technical vs Legal)
+    # SPLIT BOTTOM STATUS BAR (Technical vs. Legal)
     # =========================================================================
-    sty, sth = 419.5, 56.0
+    sty, sth = 403.5, 54.0
     mid_x = mx + cw / 2.0
-    # Left half: Technical status (PARTIAL HOLD)
     body.append(rect(mx, sty, cw / 2.0, sth, fill=SHADE, stroke="none", sw=0))
     body.append(rect(mx, sty, 3.6, sth, fill=ACCENT, stroke="none", sw=0))
-    body.extend(circle_half(mx + 15.5, sty + 18.0, 5.2, stroke=INK, fill=ACCENT))
-    body.append(text(mx + 26.5, sty + 20.8, "Technical: PARTIAL HOLD", size=8.6, weight="bold", fill=INK, anchor="start"))
-    body.append(text(mx + 10.5, sty + 35.8, "Live v2 dispatch PASS; taint PASS;", size=8.0, fill=INK, anchor="start"))
-    body.append(text(mx + 10.5, sty + 48.0, "Closure #2 + 2 ledger tests open.", size=8.0, fill=INK, anchor="start"))
+    body.extend(circle_half(mx + 15.5, sty + 17.5, 5.2, stroke=INK, fill=ACCENT))
+    body.append(text(mx + 26.5, sty + 20.4, "Technical: PARTIAL HOLD", size=8.7, weight="bold", fill=INK, anchor="start"))
+    body.append(text(mx + 10.5, sty + 35.0, "Live v2 dispatch PASS; taint PASS;", size=8.2, fill=INK, anchor="start"))
+    body.append(text(mx + 10.5, sty + 46.8, "Closure #2 + 2 ledger tests open.", size=8.2, fill=INK, anchor="start"))
 
-    # Right half: Legal clean-room status (hatched OPEN)
     body.append(rect(mid_x, sty, cw / 2.0, sth, fill=PAPER, stroke="none", sw=0))
     body.extend(clip_diag_hatch(mid_x, sty, cw / 2.0, sth, step=5.6, stroke=GRAY_LIGHT, sw=0.85))
-    pl_x, pl_y, pl_w, pl_h = mid_x + 7.5, sty + 7.0, cw / 2.0 - 15.0, sth - 14.0
+    pl_x, pl_y, pl_w, pl_h = mid_x + 7.5, sty + 6.5, cw / 2.0 - 15.0, sth - 13.0
     body.append(rect(pl_x, pl_y, pl_w, pl_h, fill=PAPER, stroke=INK, sw=0.95))
-    body.append(hollow_diamond(pl_x + 11.5, pl_y + 14.5, 4.6, stroke=INK, fill=PAPER))
-    body.append(text(pl_x + 21.5, pl_y + 17.5, "Legal status: OPEN", size=8.6, weight="bold", fill=INK, anchor="start"))
-    body.append(text(pl_x + 8.5, pl_y + 33.5, "Requires US/UK/EU counsel", size=8.0, fill=INK, anchor="start"))
+    body.append(hollow_diamond(pl_x + 11.5, pl_y + 14.0, 4.6, stroke=INK, fill=PAPER))
+    body.append(text(pl_x + 21.5, pl_y + 17.0, "Legal status: OPEN", size=8.7, weight="bold", fill=INK, anchor="start"))
+    body.append(text(pl_x + 8.5, pl_y + 32.5, "Requires US/UK/EU counsel", size=8.2, fill=INK, anchor="start"))
 
-    # Outer heavy frame + center vertical divider
     body.append(rect(mx, sty, cw, sth, fill="none", stroke=INK, sw=1.30))
     body.append(line(mid_x, sty, mid_x, sty + sth, stroke=INK, sw=1.30))
 
     # Inline B&W-safe legend
-    leg_y = 490.0
+    leg_y = 472.5
     body.extend(circle_x(mx + 6.0, leg_y - 2.8, 3.6, stroke=INK, fill=PAPER))
-    body.append(text(mx + 13.5, leg_y, "Drill fail", size=8.0, fill=INK, anchor="start"))
-
+    body.append(text(mx + 13.5, leg_y, "Drill fail", size=8.2, fill=INK, anchor="start"))
     body.append(rect(mx + 62.0, leg_y - 6.8, 10.0, 8.0, fill=PAPER, stroke=INK, sw=0.90, dash="2.2,1.6"))
-    body.append(text(mx + 76.0, leg_y, "Audit catch", size=8.0, fill=INK, anchor="start"))
+    body.append(text(mx + 76.0, leg_y, "Audit catch", size=8.2, fill=INK, anchor="start"))
+    body.extend(circle_half(mx + 144.0, leg_y - 2.8, 3.6, stroke=INK, fill=ACCENT))
+    body.append(text(mx + 151.5, leg_y, "Partial hold (closure)", size=8.2, fill=INK, anchor="start"))
+    body.append(hollow_diamond(mx + 260.0, leg_y - 2.8, 3.8, stroke=INK, fill=PAPER))
+    body.append(text(mx + 268.0, leg_y, "Counsel gate open", size=8.2, fill=INK, anchor="start"))
 
-    body.extend(circle_half(mx + 142.0, leg_y - 2.8, 3.6, stroke=INK, fill=ACCENT))
-    body.append(text(mx + 149.5, leg_y, "Partial hold (closure)", size=8.0, fill=INK, anchor="start"))
-
-    body.append(hollow_diamond(mx + 258.0, leg_y - 2.8, 3.8, stroke=INK, fill=PAPER))
-    body.append(text(mx + 266.0, leg_y, "Counsel gate open", size=8.0, fill=INK, anchor="start"))
-
-    # Subtle rule & italic footer
-    body.append(line(mx, 499.0, right, 499.0, stroke=GRAY_LIGHT, sw=0.85))
+    # =========================================================================
+    # SUBTLE FOOTER AUDIT RECEIPT STRIP (SHAs + Jaccard moved out of main path!)
+    # =========================================================================
+    body.append(line(mx, 482.5, right, 482.5, stroke=GRAY_LIGHT, sw=0.85))
     body.append(
         text(
-            W / 2.0,
-            512.5,
-            "Executable W-17 companion lab (companion/w17-lab/ and experiments/e09_regen_drill/).",
+            mx,
+            495.0,
+            f"Audit receipt (SHAs & 5-word Jaccard): withdrawn {withdrawn_sha}  {MIDDOT}  Att. 1: {a1_sha} ({a1_jac:.4f})",
             size=8.0,
-            style="italic",
             fill=GRAY_DARK,
-            anchor="middle",
+            anchor="start",
         )
     )
     body.append(
         text(
-            W / 2.0,
-            525.0,
-            "Production field drill and US/UK/EU legal clean-room review remain open.",
+            mx,
+            506.2,
+            f"Att. 2: ({a2_jac:.4f})  {MIDDOT}  Att. 3: {a3_sha} ({a3_jac:.4f}, full lab {a3_full}).",
+            size=8.0,
+            fill=GRAY_DARK,
+            anchor="start",
+        )
+    )
+    body.append(
+        text(
+            mx,
+            520.0,
+            "Companion lab drill (experiments/e09_regen_drill/); production drill and legal clean-room review remain open.",
             size=8.0,
             style="italic",
             fill=GRAY_DARK,
-            anchor="middle",
+            anchor="start",
         )
     )
 
@@ -514,7 +491,8 @@ def draw(summary: dict[str, Any]) -> str:
 
 def self_check_svg(src_text: str) -> None:
     assert "\u2014" not in src_text, "Em dash found in source SVG"
-    assert "<image" not in src_text, "Raster <image> element forbidden"
+    assert "<image" not in src_text.lower(), "Raster <image> element forbidden"
+    assert "opacity=" not in src_text.lower(), "Transparency forbidden for KDP print"
     assert not re.search(r"\b[ERXL]-[A-Z0-9-]+\b", src_text), "Ledger ID leaked into source SVG"
     fonts = [float(m) for m in re.findall(r'font-size="([0-9.]+)"', src_text)]
     assert fonts and min(fonts) >= MIN_PT, f"Font below {MIN_PT} pt: {min(fonts) if fonts else None}"
@@ -534,10 +512,7 @@ def main() -> int:
     finish(src)
 
     spec_path = dest.with_name(dest.name + ".spec.md")
-    spec_path.write_text(
-        SPEC.format(fig_id=FIG_ID, slug=SLUG, title=TITLE, caption=CAPTION, alt=ALT),
-        encoding="utf-8",
-    )
+    spec_path.write_text(SPEC.format(fig_id=FIG_ID, slug=SLUG, title=TITLE, caption=CAPTION, alt=ALT), encoding="utf-8")
     print(f"ch20_regen_drill_receipt: wrote {src.name}, {dest.name}.svg, {dest.name}.pdf, {spec_path.name}")
     return 0
 

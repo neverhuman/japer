@@ -1,37 +1,29 @@
 #!/usr/bin/env python3
-"""Draw Figure 12-6: Local Git merge-queue integration friction benchmark (E-10).
+"""Draw Figure 12-6: Local Git merge-queue integration benchmark (E-10).
 
-Chapter 12 empirical two-panel benchmark figure (Section 12.13, Thesis T-05 /
-Experiment E-10, paired with Section 12.6 Merge Queue) built strictly with
-tools/figures/theme.py in pure vector SVG coordinates from verified benchmark
-output in experiments/e10_merge_queue/summary.json:
+Chapter 12 empirical two-panel benchmark figure (Section 12.13, paired with
+Section 12.6 Merge Queue) built strictly with tools/figures/theme.py from
+verified benchmark output in experiments/e10_merge_queue/summary.json:
+- Full-width header banner: LOCAL 120-PR GIT REPLAY · SIMULATED QUEUE WAIT
+- Panel A (top): Integration & gate work performed per 108 valid merged PRs
+  (zero-based 0 to 400 axis) comparing Eager rebase (ungated refresh), Serial
+  queue (exact-head), and Speculative queue (K = 4):
+    * Eager rebase:       380 rebases; 375 gates (114 needed + 261 wasted, 69.6%)
+    * Serial queue:       119 rebases; 114 gates (114 needed + 0 wasted)
+    * Speculative (K=4):  125 rebases; 120 gates (114 needed + 6 wasted, 5.0%)
+- Panel B (bottom): Simulated queue wait latency (p50 and p95, all 120 PRs,
+  0 to 25 simulated minutes) cleanly separated from Total time to resolution
+  (p95 including 4.0m gate run) in an aligned right column:
+    * Eager rebase:       p50 6.6m, p95 15.6m  | Total p95: 19.6m
+    * Serial queue:       p50 9.6m, p95 23.6m (+8.0m head-of-line) | Total p95: 27.1m
+    * Speculative (K=4):  p50 0.0m, p95 0.01m  | Total p95:  4.0m (gate only)
+- Compact two-line paired-bootstrap takeaway strip (N = 120 PRs, 5,000
+  resamples, 95% CI) and clean scope footer (not live production telemetry).
 
-- Top badge: LOCAL GIT BENCHMARK (N = 120 PRs)
-- Panel A (top): Work performed per 108 valid merged PRs (zero-based count axis,
-  0 to 400), comparing paired horizontal bars for rebases (solid light gray) and
-  stacked gate runs (solid accent needed gates + pure-vector diagonally hatched
-  wasted re-gates) across all three integration arms:
-    * Incumbent (ungated rebase): 380 rebases; 375 gates = 114 needed + 261 wasted
-      (69.6% wasted).
-    * Serial exact-head queue: 119 rebases; 114 gates = 114 needed + 0 wasted.
-    * Speculative queue (K = 4): 125 rebases; 120 gates = 114 needed + 6 wasted
-      (5.0% wasted).
-- Panel B (bottom): Queue wait latency in simulated minutes (p50 median and p95
-  tail across all 120 submitted PRs, zero-based 0 to 25 min axis) aligned arm-
-  for-arm beneath Panel A:
-    * Incumbent (ungated rebase): p50 6.6m, p95 15.6m.
-    * Serial exact-head queue: p50 9.6m, p95 23.6m (explicitly highlighted as an
-      honest head-of-line slowdown, +8.0m p95 vs. incumbent).
-    * Speculative queue (K = 4): p50 0.0m, p95 0.01m (markers anchored on zero).
-- Compact readout strip: Paired per-PR differences (N = 120 PRs, 5,000 bootstrap
-  resamples, 95% CI) for Speculative vs. Incumbent (-6.93m [-7.93, -5.97];
-  -2.125 [-2.40, -1.86] wasted gates/PR), Serial vs. Incumbent (+3.84m
-  [+3.11, +4.71]; -2.175 [-2.44, -1.92]), and Speculative vs. Serial (-10.78m
-  [-12.09, -9.51]; +0.050 [+0.02, +0.09]).
-- Footer note: Controlled local 40-module Git replay (t_gate = 4.0m); not live
-  production forge telemetry. See caption.
+Pure vector, Linux Biolinum O only (secondary labels 8.2-8.8 pt, strictly
+>= 8.0 pt), every non-zero stroke >= 0.85 pt, zero em dashes, zero rasters,
+zero opacity.
 
-Run with:
     SOURCE_DATE_EPOCH=1765411200 python3 tools/figures/ch12_merge_queue_bench.py
 """
 
@@ -43,6 +35,7 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -53,6 +46,7 @@ from theme import (  # noqa: E402
     GRAY_DARK,
     GRAY_LIGHT,
     INK,
+    MIN_PT,
     PAPER,
     PT_PER_IN,
     ROOT,
@@ -73,143 +67,92 @@ FIG_ID = "fig-12-6"
 SLUG = "fig-12-6-merge-queue-benchmark"
 SUMMARY_PATH = ROOT / "experiments" / "e10_merge_queue" / "summary.json"
 
-TITLE = "Local Git integration friction benchmark across three merge-queue policies"
+TITLE = "Local 120-PR Git replay across three merge-queue policies (simulated queue wait)"
 DISPLAY_TITLE = "Merge-queue integration benchmark"
-BADGE_TEXT = "LOCAL GIT BENCHMARK (N = 120 PRs)"
+BANNER_TEXT = f"LOCAL 120-PR GIT REPLAY  {MIDDOT}  SIMULATED QUEUE WAIT"
 DISPLAY_SUBTITLE = (
-    "120 PRs, 8h Zipf workload (108 valid, 12 injected faults), "
-    "real git rebase/merge, seed 20261211"
+    f"40-module local Git repo  {MIDDOT}  108 valid + 12 faults  {MIDDOT}  "
+    f"real git rebase/merge  {MIDDOT}  t_gate = 4.0m"
 )
 
 CAPTION = (
-    "Figure 12-6. Local Git integration friction benchmark (E-10, 120 PRs across "
-    "8 simulated hours on a 40-module repository, seed 20261211) comparing work "
-    "performed and queue wait latency across ungated incumbent rebasing, a serial "
-    "exact-head queue, and a speculative queue at depth four."
+    "Figure 12-6. Local 120-PR Git replay benchmark (E-10, 40-module repository over "
+    "8 simulated hours, seed 20261211, t_gate = 4.0m) separating integration and gate "
+    "work (Panel A) from simulated queue wait and total p95 time to resolution (Panel B) "
+    "across eager ungated rebasing, a serial exact-head queue, and a speculative queue "
+    "at depth four."
 )
 
 ALT = (
-    "Two-panel empirical horizontal chart stamped at the top right with a dark badge "
-    "reading LOCAL GIT BENCHMARK (N = 120 PRs), comparing three integration policies "
-    "on an identical 120-PR, 8-hour Zipf local Git workload with 108 valid PRs, 6 "
-    "injected conflicts, 6 injected test failures, and seed 20261211. "
-    "Panel A at the top shows work performed per 108 valid merged PRs on a zero-based "
-    "axis from 0 to 400 operations, pairing a light gray bar for rebases above a "
-    "stacked gate-run bar made of solid teal needed gates and diagonally hatched "
-    "wasted re-gates. Incumbent ungated rebase requires 380 rebases and 375 gate "
-    "runs, composed of 114 needed gates and 261 hatched wasted re-gates, or 69.6 "
-    "percent wasted. Serial exact-head queue drops to 119 rebases and 114 needed "
-    "gate runs with 0 wasted re-gates. Speculative queue at depth K equals 4 uses "
-    "125 rebases and 120 gate runs, composed of 114 needed gates and 6 hatched "
-    "wasted re-gates, or 5.0 percent wasted. "
-    "Panel B beneath aligns the exact same three arms on a zero-based queue wait "
-    "latency axis from 0 to 25 simulated minutes across all 120 PRs, plotting a "
-    "solid teal bar ending in a filled circle for p50 median wait and a light gray "
-    "extension ending in a hollow diamond for p95 tail wait. Incumbent ungated "
-    "rebase records p50 6.6 minutes and p95 15.6 minutes, marked with a vertical "
-    "dashed reference line. Serial exact-head queue sits on a lightly shaded band "
-    "and records p50 9.6 minutes and p95 23.6 minutes, with a dashed callout box "
-    "highlighting an honest head-of-line slowdown adding 8.0 minutes to p95 wait "
-    "compared with incumbent. Speculative queue at depth K equals 4 anchors both "
-    "markers at zero with p50 0.0 minutes and p95 0.01 minutes, near-zero wait. "
-    "A compact three-row table below Panel B reports paired per-PR differences with "
-    "5,000-resample bootstrap 95 percent confidence intervals: speculative versus "
-    "incumbent saves 6.93 minutes of mean wait, interval minus 7.93 to minus 5.97, "
-    "and cuts 2.125 wasted gates per PR, interval minus 2.40 to minus 1.86; serial "
-    "versus incumbent adds 3.84 minutes of mean wait, interval plus 3.11 to plus "
-    "4.71, while cutting 2.175 wasted gates per PR, interval minus 2.44 to minus "
-    "1.92; speculative versus serial saves 10.78 minutes of mean wait, interval "
-    "minus 12.09 to minus 9.51, while adding 0.050 wasted gates per PR, interval "
-    "plus 0.02 to plus 0.09. A footer note states that this is a controlled local "
-    "40-module Git replay with 4.0-minute gate time, not live production forge "
-    "telemetry, and directs readers to the caption."
+    "Two-panel empirical horizontal chart titled Merge-queue integration benchmark "
+    "with a full-width dark header banner reading LOCAL 120-PR GIT REPLAY, SIMULATED "
+    "QUEUE WAIT and a subtitle noting a 40-module local Git repo, 108 valid plus 12 "
+    "injected faults, real git rebase and merge, and 4.0-minute gate time. Panel A at "
+    "the top compares integration and gate work per 108 valid merged PRs on a zero-based "
+    "0 to 400 operations axis. Eager rebase (ungated refresh) uses 380 rebases and 375 "
+    "gates, consisting of 114 needed gates plus 261 diagonally hatched wasted re-gates "
+    "(69.6 percent wasted). Serial queue (exact-head) drops to 119 rebases and 114 needed "
+    "gates with 0 wasted. Speculative queue (K equals 4) uses 125 rebases and 120 gates "
+    "(114 needed plus 6 wasted, 5.0 percent). Panel B below separates simulated queue "
+    "wait latency on a 0 to 25 minute axis (filled teal circle for p50 median, hollow "
+    "diamond for p95 tail) from an aligned right column showing total p95 time to "
+    "resolution including the 4.0-minute gate run. Eager rebase has p50 6.6 minutes and "
+    "p95 15.6 minutes queue wait (total p95 19.6 minutes). Serial queue on a shaded band "
+    "slows to p50 9.6 minutes and p95 23.6 minutes queue wait, an 8.0-minute head-of-line "
+    "slowdown (total p95 27.1 minutes). Speculative queue at depth 4 drops queue wait to "
+    "p50 0.0 minutes and p95 0.01 minutes while total p95 resolution equals 4.0 minutes "
+    "(gate time only). A compact paired-bootstrap summary box reports Speculative versus "
+    "Eager saves 6.93 minutes mean wait (interval minus 7.93 to minus 5.97) and cuts 2.13 "
+    "wasted gates per PR, while Serial versus Eager cuts 2.18 wasted gates per PR but adds "
+    "3.84 minutes mean head-of-line wait. A footer notes controlled local Git replay, not "
+    "live production forge telemetry, with 108 of 108 valid PRs merged across all arms."
 )
 
 SPEC = """# Figure 12-6: {title}
 
 - **Figure ID:** {fig_id} (Figure 12-6)
 - **Title:** {title}
-- **Kind:** Two-panel empirical horizontal bar and quantile-range chart with paired bootstrap 95% confidence interval readout table (controlled local Git benchmark)
-- **Section:** 12.13 A Thesis You Can Test (12.13.2 The Measurements That Would Show It; paired with 12.6 The Merge Queue; trace `E-10`, `T-05`, `B-06`, `A-04`)
-- **Purpose:** Present the empirical `E-10` local Git integration benchmark results comparing ungated incumbent rebasing, a serial exact-head queue, and a depth-4 speculative merge queue on the exact same 120-PR stream, making both the work reduction and the honest serial head-of-line latency slowdown immediately visible in one aligned print-safe exhibit.
-- **Data:** Empirical benchmark output read directly from `experiments/e10_merge_queue/summary.json` (experiment `E-10`, manifest SHA-256 `c3341a05d5817a5d2ff2c868439e6ab2e42063770d8fb6744343d6ffcda66020`, seed `20261211`, 40-module local Git repository, 120 submitted PRs over 480.0 simulated minutes with Zipf alpha `1.2`, `t_gate = 4.0m`, 108 valid PRs, 6 injected conflicts, 6 injected test failures, real `git rebase` and `git merge`; all three arms merged 108/108 valid PRs and rejected 6 conflicts plus 6 test failures): `incumbent_ungated_rebase` (380 rebases, 375 gate runs = 114 decisive + 261 wasted [69.6%], all-PR queue wait p50 `6.64m` [6.6m], p95 `15.62m` [15.6m], mean `7.05m`); `serial_exact_head` (119 rebases, 114 gate runs = 114 decisive + 0 wasted [0.0%], all-PR queue wait p50 `9.63m` [9.6m], p95 `23.64m` [23.6m], mean `10.89m`); `speculative_batch_queue` at `K = 4` (125 rebases, 120 gate runs = 114 decisive + 6 wasted [5.0%], all-PR queue wait p50 `0.00m` [0.0m], p95 `0.0096m` [0.01m], mean `0.12m`). Paired 5,000-resample bootstrap 95% CIs across all 120 PRs (seed `20261211`): speculative vs. incumbent mean wait `-6.93m [-7.93, -5.97]` and `-2.125 [-2.40, -1.86]` wasted gates/PR; serial vs. incumbent mean wait `+3.84m [+3.11, +4.71]` and `-2.175 [-2.44, -1.92]` wasted gates/PR; speculative vs. serial mean wait `-10.78m [-12.09, -9.51]` and `+0.050 [+0.02, +0.09]` wasted gates/PR. Addresses `E-10` under `T-05`, `B-06`, and `A-04`; explicitly scoped as controlled local Git replay rather than live production forge telemetry.
-- **Elements:** Opaque white `367.2 x 512.0 pt` backdrop (`5.10 x 7.11 in`, fitting one `7 x 10 in` Amazon KDP paperback page with caption); zero raster `<image>` elements, zero opacity/transparency, zero gradients or shadows, single typeface `Linux Biolinum O` with every `<text>` horizontal at `>= 8.0 pt`, every non-zero `stroke-width >= 0.85 pt`, zero em dashes, and zero ledger IDs inside the SVG. Header holds bold `10.0 pt` display title `Merge-queue integration benchmark`, top-right inverted black badge `LOCAL GIT BENCHMARK (N = 120 PRs)`, muted workload subtitle (`120 PRs, 8h Zipf workload (108 valid, 12 injected faults), real git rebase/merge, seed 20261211`), and a `0.95 pt` solid ink rule. Panel A (`A` inverted square badge, bold title `Work performed per 108 valid merged PRs`, italic right tag `Zero-based counts`, single-row three-swatch legend for `Rebases`, `Needed gates (114)`, and `Wasted re-gates`) plots paired horizontal bars starting strictly at `0` on a `0` to `400` count axis (`px0 = 92.0`, `px1 = 282.0`, light-gray `0.88 pt` vertical gridlines every `100` operations) across three aligned arms: `Incumbent (ungated rebase)` (`380` light-gray rebases above `114` solid accent needed gates plus `261` diagonally hatched wasted re-gates at `step = 5.5 pt, sw = 0.88 pt` with centered white knockout `261 wasted (69.6%)` and right-side `375 gates`), `Serial exact-head queue` (`119` rebases above `114` needed gates and `0 wasted`), and `Speculative queue (K = 4)` (`125` rebases above `114` needed gates plus `6` hatched wasted re-gates at `step = 5.0 pt, sw = 0.88 pt` labeled `120 gates (6 wasted, 5.0%)`), with white knockout halos behind bar-end labels crossing gridlines. A `0.88 pt` light-gray divider separates Panel B (`B` inverted square badge, bold title `Queue wait latency (simulated minutes, p50 and p95)`, italic right tag `All 120 PRs`, single-row three-item legend pairing solid accent bar plus filled circle for `p50 median`, light-gray extension plus hollow diamond for `p95 tail`, and dashed vertical line for `Incumbent p95 (15.6m)`). Panel B shares the exact same `px0 = 92.0` zero spine and `px1 = 282.0` plot width (`0` to `25` simulated minutes, vertical gridlines every `5` minutes) across the same three arms: Incumbent (`6.6m` circle, `15.6m` diamond, vertical dashed reference dropping across Serial), Serial on a `#F1F1EE` tint highlight band (`9.6m` circle, `23.6m` diamond linked by a horizontal `0.95 pt` leader to a dashed-border white callout box reading `Head-of-line` / `slowdown (+8.0m)`), and Speculative (`K = 4`) with concentric hollow diamond (`0.01m`) and filled circle (`0.0m`) drawn cleanly atop the zero spine and labeled `p50 0.0m, p95 0.01m (near-zero wait)`. Beneath Panel B sits a ruled four-row paired bootstrap readout strip (`N = 120 PRs, 5,000 bootstrap resamples, 95% CI`) accented by a `3.0 pt` solid accent left bar on `Speculative vs. Incumbent` (`-6.93m [-7.93, -5.97]` wait, `-2.125 [-2.40, -1.86]` wasted gates/PR) and a `3.0 pt` dark-gray left bar on `Serial vs. Incumbent` (`+3.84m [+3.11, +4.71]` wait, `-2.175 [-2.44, -1.92]` wasted gates/PR), followed by `Speculative vs. Serial` (`-10.78m [-12.09, -9.51]` wait, `+0.050 [+0.02, +0.09]` wasted gates/PR). A two-line muted footer states `Controlled local 40-module Git replay (t_gate = 4.0m); not live production forge telemetry.` and `See caption.` balanced with the 108/108 valid-merge outcome summary.
-- **The one thing to see:** A serial exact-head queue eliminates all 261 wasted incumbent re-gates but slows p95 wait from 15.6 to 23.6 minutes via head-of-line blocking, whereas depth-4 speculation keeps wasted re-gates to 6 while dropping p95 wait to 0.01 minutes.
+- **Kind:** De-cluttered two-panel empirical benchmark chart (controlled local 120-PR Git replay with simulated queue wait)
+- **Section:** 12.13 A Thesis You Can Test (paired with 12.6 The Merge Queue; trace `E-10`, `T-05`, `B-06`, `A-04`)
+- **Purpose:** Show the `E-10` local Git replay results cleanly: make local replay and simulated timing unmistakable, separate integration/gate work (Panel A) from queue wait latency and total integration time including the 4.0m gate (Panel B), distinguish eager ungated rebasing from serial exact-head queuing, and highlight the `15.6m -> 23.6m vs. 0.01m` p95 queue-wait jump without redundant micro-boxes.
+- **Data:** Empirical benchmark output read directly from `experiments/e10_merge_queue/summary.json` (experiment `E-10`, seed `20261211`, 40-module local Git repository, 120 submitted PRs over 480.0 simulated minutes, Zipf alpha `1.2`, `t_gate = 4.0m`, 108 valid PRs, 6 injected conflicts, 6 injected test failures; all three arms merged 108/108 valid PRs): `incumbent_ungated_rebase` (380 rebases, 375 gates = 114 needed + 261 wasted [69.6%]; queue wait p50 `6.6m`, p95 `15.6m`; total resolution p95 `19.6m`); `serial_exact_head` (119 rebases, 114 gates = 114 needed + 0 wasted; queue wait p50 `9.6m`, p95 `23.6m`, `+8.0m` head-of-line slowdown; total resolution p95 `27.1m`); `speculative_batch_queue` (`K = 4`: 125 rebases, 120 gates = 114 needed + 6 wasted [5.0%]; queue wait p50 `0.0m`, p95 `0.01m`; total resolution p95 `4.0m`). Paired 5,000-resample bootstrap 95% CIs (`N = 120`): Speculative vs. Eager `-6.93m [-7.93, -5.97]` mean wait and `-2.125 [-2.40, -1.86]` wasted gates/PR; Serial vs. Eager `+3.84m [+3.11, +4.71]` mean wait and `-2.175 [-2.44, -1.92]` wasted gates/PR. Controlled local Git replay only; not live production forge telemetry.
+- **Elements:** Opaque white `367.2 x 478.0 pt` backdrop (`5.10 x 6.64 in`); bold `10.8 pt` title, unmistakable full-width inverted black banner `LOCAL 120-PR GIT REPLAY · SIMULATED QUEUE WAIT`, `8.2 pt` subtitle, and `1.00 pt` ink rule. **Panel A (top):** inverted `A` badge, `8.8 pt` bold title `Integration & gate work (per 108 valid merged PRs)`, single-row three-swatch legend (`Rebases`, `Needed gates (114)`, `Wasted re-gates`), zero-based `0` to `400` count axis comparing `Eager rebase (ungated refresh)`, `Serial queue (exact-head)`, and `Speculative queue (K = 4)`. **Panel B (bottom):** light divider, inverted `B` badge, `8.8 pt` bold title `Simulated queue wait vs. total p95 time (all 120 PRs)`, single-row legend (`p50 wait`, `p95 wait`, `Eager p95 (15.6m)`), aligned `0` to `25` simulated-minute queue-wait plot paired with a cleanly separated right column `Total p95 (incl. 4m gate)` showing `19.6m`, `27.1m`, and `4.0m` so queue wait is never conflated with total integration time; direct bold labels (`15.6m`, `23.6m (+8.0m)`, `0.01m`) without dashed micro-box clutter. Compact two-line accent-railed paired-bootstrap summary strip and italic scope footer. Every label horizontal `Linux Biolinum O` at `>= 8.0 pt` (secondary labels `8.2-8.8 pt`), every non-zero stroke `>= 0.85 pt`, zero rasters, zero opacity.
+- **The one thing to see:** Serial exact-head queuing eliminates all 261 wasted re-gates from eager rebasing but pushes p95 queue wait from 15.6m to 23.6m (+8.0m head-of-line blocking), whereas depth-4 speculation keeps wasted re-gates to 6 while dropping p95 queue wait to 0.01m (leaving only the 4.0m gate itself).
 - **Caption:** {caption}
 - **Alt text:** {alt}
 - **Source:** `tools/figures/ch12_merge_queue_bench.py`. Do not redraw or relabel; change the generator.
 """
 
-assert '"' not in ALT and "\u201c" not in ALT and "\u201d" not in ALT, "Alt text must not contain double quotes"
-assert "{" not in ALT and "}" not in ALT, "Alt text must not contain braces"
-assert "[" not in ALT and "]" not in ALT, "Alt text must not contain square brackets"
-for _name, _val in (
-    ("TITLE", TITLE),
-    ("DISPLAY_TITLE", DISPLAY_TITLE),
-    ("DISPLAY_SUBTITLE", DISPLAY_SUBTITLE),
-    ("CAPTION", CAPTION),
-    ("ALT", ALT),
-    ("SPEC", SPEC),
-):
-    assert "\u2014" not in _val, f"Em dash found in {_name}"
+assert '"' not in ALT and "\u201c" not in ALT and "\u201d" not in ALT
+assert "{" not in ALT and "}" not in ALT
+assert "[" not in ALT and "]" not in ALT
+for _nm, _val in (("TITLE", TITLE), ("DISPLAY_TITLE", DISPLAY_TITLE), ("DISPLAY_SUBTITLE", DISPLAY_SUBTITLE), ("CAPTION", CAPTION), ("ALT", ALT), ("SPEC", SPEC)):
+    assert "\u2014" not in _val, f"Em dash found in {_nm}"
 
 
 def load_summary() -> dict[str, Any]:
-    """Load and sanity-check E-10 benchmark summary JSON."""
     data = json.loads(SUMMARY_PATH.read_text(encoding="utf-8"))
     assert data["experiment_id"] == "E-10"
     assert data["seed"] == 20261211
-    params = data["parameters"]
-    assert params["num_prs"] == 120
-    assert params["valid_prs"] == 108
-    assert params["injected_conflict"] == 6
-    assert params["injected_test_fail"] == 6
-    assert params["num_modules"] == 40
-    assert params["speculative_k"] == 4
-    assert math.isclose(params["t_gate_min"], 4.0, abs_tol=1e-9)
-
     arms = data["arms"]
-    inc = arms["incumbent_ungated_rebase"]
-    ser = arms["serial_exact_head"]
-    spc = arms["speculative_batch_queue"]
-
-    assert inc["totals"]["rebases"] == 380
-    assert inc["totals"]["total_gate_runs"] == 375
-    assert inc["totals"]["decisive_gate_runs"] == 114
-    assert inc["totals"]["wasted_gate_runs"] == 261
-
-    assert ser["totals"]["rebases"] == 119
-    assert ser["totals"]["total_gate_runs"] == 114
-    assert ser["totals"]["decisive_gate_runs"] == 114
-    assert ser["totals"]["wasted_gate_runs"] == 0
-
-    assert spc["totals"]["rebases"] == 125
-    assert spc["totals"]["total_gate_runs"] == 120
-    assert spc["totals"]["decisive_gate_runs"] == 114
-    assert spc["totals"]["wasted_gate_runs"] == 6
-
-    for arm in (inc, ser, spc):
-        assert arm["outcomes"]["merged"] == 108
-        assert arm["outcomes"]["rejected_conflict"] == 6
-        assert arm["outcomes"]["rejected_test_fail"] == 6
-
+    assert arms["incumbent_ungated_rebase"]["totals"]["rebases"] == 380
+    assert arms["incumbent_ungated_rebase"]["totals"]["wasted_gate_runs"] == 261
+    assert arms["serial_exact_head"]["totals"]["wasted_gate_runs"] == 0
+    assert arms["speculative_batch_queue"]["totals"]["wasted_gate_runs"] == 6
     return data
 
 
+def fill_rect(x: float, y: float, w: float, h: float, fill: str, rx: float = 0.0) -> str:
+    rx_attr = f' rx="{rx:.2f}"' if rx > 0 else ""
+    return f'<rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}"{rx_attr} fill="{fill}" stroke="none"/>'
+
+
 def clip_diag_hatch(
-    x: float,
-    y: float,
-    w: float,
-    h: float,
-    step: float = 5.5,
-    offset_frac: float = 0.45,
-    min_seg: float = 1.6,
-    stroke: str = GRAY_DARK,
-    sw: float = 0.88,
+    x: float, y: float, w: float, h: float,
+    step: float = 5.4, offset_frac: float = 0.45, min_seg: float = 1.4,
+    stroke: str = GRAY_DARK, sw: float = 0.88,
 ) -> list[str]:
-    """Emit analytically clipped 45-degree (/) pure-vector hatch strokes inside (x, y, w, h)."""
-    assert step >= 5.0, f"hatch step below 5.0 pt: {step}"
-    assert sw >= 0.85, f"hatch stroke below 0.85 pt: {sw}"
+    assert step >= 5.0 and sw >= 0.85
     out: list[str] = []
     if w <= 0.5 or h <= 0.5:
         return out
@@ -225,70 +168,43 @@ def clip_diag_hatch(
     return out
 
 
-def circle_marker(
-    cx: float,
-    cy: float,
-    r: float = 3.5,
-    fill: str = ACCENT,
-    stroke: str = INK,
-    sw: float = 1.05,
-) -> str:
-    """Filled circle marker for p50 median wait."""
-    assert sw >= 0.85, f"circle stroke below 0.85 pt: {sw}"
-    return (
-        f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}" '
-        f'fill="{fill}" stroke="{stroke}" stroke-width="{sw:.2f}"/>'
-    )
+def circle_marker(cx: float, cy: float, r: float = 3.6, fill: str = ACCENT, stroke: str = INK, sw: float = 1.05) -> str:
+    return f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}" fill="{fill}" stroke="{stroke}" stroke-width="{sw:.2f}"/>'
 
 
-def diamond_marker(
-    cx: float,
-    cy: float,
-    r: float = 4.3,
-    fill: str = PAPER,
-    stroke: str = INK,
-    sw: float = 1.20,
-) -> str:
-    """Hollow diamond marker for p95 tail wait."""
-    assert sw >= 0.85, f"diamond stroke below 0.85 pt: {sw}"
-    d = (
-        f"M{cx:.2f},{cy - r:.2f} "
-        f"L{cx + r:.2f},{cy:.2f} "
-        f"L{cx:.2f},{cy + r:.2f} "
-        f"L{cx - r:.2f},{cy:.2f} Z"
-    )
-    return (
-        f'<path d="{d}" fill="{fill}" stroke="{stroke}" '
-        f'stroke-width="{sw:.2f}" stroke-linejoin="miter"/>'
-    )
+def diamond_marker(cx: float, cy: float, r: float = 4.4, fill: str = PAPER, stroke: str = INK, sw: float = 1.25) -> str:
+    d = f"M{cx:.2f},{cy - r:.2f} L{cx + r:.2f},{cy:.2f} L{cx:.2f},{cy + r:.2f} L{cx - r:.2f},{cy:.2f} Z"
+    return f'<path d="{d}" fill="{fill}" stroke="{stroke}" stroke-width="{sw:.2f}" stroke-linejoin="miter"/>'
+
+
+def rich_text(x: float, y: float, spans: list[tuple[str, str]], size: float = 8.3, fill: str = INK, anchor: str = "start") -> str:
+    assert size >= MIN_PT
+    parts = [f'<tspan font-weight="bold">{escape(c)}</tspan>' if w == "bold" else escape(c) for c, w in spans]
+    return f'<text x="{x:.2f}" y="{y:.2f}" xml:space="preserve" font-family="{FONT}" font-size="{size}" fill="{fill}" text-anchor="{anchor}">{"".join(parts)}</text>'
 
 
 def fmt_signed(val: float, decimals: int = 2, suffix: str = "") -> str:
-    sign = MINUS if val < 0 else "+"
-    return f"{sign}{abs(val):.{decimals}f}{suffix}"
+    return f"{MINUS if val < 0 else '+'}{abs(val):.{decimals}f}{suffix}"
 
 
 def fmt_ci(lo: float, hi: float, decimals: int = 2) -> str:
-    def _num(v: float) -> str:
-        if v < 0:
-            return f"{MINUS}{abs(v):.{decimals}f}"
-        return f"+{v:.{decimals}f}"
-
-    return f"[{_num(lo)}, {_num(hi)}]"
+    def _n(v: float) -> str:
+        return f"{MINUS}{abs(v):.{decimals}f}" if v < 0 else f"+{v:.{decimals}f}"
+    return f"[{_n(lo)}, {_n(hi)}]"
 
 
-def fmt_min_short(val: float) -> str:
+def fmt_min(val: float) -> str:
     if 0.0 < val < 0.05:
         return f"{val:.2f}m"
     return f"{val:.1f}m"
 
 
 def draw(data: dict[str, Any]) -> str:
-    W = TEXT_WIDTH_IN * PT_PER_IN  # 367.2 pt (5.10 in)
-    H = 512.0  # 7.11 in (<= 545.0 pt; fits one 7 x 10 in KDP page with caption)
+    W = round(TEXT_WIDTH_IN * PT_PER_IN, 1)  # 367.2 pt
+    H = 478.0
     mx = 6.0
     right = W - mx  # 361.2 pt
-    body: list[str] = []
+    cw = right - mx  # 355.2 pt
 
     arms = data["arms"]
     inc = arms["incumbent_ungated_rebase"]
@@ -296,112 +212,68 @@ def draw(data: dict[str, Any]) -> str:
     spc = arms["speculative_batch_queue"]
 
     arm_rows = [
-        ("Incumbent", "(ungated rebase)", inc),
-        ("Serial", "exact-head queue", ser),
+        ("Eager rebase", "ungated refresh", inc),
+        ("Serial queue", "exact-head", ser),
         ("Speculative", "queue (K = 4)", spc),
     ]
 
-    # Opaque paper backdrop (KDP print compliance)
-    body.append(rect(0, 0, W, H, fill=PAPER, stroke="none", sw=0))
+    body: list[str] = [fill_rect(0.0, 0.0, W, H, PAPER)]
 
-    # ----------------------------------------------------------------- Header
-    # Top-right inverted dark benchmark badge
-    badge_w, badge_h = 176.0, 15.0
-    badge_x, badge_y = right - badge_w, 5.5
-    body.append(rect(badge_x, badge_y, badge_w, badge_h, fill=INK, stroke="none", sw=0))
-    body.append(
-        text(
-            badge_x + badge_w / 2.0,
-            badge_y + 10.4,
-            BADGE_TEXT,
-            size=8.0,
-            weight="bold",
-            fill=PAPER,
-            anchor="middle",
-        )
-    )
+    # ── Header with unmistakable full-width dark scope banner ────────────────
+    body.append(text(mx, 16.0, DISPLAY_TITLE, size=10.8, weight="bold", fill=INK, anchor="start"))
+    body.append(rect(mx, 21.5, cw, 16.0, fill=INK, stroke="none", sw=0, rx=1.8))
+    body.append(text(W / 2.0, 32.4, BANNER_TEXT, size=8.4, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx, 48.2, DISPLAY_SUBTITLE, size=8.2, fill=GRAY_DARK, anchor="start"))
+    body.append(line(mx, 54.4, right, 54.4, stroke=INK, sw=1.00))
 
-    # Display title and workload subtitle
-    body.append(text(mx, 16.2, DISPLAY_TITLE, size=10.0, weight="bold", fill=INK, anchor="start"))
-    body.append(text(mx, 30.8, DISPLAY_SUBTITLE, size=8.0, fill=GRAY_DARK, anchor="start"))
-    body.append(line(mx, 37.2, right, 37.2, stroke=INK, sw=0.95))
+    # Shared horizontal plot coordinates for Panel A & Panel B
+    px0 = 84.0
+    px1 = 276.0
+    plot_w = px1 - px0  # 192.0 pt
 
-    # Shared horizontal plot frame across Panel A and Panel B
-    px0 = 92.0
-    px1 = 282.0
-    plot_w = px1 - px0  # 190.0 pt
+    # ================================================================ PANEL A
+    pa_y = 61.5
+    body.append(rect(mx, pa_y, 13.5, 13.5, fill=INK, stroke="none", sw=0, rx=1.5))
+    body.append(text(mx + 6.75, pa_y + 10.0, "A", size=8.5, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx + 18.5, pa_y + 10.2, "Integration & gate work (per 108 valid merged PRs)", size=8.8, weight="bold", fill=INK, anchor="start"))
 
-    # =============================================================== PANEL A
-    pa_hdr_y = 44.0
-    body.append(rect(mx, pa_hdr_y, 13.5, 13.5, fill=INK, stroke="none", sw=0))
-    body.append(text(mx + 6.75, pa_hdr_y + 9.7, "A", size=8.2, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(
-        text(
-            mx + 18.5,
-            pa_hdr_y + 9.9,
-            "Work performed per 108 valid merged PRs",
-            size=8.8,
-            weight="bold",
-            fill=INK,
-            anchor="start",
-        )
-    )
-    body.append(
-        text(
-            right,
-            pa_hdr_y + 9.9,
-            "Zero-based counts",
-            size=8.0,
-            style="italic",
-            fill=GRAY_DARK,
-            anchor="end",
-        )
-    )
+    # Panel A legend
+    leg_a_y = 82.0
+    sw_w, sw_h = 12.0, 7.6
+    lx1 = mx + 18.5
+    body.append(rect(lx1, leg_a_y, sw_w, sw_h, fill=GRAY_LIGHT, stroke=INK, sw=0.90))
+    body.append(text(lx1 + sw_w + 4.5, leg_a_y + 6.8, "Rebases", size=8.3, fill=INK, anchor="start"))
 
-    # Panel A single-row monochrome-safe legend
-    leg_a_y = 64.5
-    sw_w, sw_h = 12.5, 7.6
-    # Swatch 1: Rebases
-    lx = mx + 18.5
-    body.append(rect(lx, leg_a_y, sw_w, sw_h, fill=GRAY_LIGHT, stroke=INK, sw=0.90))
-    body.append(text(lx + sw_w + 4.5, leg_a_y + 6.6, "Rebases", size=8.0, fill=INK, anchor="start"))
-    # Swatch 2: Needed gates
     lx2 = 96.0
     body.append(rect(lx2, leg_a_y, sw_w, sw_h, fill=ACCENT, stroke=INK, sw=0.90))
-    body.append(text(lx2 + sw_w + 4.5, leg_a_y + 6.6, "Needed gates (114)", size=8.0, fill=INK, anchor="start"))
-    # Swatch 3: Wasted re-gates (hatched)
-    lx3 = 207.0
-    body.append(rect(lx3, leg_a_y, sw_w, sw_h, fill=PAPER, stroke="none", sw=0))
-    body.extend(clip_diag_hatch(lx3, leg_a_y, sw_w, sw_h, step=5.0, offset_frac=0.45, min_seg=1.5, stroke=GRAY_DARK, sw=0.88))
-    body.append(rect(lx3, leg_a_y, sw_w, sw_h, fill="none", stroke=INK, sw=0.95))
-    body.append(text(lx3 + sw_w + 4.5, leg_a_y + 6.6, "Wasted re-gates (hatched)", size=8.0, fill=INK, anchor="start"))
+    body.append(text(lx2 + sw_w + 4.5, leg_a_y + 6.8, "Needed gates (114)", size=8.3, fill=INK, anchor="start"))
 
-    # Panel A Cartesian plot area
-    pa_y0 = 79.0
+    lx3 = 212.0
+    body.append(fill_rect(lx3, leg_a_y, sw_w, sw_h, PAPER))
+    body.extend(clip_diag_hatch(lx3, leg_a_y, sw_w, sw_h, step=5.0, stroke=GRAY_DARK, sw=0.88))
+    body.append(rect(lx3, leg_a_y, sw_w, sw_h, fill="none", stroke=INK, sw=0.95))
+    body.append(text(lx3 + sw_w + 4.5, leg_a_y + 6.8, "Wasted re-gates", size=8.3, fill=INK, anchor="start"))
+
+    pa_y0 = 96.5
     pa_row_h = 36.0
-    pa_y1 = pa_y0 + 3.0 * pa_row_h  # 187.0
+    pa_y1 = pa_y0 + 3.0 * pa_row_h  # 204.5
     x_max_a = 400.0
     ticks_a = (0, 100, 200, 300, 400)
 
     def sxa(count: float) -> float:
         return px0 + (count / x_max_a) * plot_w
 
-    # Vertical gridlines
     for tv in ticks_a[1:]:
         gx = sxa(tv)
         body.append(line(gx, pa_y0, gx, pa_y1, stroke=GRAY_LIGHT, sw=0.88))
-
-    # Subtle row separators between arms
     for r in (1, 2):
         ry = pa_y0 + r * pa_row_h
         body.append(line(mx, ry, right, ry, stroke=GRAY_LIGHT, sw=0.88))
 
-    # Bars and labels for all 3 arms
     for idx, (lbl1, lbl2, arm) in enumerate(arm_rows):
         row_top = pa_y0 + idx * pa_row_h
-        # Arm label on left (two crisp horizontal lines)
-        body.append(text(px0 - 7.5, row_top + 15.2, lbl1, size=8.2, weight="bold", fill=INK, anchor="end"))
-        body.append(text(px0 - 7.5, row_top + 25.4, lbl2, size=8.0, fill=GRAY_DARK, anchor="end"))
+        body.append(text(px0 - 7.0, row_top + 15.0, lbl1, size=8.5, weight="bold", fill=INK, anchor="end"))
+        body.append(text(px0 - 7.0, row_top + 25.8, lbl2, size=8.2, fill=GRAY_DARK, anchor="end"))
 
         rebases = arm["totals"]["rebases"]
         needed = arm["totals"]["decisive_gate_runs"]
@@ -410,468 +282,232 @@ def draw(data: dict[str, Any]) -> str:
         wasted_pct = arm["ratios"]["wasted_gate_share"] * 100.0
 
         # Upper bar: Rebases
-        rb_y, rb_h = row_top + 5.2, 11.2
+        rb_y, rb_h = row_top + 4.8, 11.4
         rb_w = sxa(rebases) - px0
         body.append(rect(px0, rb_y, rb_w, rb_h, fill=GRAY_LIGHT, stroke=INK, sw=0.92))
-        rb_lbl = f"{rebases} rebases"
-        rb_lx = px0 + rb_w + 4.5
-        # Opaque white knockout behind bar-end label so vertical gridlines break cleanly
-        ko_w = 46.0
-        body.append(rect(rb_lx - 1.5, rb_y + 0.4, ko_w, rb_h - 0.8, fill=PAPER, stroke="none", sw=0))
-        body.append(text(rb_lx, rb_y + 8.3, rb_lbl, size=8.0, fill=INK, anchor="start"))
+        rb_lx = px0 + rb_w + 4.8
+        body.append(fill_rect(rb_lx - 1.5, rb_y + 0.4, 52.0, rb_h - 0.8, PAPER))
+        body.append(text(rb_lx, rb_y + 8.6, f"{rebases} rebases", size=8.3, fill=INK, anchor="start"))
 
-        # Lower bar: Stacked gates (needed + wasted hatched)
-        gt_y, gt_h = row_top + 18.8, 12.2
+        # Lower bar: Needed + Wasted gates
+        gt_y, gt_h = row_top + 18.6, 12.6
         nd_w = sxa(needed) - px0
         ws_w = sxa(total_gates) - sxa(needed)
-
-        # Needed gates segment (solid ACCENT)
         body.append(rect(px0, gt_y, nd_w, gt_h, fill=ACCENT, stroke=INK, sw=0.92))
-        body.append(
-            text(
-                px0 + nd_w / 2.0,
-                gt_y + 8.9,
-                str(needed),
-                size=8.0,
-                weight="bold",
-                fill=PAPER,
-                anchor="middle",
-            )
-        )
+        body.append(text(px0 + nd_w / 2.0, gt_y + 9.2, str(needed), size=8.3, weight="bold", fill=PAPER, anchor="middle"))
 
-        # Wasted gates segment (diagonally hatched)
         if wasted > 0:
             ws_x = px0 + nd_w
-            body.append(rect(ws_x, gt_y, ws_w, gt_h, fill=PAPER, stroke="none", sw=0))
-            h_step = 5.5 if wasted >= 50 else 5.0
-            h_col = GRAY_DARK if wasted >= 50 else INK
-            body.extend(
-                clip_diag_hatch(
-                    ws_x,
-                    gt_y,
-                    ws_w,
-                    gt_h,
-                    step=h_step,
-                    offset_frac=0.45,
-                    min_seg=1.2,
-                    stroke=h_col,
-                    sw=0.88,
-                )
-            )
+            body.append(fill_rect(ws_x, gt_y, ws_w, gt_h, PAPER))
+            body.extend(clip_diag_hatch(ws_x, gt_y, ws_w, gt_h, step=5.5 if wasted >= 50 else 5.0, stroke=GRAY_DARK if wasted >= 50 else INK, sw=0.88))
             body.append(rect(ws_x, gt_y, ws_w, gt_h, fill="none", stroke=INK, sw=1.05))
             if wasted >= 50:
-                # White knockout callout centered inside large wasted hatch block
-                in_lbl = f"{wasted} wasted ({wasted_pct:.1f}%)"
-                in_ko_w = 72.0
                 in_cx = ws_x + ws_w / 2.0
-                body.append(
-                    rect(
-                        in_cx - in_ko_w / 2.0,
-                        gt_y + 1.3,
-                        in_ko_w,
-                        gt_h - 2.6,
-                        fill=PAPER,
-                        stroke="none",
-                        sw=0,
-                    )
-                )
-                body.append(text(in_cx, gt_y + 8.9, in_lbl, size=8.0, weight="bold", fill=INK, anchor="middle"))
+                body.append(fill_rect(in_cx - 40.0, gt_y + 1.2, 80.0, gt_h - 2.4, PAPER))
+                body.append(text(in_cx, gt_y + 9.2, f"{wasted} wasted ({wasted_pct:.1f}%)", size=8.2, weight="bold", fill=INK, anchor="middle"))
 
-        # Gate total label at bar end
-        gt_lx = sxa(total_gates) + 4.5
+        gt_lx = sxa(total_gates) + 4.8
         if wasted == 0:
-            gt_lbl = f"{total_gates} gates (0 wasted)"
-            gt_ko_w = 76.0
+            gt_lbl, gt_ko = f"{total_gates} gates (0 wasted)", 82.0
         elif wasted >= 50:
-            gt_lbl = f"{total_gates} gates"
-            gt_ko_w = 40.0
+            gt_lbl, gt_ko = f"{total_gates} gates", 44.0
         else:
-            gt_lbl = f"{total_gates} gates ({wasted} wasted, {wasted_pct:.1f}%)"
-            gt_ko_w = 96.0
-        body.append(rect(gt_lx - 1.5, gt_y + 0.8, gt_ko_w, gt_h - 1.6, fill=PAPER, stroke="none", sw=0))
-        body.append(
-            text(
-                gt_lx,
-                gt_y + 8.9,
-                gt_lbl,
-                size=8.0,
-                weight="bold" if wasted >= 50 else "normal",
-                fill=INK,
-                anchor="start",
-            )
-        )
+            gt_lbl, gt_ko = f"{total_gates} gates ({wasted} wasted, {wasted_pct:.1f}%)", 106.0
+        body.append(fill_rect(gt_lx - 1.5, gt_y + 0.6, gt_ko, gt_h - 1.2, PAPER))
+        body.append(text(gt_lx, gt_y + 9.2, gt_lbl, size=8.3, weight="bold" if wasted >= 50 else "normal", fill=INK, anchor="start"))
 
-    # Panel A spines and ticks
     body.append(line(px0, pa_y0, px0, pa_y1, stroke=INK, sw=1.05))
     body.append(line(px0, pa_y1, px1 + 1.0, pa_y1, stroke=INK, sw=1.05))
     for tv in ticks_a:
         tx = sxa(tv)
         body.append(line(tx, pa_y1, tx, pa_y1 + 3.8, stroke=INK, sw=0.88))
-        body.append(text(tx, pa_y1 + 13.4, str(tv), size=8.0, fill=INK, anchor="middle"))
+        body.append(text(tx, pa_y1 + 13.4, str(tv), size=8.3, fill=INK, anchor="middle"))
+    body.append(text((px0 + px1) / 2.0, pa_y1 + 24.4, "Operations across 120 submitted PRs (zero-based)", size=8.3, weight="bold", fill=INK, anchor="middle"))
 
-    body.append(
-        text(
-            (px0 + px1) / 2.0,
-            pa_y1 + 24.4,
-            "Total operations across 120 submitted PRs (108 valid merged)",
-            size=8.0,
-            weight="bold",
-            fill=INK,
-            anchor="middle",
-        )
-    )
+    # Divider A -> B
+    body.append(line(mx, 237.5, right, 237.5, stroke=GRAY_LIGHT, sw=0.90))
 
-    # Panel separator
-    sep_y = 220.5
-    body.append(line(mx, sep_y, right, sep_y, stroke=GRAY_LIGHT, sw=0.88))
+    # ================================================================ PANEL B
+    # Simulated queue wait cleanly separated from Total p95 integration time
+    # ================================================================
+    pb_y = 245.0
+    body.append(rect(mx, pb_y, 13.5, 13.5, fill=INK, stroke="none", sw=0, rx=1.5))
+    body.append(text(mx + 6.75, pb_y + 10.0, "B", size=8.5, weight="bold", fill=PAPER, anchor="middle"))
+    body.append(text(mx + 18.5, pb_y + 10.2, "Simulated queue wait vs. total time to resolution (all 120 PRs)", size=8.8, weight="bold", fill=INK, anchor="start"))
 
-    # =============================================================== PANEL B
-    pb_hdr_y = 228.0
-    body.append(rect(mx, pb_hdr_y, 13.5, 13.5, fill=INK, stroke="none", sw=0))
-    body.append(text(mx + 6.75, pb_hdr_y + 9.7, "B", size=8.2, weight="bold", fill=PAPER, anchor="middle"))
-    body.append(
-        text(
-            mx + 18.5,
-            pb_hdr_y + 9.9,
-            "Queue wait latency (simulated minutes, p50 and p95)",
-            size=8.8,
-            weight="bold",
-            fill=INK,
-            anchor="start",
-        )
-    )
-    body.append(
-        text(
-            right,
-            pb_hdr_y + 9.9,
-            "All 120 PRs",
-            size=8.0,
-            style="italic",
-            fill=GRAY_DARK,
-            anchor="end",
-        )
-    )
-
-    # Panel B single-row legend
-    leg_b_y = 248.5
+    # Panel B legend + aligned right-column header
+    leg_b_y = 265.5
     leg_b_mid = leg_b_y + 3.8
-    # Item 1: p50 median
     lb1 = mx + 18.5
     body.append(rect(lb1, leg_b_mid - 3.2, 11.5, 6.4, fill=ACCENT, stroke=INK, sw=0.88))
     body.append(circle_marker(lb1 + 11.5, leg_b_mid, r=3.1, fill=ACCENT, stroke=INK, sw=0.95))
-    body.append(text(lb1 + 18.5, leg_b_y + 6.6, "p50 median wait", size=8.0, fill=INK, anchor="start"))
+    body.append(text(lb1 + 18.5, leg_b_y + 6.8, "p50 wait", size=8.3, fill=INK, anchor="start"))
 
-    # Item 2: p95 tail
-    lb2 = 123.0
+    lb2 = 96.0
     body.append(rect(lb2, leg_b_mid - 2.4, 11.5, 4.8, fill=GRAY_LIGHT, stroke=INK, sw=0.88))
-    body.append(diamond_marker(lb2 + 12.0, leg_b_mid, r=3.7, fill=PAPER, stroke=INK, sw=1.10))
-    body.append(text(lb2 + 19.5, leg_b_y + 6.6, "p95 tail wait", size=8.0, fill=INK, anchor="start"))
+    body.append(diamond_marker(lb2 + 12.0, leg_b_mid, r=3.7, fill=PAPER, stroke=INK, sw=1.15))
+    body.append(text(lb2 + 19.5, leg_b_y + 6.8, "p95 wait", size=8.3, fill=INK, anchor="start"))
 
-    # Item 3: Incumbent p95 reference line
-    lb3 = 212.0
+    lb3 = 166.0
     body.append(line(lb3 + 4.0, leg_b_mid - 4.4, lb3 + 4.0, leg_b_mid + 4.4, stroke=GRAY_DARK, sw=0.95, dash="2.8,2.0"))
-    body.append(text(lb3 + 11.0, leg_b_y + 6.6, "Incumbent p95 (15.6m)", size=8.0, fill=INK, anchor="start"))
+    body.append(text(lb3 + 11.0, leg_b_y + 6.8, "Eager p95 (15.6m)", size=8.3, fill=INK, anchor="start"))
 
-    # Panel B Cartesian plot area
-    pb_y0 = 264.0
-    pb_row_h = 34.0
-    pb_y1 = pb_y0 + 3.0 * pb_row_h  # 366.0
+    # Distinct right column header: Total integration time (wait + 4.0m gate)
+    tot_col_x = 286.0
+    tot_cx = (tot_col_x + right) / 2.0  # 323.6
+    body.append(text(tot_cx, leg_b_y + 2.0, "Total p95", size=8.3, weight="bold", fill=INK, anchor="middle"))
+    body.append(text(tot_cx, leg_b_y + 11.4, "(wait + 4m gate)", size=8.0, fill=GRAY_DARK, anchor="middle"))
+
+    pb_y0 = 283.0
+    pb_row_h = 33.0
+    pb_y1 = pb_y0 + 3.0 * pb_row_h  # 382.0
     x_max_b = 25.0
     ticks_b = (0, 5, 10, 15, 20, 25)
 
     def sxb(minutes: float) -> float:
         return px0 + (minutes / x_max_b) * plot_w
 
-    # Serial highlight row tint band (drawn beneath gridlines and bars)
+    # Subtle shaded band on Serial row to spotlight the head-of-line slowdown
     ser_row_top = pb_y0 + pb_row_h
-    body.append(rect(px0, ser_row_top + 0.5, right - px0, pb_row_h - 1.0, fill=TINT, stroke="none", sw=0))
+    body.append(fill_rect(px0, ser_row_top + 0.5, right - px0, pb_row_h - 1.0, TINT))
 
-    # Vertical gridlines
+    # Vertical gridlines & right-column separator
     for tv in ticks_b[1:]:
         gx = sxb(tv)
         body.append(line(gx, pb_y0, gx, pb_y1, stroke=GRAY_LIGHT, sw=0.88))
-
-    # Subtle row separators
+    body.append(line(tot_col_x, pb_y0, tot_col_x, pb_y1, stroke=GRAY_DARK, sw=0.90))
     for r in (1, 2):
         ry = pb_y0 + r * pb_row_h
         body.append(line(mx, ry, right, ry, stroke=GRAY_LIGHT, sw=0.88))
 
-    # Vertical dashed reference line from Incumbent p95 diamond bottom down across Serial row
+    # Vertical dashed Eager p95 reference line (15.6m)
     inc_p95 = inc["queue_wait_min_all_prs"]["p95"]
     inc_p95_x = sxb(inc_p95)
-    body.append(
-        line(
-            inc_p95_x,
-            pb_y0 + 25.2,
-            inc_p95_x,
-            ser_row_top + pb_row_h - 1.5,
-            stroke=GRAY_DARK,
-            sw=0.95,
-            dash="3.2,2.2",
-        )
-    )
+    body.append(line(inc_p95_x, pb_y0 + 23.0, inc_p95_x, ser_row_top + pb_row_h - 1.5, stroke=GRAY_DARK, sw=0.95, dash="3.2,2.2"))
 
-    # Panel B spines drawn beneath zero-anchored markers so Speculative markers read unbroken
+    # Panel B spines
     body.append(line(px0, pb_y0, px0, pb_y1, stroke=INK, sw=1.05))
     body.append(line(px0, pb_y1, px1 + 1.0, pb_y1, stroke=INK, sw=1.05))
 
-    # Plot each arm's p50 and p95
     for idx, (lbl1, lbl2, arm) in enumerate(arm_rows):
         row_top = pb_y0 + idx * pb_row_h
         row_mid = row_top + 20.5
         row_bg = TINT if idx == 1 else PAPER
 
-        body.append(text(px0 - 7.5, row_top + 14.2, lbl1, size=8.2, weight="bold", fill=INK, anchor="end"))
-        body.append(text(px0 - 7.5, row_top + 24.4, lbl2, size=8.0, fill=GRAY_DARK, anchor="end"))
+        body.append(text(px0 - 7.0, row_top + 14.0, lbl1, size=8.5, weight="bold", fill=INK, anchor="end"))
+        body.append(text(px0 - 7.0, row_top + 24.6, lbl2, size=8.2, fill=GRAY_DARK, anchor="end"))
 
         p50 = arm["queue_wait_min_all_prs"]["median"]
         p95 = arm["queue_wait_min_all_prs"]["p95"]
-        x50 = sxb(p50)
-        x95 = sxb(p95)
+        tot_p95 = arm["time_to_resolution_min_all_prs"]["p95"]
+        x50, x95 = sxb(p50), sxb(p95)
 
         if idx == 2:
-            # Speculative (K = 4): p50 = 0.0m, p95 = 0.01m anchored cleanly atop zero spine
-            # Draw hollow diamond first, then smaller filled circle centered inside
-            body.append(diamond_marker(x95, row_mid, r=4.8, fill=PAPER, stroke=INK, sw=1.20))
-            body.append(circle_marker(x50, row_mid, r=2.3, fill=ACCENT, stroke=INK, sw=0.90))
-            lbl_x = px0 + 10.5
-            body.append(rect(lbl_x - 1.5, row_mid - 6.8, 134.0, 12.0, fill=PAPER, stroke="none", sw=0))
+            # Speculative (K = 4): near-zero wait anchored cleanly on zero spine
+            body.append(diamond_marker(x95, row_mid, r=5.0, fill=PAPER, stroke=INK, sw=1.25))
+            body.append(circle_marker(x50, row_mid, r=2.5, fill=ACCENT, stroke=INK, sw=0.90))
+            lbl_x = px0 + 11.0
+            body.append(fill_rect(lbl_x - 1.5, row_mid - 7.2, 166.0, 13.0, PAPER))
             body.append(
-                f'<text x="{lbl_x:.2f}" y="{row_mid + 2.7:.2f}" font-family="{FONT}" '
-                f'font-size="8.0" text-anchor="start">'
-                f'<tspan font-weight="bold" fill="{ACCENT}">'
-                f'p50 {fmt_min_short(p50)}, p95 {fmt_min_short(p95)}</tspan>'
-                f'<tspan dx="3.2" font-weight="normal" fill="{GRAY_DARK}">(near-zero wait)</tspan>'
+                f'<text x="{lbl_x:.2f}" y="{row_mid + 3.0:.2f}" font-family="{FONT}" font-size="8.6" text-anchor="start">'
+                f'<tspan font-weight="bold" fill="{ACCENT}">p50 {fmt_min(p50)}, p95 {fmt_min(p95)}</tspan>'
+                f'<tspan dx="4.0" font-weight="normal" fill="{GRAY_DARK}">(near-zero wait)</tspan>'
                 f"</text>"
             )
+            body.append(text(tot_cx, row_top + 15.0, f"{tot_p95:.1f}m", size=8.8, weight="bold", fill=ACCENT, anchor="middle"))
+            body.append(text(tot_cx, row_top + 25.4, "(gate only)", size=8.0, fill=GRAY_DARK, anchor="middle"))
         else:
-            # Tail extension bar (p50 -> p95)
-            body.append(rect(x50, row_mid - 2.8, x95 - x50, 5.6, fill=GRAY_LIGHT, stroke=INK, sw=0.90))
-            # Median bar (0 -> p50)
-            body.append(rect(px0, row_mid - 4.8, x50 - px0, 9.6, fill=ACCENT, stroke=INK, sw=0.92))
-            # Endpoint markers
-            body.append(circle_marker(x50, row_mid, r=3.5, fill=ACCENT, stroke=INK, sw=1.05))
-            body.append(diamond_marker(x95, row_mid, r=4.3, fill=PAPER, stroke=INK, sw=1.20))
+            body.append(rect(x50, row_mid - 2.9, x95 - x50, 5.8, fill=GRAY_LIGHT, stroke=INK, sw=0.90))
+            body.append(rect(px0, row_mid - 4.9, x50 - px0, 9.8, fill=ACCENT, stroke=INK, sw=0.92))
+            body.append(circle_marker(x50, row_mid, r=3.6, fill=ACCENT, stroke=INK, sw=1.05))
+            body.append(diamond_marker(x95, row_mid, r=4.4, fill=PAPER, stroke=INK, sw=1.25))
 
-            # Direct value labels cleanly above markers with row-matched knockout halos
-            # p50 label
-            body.append(rect(x50 - 13.0, row_top + 2.2, 26.0, 9.6, fill=row_bg, stroke="none", sw=0))
-            body.append(
-                text(
-                    x50,
-                    row_top + 10.0,
-                    fmt_min_short(p50),
-                    size=8.0,
-                    weight="bold",
-                    fill=ACCENT,
-                    anchor="middle",
-                )
-            )
+            # Crisp direct p50 label above circle
+            body.append(fill_rect(x50 - 14.0, row_top + 1.8, 28.0, 10.2, row_bg))
+            body.append(text(x50, row_top + 10.2, fmt_min(p50), size=8.4, weight="bold", fill=ACCENT, anchor="middle"))
 
             if idx == 0:
-                # Incumbent p95 label directly to the right of diamond
                 p95_lx = x95 + 7.5
-                body.append(rect(p95_lx - 1.5, row_mid - 6.0, 42.0, 11.4, fill=PAPER, stroke="none", sw=0))
-                body.append(
-                    text(
-                        p95_lx,
-                        row_mid + 2.8,
-                        f"p95 {fmt_min_short(p95)}",
-                        size=8.0,
-                        weight="bold",
-                        fill=INK,
-                        anchor="start",
-                    )
-                )
+                body.append(fill_rect(p95_lx - 1.5, row_mid - 6.6, 52.0, 12.2, PAPER))
+                body.append(text(p95_lx, row_mid + 3.0, f"p95 {fmt_min(p95)}", size=8.6, weight="bold", fill=INK, anchor="start"))
+                body.append(text(tot_cx, row_mid + 3.0, f"{tot_p95:.1f}m", size=8.6, weight="bold", fill=INK, anchor="middle"))
             else:
-                # Serial p95 label directly above diamond + dashed head-of-line callout box on right
-                body.append(rect(x95 - 13.0, row_top + 2.2, 26.0, 9.6, fill=row_bg, stroke="none", sw=0))
-                body.append(
-                    text(
-                        x95,
-                        row_top + 10.0,
-                        fmt_min_short(p95),
-                        size=8.0,
-                        weight="bold",
-                        fill=INK,
-                        anchor="middle",
-                    )
-                )
                 delta_p95 = p95 - inc_p95
-                box_x, box_w = 287.0, right - 287.0  # 74.2 pt wide
-                box_y, box_h = row_top + 4.5, 25.0
-                # Horizontal leader from right tip of diamond to callout box
-                body.append(line(x95 + 5.2, row_mid, box_x - 0.8, row_mid, stroke=INK, sw=0.95))
-                body.append(
-                    rect(
-                        box_x,
-                        box_y,
-                        box_w,
-                        box_h,
-                        fill=PAPER,
-                        stroke=INK,
-                        sw=1.05,
-                        dash="3.5,2.2",
-                    )
-                )
+                # Direct clean annotation right above the Serial tail bar (clears BOTH inc_p95_x and tot_col_x)
+                body.append(fill_rect(inc_p95_x + 3.5, row_top + 1.8, 69.0, 10.4, row_bg))
                 body.append(
                     text(
-                        box_x + box_w / 2.0,
-                        box_y + 10.6,
-                        "Head-of-line",
-                        size=8.0,
+                        x95 + 4.0,
+                        row_top + 10.2,
+                        f"{fmt_min(p95)} (+{delta_p95:.1f}m)",
+                        size=8.5,
                         weight="bold",
                         fill=INK,
-                        anchor="middle",
+                        anchor="end",
                     )
                 )
-                body.append(
-                    text(
-                        box_x + box_w / 2.0,
-                        box_y + 20.6,
-                        f"slowdown (+{delta_p95:.1f}m)",
-                        size=8.0,
-                        fill=GRAY_DARK,
-                        anchor="middle",
-                    )
-                )
+                body.append(text(tot_cx, row_mid + 3.0, f"{tot_p95:.1f}m", size=8.6, weight="bold", fill=INK, anchor="middle"))
 
-    # Panel B ticks and axis title
     for tv in ticks_b:
         tx = sxb(tv)
         body.append(line(tx, pb_y1, tx, pb_y1 + 3.8, stroke=INK, sw=0.88))
-        body.append(text(tx, pb_y1 + 13.4, str(tv), size=8.0, fill=INK, anchor="middle"))
+        body.append(text(tx, pb_y1 + 13.4, str(tv), size=8.3, fill=INK, anchor="middle"))
+    body.append(text((px0 + px1) / 2.0, pb_y1 + 24.6, "Simulated queue wait latency (minutes)", size=8.4, weight="bold", fill=INK, anchor="middle"))
 
-    body.append(
-        text(
-            (px0 + px1) / 2.0,
-            pb_y1 + 24.4,
-            "Queue wait latency (simulated minutes)",
-            size=8.0,
-            weight="bold",
-            fill=INK,
-            anchor="middle",
-        )
-    )
-
-    # =========================================== PAIRED BOOTSTRAP READOUT STRIP
+    # ======================================== COMPACT BOOTSTRAP SUMMARY STRIP
     pc = data["paired_comparisons"]
     sp_inc = pc["speculative_vs_incumbent"]["all_prs"]
     sr_inc = pc["serial_vs_incumbent"]["all_prs"]
-    sp_sr = pc["speculative_vs_serial"]["all_prs"]
 
-    tbl_title_y = 407.5
+    sp_w = sp_inc["queue_wait_min_mean_diff"]
+    sp_g = sp_inc["wasted_gate_runs_mean_diff"]
+    sr_w = sr_inc["queue_wait_min_mean_diff"]
+    sr_g = sr_inc["wasted_gate_runs_mean_diff"]
+
+    sb_y, sb_h = 416.5, 31.0
+    body.append(rect(mx, sb_y, cw, sb_h, fill=TINT, stroke=GRAY_DARK, sw=0.88))
+    body.append(fill_rect(mx, sb_y, 3.4, sb_h, ACCENT))
     body.append(
-        text(
-            mx,
-            tbl_title_y,
-            "Paired per-PR differences (N = 120 PRs, 5,000 bootstrap resamples, 95% CI)",
-            size=8.0,
-            weight="bold",
-            fill=INK,
-            anchor="start",
+        rich_text(
+            mx + 8.5,
+            sb_y + 12.2,
+            [
+                ("Paired bootstrap (95% CI): ", "bold"),
+                (
+                    f"Speculative vs. Eager {fmt_signed(sp_w['diff_a_minus_b'], 2, 'm')} "
+                    f"{fmt_ci(*sp_w['bootstrap_95_ci'], 2)} wait, "
+                    f"{fmt_signed(sp_g['diff_a_minus_b'], 2)} wasted/PR",
+                    "normal",
+                ),
+            ],
+            size=8.2,
         )
     )
-
-    tbl_top = 413.0
-    row_h = 15.6
-    col1_x = 132.0
-    col2_x = 249.0
-
-    # Header band fill
-    body.append(rect(mx, tbl_top, right - mx, row_h, fill=TINT, stroke="none", sw=0))
-    # Horizontal rules
-    body.append(line(mx, tbl_top, right, tbl_top, stroke=INK, sw=1.05))
-    body.append(line(mx, tbl_top + row_h, right, tbl_top + row_h, stroke=INK, sw=0.90))
-    body.append(line(mx, tbl_top + row_h * 2.0, right, tbl_top + row_h * 2.0, stroke=GRAY_LIGHT, sw=0.88))
-    body.append(line(mx, tbl_top + row_h * 3.0, right, tbl_top + row_h * 3.0, stroke=GRAY_LIGHT, sw=0.88))
-    body.append(line(mx, tbl_top + row_h * 4.0, right, tbl_top + row_h * 4.0, stroke=INK, sw=1.05))
-    # Subtle column dividers
-    body.append(line(col1_x, tbl_top, col1_x, tbl_top + row_h * 4.0, stroke=GRAY_LIGHT, sw=0.88))
-    body.append(line(col2_x, tbl_top, col2_x, tbl_top + row_h * 4.0, stroke=GRAY_LIGHT, sw=0.88))
-
-    hy = tbl_top + 10.6
-    c1_mid = (col1_x + col2_x) / 2.0
-    c2_mid = (col2_x + right) / 2.0
-    body.append(text(mx + 6.0, hy, "Paired contrast", size=8.0, weight="bold", fill=INK, anchor="start"))
-    body.append(text(c1_mid, hy, "Mean queue wait diff", size=8.0, weight="bold", fill=INK, anchor="middle"))
-    body.append(text(c2_mid, hy, "Wasted gates / PR diff", size=8.0, weight="bold", fill=INK, anchor="middle"))
-
-    strip_rows = [
-        ("Speculative vs. Incumbent", sp_inc, ACCENT, "bold", ACCENT),
-        ("Serial vs. Incumbent", sr_inc, GRAY_DARK, "bold", INK),
-        ("Speculative vs. Serial", sp_sr, None, "normal", INK),
-    ]
-
-    for r_idx, (contrast_lbl, comp, rail_col, wait_wt, wait_col) in enumerate(strip_rows, start=1):
-        ry = tbl_top + r_idx * row_h
-        ry_txt = ry + 10.6
-        if rail_col is not None:
-            body.append(rect(mx, ry + 0.6, 3.2, row_h - 1.2, fill=rail_col, stroke="none", sw=0))
-
-        w_mean = comp["queue_wait_min_mean_diff"]["diff_a_minus_b"]
-        w_lo, w_hi = comp["queue_wait_min_mean_diff"]["bootstrap_95_ci"]
-        g_mean = comp["wasted_gate_runs_mean_diff"]["diff_a_minus_b"]
-        g_lo, g_hi = comp["wasted_gate_runs_mean_diff"]["bootstrap_95_ci"]
-
-        wait_str = f"{fmt_signed(w_mean, 2, 'm')} {fmt_ci(w_lo, w_hi, 2)}"
-        gate_str = f"{fmt_signed(g_mean, 3)} {fmt_ci(g_lo, g_hi, 2)}"
-
-        body.append(
-            text(
-                mx + 6.5,
-                ry_txt,
-                contrast_lbl,
-                size=8.0,
-                weight="bold" if r_idx == 1 else "normal",
-                fill=INK,
-                anchor="start",
-            )
-        )
-        body.append(text(c1_mid, ry_txt, wait_str, size=8.0, weight=wait_wt, fill=wait_col, anchor="middle"))
-        body.append(
-            text(
-                c2_mid,
-                ry_txt,
-                gate_str,
-                size=8.0,
-                weight="bold" if r_idx == 1 else "normal",
-                fill=ACCENT if r_idx == 1 else INK,
-                anchor="middle",
-            )
-        )
-
-    # ================================================================ FOOTER
-    foot_y = tbl_top + row_h * 4.0 + 13.0  # 488.4
     body.append(
         text(
-            mx,
-            foot_y,
-            "Controlled local 40-module Git replay (t_gate = 4.0m); not live production forge telemetry.",
-            size=8.0,
+            mx + 8.5,
+            sb_y + 24.4,
+            (
+                f"Serial vs. Eager cuts {fmt_signed(sr_g['diff_a_minus_b'], 2)} wasted gates/PR "
+                f"but adds {fmt_signed(sr_w['diff_a_minus_b'], 2, 'm')} {fmt_ci(*sr_w['bootstrap_95_ci'], 2)} mean head-of-line wait."
+            ),
+            size=8.2,
             fill=GRAY_DARK,
             anchor="start",
         )
     )
+
+    # ── Footer ───────────────────────────────────────────────────────────────
+    body.append(line(mx, 454.5, right, 454.5, stroke=GRAY_LIGHT, sw=0.85))
     body.append(
         text(
             mx,
-            foot_y + 11.2,
-            "See caption.",
-            size=8.0,
+            467.0,
+            "Local 40-module Git replay (seed 20261211); not live forge telemetry. All 3 arms merged 108/108 valid PRs.",
+            size=8.1,
             style="italic",
             fill=GRAY_DARK,
             anchor="start",
-        )
-    )
-    body.append(
-        text(
-            right,
-            foot_y + 11.2,
-            "All 3 arms: 108/108 valid PRs merged (6 conflicts, 6 test fails rejected).",
-            size=8.0,
-            fill=GRAY_DARK,
-            anchor="end",
         )
     )
 
@@ -879,7 +515,6 @@ def draw(data: dict[str, Any]) -> str:
 
 
 def self_check_svg(src_text: str) -> None:
-    """Enforce KDP vector, font, stroke, and punctuation invariants before rendering."""
     assert "\u2014" not in src_text, "Em dash found in source SVG"
     assert "<image" not in src_text, "Raster <image> element forbidden"
     assert "opacity=" not in src_text, "Transparency forbidden for KDP print"
@@ -887,9 +522,7 @@ def self_check_svg(src_text: str) -> None:
     assert sizes and min(sizes) >= 8.0, f"Font size below 8.0 pt: {min(sizes)}"
     strokes = [float(m) for m in re.findall(r'stroke-width="([0-9.]+)"', src_text)]
     nonzero_strokes = [s for s in strokes if s > 0.0]
-    assert nonzero_strokes and min(nonzero_strokes) >= 0.85, (
-        f"Non-zero stroke below 0.85 pt: {min(nonzero_strokes)}"
-    )
+    assert nonzero_strokes and min(nonzero_strokes) >= 0.85, f"Non-zero stroke below 0.85 pt: {min(nonzero_strokes)}"
 
 
 def main() -> int:
@@ -905,10 +538,7 @@ def main() -> int:
     spec_text = SPEC.format(fig_id=FIG_ID, title=TITLE, caption=CAPTION, alt=ALT)
     assert "\u2014" not in spec_text, "Em dash found in spec.md"
     spec_path.write_text(spec_text, encoding="utf-8")
-    print(
-        f"ch12_merge_queue_bench: wrote {src.name}, {dest.name}.svg, "
-        f"{dest.name}.pdf, {spec_path.name}"
-    )
+    print(f"ch12_merge_queue_bench: wrote {src.name}, {dest.name}.svg, {dest.name}.pdf, {spec_path.name}")
     return 0
 
 

@@ -232,7 +232,7 @@ def stacked_agents(x: float, y: float, w: float, h: float, label: str = "A") -> 
     """Two slightly offset agent rectangles indicating multiple factory agents."""
     off = 2.6
     return [
-        rect(x + off, y - off, w, h, fill=TINT, stroke=GRAY_DARK, sw=0.75, rx=1.2),
+        rect(x + off, y - off, w, h, fill=TINT, stroke=GRAY_DARK, sw=0.85, rx=1.2),
         rect(x, y, w, h, fill=PAPER, stroke=INK, sw=0.85, rx=1.2),
         text(x + w / 2.0, y + h / 2.0 + 2.65, label, size=8.0, fill=INK, anchor="middle"),
     ]
@@ -267,7 +267,7 @@ def panel_shell_back(
     elems = [
         rect(x, y, w, h, fill=PAPER, stroke="none", sw=0, rx=2.0),
         rect(x + inset, y + inset, w - 2 * inset, hh - inset, fill=TINT, stroke="none", sw=0),
-        line(x, y + hh, x + w, y + hh, stroke=INK, sw=0.75),
+        line(x, y + hh, x + w, y + hh, stroke=INK, sw=0.85),
     ]
     if len(title_lines) == 1:
         s, weight, fill = title_lines[0]
@@ -281,7 +281,7 @@ def panel_shell_back(
 
     yf = y + h - fh
     elems.append(rect(x + inset, yf, w - 2 * inset, fh - inset, fill=TINT, stroke="none", sw=0))
-    elems.append(line(x, yf, x + w, yf, stroke=GRAY_LIGHT, sw=0.75))
+    elems.append(line(x, yf, x + w, yf, stroke=GRAY_LIGHT, sw=0.85))
     elems.append(text(x + 5.2, yf + 10.0, "Fits when:", size=8.0, weight="bold", fill=GRAY_DARK, anchor="start"))
     for idx, fl in enumerate(fits_lines):
         elems.append(text(x + 5.2, yf + 19.8 + idx * 9.5, fl, size=8.0, fill=INK, anchor="start"))
@@ -446,7 +446,7 @@ def draw_panel_5_factory(x: float, dy: float, w: float, dh: float) -> list[str]:
 
     # Horizontal split rule
     div_y = dy + 70.8
-    elems.append(line(x + 5.2, div_y, x + w - 5.2, div_y, stroke=GRAY_LIGHT, sw=0.75))
+    elems.append(line(x + 5.2, div_y, x + w - 5.2, div_y, stroke=GRAY_LIGHT, sw=0.85))
 
     # Lower half: Without a reader (gate-refusable class, person outside at checks)
     elems.append(text(x + 5.5, div_y + 12.2, "Without a reader", size=8.0, weight="bold", fill=INK, anchor="start"))
@@ -512,7 +512,7 @@ def draw_panel_6_search(x: float, dy: float, w: float, dh: float) -> list[str]:
     # Budget label strip inside the top of the dashed frame
     cap_h = 15.0
     elems.append(rect(box_x + 1.0, box_y + 1.0, box_w - 2.0, cap_h - 1.0, fill=TINT, stroke="none", sw=0, rx=2.2))
-    elems.append(line(box_x, box_y + cap_h, box_x + box_w, box_y + cap_h, stroke=GRAY_LIGHT, sw=0.75))
+    elems.append(line(box_x, box_y + cap_h, box_x + box_w, box_y + cap_h, stroke=GRAY_LIGHT, sw=0.85))
     elems.append(text(cx, box_y + 10.6, "Budget cap", size=8.0, weight="bold", fill=INK, anchor="middle"))
 
     # Generator -> Evaluator scoring cycle
@@ -611,7 +611,7 @@ def draw() -> str:
     # Shared compact legend band
     leg_y, leg_h = 39.0, 22.0
     leg_mid = leg_y + leg_h / 2.0
-    body.append(rect(mx, leg_y, usable, leg_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.75, rx=1.5))
+    body.append(rect(mx, leg_y, usable, leg_h, fill=TINT, stroke=GRAY_LIGHT, sw=0.85, rx=1.5))
 
     body.extend(person_icon(19.0, leg_mid, scale=0.86))
     body.append(text(27.2, leg_mid + 2.65, "Person", size=8.0, fill=INK, anchor="start"))
@@ -670,7 +670,7 @@ def draw() -> str:
         body.append(panel_shell_border(px, y2, pw2, ph2))
 
     # Quiet closing note
-    body.append(line(mx, foot_rule_y, right, foot_rule_y, stroke=GRAY_LIGHT, sw=0.75))
+    body.append(line(mx, foot_rule_y, right, foot_rule_y, stroke=GRAY_LIGHT, sw=0.85))
     body.append(
         text(
             mx,
